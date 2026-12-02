@@ -1,20 +1,5 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T17:17:44+01:00",
-  "items": [
-    {
-      "headline": "TEST (bitte ignorieren): Veröffentlichungstest Breaking",
-      "what": "Technischer Test der Veröffentlichung. Diese Meldung ist nicht echt und nur mit ?test=1 sichtbar.",
-      "why": "Nur Test des Veröffentlichungswegs.",
-      "source": {
-        "url": "https://example.com/publish-test",
-        "title": "TEST (bitte ignorieren): Veröffentlichungstest Breaking",
-        "site": "Test"
-      },
-      "test": true,
-      "published": "2026-12-02T17:17:44+01:00",
-      "expires": "2026-12-03T17:17:44+01:00",
-      "id": "2026-12-02-1717-test-bitte-ignorieren-veroeffentlichungs"
-    }
-  ]
+  "updated": "2026-12-02T17:19:00+01:00",
+  "items": []
 }
