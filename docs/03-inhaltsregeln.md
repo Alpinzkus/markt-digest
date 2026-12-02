@@ -48,7 +48,11 @@ Die Regel gilt auch für Geopolitik in den Regionalrubriken und für die Titelge
 
 ## Liquidationen und Crashes
 
-Liquidationen, Crashes und ähnliche Marktstress-Meldungen nur, wenn sie die **grössten seit mindestens einem Jahr** sind. Sonst weglassen. Das gilt für den Digest und, strenger, für den Black-Swan-Alarm.
+Im Digest: Liquidationen, Crashes und ähnliche Marktstress-Meldungen nur, wenn es die **grösste Tages- oder Wochenliquidation seit mindestens einem Jahr** ist oder das Ereignis langfristig für Investoren bedeutsam ist. Sonst weglassen.
+
+## Black-Swan-Alarm (Abgrenzung zum Digest)
+
+Der Alarm (Routine alle 2 Stunden von 07:00 bis 23:00) ist **selten und sehr hoch angesetzt**. Er zählt nur: Ausbruch oder massive Eskalation eines Krieges; Notfall-Zinsentscheid einer grossen Notenbank; Zusammenbruch einer grossen Bank, Börse, eines Stablecoins oder eines grossen Protokolls; grosser Hack mit systemischer Wirkung; Handelsstopp ganzer Märkte; grösste Liquidation seit mindestens einem Jahr. **Nicht in den Alarm** (gehören in den Digest bzw. nirgends): normale Nachrichten, Kursbewegungen, Todesfälle von Persönlichkeiten, emotionale Schlagzeilen. **Im Zweifel: kein Alarm.** Vollständiger Prompt und Betriebsnotiz: [routines/black-swan-alarm.md](routines/black-swan-alarm.md).
 
 ## Todesfälle von Marktpersönlichkeiten
 
@@ -58,9 +62,10 @@ Der Tod einer Marktpersönlichkeit (Beispiel: Warren Buffett) gehört **in den D
 
 Jede Meldung wird nur einmal gesendet. Dedupe-Speicher auf dem Betriebsrechner (nicht im Repo):
 
-- `sent.jsonl`: eine JSON-Zeile je gesendeter Meldung: `{"id": <X-Status-ID oder Artikel-URL>, "handle": …, "date": …}`; Deep Dives zusätzlich `"kind": "deep_dive"` und `"edition"`. **Für Web-Meldungen ist die Artikel-URL die `id`.**
-- `state.json`: `{"last_digest": <ISO-Zeitpunkt der letzten Ausgabe>}`; nur Meldungen seit diesem Zeitpunkt prüfen.
-- Vor der Aufnahme gegen `sent.jsonl` prüfen, auch der Deep Dive (URL-Normalisierung: X-Status-ID, YouTube-ID, sonst Host+Pfad).
+- `sent.jsonl` (Digest): eine JSON-Zeile je gesendeter Meldung: `{"id": <X-Status-ID oder Artikel-URL>, "handle": …, "date": …}`; Deep Dives zusätzlich `"kind": "deep_dive"` und `"edition"`. **Für Web-Meldungen ist die Artikel-URL die `id`.**
+- `state.json` (Digest): `{"last_digest": <ISO-Zeitpunkt der letzten Ausgabe>}`; nur Meldungen seit diesem Zeitpunkt prüfen.
+- `alerts.jsonl` (Black-Swan-Alarm, getrennt vom Digest): bereits gemeldete Alarm-Ereignisse; bei einem Alarm Ereignis mit Datum anhängen.
+- Vor der Aufnahme in den Digest gegen `sent.jsonl` prüfen, auch der Deep Dive (URL-Normalisierung: X-Status-ID, YouTube-ID, sonst Host+Pfad).
 
 ## Impact-Zeile: Anlagen und Horizonte
 

@@ -4,6 +4,10 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-02
 
+**Routinen-Prompts wörtlich nachgetragen**
+- Die gespeicherten Prompts der Routinen «Markt-Digest täglich» und «Black-Swan-Alarm» stehen jetzt wörtlich in `docs/routines/` (Status in `VERSIONS.json`: `wörtlich`). Einzige Änderungen am Wortlaut: Name des Lesers und der X-Lese-Verbindung generalisiert (siehe Hinweis in den Dateien).
+- Black-Swan-Kriterien, Nachrichtenformat, Zeitplan (`0 7-23/2 * * *`, ±15 Min.) und Dedupe über `alerts.jsonl` mit dem gespeicherten Prompt abgeglichen; Rekonstruktions-Hinweise entfernt. Betriebsnotiz (zusätzliches Prüfskript, liest zusätzlich @SNB_BNS und @caixin) als eigener Abschnitt, nicht Teil des Prompts.
+
 **Dokumentation (dieser Ordner)**
 - `docs/` angelegt: Architektur, Schema, Inhaltsregeln, Quellen, Wochenvorschau, Deep Dive, Werkzeuge, Routinen, Changelog, SYNC. `tools/check_docs.py` und Hook in `publish.py --check` (nur Warnung). Entscheidung: `docs/` ist kanonisch, die privaten Arbeitsdateien verweisen darauf. Der Owner wünschte eine vollständige Dokumentation inklusive Routinen, damit über die Zeit nichts driftet oder verloren geht, ohne persönliche Angaben.
 - Das Manifest und die Meta-Beschreibung der App sagten noch «zweimal täglich»; auf «einmal täglich» korrigiert.

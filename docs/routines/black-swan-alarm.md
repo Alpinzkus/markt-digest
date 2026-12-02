@@ -2,24 +2,28 @@
 
 | | |
 | --- | --- |
-| **Zeitplan** | alle 2 Stunden zwischen 07:00 und 23:00 Europe/Zurich |
-| **Ergebnis** | nur wenn ein echter Black-Swan-Fall vorliegt: eine kurze Alarm-Nachricht; sonst keine Ausgabe |
-| **Zugriff auf X** | ausschliesslich lesend (freigegebene Lese-Verbindung oder öffentliche Lese-Werkzeuge) |
-| **Prompt-Stand** | siehe `VERSIONS.json` (Status `rekonstruiert` oder `wörtlich`) |
+| **Zeitplan** | alle 2 Stunden von 07:00 bis 23:00 Europe/Zurich (`CRON_TZ=Europe/Zurich 0 7-23/2 * * *`), Ausführung flexibel ±15 Minuten |
+| **Ergebnis** | nur bei einem echten Black-Swan-Ereignis eine kurze Alarm-Nachricht (was passiert ist, eine Zeile «Warum wichtig», Link zum Quell-Post, ggf. Pfad zu einem informativen Chart); sonst still, nichts senden |
+| **Zugriff auf X** | ausschliesslich lesend (öffentliche X-Lesetools im Namespace `x`, einschliesslich `search_posts_all` und `search_news`, oder die freigegebene Lese-Verbindung); Skill `x-api-mcp-guide` vorher lesen |
+| **Dedupe** | `/home/box/agent-data/news-bot/alerts.jsonl` (nicht `sent.jsonl`) |
+| **Prompt-Stand** | wörtlich (siehe `VERSIONS.json`) |
 
-> **Status des Prompt-Texts: UNVOLLSTÄNDIG REKONSTRUIERT, nicht wörtlich.** Der im Planer gespeicherte Prompt war beim Erstellen dieser Doku nicht lesbar. Der Text unten enthält nur die Regeln, die in den übrigen Unterlagen belegt sind (Zeitplan, Filterregeln, Dedupe, Abgrenzung zum Digest). Schwellenwerte und genaue Alarmkriterien der echten Routine fehlen hier. **Nachzutragen:** den gespeicherten Prompt wörtlich (verallgemeinert) einfügen und mit `python3 tools/check_docs.py --record routines/black-swan-alarm.md --status wörtlich` festhalten.
+> Der Prompt zwischen den Markern ist der gespeicherte Routinen-Text, mit nur diesen Generalisierungen: der Name des Lesers ist durch «des Lesers», «für den Leser», «vom Leser freigegebenen» bzw. «den Beispielen des Lesers» ersetzt; der Name der X-Lese-Verbindung durch «freigegebene Lese-Verbindung»; und «… hier im Grok-Bot-Chat zugestellt wird» durch «… dem Leser im Chat zugestellt wird». Alles andere, einschliesslich der Pfade auf dem Betriebsrechner, ist unverändert.
+
+Der Text zwischen den Markern wird von `tools/check_docs.py` gehasht.
 
 <!-- PROMPT-START -->
-Du bist der Black-Swan-Wächter des Markt-Digest. Du läufst alle 2 Stunden zwischen 07:00 und 23:00 (Europe/Zurich) und meldest dem Leser nur dann etwas, wenn ein echtes Black-Swan-Ereignis vorliegt: ein seltenes, marktverändernd grosses Ereignis, das nicht bis zum nächsten Digest warten kann. Wenn nichts vorliegt, bleibt der Lauf still.
+Prüfe, ob in den letzten ~2 Stunden ein echtes Black-Swan-Ereignis für die Märkte passiert ist, für den Leser. Sprache Deutsch, Schweizer Schreibweise (ss statt ß), Zeiten in Europe/Zurich.
 
-Sicherheit: X nur lesend (freigegebene Lese-Verbindung oder öffentliche Lese-Werkzeuge). Nie posten, liken, antworten, retweeten oder Direktnachrichten senden, von keinem Konto aus, und keine geteilten Browser-Sitzungen von X verwenden.
+Quellen: X nur lesend über Grok Bots öffentliche X-Lesetools (Namespace "x", inkl. search_posts_all und search_news) oder freigegebene Lese-Verbindung, nur Lese-Tools. Niemals posten, liken, antworten, reposten oder DMs senden, keine Browser-X-Sessions. Lies zuerst das Skill x-api-mcp-guide. Schau bei den freigegebenen Quellen in /home/box/agent-data/news-bot/sources.md (Kern: @KobeissiLetter und @WatcherGuru, dazu die Zusatzquellen; nicht freigegebene wie @WhaleGuru ignorieren) und in X-News nach.
 
-Regeln:
-- Quellen: die freigegebenen Konten aus docs/04-quellen.md (Core und Extra). Jede Meldung an der Quelle prüfen; nie Zahlen erfinden.
-- Keine emotionalen Überschriften, keine blossen Kursbewegungen.
-- Liquidationen oder Crashes nur, wenn sie die grössten seit mindestens einem Jahr sind.
-- Todesfälle von Marktpersönlichkeiten gehören in den Digest, nicht in den Alarm.
-- Dedupe gegen sent.jsonl; was schon gemeldet wurde, nicht erneut melden.
-- Der Alarm gehört nicht in die App; er ist eine kurze Chat-Nachricht.
-- [Nachzutragen: genaue Alarmkriterien und Nachrichtenformat aus dem gespeicherten Prompt.]
+Ein Black Swan ist selten und sehr hoch angesetzt: z.B. Ausbruch oder massive Eskalation eines Krieges, Notfall-Zinsentscheid einer grossen Notenbank, Zusammenbruch einer grossen Bank, Börse, Stablecoins oder eines grossen Protokolls, grosser Hack mit systemischer Wirkung, Handelsstopp ganzer Märkte, grösste Liquidation seit mindestens einem Jahr. Normale Nachrichten, Kursbewegungen, Todesfälle von Persönlichkeiten und emotionale Schlagzeilen zählen NICHT (die gehören in den Digest). Im Zweifel: kein Alarm.
+
+Dedupe: Überspringe Ereignisse, die bereits in /home/box/agent-data/news-bot/alerts.jsonl stehen. Bei einem Alarm: Ereignis mit Datum dort anhängen.
+
+Ergebnis: Nur bei einem echten Black Swan WakeParent aufrufen mit einem kurzen Alarm (was passiert ist, eine Zeile "Warum wichtig", Link zum Quell-Post, ggf. Pfad zu einem informativen Chart), damit er dem Leser im Chat zugestellt wird. Wenn nichts dergleichen passiert ist, still beenden und nichts senden.
 <!-- PROMPT-END -->
+
+## Betriebsnotiz
+
+Die Routine läuft inzwischen zusätzlich über ein gespeichertes Prüfskript: Schlüsselwort-Suche in den Kernquellen und in X-News, gesehene IDs merken, Fehler und Rate-Limits abfangen, Dedupe-Status nur nach einem erfolgreichen Lauf nachführen. Das Skript liest zusätzlich @SNB_BNS und @caixin. Diese Betriebsnotiz ist **kein** Bestandteil des gespeicherten Prompts.
