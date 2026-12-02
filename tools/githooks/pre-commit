@@ -1,0 +1,10 @@
+#!/bin/sh
+# Anti-drift hint (docs/SYNC.md): warns when code files are staged without any docs/ change. Never blocks a commit.
+# Enable once per checkout:  git config core.hooksPath tools/githooks
+code=$(git diff --cached --name-only | grep -E '^(index\.html|style\.css|app\.js|sw\.js|manifest\.json|tools/[^/]+\.py)$')
+docs=$(git diff --cached --name-only | grep -E '^docs/')
+if [ -n "$code" ] && [ -z "$docs" ]; then
+  echo "WARN: code changed but docs/ not updated in this commit (see docs/SYNC.md):" >&2
+  echo "$code" | sed 's/^/  /' >&2
+fi
+exit 0

@@ -1,7 +1,7 @@
 {
   "name": "Markt-Digest",
   "short_name": "Markt-Digest",
-  "description": "Marktrelevante Meldungen, zweimal täglich, als Zeitung. Die Ausgaben der letzten 7 Tage.",
+  "description": "Marktrelevante Meldungen, einmal täglich, als Zeitung. Die Ausgaben der letzten 7 Tage.",
   "lang": "de-CH",
   "id": "./",
   "start_url": "./",

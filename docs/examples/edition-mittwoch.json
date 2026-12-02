@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "id": "2026-12-02-morgen",
+  "date": "2026-12-02",
+  "slot": "morgen",
+  "published": "2026-12-02T08:30:00+01:00",
+  "label": "Testausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Testausgabe · Mittwoch, 2. Dezember 2026, 08:30 Uhr (Zürich)"
+  },
+  "notice": {
+    "title": "Testlauf",
+    "text": "Diese Ausgabe prüft die Wochenvorschau am Ende jeder Ausgabe (nicht nur montags): Kalender der laufenden Woche, Updates bei bereits erschienenen Terminen, goldener Schimmer auf den wichtigsten Terminen. Ab der Ausgabe vom 3. Dezember 2026 ist dies das normale Format."
+  },
+  "lead": {
+    "id": "stellenmarkt-gdpnow",
+    "teaser": "Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten.",
+    "cover_headline": "Jobs, Zinsen, Wachstum: Die Fed im Gegenwind"
+  },
+  "items": [
+    {
+      "id": "stellenmarkt-gdpnow",
+      "section": "makro",
+      "headline": "US-Stellenmarkt festigt sich, Wachstumsprognose auf +3,1 % angehoben",
+      "abstract": "Die offenen Stellen stiegen im Oktober auf 7,739 Millionen (erwartet 7,432 Millionen), den höchsten Stand seit Mai 2024; auf jede arbeitslose Person kommen 1,1 offene Stellen. Das Nowcast der Atlanta Fed für das reale BIP im 4. Quartal 2026 wurde von +1,9 % auf +3,1 % angehoben. Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "US-Zinsen",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Liz Ann Sonders (@LizAnnSonders), Nick Timiraos (@NickTimiraos) und Joseph Wang (@josephwang)",
+      "sources": [
+        {
+          "title": "JOLTS-Zahlen von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127788929172549740"
+        },
+        {
+          "title": "Stellenmarkt-Einordnung von @NickTimiraos",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2127781701451399232"
+        },
+        {
+          "title": "GDPNow von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127818807423218035"
+        },
+        {
+          "title": "ISM-Zahlen von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127788773853528075"
+        },
+        {
+          "title": "Fed-Einordnung von @josephwang",
+          "site": "X",
+          "url": "https://x.com/josephwang/status/2127783479958192415"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@LizAnnSonders",
+          "text": "October job openings rose to 7.739M vs. 7.432M est. & 7.525M prior (rev up from 7.523M), highest reading since May 2024"
+        },
+        {
+          "cite": "@NickTimiraos",
+          "text": "A firming job market: The increase in job openings in October brought the three-month average in unfilled postings to its highest level in more than two years.\n\nThe number of openings for every person counted as unemployed rose to 1.1, the highest since May 2024."
+        },
+        {
+          "cite": "@LizAnnSonders",
+          "text": "Latest 4Q2026 real GDP estimate (a “nowcast,” not a forecast) from @AtlantaFed GDPNow model is +3.1%, up from Nov. 27 read of +1.9%"
+        },
+        {
+          "cite": "@LizAnnSonders",
+          "text": "November ISM Manufacturing PMI rose to 55.4 vs. 55.0 est. & 55.5 prior … new orders up to 56.9 vs. 55.5 prior; prices paid down to 70.2 vs. 75.2 prior … employment up to 54.2 vs. 52.4 prior"
+        },
+        {
+          "cite": "@josephwang",
+          "text": "Market seems to perceive a Fed that will hike until something breaks. Higher equity prices or stronger economic news just prices in more hikes. Buying stocks now is basically fighting the Fed."
+        }
+      ],
+      "extra_images": [],
+      "handle": "LizAnnSonders",
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "fed-repos",
+      "section": "makro",
+      "headline": "Fed-Repos steigen am Quartalsende — Alden sieht engere Liquidität",
+      "abstract": "Lyn Alden hält den Anstieg der Fed-Repo-Nutzung für typisch am Quartalsende und erwartet, dass er sich wieder legt. Er zeige dennoch engere Bedingungen; die von August bis November flache Notenbankbilanz dürfte 2027 wieder in eine schrittweise Ausweitung übergehen. Das ist ein Hinweis auf knapper werdende Liquidität, nicht auf eine akute Krise.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Risikoanlagen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Liquidität",
+          "horizon": "langfristig"
+        }
+      ],
+      "byline": "Lyn Alden (@LynAldenContact)",
+      "sources": [
+        {
+          "title": "Post von @LynAldenContact",
+          "site": "X",
+          "url": "https://x.com/LynAldenContact/status/2127879085426680120"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@LynAldenContact",
+          "text": "This spike in Fed repo usage is being sensationalized, but remember it's quarter-end. These spikes happen then.\n\nIt'll relax, but what it signals is that things are getting tighter, and the flat balance sheet of Aug-Nov will likely shift back toward a gradual print in 2027."
+        }
+      ],
+      "handle": "LynAldenContact",
+      "extra_images": [],
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "anleihen",
+      "section": "makro",
+      "headline": "Längster Anleihe-Drawdown seit 1976 — trotzdem November-Rekord bei IG-Emissionen",
+      "abstract": "Der Bloomberg US Aggregate steckt seit August 2020 in einem Drawdown — mit 76 Monaten der mit Abstand längste seit mindestens 1976, maximaler Rückgang bisher -17,2 %. Gleichzeitig erreichte die Emission von US-Investment-Grade-Anleihen im November mit 226 Milliarden Dollar einen November-Rekord. Der Kreditmarkt bleibt offen, Duration schmerzt weiter.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Anleihen",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Kreditmärkte",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello) und Lisa Abramowicz (@lisaabramowicz1)",
+      "sources": [
+        {
+          "title": "Drawdown-Tabelle von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127767735413178513"
+        },
+        {
+          "title": "IG-Emissionen von @lisaabramowicz1",
+          "site": "X",
+          "url": "https://x.com/lisaabramowicz1/status/2127711159394656460"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The US Bond Market has now been in a drawdown for 76 months, by far the longest in history."
+        },
+        {
+          "cite": "@lisaabramowicz1",
+          "text": "Despite last month’s volatility in US equities, credit markets remained quite open. US investment-grade bond issuance hit a new record for November, of $226 billion: @theterminal data"
+        }
+      ],
+      "extra_images": [],
+      "handle": "charliebilello",
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "vix",
+      "section": "aktien",
+      "headline": "VIX bricht um 46 % ein — zweitgrösster Volatilitätssturz seit 1990",
+      "abstract": "Der VIX ist in den letzten sechs Handelstagen um 46 % gefallen, von 35,89 auf 19,26 Punkte — der zweitgrösste solche Rückgang seit 1990 nach dem Einbruch vom 13. August 2024 (-53,0 %). Das kann eine Entspannung nach dem schwachen November anzeigen, macht den Markt aber verwundbarer, falls neue Schocks kommen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Post von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127879238229315845"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history."
+        }
+      ],
+      "handle": "charliebilello",
+      "extra_images": [],
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "nvda-aapl",
+      "section": "aktien",
+      "headline": "Nvidia mit halbem Apple-KGV, aber 13-fachem Gewinnwachstum",
+      "abstract": "Das KGV auf Basis der letzten zwölf Monate liegt bei Nvidia bei 16,8x, bei Apple bei 39,2x. Analysten erwarten für das kommende Jahr ein Gewinnwachstum je Aktie von +54 % bei Nvidia und +4 % bei Apple, also rund das 13-Fache. Nach dem schwachen November im Technologiesektor wirkt Nvidia relativ nicht teuer — sofern die Schätzungen halten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Post von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127893074487734512"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "P/E Ratio (TTM Month EPS)\nApple $AAPL: 39.2x\nNvidia $NVDA: 16.8x\n\nAnalyst Estimates: 1-Year Forward EPS Growth\nApple: +4%\nNvidia: +54%\n\nNvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over the next year. Interesting."
+        }
+      ],
+      "handle": "charliebilello",
+      "extra_images": [],
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "amazon-chip",
+      "section": "tech",
+      "headline": "Amazon will 2027 einen eigenen KI-Chip gegen Nvidia bringen",
+      "abstract": "Amazon will 2027 einen eigenen KI-Chip auf den Markt bringen und damit mit Nvidia konkurrieren. Ein Einstieg von Amazon würde den Wettbewerb um KI-Rechenleistung verschärfen und die Preis- und Margenmacht von Nvidia längerfristig infrage stellen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Amazon",
+          "horizon": "langfristig"
+        }
+      ],
+      "byline": "Watcher Guru (@WatcherGuru)",
+      "sources": [
+        {
+          "title": "Post von @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127844899479306417"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027."
+        }
+      ],
+      "handle": "WatcherGuru",
+      "extra_images": [],
+      "image_missing_reason": "Beispiel ohne Bilder"
+    },
+    {
+      "id": "stablecoins-fidelity",
+      "section": "krypto",
+      "headline": "Banken fordern lockere Stablecoin-Regeln — Fidelity beantragt HYPE-Fonds",
+      "abstract": "Die US-Bankenbranche fordert die Fed auf, die Beschränkungen für Banken beim Halten von Krypto-Stablecoins zu lockern. Gleichzeitig hat Fidelity — von der Quelle mit 7,8 Billionen Dollar beziffert — in Delaware die Registrierung eines Fonds auf den Hyperliquid-Token HYPE eingereicht. Lockerere Regeln und der Vorstoss eines grossen Vermögensverwalters wären ein Schritt zur weiteren Institutionalisierung von Stablecoins und On-Chain-Märkten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Stablecoins",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "HYPE",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Watcher Guru (@WatcherGuru)",
+      "sources": [
+        {
+          "title": "Post zu Stablecoins und Banken",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127871324877922674"
+        },
+        {
+          "title": "Post zum Fidelity-Fonds",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127770048714682600"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Banking industry urges Federal Reserve to ease restrictions on banks holding crypto stablecoins."
+        },
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: $7.8 trillion Fidelity files to register a Hyperliquid $HYPE fund in Delaware."
+        }
+      ],
+      "handle": "WatcherGuru",
+      "image_missing_reason": "Beide Posts von @WatcherGuru sind reine Textposts (geprüft: keine Medien, kein zitierter Post, keine Link-Karte, kein Artikel, keine URL).",
+      "extra_images": []
+    }
+  ],
+  "cover_lines": [
+    {
+      "item": "fed-repos",
+      "text": "Fed-Repos: Die Liquidität wird knapper"
+    },
+    {
+      "item": "vix",
+      "text": "VIX im Sturzflug: minus 46 % in sechs Tagen"
+    },
+    {
+      "item": "anleihen",
+      "text": "76 Monate im Minus: Anleihen-Rekord der falschen Art"
+    },
+    {
+      "item": "amazon-chip",
+      "text": "Amazon fordert Nvidia heraus"
+    },
+    {
+      "item": "stablecoins-fidelity",
+      "text": "Fidelity setzt auf Hyperliquid"
+    }
+  ],
+  "week_ahead": {
+    "range_label": "30. November – 6. Dezember 2026",
+    "as_of": "2026-12-02T11:38:00+01:00",
+    "intro": "Letzte volle Handelswoche vor dem Fed-Entscheid vom 9. Dezember. Bereits da: festere JOLTS-Zahlen und ein unverändert hoher ISM-Industrieindex. Am Freitag folgt der Stellenbericht für November — der letzte grosse Datenpunkt vor der Sitzung. Die SNB tagt erst in der Folgewoche.",
+    "days": [
+      {
+        "date": "2026-11-30",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-01",
+        "note": "",
+        "events": [
+          {
+            "id": "ism-mfg",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "ISM-Industrieindex November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurde 55,0 nach 55,5 im Oktober (CNBC, Konsens).",
+            "why": "Der ISM-Industrieindex gilt als früher Indikator für Konjunktur und Preisdruck in der Industrie. Werte über 50 bedeuten Expansion. Zusammen mit den JOLTS-Zahlen am selben Morgen prägt er die Erwartungen an den Stellenbericht und die Fed.",
+            "result": {
+              "actual": "55,4 nach 55,5 im Oktober (Konsens 55,0).",
+              "vs": "knapp über dem Konsens, praktisch unverändert zum Vormonat",
+              "taken_as": "Die Industrie bleibt im elften Monat in der Expansion. Neue Aufträge stiegen auf 56,9, die Beschäftigung auf 54,2; der Preisindex fiel von 75,2 auf 70,2, bleibt aber hoch. CNBC sprach von einem Wert «a touch ahead of the consensus for 55».",
+              "sources": [
+                {
+                  "title": "ISM: Manufacturing PMI 55,4 % im November",
+                  "site": "PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+                },
+                {
+                  "title": "CNBC: JOLTS und ISM vom 1. Dezember",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klarer Anstieg oder ein Preisindex, der oben bleibt: zusätzliche Nahrung für eine falkische Fed, Renditen und Dollar steigen."
+              },
+              {
+                "label": "Kühler",
+                "text": "Rückfall Richtung 50 oder ein deutlich tieferer Preisindex: Spekulationen auf eine Fed-Pause nehmen zu."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei anhaltend hohem Preisindex"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei klarem Rückgang"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "ISM: Manufacturing PMI 55,4 % im November",
+                "site": "PR Newswire",
+                "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+              },
+              {
+                "title": "CNBC: JOLTS und ISM vom 1. Dezember",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+              }
+            ]
+          },
+          {
+            "id": "jolts",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "JOLTS: offene Stellen Oktober",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurden 7,432 Millionen offene Stellen (UBP; Dow Jones laut früherer Berichtslage rund 7,4 Millionen) nach revidiert 7,525 Millionen im September.",
+            "why": "Die offenen Stellen messen die Arbeitskräftenachfrage. Ein fester Bericht stützt die These eines engen Stellenmarkts — und damit die Erwartung weiterer Fed-Schritte. Das Verhältnis offene Stellen zu Arbeitslosen lag zuvor bei 1,1.",
+            "result": {
+              "actual": "7,739 Millionen offene Stellen, plus 214 000 zum Vormonat. Höchster Stand seit Mai 2024. Einstellung 5,365 Millionen (minus 104 000), Kündigungsrate 2,1 %.",
+              "vs": "klar über dem Konsens von etwa 7,4 Millionen",
+              "taken_as": "Festere Nachfrage nach Arbeitskräften, besonders in Finanzen, unternehmensnahen Diensten und Gesundheit. Die Einstellungen gingen zugleich zurück. Das stützt die Erwartung einer Zinserhöhung am 9. Dezember und hält den Blick auf den Stellenbericht vom Freitag scharf.",
+              "sources": [
+                {
+                  "title": "CNBC: Offene Stellen auf höchstem Stand seit Mai 2024",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+                },
+                {
+                  "title": "UBP: JOLTS 7739k gegen 7432k erwartet",
+                  "site": "UBP",
+                  "url": "https://www.ubp.com/en/news-insights/daily-macro-update"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Deutlich über dem Konsens: enger Stellenmarkt, mehr Gewicht für eine falkische Fed."
+              },
+              {
+                "label": "Kühler",
+                "text": "Unter dem Konsens und sinkende Einstellungen: Zweifel, ob der Markt noch so fest ist, Renditen geben nach."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem Wert klar über dem Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Aktien (kurzfristig)",
+                "horizon": "kurzfristig",
+                "when": "wenn der Bericht die Erhöhungswahrscheinlichkeit stützt"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "CNBC: Offene Stellen auf höchstem Stand seit Mai 2024",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+              },
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "note": "",
+        "events": [
+          {
+            "id": "swiss-cpi",
+            "time": "08:30",
+            "category": "Daten",
+            "region": "Schweiz",
+            "title": "Landesindex der Konsumentenpreise November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurde plus 1,4 % zum Vorjahr (Median der Bloomberg-Umfrage) nach 1,5 % im Oktober; zum Vormonat minus 0,3 %.",
+            "why": "Letzte Inflationszahl vor der SNB-Lagebeurteilung am 10. Dezember. Eine Abkühlung innerhalb des Zielbands von 0–2 % stützt ein Belassen des Leitzinses bei 0 %.",
+            "result": {
+              "actual": "Minus 0,3 % zum Vormonat, plus 1,4 % zum Vorjahr. Kernrate plus 0,6 % zum Vorjahr (unverändert zum Vormonat). Indexstand 101,4 (Dezember 2025 = 100).",
+              "vs": "im Einklang mit dem Konsens",
+              "taken_as": "Erste Verlangsamung seit vier Monaten, getrieben von Energie und Hotels. Bloomberg Economics bleibt bei einem SNB-Halten am 10. Dezember und einer ersten Erhöhung erst im Juni 2027.",
+              "sources": [
+                {
+                  "title": "BFS: Konsumentenpreise minus 0,3 % im November",
+                  "site": "bfs.admin.ch",
+                  "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+                },
+                {
+                  "title": "Bloomberg via swissinfo: Inflation 1,4 %, im Einklang mit dem Konsens",
+                  "site": "swissinfo",
+                  "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Über 1,5 % oder steigende Kernrate: Marktpreise für eine frühere SNB-Erhöhung ziehen an, der Franken legt zu."
+              },
+              {
+                "label": "Kühler",
+                "text": "Im Konsens oder darunter: Halten bei 0 % bleibt das Basisszenario für den 10. Dezember."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "SNB-Erhöhungswahrscheinlichkeit",
+                "horizon": "kurzfristig",
+                "when": "bei einem Wert im Konsens oder darunter"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Schweizer Franken",
+                "horizon": "kurzfristig",
+                "when": "bei einer Überraschung nach oben"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "BFS: Konsumentenpreise minus 0,3 % im November",
+                "site": "bfs.admin.ch",
+                "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+              },
+              {
+                "title": "Bloomberg via swissinfo: Inflation 1,4 %",
+                "site": "swissinfo",
+                "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "note": "",
+        "events": [
+          {
+            "id": "jobless",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Erstanträge auf Arbeitslosenhilfe",
+            "top": false,
+            "status": "bestätigt",
+            "consensus": "Kein verifizierter Konsens für diese Woche.",
+            "why": "Wöchentlicher Frühindikator für den Stellenmarkt, einen Tag vor dem offiziellen Stellenbericht. Ein klarer Anstieg kann den Bericht vom Freitag vorsichtiger einpreisen.",
+            "sources": [
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ]
+          },
+          {
+            "id": "ism-services",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "ISM-Dienstleistungsindex November",
+            "top": true,
+            "status": "bestätigt",
+            "consensus": "Erwartet wird 54,6 nach 54,5 im Oktober (Forex-Factory-Konsens, wiedergegeben von FXMARE und for-ex.news).",
+            "why": "Der Dienstleistungssektor macht den Grossteil der US-Wirtschaft aus. Der Index erscheint einen Tag vor dem Stellenbericht. Werte über 50 bedeuten Expansion; der Preis- und Beschäftigungsunterindex können die Fed-Erwartungen bewegen.",
+            "sources": [
+              {
+                "title": "Finance Calendar: ISM Services 3. Dez., 10:00 ET",
+                "site": "Finance Calendar",
+                "url": "https://www.financecalendar.com/event/us-ism-services-pmi-december-2026/"
+              },
+              {
+                "title": "FXMARE: Konsens 54,6 (Forex Factory)",
+                "site": "FXMARE",
+                "url": "https://www.fxmare.com/economic-calendar/us-ism-services-pmi-december-2026"
+              }
+            ],
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klar über 55 oder ein fester Preis- und Beschäftigungsindex: stützt die falkische Seite vor dem Stellenbericht."
+              },
+              {
+                "label": "Kühler",
+                "text": "Rückfall Richtung 50: Zweifel an der Breite der Expansion, Renditen können nachgeben."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem klar festeren Bericht"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem Rückfall Richtung 50"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "note": "Letzter grosser Datenpunkt vor dem Fed-Entscheid am 9. Dezember.",
+        "events": [
+          {
+            "id": "us-nfp",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Stellenbericht November",
+            "top": true,
+            "status": "bestätigt",
+            "consensus": "Ökonomen: plus 88 000 Stellen (Econoday) bis plus 90 000 (LSEG/Reuters), Arbeitslosenquote 4,1 %, Stundenlöhne plus 0,3 % zum Vormonat und 3,0 % zum Vorjahr. Im Oktober: plus 165 000 Stellen, Quote 4,1 %, Löhne plus 0,4 % bzw. 3,1 %. Prognosemärkte liegen etwas höher: Kalshi-Median 100 000–125 000 Stellen.",
+            "why": "Letzter grosser Arbeitsmarktbericht vor der FOMC-Sitzung vom 8. und 9. Dezember. Eine Erhöhung um 25 Basispunkte gilt als weitgehend eingepreist; der Bericht entscheidet vor allem darüber, ob im Januar ein weiterer Schritt diskutiert wird. Zu hohe Lohnzuwächse würden die falkische Seite stärken.",
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klar über 125 000 Stellen oder Löhne über 0,3 % zum Vormonat: Spekulationen auf weitere Erhöhungen im Januar nehmen zu, Renditen und Dollar steigen, Aktien und Krypto geraten unter Druck."
+              },
+              {
+                "label": "Kühler",
+                "text": "Deutlich unter 80 000 Stellen oder eine höhere Arbeitslosenquote: Die Tür zu einer Pause nach dem Dezember-Schritt geht auf, Aktien und Anleihen erhalten Rückenwind."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Aktien und Krypto",
+                "horizon": "kurzfristig",
+                "when": "bei einem heissen Bericht, besonders bei den Löhnen"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "US-Anleihen",
+                "horizon": "kurzfristig",
+                "when": "bei einem klar schwächeren Bericht"
+              }
+            ],
+            "odds": [
+              {
+                "label": "75 000–100 000 neue Stellen",
+                "pct": 21.5,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-02T11:38:00+01:00"
+              },
+              {
+                "label": "100 000–125 000 neue Stellen",
+                "pct": 12.5,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-02T11:38:00+01:00"
+              },
+              {
+                "label": "150 000 oder mehr neue Stellen",
+                "pct": 24.5,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-02T11:38:00+01:00"
+              },
+              {
+                "label": "Arbeitslosenquote genau 4,1 %",
+                "pct": 35.5,
+                "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+                "as_of": "2026-12-02T11:38:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Econoday: Stellenbericht 4. Dez., Konsens 88 000",
+                "site": "Econoday",
+                "url": "https://us.econoday.com/byevent?cust=us+++&fid=667028&lid=0&year=2026"
+              },
+              {
+                "title": "LSEG-Konsens 90 000 Stellen, Quote 4,1 %",
+                "site": "Page Twenty-One",
+                "url": "https://www.pagetwentyone.com/post/november-jobs-report-2026-what-to-expect"
+              },
+              {
+                "title": "Kalshi: Median 100 000–125 000 Stellen",
+                "site": "Kalshi",
+                "url": "https://kalshi.com/economics/jobs-report-predictions"
+              },
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-06",
+        "note": "",
+        "events": []
+      }
+    ],
+    "footnote": "Keine US- oder Schweizer Börsenfeiertage in dieser Woche. Die Folgewoche (ab 7. Dezember) bringt den Fed-Entscheid, den US-CPI, die SNB sowie Broadcom und Adobe."
+  }
+}

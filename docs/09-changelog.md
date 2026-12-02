@@ -1,0 +1,43 @@
+# 9. Änderungs- und Entscheidungsprotokoll
+
+Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verlauf des Repos. Vor dem 2. Dez. 2026 existierte der Digest bereits als Canvas-Seite mit zwei Ausgaben pro Tag (07:00 und 19:00); die PWA kam am 2. Dez. 2026 dazu.
+
+## 2026-12-02
+
+**Dokumentation (dieser Ordner)**
+- `docs/` angelegt: Architektur, Schema, Inhaltsregeln, Quellen, Wochenvorschau, Deep Dive, Werkzeuge, Routinen, Changelog, SYNC. `tools/check_docs.py` und Hook in `publish.py --check` (nur Warnung). Entscheidung: `docs/` ist kanonisch, die privaten Arbeitsdateien verweisen darauf. Der Owner wünschte eine vollständige Dokumentation inklusive Routinen, damit über die Zeit nichts driftet oder verloren geht, ohne persönliche Angaben.
+- Das Manifest und die Meta-Beschreibung der App sagten noch «zweimal täglich»; auf «einmal täglich» korrigiert.
+
+**Deep Dive und Pool**
+- `5aed6b5` Deep-Dive-Pool-Werkzeug (`deepdive_pool.py`): werktags Kandidaten sammeln und bewerten (sechs Noten), am Wochenende ranken; Frische abhängig von der Beständigkeit, Härtegrenze 6 Wochen; nicht gezeigte Kandidaten bleiben für das nächste Wochenende im Pool, damit ein starkes Stück der Vorwoche ein schwächeres frisches schlagen kann. `publish.py` markiert verwendete Kandidaten.
+- `175095a` Titelbild-Pflicht für jede Deep-Dive-Titelseite (Reihenfolge: Grafik aus der Quelle, PDF-Seite, Videovorschaubild, themenverwandtes Autorenbild, reales Foto einer seriösen verwandten Seite; nie eine erfundene Grafik); `md-shell-v11`.
+- `e03462c` Deep Dive v2: nur Kurzfassung plus **Original in der App** (Reader für X-/Web-Artikel mit Bildern, PDF als Seitenbilder, YouTube-Player mit Transkript); Konverter `original_from_x.py` und `original_from_web.py`; `md-shell-v10`. Entscheidung: Original nur beim Deep Dive einbetten (andere Seiten blockieren Einbettung meist).
+- `10e4cef` Wochenend-Deep-Dive: Samstag und Sonntag je eine grosse Analyse als Titelseite und erste Rubrik, Quellen aus den Vorbildern des Owners (Andrei Jikh, Myrmikan Research, Kobeissi Letter, Andrew Wilkinson, Raoul Pal/Real Vision), Interessenkonflikte nennen, Samstag und Sonntag mit verschiedenen Quellen und Themen; unlisted Vorschauen.
+- `8463b87` Service-Worker-Cache `md-shell-v8`.
+
+**Icon**
+- `6f5fc4a` Homescreen-Icon «MD» im Zeitungsstil (Papierweiss auf Tintenschwarz, goldene Linien). Danach Entscheidung: **randlos quadratisch ohne eigene Rundung**, die Form bestimmt das Gerät.
+
+**Neubau der Ausgabe**
+- `2ff5318` Ausgabe `2026-12-02-morgen` vollständig neu gebaut mit allen neuen Rubriken und Filtern, Wochenvorschau und korrigierter Schweizer Kerninflation (BFS: von 0,5 auf 0,6 %, nicht unverändert); Geopolitik nach strengem Filter nur eine Meldung.
+
+**Regionale Rubriken und Filter**
+- `8b89757` Rubriken Asien, Schweiz und Vietnam (leere bleiben ausgeblendet); Quellen vom Owner freigegeben (X-Konten und Web-Seiten mit RSS-Prüfung). Schwerpunkte: Asien China-ausgewogen; Schweiz Abstimmungen und Wirkung auf Einwohner, Standort, Neutralität, SNB/CHF; Vietnam Infrastruktur, Steuern, Standort, FDI, Freihandelszonen. Alle drei so substanziell wie die übrigen Rubriken.
+- Strenger Rauschfilter für alle Rubriken (keine Unfälle, Verbrechen, Wetter, Sport, Boulevard, Lokales, Routineregierungsgeschäfte, Schlagzeilen ohne Kontext; im Zweifel weglassen).
+- **Strenger Geopolitik-Filter:** nur Fakten, die den Status quo faktisch und dauerhaft ändern; Beispiele und Gegenbeispiele des Owners in [03-inhaltsregeln.md](03-inhaltsregeln.md); gilt auch für die Titelgeschichte und für Geopolitik in den Regionalrubriken.
+
+**Wochenvorschau**
+- `6f65e13` App v4: Wochenvorschau als **letzte Rubrik jeder Ausgabe**, **kein Top-4-Block**, wichtige Termine mit goldenem Shine; Dienstag bis Sonntag nur nachführen, keine neuen Termine.
+- `fad3e42` App v3: Wochenvorschau (Schema `week_ahead`, Validierung, kanonische Wochendatei, Polymarket-Quoten, Primärquellen). Schweizer Abstimmungen nur in der Woche des Abstimmungssonntags.
+
+**Rhythmus und Titelseite**
+- **Eine Ausgabe pro Tag um 07:00** statt zwei (07:00 und 19:00).
+- `8d92a22` App v2: Magazin-Titelseite mit Vollbild-Hero, `cover_lines`, haftendes wischbares Rubrikenband, Bild-Fallbacks, Platzhalter.
+- `d961fd9` Bilder der offenen Ausgabe vorab cachen (Offline-Lesen).
+- `3c6d8ab` Erste Version: Markt-Digest-PWA mit App, Datenmodell und Publish-Skript.
+- Weitere Ausgaben-Commits (`a2ca8b5`, `8ef811f`) betreffen Testausgaben.
+
+**Regeln, die gleichzeitig galten (Stand 2. Dez. 2026)**
+- Keine emotionalen Überschriften, keine blossen Kursbewegungen; Liquidationen/Crashes nur, wenn die grössten seit mindestens einem Jahr; Todesfälle von Marktpersönlichkeiten in den Digest, nicht in den Alarm; Dedupe; keine erfundenen Zahlen.
+- Daumen-Feedback und Priorisierung nach Feedback zurückgestellt (nicht freigegeben).
+- X nur lesend.

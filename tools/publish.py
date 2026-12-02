@@ -3,7 +3,7 @@
 
     python3 tools/publish.py /path/to/edition.json            # validate, copy images, prune, index, commit, push
     python3 tools/publish.py edition.json --no-push            # same, but stop before git
-    python3 tools/publish.py edition.json --check              # validate only, write nothing
+    python3 tools/publish.py edition.json --check              # validate only, write nothing (also prints docs/ drift warnings, see docs/SYNC.md)
 
 Input JSON: see app-publish.md (schema 1; every edition needs the "week_ahead" object = Wochenvorschau; Saturday and Sunday editions also need the "deep_dive" object = Wochenend-Deep-Dive; "unlisted": true + slot "vorschau" makes a preview that is not listed in index.json). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
@@ -808,6 +808,22 @@ def mark_pool_used(dd, ed):
         print(f"WARN deepdive pool: could not mark used: {e}", file=sys.stderr)
 
 
+def docs_warnings():
+    """Anti-drift hint (docs/SYNC.md): print the result of tools/check_docs.py as warnings. Never blocks a publish."""
+    try:
+        tools_dir = os.path.dirname(os.path.abspath(__file__))
+        if tools_dir not in sys.path:
+            sys.path.insert(0, tools_dir)
+        import check_docs
+        errors, warns = check_docs.run()
+        for m in errors + warns:
+            print(f"WARN docs: {m}", file=sys.stderr)
+        if not errors and not warns:
+            print("docs: in sync with code (tools/check_docs.py)")
+    except Exception as e:
+        print(f"WARN docs: check skipped: {e}", file=sys.stderr)
+
+
 def git(*args, check=True):
     return subprocess.run(["git", "-C", ROOT, *args], check=check, text=True, capture_output=True)
 
@@ -851,6 +867,7 @@ def main():
     print("\n".join(report))
     if a.check:
         print(f"OK: {ed_id} valid, {len(ed['items'])} items")
+        docs_warnings()
         return
 
     os.makedirs(EDITIONS, exist_ok=True)
