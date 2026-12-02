@@ -196,6 +196,54 @@ def sent_deep_dive_keys(skip_edition):
     return keys
 
 
+ORIG_TYPE_FOR = {"video": "video", "pdf": "pdf", "article": "article", "x-article": "article"}
+BLOCK_TYPES = ["h", "p", "quote", "ul", "img"]
+
+
+def validate_original(dd):
+    """deep_dive.original = the source itself, shown in the app: article (reader view), pdf (page images + PDF file), video (youtube-nocookie player + optional transcript)."""
+    w = "deep_dive.original"
+    o = dd["original"]
+    need(isinstance(o, dict), f"{w} must be an object")
+    need(o.get("type") == ORIG_TYPE_FOR[dd["source_type"]], f"{w}.type must be '{ORIG_TYPE_FOR[dd['source_type']]}' for source_type '{dd['source_type']}'")
+    if o.get("lang"):
+        need(o["lang"] in ("de", "en", "fr", "es"), f"{w}.lang: de/en/fr/es")
+    if o["type"] == "article":
+        bl = o.get("blocks")
+        need(isinstance(bl, list) and len(bl) >= 5, f"{w}.blocks: the FULL article as blocks [{{t:h|p|quote|ul|img}}] (at least 5)")
+        chars = 0
+        for b in bl:
+            need(isinstance(b, dict) and b.get("t") in BLOCK_TYPES, f"{w}.blocks[].t must be one of {BLOCK_TYPES}")
+            if b["t"] in ("h", "p", "quote"):
+                need(isinstance(b.get("text"), str) and b["text"].strip(), f"{w}.blocks: {b['t']} needs text")
+                chars += len(b["text"])
+            elif b["t"] == "ul":
+                need(isinstance(b.get("items"), list) and b["items"] and all(isinstance(i, str) and i.strip() for i in b["items"]), f"{w}.blocks: ul needs items[]")
+                chars += sum(len(i) for i in b["items"])
+            else:
+                need(b.get("file") or b.get("url") or str(b.get("src", "")).startswith("assets/"), f"{w}.blocks: img needs file, url or src")
+                need(b.get("alt"), f"{w}.blocks: img needs alt")
+        need(chars >= 1500, f"{w}: article text too short ({chars} characters). The original must be complete, not an excerpt")
+        need(chars <= 150000, f"{w}: article text too long")
+    elif o["type"] == "pdf":
+        f = o.get("file")
+        need((isinstance(f, str) and os.path.isfile(f)) or str(o.get("src", "")).startswith("assets/"), f"{w}.file: path of the PDF on the box (or an existing assets/ src)")
+        if f:
+            with open(f, "rb") as fh:
+                need(fh.read(5) == b"%PDF-", f"{w}.file is not a PDF")
+            need(os.path.getsize(f) <= 25 * 1024 * 1024, f"{w}.file larger than 25 MB")
+    else:
+        vid = o.get("video_id")
+        need(isinstance(vid, str) and re.fullmatch(r"[\w-]{11}", vid), f"{w}.video_id: 11-character YouTube id")
+        yt = youtube_id(dd["url"])
+        need(yt is None or yt == vid, f"{w}.video_id does not match deep_dive.url")
+        tr = o.get("transcript")
+        if tr is not None:
+            need(isinstance(tr, list) and all(isinstance(t, dict) and isinstance(t.get("text"), str) and t["text"].strip() for t in tr), f"{w}.transcript: [{{t: '12:30' (optional), text}}]")
+        else:
+            print(f"WARN {w}.transcript missing: the app shows 'Kein Transkript verfügbar'", file=sys.stderr)
+
+
 def validate_deep_dive(ed):
     """deep_dive = Wochenend-Deep-Dive (Titelseite + erste Rubrik). Required on Saturday/Sunday (Zurich date), optional otherwise."""
     date = dt.date.fromisoformat(ed["date"])
@@ -206,7 +254,7 @@ def validate_deep_dive(ed):
         return
     w = "deep_dive"
     need(isinstance(dd, dict), f"{w} must be an object")
-    for k in ("headline", "author", "source_name", "source_type", "url", "source_date", "teaser", "paragraphs", "impact", "length"):
+    for k in ("headline", "author", "source_name", "source_type", "url", "source_date", "teaser", "summary", "original", "impact", "length"):
         need(k in dd, f"{w}: missing {k}")
     _text(dd, "headline", w, 120)
     _text(dd, "teaser", w, 280)
@@ -231,17 +279,14 @@ def validate_deep_dive(ed):
     need((ln["kind"] == "watch") == (dd["source_type"] == "video"), f"{w}.length.kind must be 'watch' for video and 'read' otherwise")
     if ln.get("detail"):
         _text(ln, "detail", w + ".length", 60)
-    ps = dd["paragraphs"]
-    need(isinstance(ps, list) and 4 <= len(ps) <= 5, f"{w}.paragraphs: 4 or 5 entries ({', '.join(DD_REQUIRED)}, optional kontext)")
-    kinds = []
-    for p in ps:
-        need(isinstance(p, dict) and p.get("kind") in DD_KINDS, f"{w}.paragraphs[].kind must be one of {DD_KINDS}")
-        need(p["kind"] not in kinds, f"{w}.paragraphs: kind '{p['kind']}' twice")
-        kinds.append(p["kind"])
-        need(isinstance(p.get("text"), str) and 200 <= len(p["text"].strip()) <= 1600, f"{w}.paragraphs[{p['kind']}].text: 200-1600 characters")
-    for k in DD_REQUIRED:
-        need(k in kinds, f"{w}.paragraphs: '{k}' is required")
-    need(kinds == [k for k in DD_KINDS if k in kinds], f"{w}.paragraphs: order must be {DD_KINDS} (kontext last, only if used)")
+    _text(dd, "summary", w, 700)
+    need(len(dd["summary"].strip()) >= 120, f"{w}.summary: 120-700 characters (2-3 sentences, the original follows below it)")
+    need(len(re.findall(r"[.!?](?:\s|$)", dd["summary"].strip())) <= 4, f"{w}.summary: at most 3 sentences (short lead; the full original is shown in the app)")
+    if dd.get("paragraphs") or dd.get("charts"):
+        print(f"WARN {w}.paragraphs / charts are ignored (replaced by summary + original)", file=sys.stderr)
+        dd.pop("paragraphs", None)
+        dd.pop("charts", None)
+    validate_original(dd)
     need(isinstance(dd["impact"], list) and dd["impact"], f"{w}.impact required (assets + horizon)")
     for leg in dd["impact"]:
         need(leg.get("stance") in ("Bullish", "Bearish"), f"{w}: impact stance must be Bullish/Bearish")
@@ -252,9 +297,6 @@ def validate_deep_dive(ed):
     for n in kn:
         need(isinstance(n, dict) and isinstance(n.get("value"), str) and 1 <= len(n["value"]) <= 14 and isinstance(n.get("label"), str) and 3 <= len(n["label"]) <= 80, f"{w}.key_numbers[]: value (max 14 characters, e.g. '-33 %') and label (max 80) required")
     dd["key_numbers"] = kn
-    ch = dd.get("charts") or []
-    need(isinstance(ch, list) and len(ch) <= 6, f"{w}.charts: at most 6 images")
-    dd["charts"] = ch
     # image candidates: video needs a thumbnail (YouTube thumbnails are derived automatically)
     yt = youtube_id(dd["url"])
     cands = bool(dd.get("image") or dd.get("image_fallbacks") or dd.get("og_url") or (dd["source_type"] == "video" and yt))
@@ -572,9 +614,52 @@ def resolve_deep_dive_images(dd, ed_id, write, check):
     else:
         need(dd["source_type"] != "video", "deep_dive: no thumbnail could be loaded for the video (" + " | ".join(attempts) + ")")
         out.append("IMAGES: deep_dive: TYPOGRAPHIC COVER (no image found)" + (f"; tried: {' | '.join(attempts)}" if attempts else ""))
-    charts = [materialize(c, ed_id, f"dd-chart-{n + 1}", write) for n, c in enumerate(dd.get("charts", []))]
-    dd["charts"] = [c for c in charts if c]
-    out.append(f"IMAGES: deep_dive charts: {len(dd['charts'])} of {len(charts)} loaded")
+    return out
+
+
+def materialize_original(dd, ed_id, write):
+    """Store the original in assets/<id>/: article images, PDF file + page images. Returns report lines."""
+    out = []
+    o = dd["original"]
+    if o["type"] == "article":
+        kept, n_img, n_ok = [], 0, 0
+        for b in o["blocks"]:
+            if b["t"] != "img":
+                kept.append(b)
+                continue
+            n_img += 1
+            im = materialize(b, ed_id, f"dd-orig-{n_img}", write)
+            if im:
+                n_ok += 1
+                im["t"] = "img"
+                kept.append(im)
+        o["blocks"] = kept
+        out.append(f"IMAGES: deep_dive original: {n_ok} of {n_img} article images stored; {sum(len(b.get('text', '')) for b in kept)} text characters")
+    elif o["type"] == "pdf":
+        f = o.pop("file", None)
+        if f:
+            dest_rel = f"assets/{ed_id}/original.pdf"
+            if write:
+                os.makedirs(os.path.join(ASSETS, ed_id), exist_ok=True)
+                shutil.copyfile(f, os.path.join(ROOT, dest_rel))
+            o["src"] = dest_rel
+            pages = []
+            if write:
+                prefix = os.path.join(ASSETS, ed_id, "dd-page")
+                for old in os.listdir(os.path.join(ASSETS, ed_id)):
+                    if old.startswith("dd-page-"):
+                        os.remove(os.path.join(ASSETS, ed_id, old))
+                r = subprocess.run(["pdftoppm", "-jpeg", "-jpegopt", "quality=82", "-scale-to-x", "1500", "-scale-to-y", "-1", f, prefix], capture_output=True, text=True)
+                need(r.returncode == 0, f"deep_dive.original: pdftoppm failed: {r.stderr.strip()[:200]}")
+                files = sorted(x for x in os.listdir(os.path.join(ASSETS, ed_id)) if x.startswith("dd-page-"))
+                need(files and len(files) <= 60, f"deep_dive.original: PDF has {len(files)} pages (1-60 allowed)")
+                for x in files:
+                    rel = f"assets/{ed_id}/{x}"
+                    pages.append({"src": rel, "ratio": ratio_of(os.path.join(ROOT, rel), "17/22")})
+            o["pages"] = pages
+        out.append(f"IMAGES: deep_dive original: pdf {o.get('src')}, {len(o.get('pages', []))} page images")
+    else:
+        out.append(f"IMAGES: deep_dive original: youtube-nocookie player {o['video_id']}, transcript: {'yes' if o.get('transcript') else 'no'}")
     return out
 
 
@@ -690,6 +775,8 @@ def main():
     dd = ed.get("deep_dive")
     if dd:
         report.extend(resolve_deep_dive_images(dd, ed_id, write=not a.check, check=a.check))
+        if not a.check:
+            report.extend(materialize_original(dd, ed_id, write=True))
     print("\n".join(report))
     if a.check:
         print(f"OK: {ed_id} valid, {len(ed['items'])} items")

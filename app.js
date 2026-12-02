@@ -201,40 +201,110 @@
     }
     return fig;
   }
+  /* ----- original inside the app: reader overlay (article, pdf) or inline player (video) ----- */
+  var readerEl = null;
+  function closeReader() {
+    if (!readerEl) return;
+    readerEl.remove(); readerEl = null;
+    document.documentElement.classList.remove("rd-lock");
+  }
+  function ddCredit(dd, pos) {
+    var o = dd.original || {};
+    return h("div", { class: "rd-credit rd-credit-" + pos }, [
+      h("div", { class: "rd-credit-t", text: "Original von " + dd.author + (dd.source_date ? " · " + ddDate(dd.source_date) : "") }),
+      h("div", { class: "rd-credit-s", text: dd.source_name + (o.lang === "en" ? " · Originalsprache Englisch" : "") }),
+      h("a", { class: "rd-credit-a", href: safeUrl(dd.url), target: "_blank", rel: "noopener noreferrer", text: (DD_CTA[dd.source_type] || "Original öffnen") + " ↗" })
+    ]);
+  }
+  function readerBlocks(blocks) {
+    return blocks.map(function (b) {
+      if (b.t === "h") return h(b.level === 3 ? "h3" : "h2", { class: "rd-h", text: b.text });
+      if (b.t === "quote") return h("blockquote", { class: "rd-q", text: b.text });
+      if (b.t === "ul") return h("ul", { class: "rd-ul" }, (b.items || []).map(function (i) { return h("li", { text: i }); }));
+      if (b.t === "img") return h("a", { class: "rd-img", href: safeUrl(b.src), target: "_blank", rel: "noopener" }, [figure(b, false)]);
+      return h("p", { text: b.text });
+    });
+  }
+  function readerPdf(dd, o, bar) {
+    var pages = o.pages || [], ind = h("span", { class: "rd-pg", text: pages.length ? "Seite 1 / " + pages.length : "" });
+    bar.appendChild(ind);
+    var box = h("div", { class: "rd-pages" }, pages.map(function (p, i) {
+      var im = h("img", { src: p.src, alt: "Seite " + (i + 1) + " von " + pages.length, loading: i < 2 ? "eager" : "lazy", decoding: "async", style: "aspect-ratio:" + (p.ratio || "17/22") });
+      im.addEventListener("error", function () {
+        im.replaceWith(h("p", { class: "rd-fail" }, ["Seite " + (i + 1) + " konnte nicht geladen werden. ", h("a", { href: safeUrl(o.src), target: "_blank", rel: "noopener", text: "PDF öffnen" })]));
+      });
+      return h("div", { class: "rd-page", "data-n": String(i + 1) }, [im]);
+    }));
+    if (window.IntersectionObserver && pages.length) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) ind.textContent = "Seite " + e.target.getAttribute("data-n") + " / " + pages.length; });
+      }, { rootMargin: "-45% 0px -45% 0px" });
+      setTimeout(function () { box.querySelectorAll(".rd-page").forEach(function (el) { io.observe(el); }); }, 0);
+    }
+    return [h("p", { class: "rd-hint", text: "Zum Vergrössern zwei Finger auseinanderziehen oder doppelt tippen." }), box, h("p", { class: "rd-pdf-link" }, [h("a", { href: safeUrl(o.src), target: "_blank", rel: "noopener noreferrer", text: "PDF im Original öffnen oder speichern ↗" })])];
+  }
+  function openReader(dd) {
+    var o = dd.original; if (!o || readerEl) return;
+    var close = h("button", { type: "button", class: "rd-close", "aria-label": "Schliessen", onclick: function () {
+      if (history.state && history.state.rd) history.back(); else closeReader();
+    } }, ["←", h("span", { text: " Zurück" })]);
+    var bar = h("div", { class: "rd-bar" }, [close, h("span", { class: "rd-bt", text: dd.original_title || dd.headline })]);
+    var kids = [ddCredit(dd, "top"), h("h1", { class: "rd-title", text: dd.original_title || dd.headline })];
+    if (o.type === "pdf") kids = kids.concat(readerPdf(dd, o, bar));
+    else kids = kids.concat(readerBlocks(o.blocks || []));
+    kids.push(ddCredit(dd, "bottom"));
+    var inner = h("div", { class: "rd-in rd-" + o.type }, kids);
+    readerEl = h("div", { class: "reader", role: "dialog", "aria-modal": "true", "aria-label": "Original: " + (dd.original_title || dd.headline) }, [bar, h("div", { class: "rd-scroll" }, [inner])]);
+    document.body.appendChild(readerEl);
+    document.documentElement.classList.add("rd-lock");
+    history.pushState({ rd: 1 }, "", location.href);
+    close.focus();
+  }
+  function ddPlayer(dd, o) {
+    var link = h("a", { class: "dd-yt-link", href: safeUrl(dd.url), target: "_blank", rel: "noopener noreferrer", text: "Auf YouTube öffnen ↗" });
+    var box = h("div", { class: "dd-player" }, []);
+    var poster = h("button", { type: "button", class: "dd-poster", "aria-label": "Video abspielen" }, [
+      dd.image ? h("img", { src: dd.image.src, alt: dd.image.alt, decoding: "async" }) : null,
+      h("span", { class: "dd-play", "aria-hidden": "true", text: "▶" })
+    ]);
+    poster.addEventListener("click", function () {
+      var f = h("iframe", { src: "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(o.video_id) + "?autoplay=1&rel=0&playsinline=1", title: dd.original_title || dd.headline,
+        allow: "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen", allowfullscreen: true, referrerpolicy: "strict-origin-when-cross-origin" });
+      box.textContent = ""; box.appendChild(f);
+    });
+    box.appendChild(poster);
+    var tr = (o.transcript && o.transcript.length) ? h("details", { class: "dd-transcript" }, [
+      h("summary", { text: "Transkript (" + o.transcript.length + " Abschnitte)" }),
+      h("div", {}, o.transcript.map(function (t) { return h("p", {}, [t.t ? h("b", { text: t.t + " " }) : null, t.text]); }))
+    ]) : h("p", { class: "dd-note", text: "Kein Transkript verfügbar." });
+    return h("div", { class: "dd-video-wrap" }, [box, h("div", { class: "dd-yt-row" }, [link]), tr]);
+  }
+
   function ddSection(dd) {
     var typeLabel = DD_TYPE[dd.source_type] || "Quelle";
-    var len = ddLength(dd);
+    var len = ddLength(dd), o = dd.original || null;
     var head = h("div", { class: "dd-head" }, [
       h("span", { class: "dd-type", text: typeLabel }),
       h("span", { class: "dd-src", text: ddMeta(dd) }),
       dd.source_date ? h("span", { class: "dd-date", text: ddDate(dd.source_date) }) : null,
       len ? h("span", { class: "dd-len", text: len }) : null
     ]);
-    var paras = (dd.paragraphs || []).map(function (p, i) {
-      return h("div", { class: "dd-p" + (i === 0 ? " dd-lead" : ""), "data-kind": p.kind }, [
-        h("h4", { text: DD_KIND[p.kind] || p.kind }),
-        h("p", { text: p.text })
-      ]);
-    });
     var nums = (dd.key_numbers && dd.key_numbers.length) ? h("ul", { class: "dd-nums", "aria-label": "Kennzahlen aus der Quelle" }, dd.key_numbers.map(function (n) {
       return h("li", {}, [h("b", { text: n.value }), h("span", { text: n.label })]);
     })) : null;
-    var cta = h("a", { class: "dd-cta", href: safeUrl(dd.url), target: "_blank", rel: "noopener noreferrer" }, [
-      DD_CTA[dd.source_type] || "Original öffnen", h("span", { "aria-hidden": "true", text: " ↗" })
-    ]);
-    var charts = (dd.charts && dd.charts.length) ? h("div", { class: "dd-charts" }, [
-      h("h4", { text: "Schlüsselgrafiken aus der Quelle" }),
-      h("div", { class: "dd-chart-grid" }, dd.charts.map(function (c) {
-        return h("a", { class: "dd-chart", href: safeUrl(c.src), target: "_blank", rel: "noopener" }, [figure(c, false)]);
-      }))
+    var inlineVideo = o && o.type === "video" && o.video_id;
+    var readBtn = (o && o.type !== "video") ? h("button", { type: "button", class: "dd-cta dd-read", onclick: function () { openReader(dd); } }, [
+      o.type === "pdf" ? "Report im Original lesen" : "Original lesen",
+      h("span", { class: "dd-read-m", text: [len, o.lang === "en" ? "Englisch" : ""].filter(Boolean).join(" · ") })
     ]) : null;
     var main = h("div", { class: "dd-main" }, [
       head,
       h("h3", { class: "dd-title", text: dd.headline }),
       dd.original_title ? h("div", { class: "dd-orig", text: "Originaltitel: " + dd.original_title }) : null,
-      dd.image ? ddFigure(dd.image, dd, false) : null,
-      h("div", { class: "dd-body" }, paras),
+      inlineVideo ? ddPlayer(dd, o) : (dd.image ? ddFigure(dd.image, dd, false) : null),
+      h("p", { class: "dd-summary", text: dd.summary || dd.teaser }),
       impactLine(dd),
+      readBtn,
       dd.note ? h("p", { class: "dd-note", text: dd.note }) : null
     ]);
     var aside = h("aside", { class: "dd-aside" }, [
@@ -243,13 +313,13 @@
         h("div", { class: "dd-srcbox-l", text: "Quelle" }),
         h("div", { class: "dd-srcbox-t", text: dd.original_title || dd.headline }),
         h("div", { class: "dd-srcbox-m", text: ddMeta(dd) + (dd.source_date ? " · " + ddDate(dd.source_date) : "") }),
-        cta
+        h("a", { class: "dd-link", href: safeUrl(dd.url), target: "_blank", rel: "noopener noreferrer" }, [(DD_CTA[dd.source_type] || "Original öffnen"), h("span", { "aria-hidden": "true", text: " ↗" })])
       ])
     ]);
     return h("div", { class: "section dd", "data-sec": "deepdive" }, [
       h("h2", { id: DD_ID, text: "Deep Dive" }),
-      h("article", { class: "dd-card" }, [h("div", { class: "dd-cols" }, [main, aside]), charts]),
-      h("p", { class: "dd-foot", text: "Zusammenfassung und Einordnung des Markt-Digest. Alle Zahlen stammen aus der Quelle, die Urheberrechte liegen bei den Autoren. Keine Anlageberatung." })
+      h("article", { class: "dd-card" }, [h("div", { class: "dd-cols" }, [main, aside])]),
+      h("p", { class: "dd-foot", text: "Kurzfassung und Einordnung des Markt-Digest. Das Original wird mit Quellenangabe wiedergegeben, die Urheberrechte liegen bei den Autoren. Keine Anlageberatung." })
     ]);
   }
 
@@ -320,7 +390,10 @@
   document.addEventListener("click", function (e) {
     if (wide && wide.matches && !(e.target.closest && e.target.closest(".ev"))) closeAllEvents(null);
   });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && wide && wide.matches) closeAllEvents(null); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && readerEl) { if (history.state && history.state.rd) history.back(); else closeReader(); return; }
+    if (e.key === "Escape" && wide && wide.matches) closeAllEvents(null);
+  });
 
   function eventRow(ev, dayIdx) {
     var key = "ev-" + ev.id;
@@ -552,7 +625,9 @@
     });
     if (ed.deep_dive) {
       if (ed.deep_dive.image) urls.push(ed.deep_dive.image.src);
-      (ed.deep_dive.charts || []).forEach(function (im) { urls.push(im.src); });
+      var od = ed.deep_dive.original || {};
+      (od.blocks || []).forEach(function (b) { if (b.t === "img") urls.push(b.src); });
+      (od.pages || []).forEach(function (p) { urls.push(p.src); });
     }
     var run = function () { urls.forEach(function (u) { fetch(u).catch(function () {}); }); };
     if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 1500);
@@ -560,6 +635,7 @@
 
   /* ---------- navigation ---------- */
   function show(id, push) {
+    closeReader();
     state.current = id; state.open = {};
     renderTabs();
     $main.setAttribute("aria-busy", "true");
@@ -577,6 +653,7 @@
     }).then(function () { $main.removeAttribute("aria-busy"); });
   }
   addEventListener("popstate", function () {
+    if (readerEl) { closeReader(); return; }
     var id = new URLSearchParams(location.search).get("e");
     var eds = state.index ? state.index.editions : [];
     show(eds.some(function (e) { return e.id === id; }) ? id : (eds[0] && eds[0].id), false);

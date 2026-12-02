@@ -1689,24 +1689,6 @@
       "minutes": 9,
       "detail": "2 000 Wörter, 14 Grafiken"
     },
-    "paragraphs": [
-      {
-        "kind": "these",
-        "text": "Nach Ansicht der Autoren ist die KI-Blase nicht geplatzt, der Markt befinde sich in einer normalen Korrektur. US-Aktien hätten 31 Handelstage in Folge im Schnitt 225 Mrd. $ pro Tag verloren, zusammen 6 Billionen $ seit dem Rekordhoch des S&P 500 am 6. Oktober. Die Kobeissi Letter argumentiert, der Markt preise ein weit pessimistischeres Bild ein, als die Fundamentaldaten hergeben. Ihre Leitlinie bleibt «Vermögenswerte besitzen oder zurückbleiben»."
-      },
-      {
-        "kind": "belege",
-        "text": "Die vier grossen Cloud-Konzerne (Amazon, Alphabet, Meta, Microsoft) investierten im dritten Quartal 2026 zusammen 201,9 Mrd. $, ein Rekord: mehr als doppelt so viel wie vor zwölf Monaten und +356 % seit dem ersten Quartal 2024. Gleichzeitig wuchsen die Gewinne der S&P-500-Firmen im dritten Quartal um 31,9 % gegenüber dem Vorjahr, das stärkste Wachstum seit mindestens vier Jahren, und zwar das 13. Quartal in Folge über den Schätzungen. Das erwartete Kurs-Gewinn-Verhältnis des Technologiesektors liegt auf dem tiefsten Stand seit März 2020, jenes von Nvidia bei 9. Der VIX stieg um über 100 % vom Oktobertief, der grösste Tagesanstieg seit Februar 2018 kam am 5. November. Hedgefonds verzeichneten den grössten Nettoabfluss über sechs Wochen seit über zehn Jahren, und der Börsengang von Anthropic zog über 100 Mrd. $ Liquidität ab."
-      },
-      {
-        "kind": "gegenargumente",
-        "text": "Die Autoren räumen selbst ein: Die Sorgen um Investitionen und freien Cashflow seien real und blieben, bis die Rendite der Ausgaben klarer wird, vermutlich bis ins erste oder zweite Quartal 2027. Mit den Zwischenwahlen sei der «Trump Put» faktisch beendet, und der Markt preise strengere KI-Regulierung ein. Die Fed unter Warsh hebe die Zinsen bei seit 67 Monaten über 2 % liegender Teuerung. Auch eine weitere Abwärtsbewegung sei möglich, Volatilität und knappe Liquidität blieben. Selbst ein weiterer Rückgang um 10 % wäre für sie noch eine gesunde Korrektur, Aufrufe zu einem Minus von 30 % und mehr halten sie für übertrieben. Einordnung des Digest: Die Gegenposition stützt sich auf Stimmung und Bewertung, nicht auf ein Modell. Die Autoren verkaufen ein Premium-Abo."
-      },
-      {
-        "kind": "langfrist",
-        "text": "Ihr Fazit: Sobald die Liquidität zurückkehrt, rotierten Käufer rasch wieder in hochwertige Technologiewerte mit starken Bilanzen, beschleunigtem Gewinnwachstum und dauerhaften Wettbewerbsvorteilen, ähnlich wie im April 2025. Für Langfristanleger lautet die Botschaft: Die Kurse spiegeln laut den Autoren höhere Zinsen, KI-Regulierung und enttäuschende Renditen der Investitionen bereits wider. Das Risiko sei, dass Positives überrascht, ohne dass der Boden schon erreicht sein müsse."
-      }
-    ],
     "key_numbers": [
       {
         "value": "-6 Bio. $",
@@ -1738,32 +1720,417 @@
       }
     ],
     "note": "Stand der Quelle: 20. November 2026. Die Kobeissi Letter wirbt im Text für ihr bezahltes Angebot. Die Einschätzungen sind eigene Standpunkte der Autoren.",
-    "charts": [
-      {
-        "alt": "Liniengrafik: Capex und freier Cashflow von Meta, Google, Microsoft und Amazon zusammen, Capex steigt auf 201,9 Mrd. Dollar",
-        "caption": "Capex und freier Cashflow der vier grossen Cloud-Konzerne",
-        "ratio": "1200/801",
-        "src": "assets/2026-12-06-vorschau/dd-chart-1.jpg"
-      },
-      {
-        "alt": "Balkendiagramm: Emissionen von US-Unternehmensanleihen mit Top-Rating im November pro Jahr, 2026 mit 175 Mrd. Dollar höchster Wert",
-        "caption": "Anleiheemissionen im November pro Jahr",
-        "ratio": "1200/801",
-        "src": "assets/2026-12-06-vorschau/dd-chart-2.jpg"
-      },
-      {
-        "alt": "Liniengrafik: Kurs-Gewinn-Verhältnis des US-Tech-Index auf tiefstem Stand seit der Pandemie",
-        "caption": "Erwartetes KGV des US-Techsektors",
-        "ratio": "657/423",
-        "src": "assets/2026-12-06-vorschau/dd-chart-3.png"
-      },
-      {
-        "alt": "Balkendiagramm: Gewinnwachstum der S&P-500-Firmen pro Quartal, Schätzungen gegen Resultate",
-        "caption": "Gewinnwachstum des S&P 500: Schätzung gegen Resultat",
-        "ratio": "1200/801",
-        "src": "assets/2026-12-06-vorschau/dd-chart-4.jpg"
-      }
-    ],
+    "summary": "Die Kobeissi Letter hält die KI-Blase nach 6 Billionen Dollar Verlust in 45 Tagen nicht für geplatzt, sondern den Markt für zu pessimistisch eingepreist. Als Gründe nennt sie Rekord-Investitionen von 201,9 Mrd. $ der vier grossen Cloud-Konzerne, +31,9 % Gewinnwachstum im S&P 500 und ein Tech-KGV auf dem tiefsten Stand seit März 2020. Weitere Verluste und hohe Volatilität schliesst sie nicht aus.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our most common question right now: Is there an \"AI bubble\" and did it pop? US stocks have now lost an average of -$225 billion per day, for 31-straight trading days. Below, we provide a comprehensive breakdown of how we got here, what is happening, and what we see next."
+        },
+        {
+          "t": "p",
+          "text": "Since November 2022, we have been highly bullish on AI, calling it the biggest technological revolution in history. Our view of \"own assets or be left behind\" was built on the combination of innovation-driven returns and compounding inflation."
+        },
+        {
+          "t": "p",
+          "text": "Over the last 6 weeks, the AI trade has faced one of its biggest tests since inception, among the likes of April 2025 amid the trade war. Bookmark this Article and refer to it over the coming weeks."
+        },
+        {
+          "t": "p",
+          "text": "The reality is that AI is disrupting the status quo of the global market, economy, and civilization. Disruption yields polarity in sentiment, and swings in asset prices only exacerbate that polarity."
+        },
+        {
+          "t": "p",
+          "text": "That is exactly what we are seeing right now."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "The Last 45 Days Have Been Chaotic"
+        },
+        {
+          "t": "p",
+          "text": "Before we begin, it is important to understand just how much has happened since October 6th, the last time the S&P 500 hit a record high."
+        },
+        {
+          "t": "p",
+          "text": "Over the last 45 days, the market has seen countless Iran War headlines, Q3 2026 earnings season, concerns around AI CapEx and Free Cash Flow, the October Fed meeting, US Midterm Elections, the Nvidia, $NVDA, controversy, and ultimately a loss of -$6 trillion in market cap."
+        },
+        {
+          "t": "p",
+          "text": "On top of this, Anthropic's IPO just raised over $100 billion in the biggest IPO in history, which has been a clear strain on market liquidity over the last few sessions."
+        },
+        {
+          "t": "p",
+          "text": "As an investor in times like these, it is important to step back and ask yourself one key question: What has changed and what is priced in?"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "A Lot Is Priced-In: CapEx and FCF Concerns"
+        },
+        {
+          "t": "p",
+          "text": "The selloff began primarily over concerns about Capital Expenditures on AI by large cap technology companies in the US and the implications on Free Cash Flow and profitability looking into 2027 and 2028."
+        },
+        {
+          "t": "p",
+          "text": "These are real concerns."
+        },
+        {
+          "t": "p",
+          "text": "The combined CapEx of Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, and Microsoft, $MSFT, rose +$36.9 billion in Q3 2026, to a record $201.9 billion."
+        },
+        {
+          "t": "p",
+          "text": "This figure has more than doubled over the last 12 months and is up +356% since Q1 2024. Big Tech has now spent $1.6 trillion on CapEx over the last 3 years."
+        },
+        {
+          "t": "p",
+          "text": "However, it is also important to acknowledge that record infrastructure spending is a necessary condition for the biggest technological revolution in history. A brief period of negative free cash flow is the short-term cost of a long-term buildout."
+        },
+        {
+          "t": "p",
+          "text": "A lot of these fears are already priced-in, but they will persist until more clarity on the ROI of this CapEx is obtained - likely into Q1/Q2 2027."
+        },
+        {
+          "t": "p",
+          "text": "There has never been a market with so much fear yet so much growth. S&P 500 companies have reported +31.9% YoY EPS growth so far in Q3 2026, the strongest YoY growth rate in at least 4 years."
+        },
+        {
+          "t": "p",
+          "text": "Actual earnings have beaten estimates for 13 consecutive quarters, the AI buildout is stronger than most people realize."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Democrats \"Sweep\" US Midterms - The \"Trump Put\" Ends"
+        },
+        {
+          "t": "p",
+          "text": "Next, we believe the catalyst behind a major portion of the recent drawdown in technology stocks is related to the outcome of the US Midterm Elections which effectively ended what we are calling the \"Trump Put.\""
+        },
+        {
+          "t": "p",
+          "text": "As seen in President Trump's first term from 2016 through 2020 as well as Trump's second term to date, markets objectively find comfort in times of volatility when President Trump has the ability to sway them. The \"Trump Put\" is a hedge, a notion that if the market gets ugly, President Trump will intervene because stable markets have been a top priority for him."
+        },
+        {
+          "t": "p",
+          "text": "With the Democrats' \"sweep\" of the Midterm Elections, we believe the \"Trump Put\" has effectively come to an end. Further catalyzing the end of this backstop was the below post on November 4th:"
+        },
+        {
+          "t": "p",
+          "text": "President Trump's ability to intervene in markets has been partially eroded by the change in control of the US Senate and US House. Calls for an AI ban have gained traction and markets have priced in aggressive regulation and potential bans on AI when Democrats take control in January 2027."
+        },
+        {
+          "t": "p",
+          "text": "While the end of the \"Trump Put\" will not be reversed and will spur sharper drawdowns in US equities, we believe regulation concerns are overdone."
+        },
+        {
+          "t": "p",
+          "text": "The US banning AI will not happen. Such a ban, if even possible to enforce, would effectively mean the US surrendering its position in the global AI race to China."
+        },
+        {
+          "t": "p",
+          "text": "There will be more regulation and likely new taxes, but the market is assuming a more extreme case than what we believe will come to fruition."
+        },
+        {
+          "t": "p",
+          "text": "Ultimately, the US should want to win, regardless of who is in power."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "The Fed Is Hiking Into An Anxious Market"
+        },
+        {
+          "t": "p",
+          "text": "On top of the concerns surrounding AI investment and the shift in the political landscape, the Fed is hiking interest rates aggressively."
+        },
+        {
+          "t": "p",
+          "text": "As the Iran War nears its 300th day and US inflation has been above the Fed's 2% target for 67-straight months, Fed Chair Warsh has made it clear that his top priority is to lower inflation to 2% with no exceptions."
+        },
+        {
+          "t": "p",
+          "text": "This means the already expensive burden of building AI is getting even more expensive. Not to mention, the US Federal debt situation is even worse."
+        },
+        {
+          "t": "p",
+          "text": "As shown above, US investment-grade corporate bond sales are expected to rise +$37 billion YoY in November, or +27%, to $175 billion, the highest for any November on record. We believe the Fed's rate hikes into this backdrop have further contributed to the recent instability. Can this change?"
+        },
+        {
+          "t": "p",
+          "text": "The shift in political power and the recent market downturn has led to a ~22% drop in oil prices this month. Couple this with the market's instability and the Fed's outlook into 2027 will likely change, especially if it is clear that the Iran War is closer to its end."
+        },
+        {
+          "t": "p",
+          "text": "On November 2nd, we published the below analysis on US oil prices heading into the US Midterms, calling for a drop below $93.00. Since then, prices have hit their lowest since August 2026. On Sunday, we will publish the latest edition of The Kobeissi Letter, consider subscribing to gain access here."
+        },
+        {
+          "t": "p",
+          "text": "Even with the drop in oil prices, \"higher for longer\" will remain for now, but we believe the possibility of less restrictive Fed policy into mid-2027 is growing."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Nvidia, AMD, And The China-Chip Situation"
+        },
+        {
+          "t": "p",
+          "text": "Over the last two weeks, Nvidia has lost Jensen Huang, the leader of the AI Revolution, its stock is down -40% in a matter of weeks, AMD is now being accused of smuggling chips into China, and markets have priced in major concerns around the implications."
+        },
+        {
+          "t": "p",
+          "text": "As you have all likely seen, we have been very vocal on the Nvidia situation, taking an early stance that Jensen Huang is innocent until proven guilty. We called for the board to leave the door open for Jensen until a definitive independent investigation establishes the facts."
+        },
+        {
+          "t": "p",
+          "text": "We took this view because of how innovative and impactful Jensen Huang has been for the AI Revolution and for the success of the United States. Nvidia's stock price now reflects a near-certainty that Jensen Huang will not return and has effectively written off the company's forward guidance entirely."
+        },
+        {
+          "t": "p",
+          "text": "The same is happening with AMD after a short seller report on November 19th accused the company of smuggling chips into China, a claim that has been far from substantiated."
+        },
+        {
+          "t": "p",
+          "text": "As a result of these events, the Forward P/E of the tech sector has collapsed to its lowest since March 2020."
+        },
+        {
+          "t": "p",
+          "text": "Nvidia's Forward P/E is down to 9x, making it one of the cheapest stocks in the S&P 500, and by far the cheapest relative to the growth in earnings that the company is seeing."
+        },
+        {
+          "t": "p",
+          "text": "What does this mean? The market does not believe the \"E\" portion of the Forward P/E. Despite Nvidia guiding ~$750 billion in revenue for FY2028, even without Jensen Huang, the market refuses to believe it."
+        },
+        {
+          "t": "p",
+          "text": "There is a ton of room for surprise baked into this market right now."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Sentiment Is At Crisis Levels Right Now"
+        },
+        {
+          "t": "p",
+          "text": "On October 15th, we published our analysis titled the \"Stealth Bear Market\" which identified a bear market underneath the surface of the S&P 500, particularly in technology stocks. This marked the beginning of the shift in sentiment. It did not begin with the Midterm Elections or the Nvidia situation."
+        },
+        {
+          "t": "p",
+          "text": "As shown below, those events only accelerated the shift in sentiment."
+        },
+        {
+          "t": "p",
+          "text": "The Volatility Index, $VIX, is now up over +100% from its October low and posted its biggest daily gain since February 2018 on November 5th. Now, couple this sudden surge in fear with the Anthropic, $ANT, IPO which significantly reduced liquidity in the market."
+        },
+        {
+          "t": "p",
+          "text": "Institutional demand for the IPO hit $400 billion, with retail orders at $100 billion after the books closed Tuesday, nearly 8x the initial $64.4 billion raise at the $78 share price expected at the time."
+        },
+        {
+          "t": "p",
+          "text": "The combination of a sudden shift in sentiment and a large drawdown in liquidity led to the price action we saw this week, with everything trading lower from stocks, to gold, to crypto, and more."
+        },
+        {
+          "t": "p",
+          "text": "Hedge funds posted their largest trailing 6-week net outflow in over a decade this month. It was simply a dash for the exit."
+        },
+        {
+          "t": "p",
+          "text": "Once liquidity returns, we believe the market will stabilize."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "In Conclusion: What Comes Next?"
+        },
+        {
+          "t": "p",
+          "text": "This brings us back to our original question: Is there an \"AI bubble\" and did it pop?"
+        },
+        {
+          "t": "p",
+          "text": "Our answer is no."
+        },
+        {
+          "t": "p",
+          "text": "There is no question that the AI Revolution is facing one of its most significant tests to date. However, we believe the market has begun pricing in a far more pessimistic outcome than what the underlying fundamentals currently suggest."
+        },
+        {
+          "t": "p",
+          "text": "We believe the market is in the midst of a normal correction. Even if the S&P 500 fell an additional 10% from current levels, we would still be within the range of a healthy correction."
+        },
+        {
+          "t": "p",
+          "text": "To call for a prolonged bear market well into 2027 is betting that the above factors will not only play out, but worsen. There is a lot of negative sentiment already accounted for in current asset valuations, we would be cautious about calls for a 30%+ drop in the S&P 500 which are quickly spreading."
+        },
+        {
+          "t": "p",
+          "text": "The reality is that sentiment has become extremely polarized and we believe this polarization will create an opportunity, as it always does."
+        },
+        {
+          "t": "p",
+          "text": "At current levels, the market is pricing in a combination of sustained higher interest rates, aggressive AI regulation, disappointing returns on AI infrastructure investment, and prolonged uncertainty around some of the most important companies in the technology sector. There is a lot of room for positive surprise heading into 2027."
+        },
+        {
+          "t": "p",
+          "text": "We are not suggesting that the market has necessarily reached its bottom. Volatility will remain elevated, liquidity remains constrained, and further downside is entirely possible as uncertainty persists."
+        },
+        {
+          "t": "p",
+          "text": "However, the risk-reward setup is becoming increasingly attractive, particularly in high-quality technology companies with strong balance sheets, accelerating earnings growth, and durable competitive advantages."
+        },
+        {
+          "t": "p",
+          "text": "We believe a significant amount of bearishness is already priced in, while the market is overlooking the potential for positive surprises. Once the dust settles, we expect dip buyers to rotate back into high-quality technology stocks quickly, similar to April 2025."
+        },
+        {
+          "t": "p",
+          "text": "Asset owners will continue to win in the long run."
+        },
+        {
+          "t": "p",
+          "text": "More about our strategy: Remain objective and following a process during times of disruption are key to being a successful investor."
+        },
+        {
+          "t": "p",
+          "text": "An objective and systematic approach is what has led to our outperformance of market benchmarks."
+        },
+        {
+          "t": "p",
+          "text": "As shown below, our investment strategy has returned nearly five times the S&P 500 since 2020."
+        },
+        {
+          "t": "p",
+          "text": "If you are interested in receiving our premium daily analysis, you may do so by joining our service here."
+        },
+        {
+          "t": "p",
+          "text": "Follow us @KobeissiLetter for real time analysis as this develops."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Grafiken aus dem Artikel"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 1 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 1 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "873/349",
+          "src": "assets/2026-12-06-vorschau/dd-orig-1.jpg"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 2 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 2 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "1200/801",
+          "src": "assets/2026-12-06-vorschau/dd-orig-2.jpg"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 3 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 3 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "681/465",
+          "src": "assets/2026-12-06-vorschau/dd-orig-3.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 4 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 4 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "507/237",
+          "src": "assets/2026-12-06-vorschau/dd-orig-4.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 5 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 5 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "680/345",
+          "src": "assets/2026-12-06-vorschau/dd-orig-5.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 6 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 6 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "682/467",
+          "src": "assets/2026-12-06-vorschau/dd-orig-6.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 7 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 7 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "728/750",
+          "src": "assets/2026-12-06-vorschau/dd-orig-7.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 8 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 8 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "1200/801",
+          "src": "assets/2026-12-06-vorschau/dd-orig-8.jpg"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 9 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 9 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "687/465",
+          "src": "assets/2026-12-06-vorschau/dd-orig-9.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 10 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 10 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "682/467",
+          "src": "assets/2026-12-06-vorschau/dd-orig-10.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 11 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 11 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "657/423",
+          "src": "assets/2026-12-06-vorschau/dd-orig-11.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 12 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 12 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "1200/707",
+          "src": "assets/2026-12-06-vorschau/dd-orig-12.jpg"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 13 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 13 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "716/472",
+          "src": "assets/2026-12-06-vorschau/dd-orig-13.png"
+        },
+        {
+          "t": "img",
+          "alt": "Grafik 14 aus dem Artikel «-$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?»",
+          "caption": "Grafik 14 von 14 (Original-Artikel)",
+          "source": "article_cover",
+          "ratio": "1200/801",
+          "src": "assets/2026-12-06-vorschau/dd-orig-14.jpg"
+        }
+      ]
+    },
     "image": {
       "source": "article_cover",
       "treatment": "backdrop",

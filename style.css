@@ -329,6 +329,51 @@ main > .wrap:last-child { padding-bottom: calc(48px + env(safe-area-inset-bottom
   .dd-lead p { font-size: 18px; }
   .hero-story-dd p { display: block; font-size: 15px; line-height: 1.4; max-width: 100%; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 }
+
+/* ---------- Deep Dive v2: Kurzfassung + Original (Reader / PDF-Seiten / Player) ---------- */
+.dd-summary { margin: 0 0 16px; font: 500 19px/1.55 var(--serif); max-width: 62ch; }
+.dd-read { width: 100%; max-width: 420px; flex-direction: column; gap: 2px; border: none; padding: 14px 20px; margin: 4px 0 16px; line-height: 1.2; }
+.dd-read-m { font-size: 12px; font-weight: 600; opacity: .75; letter-spacing: .02em; }
+.dd-link { display: inline-block; font-size: 14px; font-weight: 600; color: var(--link); }
+.dd-video-wrap { margin: 0 0 22px; }
+.dd-player { position: relative; aspect-ratio: 16/9; border-radius: 10px; overflow: hidden; background: #000; border: 1px solid var(--border); }
+.dd-player iframe, .dd-poster, .dd-poster img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.dd-poster { padding: 0; background: #000; display: block; }
+.dd-poster img { object-fit: cover; }
+.dd-poster .dd-play { top: 50%; }
+.dd-yt-row { margin: 8px 0 4px; font-size: 14px; }
+.dd-yt-link { color: var(--link); font-weight: 600; }
+.dd-transcript { margin: 10px 0 0; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; background: var(--bg); }
+.dd-transcript summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+.dd-transcript p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; }
+.dd-transcript b { color: var(--gold); font-variant-numeric: tabular-nums; }
+html.rd-lock, html.rd-lock body { overflow: hidden; }
+.reader { position: fixed; inset: 0; z-index: 60; background: var(--bg); color: var(--text); display: flex; flex-direction: column; }
+.rd-bar { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; padding: calc(8px + env(safe-area-inset-top)) 16px 8px; border-bottom: 1px solid var(--border); background: var(--bg); }
+.rd-close { flex: 0 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 8px 14px; font-size: 15px; font-weight: 600; }
+.rd-bt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 14px/1.2 var(--serif); color: var(--muted); }
+.rd-pg { flex: 0 0 auto; font-size: 13px; font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; }
+.rd-scroll { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding-bottom: env(safe-area-inset-bottom); }
+.rd-in { max-width: 700px; margin: 0 auto; padding: 24px 20px 48px; }
+.rd-in.rd-pdf { max-width: 960px; }
+.rd-title { margin: 0 0 18px; font: 800 clamp(26px, 6vw, 38px)/1.14 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
+.rd-credit { border-left: 4px solid var(--gold); background: color-mix(in srgb, var(--gold) 8%, var(--card)); padding: 12px 14px; border-radius: 0 10px 10px 0; margin: 0 0 20px; font-size: 14px; }
+.rd-credit-bottom { margin: 32px 0 0; }
+.rd-credit-t { font-weight: 700; }
+.rd-credit-s { color: var(--muted); margin: 2px 0 6px; }
+.rd-credit-a { font-weight: 700; color: var(--link); }
+.rd-in p { margin: 0 0 1.05em; font: 400 18px/1.68 var(--serif); }
+.rd-h { margin: 1.7em 0 .5em; font: 800 22px/1.25 var(--serif); }
+.rd-q { margin: 1.2em 0; padding: 4px 0 4px 16px; border-left: 4px solid var(--border); color: var(--muted); font: italic 18px/1.6 var(--serif); }
+.rd-ul { margin: 0 0 1.05em; padding-left: 1.3em; font: 400 18px/1.6 var(--serif); }
+.rd-img { display: block; margin: 1.3em 0; text-decoration: none; color: inherit; }
+.rd-img .fig { margin: 0; }
+.rd-img .fig img { border: 1px solid var(--border); background: #fff; }
+.rd-pages { display: flex; flex-direction: column; gap: 14px; }
+.rd-page img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border); border-radius: 4px; box-shadow: 0 6px 24px -14px rgba(0,0,0,.45); }
+.rd-in p.rd-hint, .rd-in p.rd-fail, .rd-in p.rd-pdf-link { margin: 0 8px 12px; font: 400 14px/1.45 Inter, system-ui, sans-serif; color: var(--muted); }
+.rd-in p.rd-pdf-link a { color: var(--link); font-weight: 700; }
+@media (max-width: 640px) { .rd-in { padding: 18px 16px 40px; } .rd-in p, .rd-ul, .rd-q { font-size: 17.5px; } .rd-close span { display: none; } .rd-in.rd-pdf { padding: 14px 8px 40px; } .rd-in.rd-pdf .rd-title, .rd-in.rd-pdf .rd-credit { margin-left: 8px; margin-right: 8px; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .ev-shine::after { animation: none; opacity: .35; transform: translateX(20%); }
