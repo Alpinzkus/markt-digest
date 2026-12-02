@@ -5,7 +5,7 @@
     python3 tools/publish.py edition.json --no-push            # same, but stop before git
     python3 tools/publish.py edition.json --check              # validate only, write nothing
 
-Input JSON: see app-publish.md (schema 1; every edition needs the "week_ahead" object = Wochenvorschau). Images in the input may be given as
+Input JSON: see app-publish.md (schema 1; every edition needs the "week_ahead" object = Wochenvorschau; Saturday and Sunday editions also need the "deep_dive" object = Wochenend-Deep-Dive; "unlisted": true + slot "vorschau" makes a preview that is not listed in index.json). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
 into assets/<edition-id>/ and rewritten to {"src": "assets/<edition-id>/<name>"}.
 Image resolution per item, first success wins: `image`, then `image_fallbacks[]`
@@ -36,7 +36,7 @@ KEEP_DAYS = 7
 MIN_KEEP = 2  # never prune below this many editions
 SECTIONS = ["makro", "geopolitik", "aktien", "tech", "asien", "schweiz", "vietnam", "krypto"]
 HORIZONS = ["kurzfristig", "mittelfristig", "langfristig"]
-SLOTS = {"morgen": "Morgenausgabe", "abend": "Abendausgabe"}
+SLOTS = {"morgen": "Morgenausgabe", "abend": "Abendausgabe", "vorschau": "Vorschau"}  # "vorschau" only with "unlisted": true (not in index.json)
 IMAGE_SOURCES = ["photo", "video_preview", "article_cover", "quoted_photo", "link_card", "other"]
 WEEK_CATEGORIES = ["Daten", "Notenbank", "Earnings", "Politik", "Geopolitik", "IPO", "Feiertag"]
 WEEK_STATUS = ["bestätigt", "zu bestätigen", "verschoben", "abgesagt", "erledigt"]
@@ -44,6 +44,11 @@ WEEK_DIR = os.path.abspath(os.path.join(ROOT, "..", "week"))  # canonical calend
 MIN_IMAGE_WIDTH = 200
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 PAGES_URL = "https://alpinzkus.github.io/markt-digest/"
+SENT = os.path.abspath(os.path.join(ROOT, "..", "sent.jsonl"))  # dedupe store of the routine, outside the public repo
+DD_TYPES = ["video", "pdf", "article", "x-article"]
+DD_KINDS = ["these", "belege", "gegenargumente", "langfrist", "kontext"]  # kontext is optional, the other four are required
+DD_REQUIRED = ["these", "belege", "gegenargumente", "langfrist"]
+DD_STALE_DAYS = 21  # warn when the source is older than this
 
 
 class Bad(Exception):
@@ -137,6 +142,131 @@ def validate_result(res, what):
         _sources(res["sources"], what)
 
 
+def norm_url(u):
+    """Canonical key for dedupe: X status id, YouTube video id, else host+path without query, fragment and trailing slash."""
+    if not isinstance(u, str):
+        return ""
+    u = u.strip()
+    if re.fullmatch(r"\d{8,}", u):
+        return "x:" + u
+    m = re.match(r"^https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/[^/]+/status/(\d+)", u, re.I) or re.match(r"^https?://(?:www\.)?(?:x|twitter)\.com/i/(?:web/)?status/(\d+)", u, re.I)
+    if m:
+        return "x:" + m.group(1)
+    m = re.match(r"^https?://(?:www\.|m\.)?youtube\.com/watch\?(?:[^#]*&)?v=([\w-]{11})", u, re.I) or re.match(r"^https?://youtu\.be/([\w-]{11})", u, re.I)
+    if m:
+        return "yt:" + m.group(1)
+    p = urllib.parse.urlparse(u)
+    return (re.sub(r"^www\.", "", p.netloc.lower()) + p.path.rstrip("/")).lower()
+
+
+def youtube_id(u):
+    k = norm_url(u)
+    return k[3:] if k.startswith("yt:") else None
+
+
+def sent_deep_dive_keys(skip_edition):
+    """URL keys of deep dives that were already used: sent.jsonl (routine dedupe store) and every other edition in the app."""
+    keys = {}
+    if os.path.isfile(SENT):
+        with open(SENT, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("edition") == skip_edition:
+                    continue
+                k = norm_url(str(e.get("id", "")))
+                if k:
+                    keys[k] = f"sent.jsonl ({e.get('date', '?')})"
+    if os.path.isdir(EDITIONS):
+        for fn in os.listdir(EDITIONS):
+            if fn.endswith(".json") and fn[:-5] != skip_edition:
+                try:
+                    with open(os.path.join(EDITIONS, fn), encoding="utf-8") as f:
+                        e = json.load(f)
+                except ValueError:
+                    continue
+                dd = e.get("deep_dive")
+                if isinstance(dd, dict) and dd.get("url"):
+                    keys[norm_url(dd["url"])] = f"edition {fn[:-5]}"
+    return keys
+
+
+def validate_deep_dive(ed):
+    """deep_dive = Wochenend-Deep-Dive (Titelseite + erste Rubrik). Required on Saturday/Sunday (Zurich date), optional otherwise."""
+    date = dt.date.fromisoformat(ed["date"])
+    dd = ed.get("deep_dive")
+    weekend = date.weekday() >= 5
+    if dd is None:
+        need(not weekend, f"deep_dive is required on Saturday and Sunday editions ({ed['date']} is a {'Saturday' if date.weekday() == 5 else 'Sunday'}): one in-depth analysis as cover story and first section")
+        return
+    w = "deep_dive"
+    need(isinstance(dd, dict), f"{w} must be an object")
+    for k in ("headline", "author", "source_name", "source_type", "url", "source_date", "teaser", "paragraphs", "impact", "length"):
+        need(k in dd, f"{w}: missing {k}")
+    _text(dd, "headline", w, 120)
+    _text(dd, "teaser", w, 280)
+    _text(dd, "author", w, 120)
+    _text(dd, "source_name", w, 120)
+    if dd.get("original_title"):
+        _text(dd, "original_title", w, 200)
+    if dd.get("note"):
+        _text(dd, "note", w, 300)
+    need(dd["source_type"] in DD_TYPES, f"{w}.source_type must be one of {DD_TYPES}")
+    need(is_http(dd["url"]), f"{w}.url must be http(s) (the original document, video or article)")
+    try:
+        sd = dt.date.fromisoformat(dd["source_date"])
+    except (TypeError, ValueError):
+        raise Bad(f"{w}.source_date must be YYYY-MM-DD (date the source was published)")
+    need(sd <= date, f"{w}.source_date ({sd}) is after the edition date ({date})")
+    if (date - sd).days > DD_STALE_DAYS:
+        print(f"WARN {w}.source_date is {(date - sd).days} days old (prefer sources from the last 1-2 weeks)", file=sys.stderr)
+    ln = dd["length"]
+    need(isinstance(ln, dict) and ln.get("kind") in ("read", "watch"), f"{w}.length.kind must be 'read' or 'watch'")
+    need(isinstance(ln.get("minutes"), int) and not isinstance(ln.get("minutes"), bool) and 1 <= ln["minutes"] <= 600, f"{w}.length.minutes must be an integer 1-600")
+    need((ln["kind"] == "watch") == (dd["source_type"] == "video"), f"{w}.length.kind must be 'watch' for video and 'read' otherwise")
+    if ln.get("detail"):
+        _text(ln, "detail", w + ".length", 60)
+    ps = dd["paragraphs"]
+    need(isinstance(ps, list) and 4 <= len(ps) <= 5, f"{w}.paragraphs: 4 or 5 entries ({', '.join(DD_REQUIRED)}, optional kontext)")
+    kinds = []
+    for p in ps:
+        need(isinstance(p, dict) and p.get("kind") in DD_KINDS, f"{w}.paragraphs[].kind must be one of {DD_KINDS}")
+        need(p["kind"] not in kinds, f"{w}.paragraphs: kind '{p['kind']}' twice")
+        kinds.append(p["kind"])
+        need(isinstance(p.get("text"), str) and 200 <= len(p["text"].strip()) <= 1600, f"{w}.paragraphs[{p['kind']}].text: 200-1600 characters")
+    for k in DD_REQUIRED:
+        need(k in kinds, f"{w}.paragraphs: '{k}' is required")
+    need(kinds == [k for k in DD_KINDS if k in kinds], f"{w}.paragraphs: order must be {DD_KINDS} (kontext last, only if used)")
+    need(isinstance(dd["impact"], list) and dd["impact"], f"{w}.impact required (assets + horizon)")
+    for leg in dd["impact"]:
+        need(leg.get("stance") in ("Bullish", "Bearish"), f"{w}: impact stance must be Bullish/Bearish")
+        need(leg.get("asset"), f"{w}: impact asset required")
+        need(leg.get("horizon") in HORIZONS, f"{w}: impact horizon must be one of {HORIZONS}")
+    kn = dd.get("key_numbers") or []
+    need(isinstance(kn, list) and len(kn) <= 4, f"{w}.key_numbers: at most 4 ({{value,label}}, numbers copied from the source)")
+    for n in kn:
+        need(isinstance(n, dict) and isinstance(n.get("value"), str) and 1 <= len(n["value"]) <= 14 and isinstance(n.get("label"), str) and 3 <= len(n["label"]) <= 80, f"{w}.key_numbers[]: value (max 14 characters, e.g. '-33 %') and label (max 80) required")
+    dd["key_numbers"] = kn
+    ch = dd.get("charts") or []
+    need(isinstance(ch, list) and len(ch) <= 6, f"{w}.charts: at most 6 images")
+    dd["charts"] = ch
+    # image candidates: video needs a thumbnail (YouTube thumbnails are derived automatically)
+    yt = youtube_id(dd["url"])
+    cands = bool(dd.get("image") or dd.get("image_fallbacks") or dd.get("og_url") or (dd["source_type"] == "video" and yt))
+    need(dd["source_type"] != "video" or cands, f"{w}: video needs a thumbnail (image / image_fallbacks / og_url, or a youtube.com / youtu.be url)")
+    dd.setdefault("image_fallbacks", [])
+    need((dd.get("image") or {}).get("treatment") in (None, "backdrop"), f"{w}.image.treatment must be omitted or 'backdrop' (blurred backdrop for charts and PDF pages)")
+    # dedupe against sent.jsonl and other editions
+    key = norm_url(dd["url"])
+    used = sent_deep_dive_keys(ed.get("id"))
+    need(key not in used, f"{w}.url was already used as a deep dive or sent item: {used.get(key)}. Pick a different source")
+
+
 def validate_week_ahead(ed):
     """Every edition must carry week_ahead (Wochenvorschau) for the week of the edition date."""
     date = dt.date.fromisoformat(ed["date"])
@@ -225,7 +355,9 @@ def validate(ed):
         need(k in ed, f"missing field: {k}")
     need(re.match(r"^\d{4}-\d{2}-\d{2}$", ed["date"]), "date must be YYYY-MM-DD")
     dt.date.fromisoformat(ed["date"])
-    need(ed["slot"] in SLOTS, "slot must be 'morgen' or 'abend'")
+    need(ed["slot"] in SLOTS, "slot must be 'morgen' or 'abend' ('vorschau' only for unlisted previews)")
+    ed["unlisted"] = bool(ed.get("unlisted"))
+    need((ed["slot"] == "vorschau") == ed["unlisted"], "slot 'vorschau' and \"unlisted\": true belong together (previews are not listed in index.json)")
     dt.datetime.fromisoformat(ed["published"])
     need(isinstance(ed["masthead"], dict) and ed["masthead"].get("line"), "masthead.line required")
     ed.setdefault("id", f"{ed['date']}-{ed['slot']}")
@@ -258,15 +390,17 @@ def validate(ed):
     need(ed["lead"].get("id") in ids, "lead.id must be the id of one item")
     lines = ed.get("cover_lines")
     need(isinstance(lines, list) and lines, "cover_lines required: 3-5 short teasers (Anrisse) for other top stories")
-    others = len(ids) - 1
+    dd_cover = isinstance(ed.get("deep_dive"), dict)  # the Deep Dive is the cover story, so the lead news item may appear in cover_lines
+    others = len(ids) - (0 if dd_cover else 1)
     need(len(lines) <= 5, "cover_lines: at most 5")
     need(len(lines) >= min(3, others), "cover_lines: at least 3 (fewer only if the edition has fewer other items)")
     seen = set()
     for ln in lines:
-        need(ln.get("item") in ids and ln["item"] != ed["lead"]["id"], "cover_lines[].item must be an item id other than the lead")
+        need(ln.get("item") in ids and (dd_cover or ln["item"] != ed["lead"]["id"]), "cover_lines[].item must be an item id other than the lead")
         need(ln["item"] not in seen, "cover_lines: each item at most once")
         seen.add(ln["item"])
         need(isinstance(ln.get("text"), str) and 3 <= len(ln["text"]) <= 80, "cover_lines[].text: 3-80 characters (short Anriss, not the full headline)")
+    validate_deep_dive(ed)
     validate_week_ahead(ed)
     return ed
 
@@ -393,14 +527,68 @@ def materialize(image, ed_id, name, write):
         return None
 
 
+def resolve_deep_dive_images(dd, ed_id, write, check):
+    """Hero image (assets/<id>/dd-0.*) and key charts (dd-chart-N.*). Videos must get a thumbnail, everything else may fall back to the typographic cover."""
+    out = []
+    yt = youtube_id(dd["url"])
+    cands = []
+    if dd.get("image"):
+        cands.append(("image", dd["image"]))
+    for n, c in enumerate(dd.get("image_fallbacks", [])):
+        cands.append((f"image_fallbacks[{n}]", c))
+    if dd.get("og_url"):
+        cands.append(("og_url", {"og": dd["og_url"]}))
+    if dd["source_type"] == "video" and yt:
+        for q in ("maxresdefault", "sddefault", "hqdefault"):
+            cands.append((f"youtube:{q}", {"url": f"https://i.ytimg.com/vi/{yt}/{q}.jpg", "source": "video_preview",
+                                           "alt": "Vorschaubild des Videos «" + (dd.get("original_title") or dd["headline"]) + "»", "caption": "Vorschaubild: " + dd["source_name"]}))
+    dd.pop("image", None)
+    dd.pop("image_fallbacks", None)
+    og = dd.pop("og_url", None)
+    if check:
+        out.append("IMAGES: deep_dive: not resolved in --check mode")
+        return out
+    attempts, img = [], None
+    for label, cand in cands:
+        try:
+            if "og" in cand:
+                u = og_image_url(cand["og"])
+                need(u, "no og:image/twitter:image on page")
+                cand = {"url": u, "alt": dd["headline"], "caption": "Bild von " + urllib.parse.urlparse(cand["og"]).netloc, "source": "link_card"}
+            img = try_candidate(cand, ed_id, "dd-0", write)
+            need(img.get("alt"), "alt text required")
+            img.setdefault("source", "photo" if label == "image" else "other")
+            need(img["source"] in IMAGE_SOURCES, f"image.source must be one of {IMAGE_SOURCES}")
+            if attempts:
+                out.append(f"IMAGES: deep_dive: {img['source']} ({img['src']}); skipped: {' | '.join(attempts)}")
+            else:
+                out.append(f"IMAGES: deep_dive: {img['source']} ({img['src']})")
+            break
+        except Exception as e:
+            img = None
+            attempts.append(f"{label}: {e}")
+    if img:
+        dd["image"] = img
+    else:
+        need(dd["source_type"] != "video", "deep_dive: no thumbnail could be loaded for the video (" + " | ".join(attempts) + ")")
+        out.append("IMAGES: deep_dive: TYPOGRAPHIC COVER (no image found)" + (f"; tried: {' | '.join(attempts)}" if attempts else ""))
+    charts = [materialize(c, ed_id, f"dd-chart-{n + 1}", write) for n, c in enumerate(dd.get("charts", []))]
+    dd["charts"] = [c for c in charts if c]
+    out.append(f"IMAGES: deep_dive charts: {len(dd['charts'])} of {len(charts)} loaded")
+    return out
+
+
 def summarize(ed):
     lead = next(i for i in ed["items"] if i["id"] == ed["lead"]["id"])
+    dd = ed.get("deep_dive")
     out = {
         "id": ed["id"], "date": ed["date"], "slot": ed["slot"],
         "label": ed.get("label") or SLOTS[ed["slot"]],
         "published": ed["published"], "count": len(ed["items"]),
-        "lead": lead["headline"],
+        "lead": dd["headline"] if dd else lead["headline"],
     }
+    if dd:
+        out["deep_dive"] = {"headline": dd["headline"], "source_name": dd["source_name"], "source_type": dd["source_type"]}
     if ed.get("week_ahead"):
         out["week"] = ed["week_ahead"]["range_label"]
     return out
@@ -411,7 +599,9 @@ def rebuild_index():
     for fn in os.listdir(EDITIONS):
         if fn.endswith(".json"):
             with open(os.path.join(EDITIONS, fn), encoding="utf-8") as f:
-                eds.append(summarize(json.load(f)))
+                e = json.load(f)
+            if not e.get("unlisted"):  # previews stay reachable by link (?e=<id>) but are never listed
+                eds.append(summarize(e))
     eds.sort(key=lambda e: e["published"], reverse=True)
     index = {"schema": 1, "updated": dt.datetime.now(ZoneInfo("Europe/Zurich")).isoformat(timespec="seconds"), "editions": eds}
     with open(os.path.join(ROOT, "index.json"), "w", encoding="utf-8") as f:
@@ -427,6 +617,11 @@ def prune(today):
         if fn.endswith(".json"):
             with open(os.path.join(EDITIONS, fn), encoding="utf-8") as f:
                 e = json.load(f)
+            if e.get("unlisted"):  # previews: removed once older than the window, never counted as a real edition
+                if dt.date.fromisoformat(e["date"]) < cutoff:
+                    os.remove(os.path.join(EDITIONS, fn))
+                    shutil.rmtree(os.path.join(ASSETS, e["id"]), ignore_errors=True)
+                continue
             found.append((e["published"], e["id"], dt.date.fromisoformat(e["date"])))
     found.sort(reverse=True)
     removed = []
@@ -436,6 +631,25 @@ def prune(today):
             shutil.rmtree(os.path.join(ASSETS, ed_id), ignore_errors=True)
             removed.append(ed_id)
     return removed
+
+
+def record_sent(dd, ed):
+    """Remember the deep dive URL in sent.jsonl (dedupe store of the routine). Idempotent per edition."""
+    rows = []
+    if os.path.isfile(SENT):
+        with open(SENT, encoding="utf-8") as f:
+            rows = [ln for ln in f.read().splitlines() if ln.strip()]
+    key = norm_url(dd["url"])
+    for ln in rows:
+        try:
+            e = json.loads(ln)
+        except ValueError:
+            continue
+        if e.get("edition") == ed["id"] and norm_url(str(e.get("id", ""))) == key:
+            return
+    rows.append(json.dumps({"id": dd["url"], "handle": dd["source_name"], "date": dd["source_date"], "kind": "deep_dive", "edition": ed["id"]}, ensure_ascii=False))
+    with open(SENT, "w", encoding="utf-8") as f:
+        f.write("\n".join(rows) + "\n")
 
 
 def git(*args, check=True):
@@ -473,6 +687,9 @@ def main():
         report.append(f"IMAGES: {it['id']}: {note}")
         extras = [materialize(im, ed_id, f"{it['id']}-{n + 1}", write) for n, im in enumerate(it["extra_images"])]
         it["extra_images"] = [e for e in extras if e]
+    dd = ed.get("deep_dive")
+    if dd:
+        report.extend(resolve_deep_dive_images(dd, ed_id, write=not a.check, check=a.check))
     print("\n".join(report))
     if a.check:
         print(f"OK: {ed_id} valid, {len(ed['items'])} items")
@@ -483,18 +700,20 @@ def main():
         json.dump(ed, f, ensure_ascii=False, indent=2)
         f.write("\n")
     monday = monday_of(dt.date.fromisoformat(ed["date"]))
-    wk_path = write_week_canonical(ed["week_ahead"], monday)
+    wk_path = "unchanged (preview)" if ed["unlisted"] else write_week_canonical(ed["week_ahead"], monday)
+    if dd and not ed["unlisted"]:
+        record_sent(dd, ed)
     today = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(ZoneInfo("Europe/Zurich")).date()
     removed = prune(today)
     index = rebuild_index()
-    print(f"wrote editions/{ed_id}.json; week file: {wk_path}; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
+    print(f"wrote editions/{ed_id}.json{' (unlisted preview, open with ?e=' + ed_id + ')' if ed['unlisted'] else ''}; week file: {wk_path}; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
     if a.no_push:
         return
 
     git("pull", "--rebase", "--autostash", "origin", "main", check=False)
     git("add", "-A")
     if git("status", "--porcelain").stdout.strip():
-        git("commit", "-m", f"Ausgabe {ed_id}")
+        git("commit", "-m", f"{'Vorschau' if ed['unlisted'] else 'Ausgabe'} {ed_id}")
     for attempt in (1, 2):
         r = git("push", "origin", "main", check=False)
         if r.returncode == 0:

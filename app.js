@@ -13,6 +13,14 @@
     { key: "krypto", label: "Krypto und DeFi", short: "Krypto", id: "krypto-defi" }
   ];
   var HORIZON = { kurzfristig: "Tage–Wochen", mittelfristig: "Monate", langfristig: "Jahre" };
+  var DD_ID = "deep-dive";
+  var DD_KIND = {
+    these: "Die These", belege: "Belege und Zahlen", gegenargumente: "Gegenargumente und Risiken",
+    langfrist: "Was es für Langfristanleger heisst", kontext: "Kontext"
+  };
+  var DD_TYPE = { video: "Video", pdf: "PDF-Report", article: "Artikel", "x-article": "X-Artikel" };
+  var DD_CTA = { video: "Video ansehen", pdf: "PDF öffnen", article: "Original lesen", "x-article": "Artikel auf X lesen" };
+  var WD_LONG = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
 
   var $main = document.getElementById("main");
   var $tabs = document.getElementById("tabs");
@@ -169,6 +177,81 @@
     ]);
   }
 
+  /* ---------- Deep Dive (Samstag und Sonntag: Titelseite + erste Rubrik) ---------- */
+  function ddDate(iso) {
+    var p = String(iso || "").split("-").map(Number);
+    return p.length === 3 ? p[2] + ". " + MONTHS[p[1] - 1] + " " + p[0] : "";
+  }
+  function ddLength(dd) {
+    var l = dd.length || {}, bits = [];
+    if (l.minutes) bits.push(l.minutes + " Min. " + (l.kind === "watch" ? "Laufzeit" : "Lesezeit"));
+    if (l.detail) bits.push(l.detail);
+    return bits.join(" · ");
+  }
+  function ddMeta(dd) {
+    var bits = [dd.source_name];
+    if (dd.author && dd.author !== dd.source_name) bits.push(dd.author);
+    return bits.join(" · ");
+  }
+  function ddFigure(img, dd, eager) {
+    var fig = figure(img, eager);
+    if (dd.source_type === "video") {
+      fig.classList.add("dd-video");
+      fig.appendChild(h("span", { class: "dd-play", "aria-hidden": "true", text: "▶" }));
+    }
+    return fig;
+  }
+  function ddSection(dd) {
+    var typeLabel = DD_TYPE[dd.source_type] || "Quelle";
+    var len = ddLength(dd);
+    var head = h("div", { class: "dd-head" }, [
+      h("span", { class: "dd-type", text: typeLabel }),
+      h("span", { class: "dd-src", text: ddMeta(dd) }),
+      dd.source_date ? h("span", { class: "dd-date", text: ddDate(dd.source_date) }) : null,
+      len ? h("span", { class: "dd-len", text: len }) : null
+    ]);
+    var paras = (dd.paragraphs || []).map(function (p, i) {
+      return h("div", { class: "dd-p" + (i === 0 ? " dd-lead" : ""), "data-kind": p.kind }, [
+        h("h4", { text: DD_KIND[p.kind] || p.kind }),
+        h("p", { text: p.text })
+      ]);
+    });
+    var nums = (dd.key_numbers && dd.key_numbers.length) ? h("ul", { class: "dd-nums", "aria-label": "Kennzahlen aus der Quelle" }, dd.key_numbers.map(function (n) {
+      return h("li", {}, [h("b", { text: n.value }), h("span", { text: n.label })]);
+    })) : null;
+    var cta = h("a", { class: "dd-cta", href: safeUrl(dd.url), target: "_blank", rel: "noopener noreferrer" }, [
+      DD_CTA[dd.source_type] || "Original öffnen", h("span", { "aria-hidden": "true", text: " ↗" })
+    ]);
+    var charts = (dd.charts && dd.charts.length) ? h("div", { class: "dd-charts" }, [
+      h("h4", { text: "Schlüsselgrafiken aus der Quelle" }),
+      h("div", { class: "dd-chart-grid" }, dd.charts.map(function (c) {
+        return h("a", { class: "dd-chart", href: safeUrl(c.src), target: "_blank", rel: "noopener" }, [figure(c, false)]);
+      }))
+    ]) : null;
+    var main = h("div", { class: "dd-main" }, [
+      head,
+      h("h3", { class: "dd-title", text: dd.headline }),
+      dd.original_title ? h("div", { class: "dd-orig", text: "Originaltitel: " + dd.original_title }) : null,
+      dd.image ? ddFigure(dd.image, dd, false) : null,
+      h("div", { class: "dd-body" }, paras),
+      impactLine(dd),
+      dd.note ? h("p", { class: "dd-note", text: dd.note }) : null
+    ]);
+    var aside = h("aside", { class: "dd-aside" }, [
+      nums,
+      h("div", { class: "dd-srcbox" }, [
+        h("div", { class: "dd-srcbox-l", text: "Quelle" }),
+        h("div", { class: "dd-srcbox-t", text: dd.original_title || dd.headline }),
+        h("div", { class: "dd-srcbox-m", text: ddMeta(dd) + (dd.source_date ? " · " + ddDate(dd.source_date) : "") }),
+        cta
+      ])
+    ]);
+    return h("div", { class: "section dd", "data-sec": "deepdive" }, [
+      h("h2", { id: DD_ID, text: "Deep Dive" }),
+      h("article", { class: "dd-card" }, [h("div", { class: "dd-cols" }, [main, aside]), charts]),
+      h("p", { class: "dd-foot", text: "Zusammenfassung und Einordnung des Markt-Digest. Alle Zahlen stammen aus der Quelle, die Urheberrechte liegen bei den Autoren. Keine Anlageberatung." })
+    ]);
+  }
 
   /* ---------- Wochenvorschau (every edition, at the end) ---------- */
   var WEEK_ID = "wochenvorschau";
@@ -365,16 +448,37 @@
     var leadSec = leadItem && secOf(leadItem.section);
     var mh = ed.masthead || {};
     var issueParts = String(mh.line || "").split(" · ");
+    var dd = ed.deep_dive || null;
 
-    /* --- cover: full-bleed hero, masthead overlaid --- */
-    var hero = h("div", { class: "hero", "data-sec": leadItem ? leadItem.section : null }, []);
-    if (leadItem && leadItem.image) {
-      hero.appendChild(h("img", { class: "hero-img", src: leadItem.image.src, alt: leadItem.image.alt, decoding: "async", fetchpriority: "high" }));
+    /* --- cover: full-bleed hero, masthead overlaid (Sa/So: the Deep Dive is the cover story) --- */
+    var hero = h("div", { class: "hero" + (dd ? " hero-dd" : ""), "data-sec": dd ? "deepdive" : (leadItem ? leadItem.section : null) }, []);
+    var coverImg = dd ? dd.image : (leadItem && leadItem.image);
+    if (coverImg) {
+      hero.appendChild(h("img", { class: "hero-img" + (coverImg.treatment === "backdrop" ? " hero-backdrop" : ""), src: coverImg.src, alt: coverImg.alt, decoding: "async", fetchpriority: "high" }));
     } else {
       hero.appendChild(h("div", { class: "hero-ph" }));
-      if (leadItem) hero.appendChild(h("div", { class: "hero-handle" }, ["@" + leadItem.handle, h("small", { text: (leadSec ? leadSec.label : "") + " · Post auf X" })]));
+      if (dd) hero.appendChild(h("div", { class: "hero-handle hero-dd-mark" }, [h("span", { text: "Deep Dive" }), h("small", { text: ddMeta(dd) })]));
+      else if (leadItem) hero.appendChild(h("div", { class: "hero-handle" }, ["@" + leadItem.handle, h("small", { text: (leadSec ? leadSec.label : "") + " · Post auf X" })]));
     }
     hero.appendChild(h("div", { class: "hero-shade" }));
+    var story = null;
+    if (dd) {
+      var pd = ed.date.split("-").map(Number), wd = WD_LONG[new Date(Date.UTC(pd[0], pd[1] - 1, pd[2], 12)).getUTCDay()];
+      story = h("button", { type: "button", class: "hero-story hero-story-dd", onclick: function () { scrollToId(DD_ID); } }, [
+        h("span", { class: "kick", text: wd + "s-Deep-Dive" }),
+        h("h2", { text: dd.headline }),
+        dd.teaser ? h("p", { text: dd.teaser }) : null,
+        h("span", { class: "dd-cover-meta", text: [DD_TYPE[dd.source_type], ddMeta(dd), ddLength(dd)].filter(Boolean).join(" · ") }),
+        h("span", { class: "more", text: "Zum Deep Dive ↓" })
+      ]);
+    } else if (leadItem) {
+      story = h("button", { type: "button", class: "hero-story", onclick: function () { scrollToId(leadItem.id); } }, [
+        h("span", { class: "kick", text: "Titelgeschichte · " + (leadSec ? leadSec.label : "") }),
+        h("h2", { text: ed.lead.cover_headline || leadItem.headline }),
+        ed.lead.teaser ? h("p", { text: ed.lead.teaser }) : null,
+        h("span", { class: "more", text: "Zur Geschichte ↓" })
+      ]);
+    }
     hero.appendChild(h("div", { class: "hero-in" }, [
       h("div", { class: "mast" }, [
         h("div", { class: "rule" }),
@@ -382,12 +486,7 @@
         h("div", { class: "rule2" }),
         h("div", { class: "issue" }, issueParts.map(function (t) { return h("span", { text: t }); }))
       ]),
-      leadItem ? h("button", { type: "button", class: "hero-story", onclick: function () { scrollToId(leadItem.id); } }, [
-        h("span", { class: "kick", text: "Titelgeschichte · " + (leadSec ? leadSec.label : "") }),
-        h("h2", { text: ed.lead.cover_headline || leadItem.headline }),
-        ed.lead.teaser ? h("p", { text: ed.lead.teaser }) : null,
-        h("span", { class: "more", text: "Zur Geschichte ↓" })
-      ]) : null
+      story
     ]));
 
     var cover = h("section", { class: "cover", id: "titelblatt", "aria-label": "Titelseite" }, [hero]);
@@ -411,6 +510,7 @@
 
     /* --- sticky section banner (swipeable) --- */
     var chipEls = [chip("Titelseite", 0, null, function () { scrollTo({ top: 0, behavior: "smooth" }); })];
+    if (dd) chipEls.push(chip("Deep Dive", 0, "deepdive", function () { scrollToId(DD_ID); }));
     groups.forEach(function (g) {
       chipEls.push(chip(g.sec.label.replace(" und ", " & "), g.items.length, g.sec.key, function () { scrollToId(g.sec.id); }));
     });
@@ -423,6 +523,7 @@
 
     /* --- sections with cards --- */
     var body = h("div", { class: "wrap" }, []);
+    if (dd) body.appendChild(ddSection(dd));
     groups.forEach(function (g) {
       body.appendChild(h("div", { class: "section", "data-sec": g.sec.key }, [
         h("h2", { id: g.sec.id, text: g.sec.label }),
@@ -431,14 +532,14 @@
     });
     if (wa) body.appendChild(weekSection(wa));
     body.appendChild(h("button", { type: "button", class: "up-btn", text: "Nach oben", onclick: function () { scrollTo({ top: 0, behavior: "smooth" }); } }));
-    body.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X." }));
+    body.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X" + (dd ? " sowie die Deep-Dive-Quelle." : ".") }));
 
     $main.textContent = "";
     $main.appendChild(cover);
     $main.appendChild(secnav);
     $main.appendChild(body);
     measure();
-    setupSpy(groups.concat(wa ? [{ sec: { id: WEEK_ID } }] : []), chipEls);
+    setupSpy((dd ? [{ sec: { id: DD_ID } }] : []).concat(groups, wa ? [{ sec: { id: WEEK_ID } }] : []), chipEls);
     document.title = ("Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot })).trim();
   }
 
@@ -449,6 +550,10 @@
       if (i.image) urls.push(i.image.src);
       i.extra_images.forEach(function (im) { urls.push(im.src); });
     });
+    if (ed.deep_dive) {
+      if (ed.deep_dive.image) urls.push(ed.deep_dive.image.src);
+      (ed.deep_dive.charts || []).forEach(function (im) { urls.push(im.src); });
+    }
     var run = function () { urls.forEach(function (u) { fetch(u).catch(function () {}); }); };
     if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 1500);
   }
@@ -500,7 +605,7 @@
       var newest = idx.editions[0] && idx.editions[0].id;
       if (firstLoad) {
         var want = new URLSearchParams(location.search).get("e");
-        var start = idx.editions.some(function (e) { return e.id === want; }) ? want : newest;
+        var start = idx.editions.some(function (e) { return e.id === want; }) || /^\d{4}-\d{2}-\d{2}-vorschau$/.test(want || "") ? want : newest;
         if (!start) { $main.textContent = "Noch keine Ausgabe vorhanden."; return; }
         return show(start, false).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start)); });
       }
