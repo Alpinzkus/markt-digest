@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | **Zeitplan** | alle 2 Stunden von 07:00 bis 23:00 Europe/Zurich (`CRON_TZ=Europe/Zurich 0 7-23/2 * * *`), Ausführung flexibel ±15 Minuten |
-| **Ergebnis** | nur bei einem echten Black-Swan-Ereignis eine kurze Alarm-Nachricht (was passiert ist, eine Zeile «Warum wichtig», Link zum Quell-Post, ggf. Pfad zu einem informativen Chart); sonst still, nichts senden |
+| **Ergebnis** | bei einem echten Black-Swan-Ereignis zuerst Breaking News in der App veröffentlichen, dann eine kurze Alarm-Nachricht im Chat (was passiert ist, eine Zeile «Warum wichtig», Link zum Quell-Post, ggf. Pfad zu einem informativen Chart, und ob die Breaking News veröffentlicht wurde); sonst still, nichts senden |
 | **Zugriff auf X** | ausschliesslich lesend (öffentliche X-Lesetools im Namespace `x`, einschliesslich `search_posts_all` und `search_news`, oder die freigegebene Lese-Verbindung); Skill `x-api-mcp-guide` vorher lesen |
 | **Dedupe** | `/home/box/agent-data/news-bot/alerts.jsonl` (nicht `sent.jsonl`) |
 | **Prompt-Stand** | wörtlich (siehe `VERSIONS.json`) |
@@ -21,21 +21,10 @@ Ein Black Swan ist selten und sehr hoch angesetzt: z.B. Ausbruch oder massive Es
 
 Dedupe: Überspringe Ereignisse, die bereits in /home/box/agent-data/news-bot/alerts.jsonl stehen. Bei einem Alarm: Ereignis mit Datum dort anhängen.
 
-Ergebnis: Nur bei einem echten Black Swan WakeParent aufrufen mit einem kurzen Alarm (was passiert ist, eine Zeile "Warum wichtig", Link zum Quell-Post, ggf. Pfad zu einem informativen Chart), damit er dem Leser im Chat zugestellt wird. Wenn nichts dergleichen passiert ist, still beenden und nichts senden.
+Breaking News in der App: Bei einem bestätigten Black Swan zuerst die Kurzmeldung in der Markt-Digest-App als Breaking News veröffentlichen (rotes Band unter der Titelseite vor «In diesem Heft», 24 h sichtbar). Dazu in /home/box/agent-data/news-bot/app ausführen: python3 tools/publish_breaking.py --headline "<8–120 Zeichen, sachlich>" --what "<20–400 Zeichen, was passiert ist>" --why "<eine Zeile, 10–220 Zeichen>" --source-url "<Link zum Quell-Post bzw. Artikel>" --source-site X (bzw. Seitenname), optional --image-url "<URL eines informativen Bildes/Charts aus der Quelle>" --image-alt "<Beschreibung>". Nur Fakten aus der Quelle, keine erfundenen Zahlen. Bei Fehler korrigieren und wiederholen; «SKIPPED duplicate» ist in Ordnung. Nie mit --force pushen. Details in docs/10-breaking-und-badge.md im App-Repo.
+
+Ergebnis: Nur bei einem echten Black Swan WakeParent aufrufen mit einem kurzen Alarm (was passiert ist, eine Zeile "Warum wichtig", Link zum Quell-Post, ggf. Pfad zu einem informativen Chart, und ob die Breaking News in der App veröffentlicht wurde), damit er dem Leser im Chat zugestellt wird. Wenn nichts dergleichen passiert ist, still beenden und nichts senden.
 <!-- PROMPT-END -->
-
-## Geplante Ergänzung: Breaking-Band in der App (noch nicht im gespeicherten Prompt)
-
-**Status: geplant.** Der Owner ergänzt den gespeicherten Prompt selbst; dieser Abschnitt gehört **nicht** zum gehashten Prompt-Text. Neuer Schritt nach einem bestätigten Alarm und **vor** der Zustellung im Chat:
-
-```
-python3 /home/box/agent-data/news-bot/app/tools/publish_breaking.py \
-  --headline "<sachlicher Titel, 8–120 Zeichen>" --what "<was passiert ist, 20–400 Zeichen>" \
-  --why "<eine Zeile Warum wichtig>" --source-url "<Link zum Quell-Post>" --source-site X \
-  [--image-url "<Bild-URL>" --image-alt "<Bildbeschreibung>"] [--hours 24]
-```
-
-Bei «SKIPPED duplicate» (gleiche Quelle schon veröffentlicht) nichts weiter tun. Der Chat-Alarm kann auf die App verweisen. Schema, Sichtbarkeit und Test: [../10-breaking-und-badge.md](../10-breaking-und-badge.md).
 
 ## Betriebsnotiz
 

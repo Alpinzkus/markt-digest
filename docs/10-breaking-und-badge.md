@@ -70,9 +70,9 @@ Das Skript validiert (Längen, URL, Zeitzone, höchstens 48 Stunden), **dedupliz
 
 **Test:** Mit `--test` veröffentlichte Meldungen liegen öffentlich im Repo, werden aber nur mit `?test=1` an der App-Adresse gezeigt (mit «Test»-Markierung), lösen kein Badge aus und werden anschliessend mit `--remove <id>` entfernt.
 
-### Wiring in die Black-Swan-Routine (geplant)
+### Wiring in die Black-Swan-Routine
 
-Der **Routinen-Prompt wird vom Owner selbst angepasst**; der Schritt steht deshalb in [routines/black-swan-alarm.md](routines/black-swan-alarm.md) als «geplant»: Bei einem bestätigten Alarm zuerst `publish_breaking.py` ausführen (Meldung erscheint sofort in der App), dann den Alarm im Chat zustellen (mit Link auf die App). Dedupe bleibt `alerts.jsonl`; `publish_breaking.py` dedupliziert zusätzlich über die Quell-URL.
+Der gespeicherte Prompt der Routine «Black-Swan-Alarm» verlangt bei einem bestätigten Alarm zuerst `publish_breaking.py` (Meldung erscheint sofort in der App), dann die Zustellung im Chat (mit Angabe, ob die Breaking News veröffentlicht wurde). Dedupe bleibt `alerts.jsonl`; `publish_breaking.py` dedupliziert zusätzlich über die Quell-URL. Wortlaut: [routines/black-swan-alarm.md](routines/black-swan-alarm.md).
 
 ## 2. App-Icon-Badge «1»
 

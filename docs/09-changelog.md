@@ -4,6 +4,10 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-02
 
+**Black-Swan-Routine: Breaking News ist aktiv**
+- Der gespeicherte Prompt enthält jetzt den Schritt, bei einem bestätigten Alarm zuerst `tools/publish_breaking.py` auszuführen und im Chat mitzuteilen, ob die Breaking News in der App veröffentlicht wurde. Der «geplant»-Hinweis ist entfernt; Status in `VERSIONS.json` bleibt `wörtlich` (neuer Hash).
+
+
 **Breaking News und App-Icon-Badge** ([10-breaking-und-badge.md](10-breaking-und-badge.md))
 - Breaking-News-Band direkt unter der Titelseite, vor «In diesem Heft» (Black-Swan-Kurzmeldung: was passiert ist, «Warum wichtig», Quelle, Zürcher Zeitstempel, optional Bild), plus roter Streifen oben auf der Titelseite. Daten in `breaking.json`, veröffentlicht mit `tools/publish_breaking.py` (Validierung, Dedupe, Commit, Push ohne Force). Sichtbar 24 Stunden (höchstens 48) ab `published`; die Tagesausgabe darf die Meldung regulär aufnehmen, muss aber nichts tun. Testmeldungen nur mit `?test=1`.
 - App-Icon-Badge «1» bei Neuem (neue Ausgabe oder Breaking), gelöscht beim Öffnen; Gesehen-Stand lokal. Grenzen ehrlich dokumentiert: iPhone nur nach Benachrichtigungs-Erlaubnis und nur solange die App läuft; Android hat kein `setAppBadge`; ein echtes Badge bei geschlossener App braucht Web Push, das **nicht gebaut** ist (Optionen mit Aufwand in Abschnitt 3 des Dokuments, Entscheidung beim Owner). Service Worker `md-shell-v12` (neuer Cache `md-meta`, `breaking.json` network-first, Periodic Sync `md-check`).
