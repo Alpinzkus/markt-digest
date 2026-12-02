@@ -5,7 +5,7 @@
     python3 tools/publish.py edition.json --no-push            # same, but stop before git
     python3 tools/publish.py edition.json --check              # validate only, write nothing
 
-Input JSON: see app-publish.md (schema 1; Monday editions need the "week_ahead" object = Wochenvorschau). Images in the input may be given as
+Input JSON: see app-publish.md (schema 1; every edition needs the "week_ahead" object = Wochenvorschau). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
 into assets/<edition-id>/ and rewritten to {"src": "assets/<edition-id>/<name>"}.
 Image resolution per item, first success wins: `image`, then `image_fallbacks[]`
@@ -39,7 +39,8 @@ HORIZONS = ["kurzfristig", "mittelfristig", "langfristig"]
 SLOTS = {"morgen": "Morgenausgabe", "abend": "Abendausgabe"}
 IMAGE_SOURCES = ["photo", "video_preview", "article_cover", "quoted_photo", "link_card", "other"]
 WEEK_CATEGORIES = ["Daten", "Notenbank", "Earnings", "Politik", "Geopolitik", "IPO", "Feiertag"]
-WEEK_STATUS = ["bestätigt", "zu bestätigen"]
+WEEK_STATUS = ["bestätigt", "zu bestätigen", "verschoben", "abgesagt", "erledigt"]
+WEEK_DIR = os.path.abspath(os.path.join(ROOT, "..", "week"))  # canonical calendar, outside the public repo
 MIN_IMAGE_WIDTH = 200
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 PAGES_URL = "https://alpinzkus.github.io/markt-digest/"
@@ -88,51 +89,76 @@ def _text(o, key, what, maxlen=700):
     need(len(o[key]) <= maxlen, f"{what}: {key} too long (max {maxlen} characters)")
 
 
+def monday_of(d):
+    return d - dt.timedelta(days=d.weekday())
+
+
+def week_event_ids(wa):
+    ids = []
+    for day in wa.get("days") or []:
+        for e in day.get("events") or []:
+            if isinstance(e, dict) and e.get("id"):
+                ids.append(e["id"])
+    return ids
+
+
+def load_week_canonical(monday):
+    """Return (week_ahead, path, kind) from the week file, else the Monday edition, else (None, None, None)."""
+    path = os.path.join(WEEK_DIR, monday.isoformat() + ".json")
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as f:
+            return json.load(f), path, "week-file"
+    mon_ed = os.path.join(EDITIONS, monday.isoformat() + "-morgen.json")
+    if os.path.isfile(mon_ed):
+        with open(mon_ed, encoding="utf-8") as f:
+            ed = json.load(f)
+        if ed.get("week_ahead"):
+            return ed["week_ahead"], mon_ed, "monday-edition"
+    return None, None, None
+
+
+def write_week_canonical(wa, monday):
+    os.makedirs(WEEK_DIR, exist_ok=True)
+    path = os.path.join(WEEK_DIR, monday.isoformat() + ".json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(wa, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return path
+
+
+def validate_result(res, what):
+    need(isinstance(res, dict) and isinstance(res.get("actual"), str) and res["actual"].strip(), f"{what}: result.actual required")
+    need(len(res["actual"]) <= 400, f"{what}: result.actual too long")
+    if res.get("vs"):
+        _text(res, "vs", what, 240)
+    if res.get("taken_as"):
+        _text(res, "taken_as", what, 500)
+    if res.get("sources"):
+        _sources(res["sources"], what)
+
+
 def validate_week_ahead(ed):
-    """Monday editions must carry week_ahead (Wochenvorschau); other days may omit it."""
+    """Every edition must carry week_ahead (Wochenvorschau) for the week of the edition date."""
     date = dt.date.fromisoformat(ed["date"])
     wa = ed.get("week_ahead")
-    if wa is None:
-        need(date.weekday() != 0, "week_ahead (Wochenvorschau) is required on Monday editions")
-        return
-    need(isinstance(wa, dict), "week_ahead must be an object")
-    for k in ("range_label", "as_of", "priorities", "days"):
+    need(isinstance(wa, dict), "week_ahead (Wochenvorschau) is required on every edition")
+    for k in ("range_label", "as_of", "days"):
         need(k in wa, f"week_ahead: missing {k}")
     need(isinstance(wa["range_label"], str) and wa["range_label"].strip(), "week_ahead.range_label required (e.g. '7.–13. Dezember 2026')")
     asof = _iso_tz(wa["as_of"], "week_ahead.as_of")
     pub = dt.datetime.fromisoformat(ed["published"])
-    if date.weekday() == 0 and abs((pub - asof).total_seconds()) > 24 * 3600:
-        print(f"WARN week_ahead.as_of ({wa['as_of']}) is more than 24 h away from published ({ed['published']}): refresh odds and consensus", file=sys.stderr)
-    # days: seven consecutive dates, Monday to Sunday
+    if abs((pub - asof).total_seconds()) > 24 * 3600:
+        print(f"WARN week_ahead.as_of ({wa['as_of']}) is more than 24 h away from published ({ed['published']}): refresh odds, results and status", file=sys.stderr)
+    if "priorities" in wa:
+        print("WARN week_ahead.priorities is ignored (top events live in the calendar as events with top: true)", file=sys.stderr)
     days = wa["days"]
     need(isinstance(days, list) and len(days) == 7, "week_ahead.days: exactly 7 entries (Monday to Sunday)")
     first = dt.date.fromisoformat(days[0]["date"])
     need(first.weekday() == 0, "week_ahead.days[0].date must be a Monday")
-    if date.weekday() == 0:
-        need(first == date, "on a Monday edition, week_ahead.days[0].date must be the edition date")
-    pids = set()
-    need(isinstance(wa["priorities"], list) and 3 <= len(wa["priorities"]) <= 4, "week_ahead.priorities: 3 to 4 entries")
-    for p in wa["priorities"]:
-        w = f"priority {p.get('id', '?')}"
-        need(re.match(r"^[a-z0-9][a-z0-9-]*$", p.get("id", "")), f"{w}: id must be lowercase letters, digits, '-'")
-        need(p["id"] not in pids, f"{w}: duplicate id")
-        pids.add(p["id"])
-        need(isinstance(p.get("short"), str) and 3 <= len(p["short"]) <= 28, f"{w}: short (3-28 characters, for the cover teaser) required")
-        need(p.get("category") in WEEK_CATEGORIES, f"{w}: category must be one of {WEEK_CATEGORIES}")
-        for k in ("title", "when", "consensus", "why"):
-            _text(p, k, w)
-        sc = p.get("scenarios")
-        need(isinstance(sc, list) and 2 <= len(sc) <= 4, f"{w}: scenarios: 2 to 4 entries")
-        for x in sc:
-            need(isinstance(x, dict) and x.get("label") and x.get("text"), f"{w}: scenarios[] need label and text")
-        need(isinstance(p.get("impact"), list) and p["impact"], f"{w}: impact required (with horizon)")
-        for leg in p["impact"]:
-            need(leg.get("stance") in ("Bullish", "Bearish"), f"{w}: stance must be Bullish/Bearish")
-            need(leg.get("asset"), f"{w}: impact asset required")
-            need(leg.get("horizon") in HORIZONS, f"{w}: horizon must be one of {HORIZONS}")
-        _odds(p.get("odds", []), w)
-        p.setdefault("odds", [])
-        _sources(p.get("sources"), w)
+    monday = monday_of(date)
+    need(first == monday, f"week_ahead.days[0].date must be the Monday of this edition's week ({monday})")
+    eids = set()
+    tops = 0
     for i, d in enumerate(days):
         dd = dt.date.fromisoformat(d["date"])
         need(dd == first + dt.timedelta(days=i), f"week_ahead.days[{i}].date must be {first + dt.timedelta(days=i)}")
@@ -140,25 +166,57 @@ def validate_week_ahead(ed):
         d.setdefault("note", "")
         need(isinstance(d["events"], list), f"week_ahead.days[{i}].events must be a list")
         for e in d["events"]:
-            w = f"event '{str(e.get('title', '?'))[:40]}' on {d['date']}"
+            w = f"event {e.get('id') or repr(str(e.get('title', '?'))[:40])} on {d['date']}"
+            need(re.match(r"^[a-z0-9][a-z0-9-]*$", e.get("id", "")), f"{w}: id must be lowercase letters, digits, '-'")
+            need(e["id"] not in eids, f"{w}: duplicate event id")
+            eids.add(e["id"])
             need(isinstance(e.get("time"), str) and re.match(r"^(\d{2}:\d{2}|laufend|ganztägig)$", e["time"]), f"{w}: time must be HH:MM (Zurich), 'laufend' or 'ganztägig'")
             need(e.get("category") in WEEK_CATEGORIES, f"{w}: category must be one of {WEEK_CATEGORIES}")
             _text(e, "title", w, 140)
-            _text(e, "why", w, 600)
+            _text(e, "why", w, 700)
             if e.get("consensus"):
                 _text(e, "consensus", w)
             e.setdefault("consensus", "")
             e.setdefault("region", "")
             e.setdefault("time_note", "")
             e.setdefault("status", "bestätigt")
+            e["top"] = bool(e.get("top"))
             need(e["status"] in WEEK_STATUS, f"{w}: status must be one of {WEEK_STATUS}")
-            if e.get("priority"):
-                need(e["priority"] in pids, f"{w}: priority must be the id of a week_ahead.priorities entry")
+            if e["top"]:
+                tops += 1
+                sc = e.get("scenarios")
+                need(isinstance(sc, list) and 2 <= len(sc) <= 4, f"{w}: top events need 2 to 4 scenarios")
+                for x in sc:
+                    need(isinstance(x, dict) and x.get("label") and x.get("text"), f"{w}: scenarios[] need label and text")
+                need(isinstance(e.get("impact"), list) and e["impact"], f"{w}: top events need impact (with horizon)")
+                for leg in e["impact"]:
+                    need(leg.get("stance") in ("Bullish", "Bearish"), f"{w}: stance must be Bullish/Bearish")
+                    need(leg.get("asset"), f"{w}: impact asset required")
+                    need(leg.get("horizon") in HORIZONS, f"{w}: horizon must be one of {HORIZONS}")
+            else:
+                e.setdefault("scenarios", [])
+                e.setdefault("impact", [])
+            if e["status"] == "erledigt" or e.get("result"):
+                need(e.get("result"), f"{w}: result required when status is erledigt (or drop result)")
+                validate_result(e["result"], w)
             _odds(e.get("odds", []), w)
             e.setdefault("odds", [])
             _sources(e.get("sources"), w)
-        d["events"].sort(key=lambda e: (e["time"] not in ("laufend", "ganztägig"), e["time"]))
-    need(sum(len(d["events"]) for d in days) >= 3, "week_ahead: fewer than 3 events in the whole week looks incomplete")
+        d["events"].sort(key=lambda e: (e["time"] not in ("laufend", "ganztägig"), e["time"], e["id"]))
+    need(len(eids) >= 3, "week_ahead: fewer than 3 events in the whole week looks incomplete")
+    need(1 <= tops <= 6, "week_ahead: mark 1 to 6 events as top: true (highlighted in the calendar, no separate Top-4 list)")
+    # Mid-week: event set must match the canonical calendar of this week (no additions, no removals).
+    if date.weekday() != 0:
+        canon, src, kind = load_week_canonical(monday)
+        if canon is None:
+            print(f"WARN no canonical week file for {monday} (expected {os.path.join(WEEK_DIR, monday.isoformat() + '.json')}) and no Monday edition: treating this as a mid-week bootstrap. After this publish, reuse the same event ids; do not add events later in the week.", file=sys.stderr)
+        else:
+            want, got = set(week_event_ids(canon)), set(week_event_ids(wa))
+            added, removed = sorted(got - want), sorted(want - got)
+            need(not added and not removed, "week_ahead: mid-week editions must keep the Monday event set (ids). "
+                 + (f"Added: {added}. " if added else "")
+                 + (f"Removed: {removed}. Mark a dropped event status 'abgesagt' instead of deleting it." if removed else "")
+                 + f" Compared to {kind} {src}.")
 
 
 def validate(ed):
@@ -424,10 +482,12 @@ def main():
     with open(os.path.join(EDITIONS, ed_id + ".json"), "w", encoding="utf-8") as f:
         json.dump(ed, f, ensure_ascii=False, indent=2)
         f.write("\n")
+    monday = monday_of(dt.date.fromisoformat(ed["date"]))
+    wk_path = write_week_canonical(ed["week_ahead"], monday)
     today = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(ZoneInfo("Europe/Zurich")).date()
     removed = prune(today)
     index = rebuild_index()
-    print(f"wrote editions/{ed_id}.json; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
+    print(f"wrote editions/{ed_id}.json; week file: {wk_path}; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
     if a.no_push:
         return
 

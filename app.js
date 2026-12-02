@@ -61,7 +61,6 @@
   function tabText(e) {
     var parts = [dayLabel(e.date)], sl = slotLabel(e);
     if (sl) parts.push(sl);
-    if (e.week) parts.push("Woche");
     return parts.join(" · ");
   }
   function asOf(iso) {
@@ -168,10 +167,12 @@
   }
 
 
-  /* ---------- Wochenvorschau (Monday editions) ---------- */
+  /* ---------- Wochenvorschau (every edition, at the end) ---------- */
   var WEEK_ID = "wochenvorschau";
   var WDAY = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
   var WDAY_SHORT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+  var STATUS_LABEL = { bestätigt: null, "zu bestätigen": "zu bestätigen", verschoben: "verschoben", abgesagt: "abgesagt", erledigt: "erledigt" };
+  var STATUS_CLASS = { "zu bestätigen": "tbc", verschoben: "verschoben", abgesagt: "abgesagt", erledigt: "erledigt" };
   function dayParts(date) {
     var p = date.split("-").map(Number), d = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12));
     return { wd: WDAY[d.getUTCDay()], wds: WDAY_SHORT[d.getUTCDay()], day: p[2], mon: MONTHS[p[1] - 1] };
@@ -194,11 +195,13 @@
       h("a", { href: safeUrl(list[0].url), target: "_blank", rel: "noopener noreferrer", text: "Zum Markt ↗" })])]));
   }
   function srcLinks(list) {
-    return h("div", { class: "links" }, (list || []).map(function (s) {
+    if (!list || !list.length) return null;
+    return h("div", { class: "links" }, list.map(function (s) {
       return h("a", { href: safeUrl(s.url), target: "_blank", rel: "noopener noreferrer", text: s.title + " · " + (s.site || "Web") });
     }));
   }
   function legs(list) {
+    if (!list || !list.length) return null;
     var el = h("div", { class: "impact" }, [h("span", { class: "lbl", text: "Einschätzung: " })]);
     list.forEach(function (leg, i) {
       if (i > 0) el.appendChild(document.createTextNode(" · "));
@@ -208,36 +211,23 @@
     return el;
   }
   function tag(cat) { return h("span", { class: "tag", "data-cat": cat, text: cat }); }
-
-  function priorityCard(p, n) {
-    var more = h("div", { class: "pr-more", hidden: !state.open["wk-" + p.id] }, [
-      h("p", { class: "pr-why" }, [h("strong", { text: "Warum es zählt: " }), p.why]),
-      h("div", { class: "scen" }, p.scenarios.map(function (x) {
-        return h("div", { class: "sc" }, [h("div", { class: "sc-l", text: x.label }), h("div", { class: "sc-t", text: x.text })]);
-      })),
-      legs(p.impact),
-      srcLinks(p.sources)
-    ]);
-    var btn = h("button", {
-      type: "button", class: "more-btn", "aria-expanded": String(!!state.open["wk-" + p.id]), text: state.open["wk-" + p.id] ? "Weniger" : "+ Mehr: Szenarien und Einordnung",
-      onclick: function () {
-        var open = more.hidden; more.hidden = !open; state.open["wk-" + p.id] = open;
-        btn.textContent = open ? "Weniger" : "+ Mehr: Szenarien und Einordnung"; btn.setAttribute("aria-expanded", String(open));
-      }
-    });
-    return h("div", { class: "card pr", id: "wk-" + p.id, "data-cat": p.category }, [
-      h("div", { class: "pr-top" }, [h("span", { class: "pr-n", text: String(n) }), tag(p.category)]),
-      h("h3", { text: p.title }),
-      h("div", { class: "pr-when", text: p.when }),
-      h("p", { class: "pr-cons" }, [h("strong", { text: "Erwartet: " }), p.consensus]),
-      oddsBlock(p.odds),
-      btn, more
+  function resultBlock(res, compact) {
+    if (!res) return null;
+    if (compact) {
+      return h("div", { class: "ev-res", text: "Ergebnis: " + res.actual + (res.vs ? " — " + res.vs : "") });
+    }
+    return h("div", { class: "ev-result" }, [
+      h("div", { class: "ev-result-h", text: "Ergebnis" }),
+      h("p", {}, [h("strong", { text: "Tatsächlicher Wert: " }), res.actual]),
+      res.vs ? h("p", {}, [h("strong", { text: "Gegen den Konsens: " }), res.vs]) : null,
+      res.taken_as ? h("p", {}, [h("strong", { text: "Wie aufgenommen: " }), res.taken_as]) : null,
+      srcLinks(res.sources)
     ]);
   }
 
   var hoverable = window.matchMedia && matchMedia("(hover: hover) and (min-width: 1000px)");
   var wide = window.matchMedia && matchMedia("(min-width: 1000px)");
-  var evReg = [];   /* open/close handles of the calendar events, to keep only one popover open on wide screens */
+  var evReg = [];
   function closeAllEvents(except) {
     evReg.forEach(function (r) { if (r !== except && state.open[r.key]) { r.li.__pinned = false; r.li.__hover = false; r.set(false); } });
   }
@@ -245,34 +235,62 @@
     if (wide && wide.matches && !(e.target.closest && e.target.closest(".ev"))) closeAllEvents(null);
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && wide && wide.matches) closeAllEvents(null); });
-  function eventRow(ev, dayKey, idx, prById) {
-    var key = "ev-" + dayKey + "-" + idx;
-    var pr = ev.priority && prById[ev.priority];
-    var det = h("div", { class: "ev-det", id: key + "-d", hidden: !state.open[key] }, [
+
+  function eventRow(ev, dayIdx) {
+    var key = "ev-" + ev.id;
+    var done = ev.status === "erledigt" || ev.status === "abgesagt";
+    var stLabel = STATUS_LABEL[ev.status];
+    var detKids = [
       ev.consensus ? h("p", {}, [h("strong", { text: "Erwartet: " }), ev.consensus]) : null,
-      h("p", {}, [h("strong", { text: "Warum es zählt: " }), ev.why]),
-      oddsBlock(ev.odds),
-      pr ? h("button", { type: "button", class: "ev-pr", text: "Szenarien in den Top 4 ↑", onclick: function (e) { e.stopPropagation(); state.open["wk-" + pr.id] = true; var c = document.getElementById("wk-" + pr.id); if (c) { var m = c.querySelector(".pr-more"), b = c.querySelector(".more-btn"); if (m) m.hidden = false; if (b) { b.textContent = "Weniger"; b.setAttribute("aria-expanded", "true"); } } scrollToId("wk-" + pr.id); } }) : null,
+      resultBlock(ev.result, false),
+      ev.why ? h("p", {}, [h("strong", { text: "Warum es zählt: " }), ev.why]) : null,
+      (ev.scenarios && ev.scenarios.length) ? h("div", { class: "scen" }, ev.scenarios.map(function (x) {
+        return h("div", { class: "sc" }, [h("div", { class: "sc-l", text: x.label }), h("div", { class: "sc-t", text: x.text })]);
+      })) : null,
+      legs(ev.impact),
+      ev.status === "erledigt" ? null : oddsBlock(ev.odds),
       srcLinks(ev.sources)
-    ]);
+    ];
+    var det = h("div", { class: "ev-det", id: key + "-d", hidden: !state.open[key] }, detKids);
     var head = h("button", { type: "button", class: "ev-h", "aria-expanded": String(!!state.open[key]), "aria-controls": key + "-d" }, [
       h("span", { class: "ev-t", text: ev.time }),
       h("span", { class: "ev-m" }, [
-        h("span", { class: "ev-tags" }, [tag(ev.category), ev.region ? h("span", { class: "ev-r", text: ev.region }) : null, pr ? h("span", { class: "ev-top", text: "Top 4" }) : null, ev.status === "zu bestätigen" ? h("span", { class: "ev-tbc", text: "zu bestätigen" }) : null]),
+        h("span", { class: "ev-tags" }, [
+          tag(ev.category),
+          ev.region ? h("span", { class: "ev-r", text: ev.region }) : null,
+          ev.top ? h("span", { class: "ev-hi", text: "Wichtig" }) : null,
+          stLabel ? h("span", { class: "ev-st ev-st-" + (STATUS_CLASS[ev.status] || ev.status), text: stLabel }) : null
+        ]),
         h("span", { class: "ev-ti", text: ev.title }),
-        ev.time_note ? h("span", { class: "ev-tn", text: ev.time_note }) : null
+        ev.time_note ? h("span", { class: "ev-tn", text: ev.time_note }) : null,
+        ev.result ? resultBlock(ev.result, true) : null
       ])
     ]);
-    var li = h("li", { class: "ev", "data-cat": ev.category, "data-open": String(!!state.open[key]) }, [head, det]);
+    var shine = (ev.top && !done) ? h("span", { class: "ev-shine", "aria-hidden": "true" }) : null;
+    var li = h("li", {
+      class: "ev" + (ev.top ? " ev-focus" : "") + (done ? " ev-done" : ""),
+      id: key,
+      "data-cat": ev.category,
+      "data-top": ev.top ? "true" : null,
+      "data-status": ev.status || "bestätigt",
+      "data-open": String(!!state.open[key])
+    }, [shine, head, det]);
     function set(open) {
       if (open && wide && wide.matches) closeAllEvents(reg);
       det.hidden = !open; state.open[key] = open;
       li.setAttribute("data-open", String(open)); head.setAttribute("aria-expanded", String(open));
+      if (open && wide && wide.matches) {
+        det.style.top = ""; det.style.bottom = "";
+        requestAnimationFrame(function () {
+          var r = det.getBoundingClientRect();
+          if (r.bottom > innerHeight - 16) { det.style.top = "auto"; det.style.bottom = "calc(100% + 6px)"; }
+        });
+      } else { det.style.top = ""; det.style.bottom = ""; }
     }
     var reg = { key: key, li: li, set: set }; evReg.push(reg);
     head.addEventListener("click", function () {
       if (state.open[key] && li.__pinned) { li.__pinned = false; set(false); }
-      else { li.__pinned = true; set(true); }   /* closed -> open+pinned; hover-opened -> pinned */
+      else { li.__pinned = true; set(true); }
     });
     var t = null;
     li.addEventListener("mouseenter", function () {
@@ -289,16 +307,14 @@
 
   function weekSection(wa) {
     evReg.length = 0;
-    var prById = {}; wa.priorities.forEach(function (p) { prById[p.id] = p; });
-    var total = wa.days.reduce(function (n, d) { return n + d.events.length; }, 0);
     var legendCats = [];
     wa.days.forEach(function (d) { d.events.forEach(function (e) { if (legendCats.indexOf(e.category) < 0) legendCats.push(e.category); }); });
-    var cal = h("div", { class: "cal" }, wa.days.map(function (d) {
+    var cal = h("div", { class: "cal" }, wa.days.map(function (d, di) {
       var dp = dayParts(d.date);
-      return h("section", { class: "day" + (d.events.length ? "" : " empty") + (wa.days.indexOf(d) >= 3 ? " right" : ""), "aria-label": dp.wd + ", " + dp.day + ". " + dp.mon }, [
+      return h("section", { class: "day" + (d.events.length ? "" : " empty") + (di >= 3 ? " right" : ""), "aria-label": dp.wd + ", " + dp.day + ". " + dp.mon }, [
         h("h4", {}, [h("span", { class: "dw", text: dp.wd }), h("span", { class: "dd", text: dp.day + ". " + dp.mon })]),
         d.note ? h("p", { class: "day-note", text: d.note }) : null,
-        d.events.length ? h("ul", { class: "evs" }, d.events.map(function (e, i) { return eventRow(e, d.date, i, prById); })) : h("p", { class: "day-none", text: "Keine Termine" })
+        d.events.length ? h("ul", { class: "evs" }, d.events.map(function (e) { return eventRow(e, di); })) : h("p", { class: "day-none", text: "Keine Termine" })
       ]);
     }));
     return h("div", { class: "section week", "data-sec": "woche" }, [
@@ -306,22 +322,12 @@
       h("div", { class: "wk-range", text: wa.range_label }),
       wa.intro ? h("p", { class: "wk-intro", text: wa.intro }) : null,
       h("div", { class: "wk-stand", text: "Stand " + asOf(wa.as_of) + " (Zürich) · alle Zeiten Zürcher Zeit · Prognosen sind Erwartungen, keine Zusagen" }),
-      h("h3", { class: "wk-h", text: "Top " + wa.priorities.length + " der Woche" }),
-      h("div", { class: "grid wk-pr" }, wa.priorities.map(function (p, i) { return priorityCard(p, i + 1); })),
-      h("h3", { class: "wk-h", text: "Kalender Montag bis Sonntag" }),
-      h("div", { class: "legend", "aria-label": "Kategorien" }, legendCats.map(tag).concat([h("span", { class: "legend-hint", text: "Termin antippen oder (am Computer) mit der Maus überfahren für Details" })])),
+      h("div", { class: "legend", "aria-label": "Kategorien" }, legendCats.map(tag).concat([
+        h("span", { class: "ev-hi", text: "Wichtig" }),
+        h("span", { class: "legend-hint", text: "goldener Schimmer: die marktbewegendsten Termine · antippen oder (am Computer) mit der Maus überfahren für Details" })
+      ])),
       cal,
-      wa.outlook ? h("p", { class: "wk-out" }, [h("strong", { text: "Ausblick. " }), wa.outlook]) : null,
-      wa.outlook_sources ? srcLinks(wa.outlook_sources) : null,
       wa.footnote ? h("p", { class: "wk-foot", text: wa.footnote }) : null
-    ]);
-  }
-  function weekTeaser(wa) {
-    return h("button", { type: "button", class: "wk-tease", onclick: function () { scrollToId(WEEK_ID); } }, [
-      h("span", { class: "k", text: "Wochenvorschau" }),
-      h("span", { class: "tx", text: "Die Woche " + wa.range_label }),
-      h("span", { class: "sub", text: wa.priorities.map(function (p) { return p.short; }).join(" · ") }),
-      h("span", { class: "go", text: "Zur Vorschau ↓" })
     ]);
   }
 
@@ -386,7 +392,6 @@
       cover.appendChild(h("div", { class: "notice" }, [h("div", {}, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })])]));
     }
     var wa = ed.week_ahead || null;
-    if (wa) cover.appendChild(h("div", { class: "wk-tease-wrap" }, [weekTeaser(wa)]));
     var lines = (ed.cover_lines || []).filter(function (l) { return byId[l.item]; });
     if (lines.length) {
       cover.appendChild(h("div", { class: "lines" }, [
@@ -403,11 +408,11 @@
 
     /* --- sticky section banner (swipeable) --- */
     var chipEls = [chip("Titelseite", 0, null, function () { scrollTo({ top: 0, behavior: "smooth" }); })];
-    var weekCount = wa ? wa.days.reduce(function (n, d) { return n + d.events.length; }, 0) : 0;
-    if (wa) chipEls.push(chip("Wochenvorschau", weekCount, "woche", function () { scrollToId(WEEK_ID); }));
     groups.forEach(function (g) {
       chipEls.push(chip(g.sec.label.replace(" und ", " & "), g.items.length, g.sec.key, function () { scrollToId(g.sec.id); }));
     });
+    var weekCount = wa ? wa.days.reduce(function (n, d) { return n + d.events.length; }, 0) : 0;
+    if (wa) chipEls.push(chip("Wochenvorschau", weekCount, "woche", function () { scrollToId(WEEK_ID); }));
     var chipsBox = h("div", { class: "chips", id: "chips", role: "tablist" }, chipEls);
     var themeBtn = h("button", { type: "button", class: "theme-btn", "aria-label": "Hell/Dunkel wechseln", title: "Hell/Dunkel wechseln", text: "◐",
       onclick: function () { setTheme(document.documentElement.getAttribute("data-theme") === "dunkel" ? "hell" : "dunkel", true); } });
@@ -415,13 +420,13 @@
 
     /* --- sections with cards --- */
     var body = h("div", { class: "wrap" }, []);
-    if (wa) body.appendChild(weekSection(wa));
     groups.forEach(function (g) {
       body.appendChild(h("div", { class: "section", "data-sec": g.sec.key }, [
         h("h2", { id: g.sec.id, text: g.sec.label }),
         h("div", { class: "grid" }, g.items.map(function (i) { return card(i, g.sec); }))
       ]));
     });
+    if (wa) body.appendChild(weekSection(wa));
     body.appendChild(h("button", { type: "button", class: "up-btn", text: "Nach oben", onclick: function () { scrollTo({ top: 0, behavior: "smooth" }); } }));
     body.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X." }));
 
@@ -430,7 +435,7 @@
     $main.appendChild(secnav);
     $main.appendChild(body);
     measure();
-    setupSpy((wa ? [{ sec: { id: WEEK_ID } }] : []).concat(groups), chipEls);
+    setupSpy(groups.concat(wa ? [{ sec: { id: WEEK_ID } }] : []), chipEls);
     document.title = ("Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot })).trim();
   }
 
