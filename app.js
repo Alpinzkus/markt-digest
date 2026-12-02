@@ -14,7 +14,8 @@
   var $main = document.getElementById("main");
   var $tabs = document.getElementById("tabs");
   var $newbar = document.getElementById("newbar");
-  var state = { index: null, current: null, edition: null, topic: "alle", open: {}, newestSeen: null };
+  var state = { index: null, current: null, edition: null, open: {} };
+  var spy = null;
 
   /* ---------- helpers ---------- */
   function h(tag, attrs, children) {
@@ -72,11 +73,17 @@
   });
   setTheme(document.documentElement.getAttribute("data-theme"), false);
 
-  /* ---------- sticky bar height for anchors ---------- */
+  /* ---------- heights for hero + anchors ---------- */
   var topbar = document.getElementById("topbar");
-  function measure() { document.documentElement.style.setProperty("--topbar-h", topbar.offsetHeight + "px"); }
+  function measure() {
+    var root = document.documentElement.style;
+    root.setProperty("--topbar-h", topbar.offsetHeight + "px");
+    var sn = document.getElementById("secnav");
+    if (sn) root.setProperty("--stick-h", sn.offsetHeight + "px");
+  }
   measure();
-  if (window.ResizeObserver) new ResizeObserver(measure).observe(topbar); else addEventListener("resize", measure);
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(topbar);
+  addEventListener("resize", measure);
 
   /* ---------- tabs ---------- */
   function renderTabs() {
@@ -107,7 +114,7 @@
     });
     return el;
   }
-  function card(item) {
+  function card(item, sec) {
     var moreBox = h("div", { class: "more", hidden: !state.open[item.id] }, []);
     item.tweets.forEach(function (t) {
       moreBox.appendChild(h("div", { class: "quote" }, [h("div", { class: "txt", text: t.text }), h("div", { class: "cite", text: t.cite })]));
@@ -122,9 +129,9 @@
         btn.textContent = open ? "Weniger" : "+ Mehr"; btn.setAttribute("aria-expanded", String(open));
       }
     });
-    return h("div", { class: "card", id: item.id }, [
+    return h("div", { class: "card", id: item.id, "data-sec": item.section }, [
       h("h3", { text: item.headline }),
-      item.image ? figure(item.image, false) : null,
+      item.image ? figure(item.image, false) : placeholder(item, sec ? sec.label : ""),
       h("p", { class: "abstract", text: item.abstract }),
       impactLine(item),
       h("p", { class: "byline", text: item.byline }),
@@ -135,15 +142,37 @@
       hasMore ? moreBox : null
     ]);
   }
-  function pills(options, value, onChange) {
-    var seg = h("div", { class: "seg", role: "group", "aria-label": "Themenfilter" });
-    options.forEach(function (o) {
-      seg.appendChild(h("button", {
-        type: "button", "aria-pressed": String(o.value === value), text: o.label + " (" + o.count + ")",
-        onclick: function () { onChange(o.value); }
-      }));
-    });
-    return seg;
+  function placeholder(item, secLabel) {
+    return h("div", { class: "ph", "data-sec": item.section, role: "img", "aria-label": "Kein Bild im Post. Quelle: @" + item.handle }, [
+      h("div", { class: "h", text: "@" + item.handle }),
+      h("div", { class: "s", text: secLabel + " · Post auf X" })
+    ]);
+  }
+
+  function chip(label, count, sec, onclick) {
+    return h("button", { type: "button", class: "chip", "data-sec": sec || null, onclick: onclick }, [
+      sec ? h("i") : null, label, count ? h("span", { class: "n", text: String(count) }) : null
+    ]);
+  }
+
+  function setupSpy(groups, chipEls) {
+    if (spy) removeEventListener("scroll", spy);
+    var heads = groups.map(function (g) { return document.getElementById(g.sec.id); });
+    var chipsBox = document.getElementById("chips");
+    var current = -2, ticking = false;
+    function update() {
+      ticking = false;
+      var line = (document.getElementById("secnav").offsetHeight || 56) + 80, active = -1;
+      heads.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) active = i; });
+      if (active === current) return;
+      current = active;
+      chipEls.forEach(function (c, i) { c.setAttribute("aria-current", String(i - 1 === active)); });
+      var el = chipEls[active + 1];
+      if (el && chipsBox) chipsBox.scrollTo({ left: el.offsetLeft - 16, behavior: "smooth" });
+    }
+    spy = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    addEventListener("scroll", spy, { passive: true });
+    update();
   }
 
   function render() {
@@ -151,59 +180,82 @@
     var groups = SECTIONS.map(function (s) {
       return { sec: s, items: ed.items.filter(function (i) { return i.section === s.key; }) };
     }).filter(function (g) { return g.items.length; });
-    var leadItem = ed.items.filter(function (i) { return i.id === ed.lead.id; })[0];
-    var leadSec = leadItem && SECTIONS.filter(function (s) { return s.key === leadItem.section; })[0];
+    var secOf = function (key) { return SECTIONS.filter(function (s) { return s.key === key; })[0]; };
+    var byId = {}; ed.items.forEach(function (i) { byId[i.id] = i; });
+    var leadItem = byId[ed.lead.id];
+    var leadSec = leadItem && secOf(leadItem.section);
+    var mh = ed.masthead || {};
+    var issueParts = String(mh.line || "").split(" · ");
 
-    var cover = h("div", { class: "cover", id: "titelblatt" }, [
-      h("div", { class: "masthead" }, [
-        h("h1", { text: (ed.masthead && ed.masthead.title) || "Markt-Digest" }),
-        h("div", { class: "line", text: ed.masthead.line })
-      ]),
-      ed.notice ? h("div", { class: "notice" }, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })]) : null
-    ]);
-    if (leadItem) {
-      cover.appendChild(h("button", { type: "button", class: "lead", onclick: function () { scrollToId(leadItem.id); } }, [
-        leadItem.image ? figure({ src: leadItem.image.src, alt: leadItem.image.alt, ratio: leadItem.image.ratio }, true) : null,
-        h("div", { class: "pad" }, [
-          h("div", { class: "kicker", text: "TITELGESCHICHTE · " + (leadSec ? leadSec.label.toUpperCase() : "") }),
-          h("h2", { text: leadItem.headline }),
-          h("p", { text: ed.lead.teaser || leadItem.abstract })
-        ])
-      ]));
+    /* --- cover: full-bleed hero, masthead overlaid --- */
+    var hero = h("div", { class: "hero", "data-sec": leadItem ? leadItem.section : null }, []);
+    if (leadItem && leadItem.image) {
+      hero.appendChild(h("img", { class: "hero-img", src: leadItem.image.src, alt: leadItem.image.alt, decoding: "async", fetchpriority: "high" }));
+    } else {
+      hero.appendChild(h("div", { class: "hero-ph" }));
+      if (leadItem) hero.appendChild(h("div", { class: "hero-handle" }, ["@" + leadItem.handle, h("small", { text: (leadSec ? leadSec.label : "") + " · Post auf X" })]));
     }
-    groups.forEach(function (g) {
-      cover.appendChild(h("div", { class: "cover-group" }, [
-        h("div", { class: "kicker", text: g.sec.label.toUpperCase() }),
-        h("div", { class: "cover-list" }, g.items.map(function (i) {
-          return h("button", { type: "button", text: i.headline, onclick: function () { scrollToId(i.id); } });
+    hero.appendChild(h("div", { class: "hero-shade" }));
+    hero.appendChild(h("div", { class: "hero-in" }, [
+      h("div", { class: "mast" }, [
+        h("div", { class: "rule" }),
+        h("h1", { text: mh.title || "Markt-Digest" }),
+        h("div", { class: "rule2" }),
+        h("div", { class: "issue" }, issueParts.map(function (t) { return h("span", { text: t }); }))
+      ]),
+      leadItem ? h("button", { type: "button", class: "hero-story", onclick: function () { scrollToId(leadItem.id); } }, [
+        h("span", { class: "kick", text: "Titelgeschichte · " + (leadSec ? leadSec.label : "") }),
+        h("h2", { text: ed.lead.cover_headline || leadItem.headline }),
+        ed.lead.teaser ? h("p", { text: ed.lead.teaser }) : null,
+        h("span", { class: "more", text: "Zur Geschichte ↓" })
+      ]) : null
+    ]));
+
+    var cover = h("section", { class: "cover", id: "titelblatt", "aria-label": "Titelseite" }, [hero]);
+    if (ed.notice) {
+      cover.appendChild(h("div", { class: "notice" }, [h("div", {}, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })])]));
+    }
+    var lines = (ed.cover_lines || []).filter(function (l) { return byId[l.item]; });
+    if (lines.length) {
+      cover.appendChild(h("div", { class: "lines" }, [
+        h("div", { class: "lines-head", text: "In diesem Heft" }),
+        h("ol", {}, lines.map(function (l) {
+          var it = byId[l.item], sec = secOf(it.section);
+          return h("li", { "data-sec": it.section }, [h("button", { type: "button", class: "line", onclick: function () { scrollToId(it.id); } }, [
+            h("span", { class: "k", text: sec ? sec.short : "" }),
+            h("span", { class: "tx", text: l.text })
+          ])]);
         }))
       ]));
-    });
-
-    var filters = h("div", { class: "filters" });
-    var body = h("div", {});
-    function drawBody() {
-      filters.textContent = "";
-      filters.appendChild(pills([{ value: "alle", label: "Alle", count: ed.items.length }].concat(groups.map(function (g) {
-        return { value: g.sec.key, label: g.sec.short, count: g.items.length };
-      })), state.topic, function (v) { state.topic = v; drawBody(); }));
-      body.textContent = "";
-      groups.forEach(function (g) {
-        if (state.topic !== "alle" && state.topic !== g.sec.key) return;
-        body.appendChild(h("div", { class: "section" }, [
-          h("h2", { id: g.sec.id, text: g.sec.label }),
-          h("div", { class: "grid" }, g.items.map(card))
-        ]));
-      });
     }
-    drawBody();
+
+    /* --- sticky section banner (swipeable) --- */
+    var chipEls = [chip("Titelseite", 0, null, function () { scrollTo({ top: 0, behavior: "smooth" }); })];
+    groups.forEach(function (g) {
+      chipEls.push(chip(g.sec.label.replace(" und ", " & "), g.items.length, g.sec.key, function () { scrollToId(g.sec.id); }));
+    });
+    var chipsBox = h("div", { class: "chips", id: "chips", role: "tablist" }, chipEls);
+    var themeBtn = h("button", { type: "button", class: "theme-btn", "aria-label": "Hell/Dunkel wechseln", title: "Hell/Dunkel wechseln", text: "◐",
+      onclick: function () { setTheme(document.documentElement.getAttribute("data-theme") === "dunkel" ? "hell" : "dunkel", true); } });
+    var secnav = h("nav", { class: "secnav", id: "secnav", "aria-label": "Rubriken" }, [h("div", { class: "secnav-in" }, [chipsBox, themeBtn])]);
+
+    /* --- sections with cards --- */
+    var body = h("div", { class: "wrap" }, []);
+    groups.forEach(function (g) {
+      body.appendChild(h("div", { class: "section", "data-sec": g.sec.key }, [
+        h("h2", { id: g.sec.id, text: g.sec.label }),
+        h("div", { class: "grid" }, g.items.map(function (i) { return card(i, g.sec); }))
+      ]));
+    });
+    body.appendChild(h("button", { type: "button", class: "up-btn", text: "Nach oben", onclick: function () { scrollTo({ top: 0, behavior: "smooth" }); } }));
+    body.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X." }));
 
     $main.textContent = "";
     $main.appendChild(cover);
-    $main.appendChild(filters);
+    $main.appendChild(secnav);
     $main.appendChild(body);
-    $main.appendChild(h("button", { type: "button", class: "up-btn", text: "Nach oben", onclick: function () { scrollTo({ top: 0, behavior: "smooth" }); } }));
-    $main.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X." }));
+    measure();
+    setupSpy(groups, chipEls);
     document.title = "Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot });
   }
 
@@ -220,7 +272,7 @@
 
   /* ---------- navigation ---------- */
   function show(id, push) {
-    state.current = id; state.topic = "alle"; state.open = {};
+    state.current = id; state.open = {};
     renderTabs();
     $main.setAttribute("aria-busy", "true");
     return fetchJson("editions/" + id + ".json").then(function (ed) {
@@ -229,11 +281,11 @@
       if (push) history.pushState({ e: id }, "", "?e=" + encodeURIComponent(id));
     }).catch(function () {
       $main.textContent = "";
-      $main.appendChild(h("div", { class: "notice" }, [
+      $main.appendChild(h("div", { class: "err" }, [h("div", {}, [
         h("div", { class: "t", text: "Ausgabe konnte nicht geladen werden" }),
         h("div", { text: "Keine Verbindung oder die Ausgabe ist nicht mehr verfügbar. " }),
-        h("button", { type: "button", class: "more-btn", text: "Nochmals versuchen", onclick: function () { show(id, false); } })
-      ]));
+        h("button", { type: "button", class: "retry", text: "Nochmals versuchen", onclick: function () { show(id, false); } })
+      ])]));
     }).then(function () { $main.removeAttribute("aria-busy"); });
   }
   addEventListener("popstate", function () {
@@ -297,10 +349,10 @@
 
   loadIndex().catch(function () {
     $main.textContent = "";
-    $main.appendChild(h("div", { class: "notice" }, [
+    $main.appendChild(h("div", { class: "err" }, [h("div", {}, [
       h("div", { class: "t", text: "Keine Verbindung" }),
       h("div", { text: "Der Markt-Digest konnte nicht geladen werden. " }),
-      h("button", { type: "button", class: "more-btn", text: "Nochmals versuchen", onclick: function () { location.reload(); } })
-    ]));
+      h("button", { type: "button", class: "retry", text: "Nochmals versuchen", onclick: function () { location.reload(); } })
+    ])]));
   });
 })();

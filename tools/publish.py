@@ -8,11 +8,16 @@
 Input JSON: see app-publish.md (schema 1). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
 into assets/<edition-id>/ and rewritten to {"src": "assets/<edition-id>/<name>"}.
+Image resolution per item, first success wins: `image`, then `image_fallbacks[]`
+(in order), then `og_url` (og:image / twitter:image of that page). If nothing works the
+item gets no image and the app draws a styled placeholder (section colour + handle).
+The result of every item is printed ("IMAGES:" lines) and stored as image.source.
 Editions older than 7 calendar days (Zurich date, today included) are removed,
 together with their images. index.json is regenerated from editions/*.json.
 """
 import argparse
 import datetime as dt
+import html
 import json
 import mimetypes
 import os
@@ -20,6 +25,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -31,6 +37,9 @@ MIN_KEEP = 2  # never prune below this many editions
 SECTIONS = ["makro", "geopolitik", "aktien", "tech", "krypto"]
 HORIZONS = ["kurzfristig", "mittelfristig", "langfristig"]
 SLOTS = {"morgen": "Morgenausgabe", "abend": "Abendausgabe"}
+IMAGE_SOURCES = ["photo", "video_preview", "article_cover", "quoted_photo", "link_card", "other"]
+MIN_IMAGE_WIDTH = 200
+UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 PAGES_URL = "https://alpinzkus.github.io/markt-digest/"
 
 
@@ -77,7 +86,24 @@ def validate(ed):
             need(is_http(s.get("url")) and s.get("title"), f"item {it['id']}: source needs title and http(s) url")
         it.setdefault("tweets", [])
         it.setdefault("extra_images", [])
+        it.setdefault("image_fallbacks", [])
+        if not it.get("handle"):
+            m = re.search(r"@([A-Za-z0-9_]{1,15})", it["byline"])
+            need(m, f"item {it['id']}: handle missing and no @handle in byline")
+            it["handle"] = m.group(1)
+        it["handle"] = it["handle"].lstrip("@")
     need(ed["lead"].get("id") in ids, "lead.id must be the id of one item")
+    lines = ed.get("cover_lines")
+    need(isinstance(lines, list) and lines, "cover_lines required: 3-5 short teasers (Anrisse) for other top stories")
+    others = len(ids) - 1
+    need(len(lines) <= 5, "cover_lines: at most 5")
+    need(len(lines) >= min(3, others), "cover_lines: at least 3 (fewer only if the edition has fewer other items)")
+    seen = set()
+    for ln in lines:
+        need(ln.get("item") in ids and ln["item"] != ed["lead"]["id"], "cover_lines[].item must be an item id other than the lead")
+        need(ln["item"] not in seen, "cover_lines: each item at most once")
+        seen.add(ln["item"])
+        need(isinstance(ln.get("text"), str) and 3 <= len(ln["text"]) <= 80, "cover_lines[].text: 3-80 characters (short Anriss, not the full headline)")
     return ed
 
 
@@ -98,39 +124,109 @@ def ratio_of(path, fallback):
         return fallback
 
 
-def materialize(image, ed_id, name, write):
-    """Copy/download one image into assets/<ed_id>/ and return the cleaned dict."""
-    out = {k: v for k, v in image.items() if k not in ("file", "url")}
-    if "file" in image or "url" in image:
-        if "file" in image:
-            src = image["file"]
-            need(os.path.isfile(src), f"image file not found: {src}")
-            ext = ext_for(src)
-            data = None
+def _fetch(url, limit=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = r.read(limit) if limit else r.read()
+        return data, r.headers.get("Content-Type", "")
+
+
+def og_image_url(page_url):
+    """Return the og:image / twitter:image URL of a page, or None."""
+    need(is_http(page_url), f"bad og_url: {page_url}")
+    html_text = _fetch(page_url, 700000)[0].decode("utf-8", "replace")
+    for tag in re.findall(r"<meta\b[^>]*>", html_text, flags=re.I):
+        if re.search(r"""(?:property|name)\s*=\s*["'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["']""", tag, flags=re.I):
+            m = re.search(r"""content\s*=\s*["']([^"']+)["']""", tag, flags=re.I)
+            if m:
+                return urllib.parse.urljoin(page_url, html.unescape(m.group(1)))
+    return None
+
+
+def _store(data_or_path, ext, ed_id, name, write):
+    rel = f"assets/{ed_id}/{name}{ext}"
+    dest = os.path.join(ROOT, rel)
+    if write:
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        if isinstance(data_or_path, bytes):
+            with open(dest, "wb") as f:
+                f.write(data_or_path)
         else:
-            need(is_http(image["url"]), f"bad image url: {image['url']}")
-            req = urllib.request.Request(image["url"], headers={"User-Agent": "Mozilla/5.0 markt-digest"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                data = r.read()
-                ext = ext_for(image["url"], r.headers.get("Content-Type"))
-        rel = f"assets/{ed_id}/{name}{ext}"
-        dest = os.path.join(ROOT, rel)
-        if write:
-            os.makedirs(os.path.dirname(dest), exist_ok=True)
-            if data is None:
-                shutil.copyfile(src, dest)
-            else:
-                with open(dest, "wb") as f:
-                    f.write(data)
-            out["ratio"] = ratio_of(dest, image.get("ratio", "16/9"))
-        else:
-            out["ratio"] = image.get("ratio", "16/9")
-        out["src"] = rel
+            shutil.copyfile(data_or_path, dest)
+    return rel, dest
+
+
+def try_candidate(cand, ed_id, name, write):
+    """Copy/download one image candidate. Returns the cleaned image dict or raises Bad/Exception."""
+    out = {k: v for k, v in cand.items() if k not in ("file", "url")}
+    if "file" in cand:
+        src = cand["file"]
+        need(os.path.isfile(src), f"file not found: {src}")
+        ext, data = ext_for(src), src
+    elif "url" in cand:
+        need(is_http(cand["url"]), f"bad url: {cand['url']}")
+        data, ctype = _fetch(cand["url"])
+        need(ctype.startswith("image/") or ext_for(cand["url"]) != ".jpg" or data[:3] == b"\xff\xd8\xff", f"not an image ({ctype or 'no content-type'})")
+        ext = ext_for(cand["url"], ctype)
     else:
-        need(str(image.get("src", "")).startswith("assets/"), "image needs file, url or an existing assets/ src")
-    need(image.get("alt"), f"image {name}: alt text required")
-    out.setdefault("ratio", "16/9")
+        need(str(cand.get("src", "")).startswith("assets/"), "candidate needs file, url or an existing assets/ src")
+        return out
+    rel, dest = _store(data, ext, ed_id, name, write)
+    if write:
+        try:
+            from PIL import Image
+            with Image.open(dest) as im:
+                need(im.width >= MIN_IMAGE_WIDTH, f"image too small ({im.width}px)")
+                out["ratio"] = f"{im.width}/{im.height}"
+        except ImportError:
+            out["ratio"] = cand.get("ratio", "16/9")
+        except Bad:
+            os.remove(dest)
+            raise
+        except Exception as e:
+            os.remove(dest)
+            raise Bad(f"unreadable image: {e}")
+    else:
+        out["ratio"] = cand.get("ratio", "16/9")
+    out["src"] = rel
     return out
+
+
+def resolve_item_image(it, ed_id, write):
+    """image -> image_fallbacks[] -> og_url -> None. Records source and the attempts made."""
+    cands = []
+    if it.get("image"):
+        cands.append(("image", it["image"]))
+    for n, c in enumerate(it.get("image_fallbacks", [])):
+        cands.append((f"image_fallbacks[{n}]", c))
+    if it.get("og_url"):
+        cands.append(("og_url", {"og": it["og_url"]}))
+    attempts = []
+    for label, cand in cands:
+        try:
+            if "og" in cand:
+                u = og_image_url(cand["og"])
+                need(u, "no og:image/twitter:image on page")
+                cand = {"url": u, "alt": it["headline"], "caption": "Bild von " + urllib.parse.urlparse(cand["og"]).netloc, "source": "link_card"}
+            img = try_candidate(cand, ed_id, f"{it['id']}-0", write)
+            need(img.get("alt"), "alt text required")
+            img.setdefault("source", "photo" if label == "image" else "other")
+            need(img["source"] in IMAGE_SOURCES, f"image.source must be one of {IMAGE_SOURCES}")
+            return img, attempts
+        except Exception as e:
+            attempts.append(f"{label}: {e}")
+    return None, attempts
+
+
+def materialize(image, ed_id, name, write):
+    """Extra images (inside '+ Mehr'): a failure here only drops that image."""
+    try:
+        img = try_candidate(image, ed_id, name, write)
+        need(img.get("alt"), "alt text required")
+        return img
+    except Exception as e:
+        print(f"WARN extra image {name} dropped: {e}", file=sys.stderr)
+        return None
 
 
 def summarize(ed):
@@ -193,10 +289,24 @@ def main():
     ed_id = ed["id"]
     if write:
         shutil.rmtree(os.path.join(ASSETS, ed_id), ignore_errors=True)
+    report = []
     for it in ed["items"]:
-        if it.get("image"):
-            it["image"] = materialize(it["image"], ed_id, f"{it['id']}-0", write)
-        it["extra_images"] = [materialize(im, ed_id, f"{it['id']}-{n + 1}", write) for n, im in enumerate(it["extra_images"])]
+        if a.check:
+            report.append(f"IMAGES: {it['id']}: not resolved in --check mode")
+            continue
+        img, attempts = resolve_item_image(it, ed_id, write)
+        it.pop("image", None)
+        it.pop("image_fallbacks", None)
+        it.pop("og_url", None)
+        if img:
+            it["image"] = img
+            note = f"{img['source']} ({img['src']})" + (f"; skipped: {' | '.join(attempts)}" if attempts else "")
+        else:
+            note = "PLACEHOLDER (no image found)" + (f"; tried: {' | '.join(attempts)}" if attempts else "; no candidates given" + (f", reason: {it['image_missing_reason']}" if it.get("image_missing_reason") else ""))
+        report.append(f"IMAGES: {it['id']}: {note}")
+        extras = [materialize(im, ed_id, f"{it['id']}-{n + 1}", write) for n, im in enumerate(it["extra_images"])]
+        it["extra_images"] = [e for e in extras if e]
+    print("\n".join(report))
     if a.check:
         print(f"OK: {ed_id} valid, {len(ed['items'])} items")
         return

@@ -15,7 +15,8 @@
   },
   "lead": {
     "id": "stellenmarkt-gdpnow",
-    "teaser": "Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten."
+    "teaser": "Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten.",
+    "cover_headline": "Jobs, Zinsen, Wachstum: Die Fed im Gegenwind"
   },
   "items": [
     {
@@ -63,12 +64,6 @@
           "url": "https://x.com/josephwang/status/2127783479958192415"
         }
       ],
-      "image": {
-        "alt": "Liniendiagramm der offenen Stellen in den USA (JOLTS) von 2001 bis Oktober 2026, letzter Wert 7739",
-        "caption": "Chart aus dem Post von @LizAnnSonders",
-        "ratio": "1046/548",
-        "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-0.jpg"
-      },
       "tweets": [
         {
           "cite": "@LizAnnSonders",
@@ -95,34 +90,47 @@
         {
           "alt": "Chart der Atlanta Fed GDPNow-Schätzung, die Anfang Dezember wieder auf rund 3 % steigt, neben der Blue-Chip-Konsensspanne",
           "caption": "Chart aus dem Post von @LizAnnSonders",
+          "source": "photo",
           "ratio": "890/525",
           "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-1.jpg"
         },
         {
           "alt": "Chart zum ISM-Index für das verarbeitende Gewerbe im November 2026",
           "caption": "Chart aus dem Post von @LizAnnSonders",
+          "source": "photo",
           "ratio": "1046/548",
           "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-2.jpg"
         },
         {
           "alt": "Weiterer Chart zu den ISM-Teilindizes im November 2026",
           "caption": "Chart aus dem Post von @LizAnnSonders",
+          "source": "photo",
           "ratio": "868/763",
           "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-3.jpg"
         },
         {
           "alt": "Chart von Nick Timiraos zu den offenen Stellen in den USA",
           "caption": "Chart aus dem Post von @NickTimiraos",
+          "source": "photo",
           "ratio": "600/800",
           "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-4.png"
         },
         {
           "alt": "Chart von Nick Timiraos zum Verhältnis offener Stellen je arbeitsloser Person",
           "caption": "Chart aus dem Post von @NickTimiraos",
+          "source": "photo",
           "ratio": "600/800",
           "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-5.png"
         }
-      ]
+      ],
+      "handle": "LizAnnSonders",
+      "image": {
+        "alt": "Liniendiagramm der offenen Stellen in den USA (JOLTS) von 2001 bis Oktober 2026, letzter Wert 7739",
+        "caption": "Chart aus dem Post von @LizAnnSonders",
+        "source": "photo",
+        "ratio": "1046/548",
+        "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-0.jpg"
+      }
     },
     {
       "id": "fed-repos",
@@ -149,19 +157,21 @@
           "url": "https://x.com/LynAldenContact/status/2127879085426680120"
         }
       ],
-      "image": {
-        "alt": "FRED-Chart der Übernacht-Repo-Käufe von Treasuries durch die Fed, mit einem markierten Anstieg zum aktuellen Quartalsende",
-        "caption": "Chart aus dem Post von @LynAldenContact",
-        "ratio": "714/450",
-        "src": "assets/2026-12-02-morgen/fed-repos-0.png"
-      },
       "tweets": [
         {
           "cite": "@LynAldenContact",
           "text": "This spike in Fed repo usage is being sensationalized, but remember it's quarter-end. These spikes happen then.\n\nIt'll relax, but what it signals is that things are getting tighter, and the flat balance sheet of Aug-Nov will likely shift back toward a gradual print in 2027."
         }
       ],
-      "extra_images": []
+      "handle": "LynAldenContact",
+      "extra_images": [],
+      "image": {
+        "alt": "FRED-Chart der Übernacht-Repo-Käufe von Treasuries durch die Fed, mit einem markierten Anstieg zum aktuellen Quartalsende",
+        "caption": "Chart aus dem Post von @LynAldenContact",
+        "source": "photo",
+        "ratio": "714/450",
+        "src": "assets/2026-12-02-morgen/fed-repos-0.png"
+      }
     },
     {
       "id": "anleihen",
@@ -193,12 +203,6 @@
           "url": "https://x.com/lisaabramowicz1/status/2127711159394656460"
         }
       ],
-      "image": {
-        "alt": "Tabelle der längsten Drawdowns des Bloomberg US Aggregate Bond Index; der laufende Drawdown seit August 2020 dauert 76 Monate und reicht bis -17,2 %",
-        "caption": "Tabelle aus dem Post von @charliebilello",
-        "ratio": "533/405",
-        "src": "assets/2026-12-02-morgen/anleihen-0.png"
-      },
       "tweets": [
         {
           "cite": "@charliebilello",
@@ -213,10 +217,19 @@
         {
           "alt": "Balkendiagramm der US-Investment-Grade-Emissionen jeweils im November, 2026 bei 226,1 Milliarden Dollar",
           "caption": "Chart aus dem Post von @lisaabramowicz1",
+          "source": "photo",
           "ratio": "1200/682",
           "src": "assets/2026-12-02-morgen/anleihen-1.jpg"
         }
-      ]
+      ],
+      "handle": "charliebilello",
+      "image": {
+        "alt": "Tabelle der längsten Drawdowns des Bloomberg US Aggregate Bond Index; der laufende Drawdown seit August 2020 dauert 76 Monate und reicht bis -17,2 %",
+        "caption": "Tabelle aus dem Post von @charliebilello",
+        "source": "photo",
+        "ratio": "533/405",
+        "src": "assets/2026-12-02-morgen/anleihen-0.png"
+      }
     },
     {
       "id": "vix",
@@ -243,19 +256,21 @@
           "url": "https://x.com/charliebilello/status/2127879238229315845"
         }
       ],
-      "image": {
-        "alt": "Tabelle der stärksten Sechs-Tage-Rückgänge des VIX seit 1990; der Rückgang zum 1. Dezember 2026 um 46,3 % steht auf Rang 2",
-        "caption": "Tabelle aus dem Post von @charliebilello",
-        "ratio": "784/670",
-        "src": "assets/2026-12-02-morgen/vix-0.png"
-      },
       "tweets": [
         {
           "cite": "@charliebilello",
           "text": "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history."
         }
       ],
-      "extra_images": []
+      "handle": "charliebilello",
+      "extra_images": [],
+      "image": {
+        "alt": "Tabelle der stärksten Sechs-Tage-Rückgänge des VIX seit 1990; der Rückgang zum 1. Dezember 2026 um 46,3 % steht auf Rang 2",
+        "caption": "Tabelle aus dem Post von @charliebilello",
+        "source": "photo",
+        "ratio": "784/670",
+        "src": "assets/2026-12-02-morgen/vix-0.png"
+      }
     },
     {
       "id": "nvda-aapl",
@@ -277,19 +292,21 @@
           "url": "https://x.com/charliebilello/status/2127893074487734512"
         }
       ],
-      "image": {
-        "alt": "Liniendiagramm der Kurs-Gewinn-Verhältnisse von Apple und Nvidia; Apple endet bei 39,15x, Nvidia bei 16,82x",
-        "caption": "Chart aus dem Post von @charliebilello",
-        "ratio": "1186/708",
-        "src": "assets/2026-12-02-morgen/nvda-aapl-0.jpg"
-      },
       "tweets": [
         {
           "cite": "@charliebilello",
           "text": "P/E Ratio (TTM Month EPS)\nApple $AAPL: 39.2x\nNvidia $NVDA: 16.8x\n\nAnalyst Estimates: 1-Year Forward EPS Growth\nApple: +4%\nNvidia: +54%\n\nNvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over the next year. Interesting."
         }
       ],
-      "extra_images": []
+      "handle": "charliebilello",
+      "extra_images": [],
+      "image": {
+        "alt": "Liniendiagramm der Kurs-Gewinn-Verhältnisse von Apple und Nvidia; Apple endet bei 39,15x, Nvidia bei 16,82x",
+        "caption": "Chart aus dem Post von @charliebilello",
+        "source": "photo",
+        "ratio": "1186/708",
+        "src": "assets/2026-12-02-morgen/nvda-aapl-0.jpg"
+      }
     },
     {
       "id": "amazon-chip",
@@ -322,7 +339,23 @@
           "text": "JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027."
         }
       ],
-      "extra_images": []
+      "handle": "WatcherGuru",
+      "extra_images": [
+        {
+          "source": "photo",
+          "alt": "Nvidia-Logo (zweites Bild des Posts von @WatcherGuru)",
+          "caption": "Bild aus dem Post von @WatcherGuru",
+          "ratio": "1200/1200",
+          "src": "assets/2026-12-02-morgen/amazon-chip-1.jpg"
+        }
+      ],
+      "image": {
+        "source": "photo",
+        "alt": "Amazon-Logo (erstes Bild des Posts von @WatcherGuru)",
+        "caption": "Bild aus dem Post von @WatcherGuru",
+        "ratio": "1120/1125",
+        "src": "assets/2026-12-02-morgen/amazon-chip-0.jpg"
+      }
     },
     {
       "id": "stablecoins-fidelity",
@@ -364,7 +397,31 @@
           "text": "JUST IN: $7.8 trillion Fidelity files to register a Hyperliquid $HYPE fund in Delaware."
         }
       ],
+      "handle": "WatcherGuru",
+      "image_missing_reason": "Beide Posts von @WatcherGuru sind reine Textposts (geprüft: keine Medien, kein zitierter Post, keine Link-Karte, kein Artikel, keine URL).",
       "extra_images": []
+    }
+  ],
+  "cover_lines": [
+    {
+      "item": "fed-repos",
+      "text": "Fed-Repos: Die Liquidität wird knapper"
+    },
+    {
+      "item": "vix",
+      "text": "VIX im Sturzflug: minus 46 % in sechs Tagen"
+    },
+    {
+      "item": "anleihen",
+      "text": "76 Monate im Minus: Anleihen-Rekord der falschen Art"
+    },
+    {
+      "item": "amazon-chip",
+      "text": "Amazon fordert Nvidia heraus"
+    },
+    {
+      "item": "stablecoins-fidelity",
+      "text": "Fidelity setzt auf Hyperliquid"
     }
   ]
 }
