@@ -11,7 +11,7 @@
   },
   "notice": {
     "title": "Testlauf",
-    "text": "Diese Ausgabe dient zur Prüfung der neuen Quellen und des Seitenformats. Die Punkte werden nicht als bereits verschickt gespeichert, damit der Digest um 19:00 Uhr (Zürich) vollständig bleibt."
+    "text": "Diese Ausgabe dient zur Prüfung der neuen Quellen und des Seitenformats. Die Punkte werden nicht als bereits verschickt gespeichert, damit der Digest um 19:00 Uhr (Zürich) vollständig bleibt. Zusätzlich enthält diese Testausgabe eine Wochenvorschau für den 7.–13. Dezember 2026 (so sieht der Montag künftig aus)."
   },
   "lead": {
     "id": "stellenmarkt-gdpnow",
@@ -423,5 +423,710 @@
       "item": "stablecoins-fidelity",
       "text": "Fidelity setzt auf Hyperliquid"
     }
-  ]
+  ],
+  "week_ahead": {
+    "range_label": "7.–13. Dezember 2026",
+    "as_of": "2026-12-02T11:15:00+01:00",
+    "intro": "Die Woche gehört der Fed: Am Mittwochabend wird eine Zinserhöhung um 25 Basispunkte erwartet, am Donnerstag folgen die US-Inflationszahlen und die SNB. Dazu Broadcom und Adobe nach US-Börsenschluss und die Lage im Nahen Osten. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "priorities": [
+      {
+        "id": "fomc",
+        "short": "FOMC",
+        "category": "Notenbank",
+        "title": "Fed-Zinsentscheid mit neuen Prognosen und Warsh-Pressekonferenz",
+        "when": "Mi 9. Dez · 20:00 Uhr (Pressekonferenz 20:30 Uhr)",
+        "consensus": "Erwartet wird eine Anhebung um 25 Basispunkte von 3,75–4,00 % auf 4,00–4,25 %. Fed-Futures preisen laut CME FedWatch (30. Nov.) 95,9 % für 25 bp und 4,1 % für 50 bp, laut Fed Rate Monitor (1. Dez.) 94,5 % beziehungsweise 5,5 %.",
+        "why": "Im Oktober blieb der Zins bei einem 10:2-Votum unverändert. Seither hat Gouverneur Waller einen halben Punkt im Dezember als möglich bezeichnet, Dallas-Fed-Präsidentin Logan sieht zwei weitere Erhöhungen, die New Yorker Fed (Williams) äussert Sorge um die Inflation. Am Mittwoch erscheinen zusätzlich die Zins- und Wachstumsprognosen (Dot Plot). Entscheidend ist deshalb weniger der Schritt selbst als das Signal für 2027.",
+        "scenarios": [
+          {
+            "label": "Heisser (falkisch)",
+            "text": "50 bp oder ein Dot Plot mit mehreren weiteren Erhöhungen: Renditen und US-Dollar steigen, Tech-Aktien und Krypto geraten kurzfristig unter Druck."
+          },
+          {
+            "label": "Kühler (taubenhaft)",
+            "text": "25 bp und das Signal einer baldigen Pause: Renditen geben nach, Aktien, Gold und Krypto erhalten Rückenwind."
+          }
+        ],
+        "impact": [
+          {
+            "stance": "Bearish",
+            "asset": "Nasdaq und Krypto",
+            "horizon": "kurzfristig",
+            "when": "bei falkischer Überraschung"
+          },
+          {
+            "stance": "Bullish",
+            "asset": "US-Dollar",
+            "horizon": "kurzfristig",
+            "when": "bei falkischer Überraschung"
+          },
+          {
+            "stance": "Bullish",
+            "asset": "Aktien und Gold",
+            "horizon": "kurzfristig",
+            "when": "bei Pausensignal"
+          }
+        ],
+        "odds": [
+          {
+            "label": "Fed erhöht um 25 bp",
+            "pct": 94.4,
+            "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          },
+          {
+            "label": "Fed erhöht um 50 bp oder mehr",
+            "pct": 4.3,
+            "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Fed-Kalender Dezember 2026",
+            "site": "federalreserve.gov",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          },
+          {
+            "title": "CFO Dive: Futures sehen Erhöhung am 9. Dez. bei 100 %",
+            "site": "CFO Dive",
+            "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/"
+          },
+          {
+            "title": "CNBC: Oktober-CPI, Waller und Logan",
+            "site": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
+          }
+        ]
+      },
+      {
+        "id": "us-cpi",
+        "short": "US-Inflation",
+        "category": "Daten",
+        "title": "US-Verbraucherpreise November",
+        "when": "Do 10. Dez · 14:30 Uhr",
+        "consensus": "Die Prognosen gehen auseinander. Continuum Economics (20. Nov.): Kernrate +0,3 % zum Vormonat (0,28 % vor Rundung), Gesamtindex unverändert, Jahresrate 3,9 %, Kernrate 3,0 %. Prognosemärkte (Kalshi-Median, 2. Dez.): Gesamtindex −0,1 % zum Vormonat, Jahresrate 3,7 %, Kernrate +0,2 % beziehungsweise 2,9 %.",
+        "why": "Der Oktober fiel mit +0,4 % (Kern +0,3 %) stärker aus als erwartet und führte zu Wallers Aussage, bei einem Kernwert um 0,3 % sei ein halber Punkt denkbar. Zu beachten: Die Behörde BLS hat für den Oktober keine Jahresrate ausgewiesen, weil im Oktober 2025 wegen des Shutdowns keine Daten erhoben wurden. Die Jahresraten im November sind daher der erste vollständige Vergleich seit September.",
+        "scenarios": [
+          {
+            "label": "Heisser",
+            "text": "Kernrate 0,3 % oder mehr beziehungsweise Jahresrate ab 3,9 %: Spekulationen auf weitere Erhöhungen im Januar nehmen zu, Renditen und Dollar steigen, Aktien fallen."
+          },
+          {
+            "label": "Kühler",
+            "text": "Kernrate 0,2 % oder tiefer, Gesamtindex negativ (Benzin): Die Fed-Pause rückt näher, Aktien und Anleihen erholen sich."
+          }
+        ],
+        "impact": [
+          {
+            "stance": "Bearish",
+            "asset": "S&P 500 und Anleihen",
+            "horizon": "kurzfristig",
+            "when": "bei heisser Kernrate"
+          },
+          {
+            "stance": "Bullish",
+            "asset": "US-Anleihen",
+            "horizon": "kurzfristig",
+            "when": "bei kühlerer Kernrate"
+          }
+        ],
+        "odds": [
+          {
+            "label": "Jahresinflation genau 3,7 %",
+            "pct": 44.5,
+            "url": "https://polymarket.com/event/november-inflation-us-annual",
+            "as_of": "2026-12-02T11:00:00+01:00"
+          },
+          {
+            "label": "Kern-CPI zum Vormonat genau 0,2 %",
+            "pct": 40,
+            "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          },
+          {
+            "label": "Kern-CPI zum Vormonat genau 0,3 %",
+            "pct": 38.5,
+            "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          }
+        ],
+        "sources": [
+          {
+            "title": "BLS: Termin Verbraucherpreise Nov. 2026",
+            "site": "bls.gov",
+            "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+          },
+          {
+            "title": "Continuum Economics: Vorschau CPI November",
+            "site": "Continuum Economics",
+            "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+          },
+          {
+            "title": "Kalshi: CPI-Prognosen November 2026",
+            "site": "Kalshi",
+            "url": "https://kalshi.com/economics/cpi-predictions"
+          }
+        ]
+      },
+      {
+        "id": "broadcom-adobe",
+        "short": "Broadcom und Adobe",
+        "category": "Earnings",
+        "title": "Broadcom und Adobe legen nach US-Börsenschluss Zahlen vor",
+        "when": "Mi 9. Dez · nach US-Börsenschluss (Telefonkonferenzen 23:00 Uhr)",
+        "consensus": "Broadcom (Q4 GJ26): Gewinn je Aktie 3,83 USD (non-GAAP), Umsatz 34,90 Mrd. USD; die Firma hat rund 21,7 Mrd. USD KI-Chip-Umsatz in Aussicht gestellt (Earnings Whispers: Whisper-EPS 3,89 USD). Adobe (Q4 GJ26): Gewinn je Aktie 6,33 USD, Umsatz 6,83 Mrd. USD; eigene Prognose 6,30–6,35 USD je Aktie.",
+        "why": "Broadcom ist der Gradmesser für den KI-Kapitalausbau: Im Vorquartal lag der Umsatz bei 29,59 Mrd. USD (+85,5 % zum Vorjahr), der Gewinn je Aktie bei 3,32 USD nach erwarteten 3,22 USD. Die Aktie ist seit Wochen schwankungsanfällig (Chipwerte fielen zuletzt zwei Monate in Folge zweistellig). Adobe steht für die Frage, ob KI-Konkurrenz die Software-Margen drückt; die Aktie notiert bei rund 223 USD, weit unter dem 52-Wochen-Hoch von 362,71 USD.",
+        "scenarios": [
+          {
+            "label": "Übertrifft",
+            "text": "KI-Umsatz über den angekündigten 21,7 Mrd. USD und starker Ausblick auf 2027: Chip- und KI-Werte erholen sich, der Nasdaq erhält Rückenwind."
+          },
+          {
+            "label": "Enttäuscht",
+            "text": "KI-Umsatz knapp, Margen unter Druck oder Sorgen über Finanzierungsstrukturen: Die KI-Verkaufswelle der letzten Wochen kann sich fortsetzen."
+          }
+        ],
+        "impact": [
+          {
+            "stance": "Bullish",
+            "asset": "KI-Chipwerte (AVGO, NVDA)",
+            "horizon": "kurzfristig",
+            "when": "bei starkem Ausblick"
+          },
+          {
+            "stance": "Bearish",
+            "asset": "Nasdaq",
+            "horizon": "kurzfristig",
+            "when": "bei schwachem Ausblick"
+          }
+        ],
+        "odds": [
+          {
+            "label": "Broadcom schlägt EPS-Schwelle 3,89 USD",
+            "pct": 59,
+            "url": "https://polymarket.com/event/avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89",
+            "as_of": "2026-12-02T10:56:00+01:00"
+          },
+          {
+            "label": "Broadcom KI-Umsatz über 21 Mrd. USD",
+            "pct": 81.3,
+            "url": "https://polymarket.com/event/will-broadcom-avgo-q4-ai-revenue-be-above-20261008120151000",
+            "as_of": "2026-12-02T10:32:00+01:00"
+          },
+          {
+            "label": "Adobe schlägt EPS-Schwelle 6,46 USD",
+            "pct": 55,
+            "url": "https://polymarket.com/event/adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46",
+            "as_of": "2026-12-02T11:06:00+01:00"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Broadcom: Ankündigung Q4-Zahlen am 9. Dez.",
+            "site": "Broadcom IR",
+            "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+          },
+          {
+            "title": "Adobe: Ankündigung Q4-Zahlen am 9. Dez.",
+            "site": "Business Wire",
+            "url": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026"
+          },
+          {
+            "title": "MarketBeat: Broadcom-Erwartungen",
+            "site": "MarketBeat",
+            "url": "https://www.marketbeat.com/instant-alerts/upcoming-broadcom-avgo-set-to-release-quarterly-earnings-on-wednesday-2026-12-02/"
+          },
+          {
+            "title": "MarketBeat: Adobe-Erwartungen",
+            "site": "MarketBeat",
+            "url": "https://www.marketbeat.com/instant-alerts/upcoming-adobe-adbe-expected-to-post-quarterly-earnings-on-wednesday-2026-12-02/"
+          },
+          {
+            "title": "Earnings Whispers: Broadcom und das KI-Quartal",
+            "site": "Earnings Whispers",
+            "url": "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours"
+          }
+        ]
+      },
+      {
+        "id": "snb",
+        "short": "SNB",
+        "category": "Notenbank",
+        "title": "SNB-Lagebeurteilung mit neuer Inflationsprognose",
+        "when": "Do 10. Dez · 09:30 Uhr (Medienkonferenz 10:00 Uhr)",
+        "consensus": "Beibehaltung des Leitzinses bei 0,0 %: Alle drei von FinChiefs ausgewerteten Research-Häuser erwarten Halten; Bloomberg Economics erwartet die erste Erhöhung im Juni 2027. Die Novemberinflation lag bei 1,4 % (Konsens 1,4 %), die Kerninflation bei 0,6 %.",
+        "why": "Nach dem Inflationssprung im Oktober (1,5 %) wurde eine Erhöhung früher eingepreist. SNB-Vize Martin sprach von besonderer Aufmerksamkeit für Zweitrundeneffekte. Wichtig sind die neue bedingte Inflationsprognose und die Wortwahl zum Franken. Für Schweizer Anleger zählt vor allem der Franken (EUR/CHF), für Exporteure im SMI die Währungsstärke.",
+        "scenarios": [
+          {
+            "label": "Heisser (falkisch)",
+            "text": "Erhöhung oder offene Tür für 2027 und höhere Inflationsprognose: Der Franken legt zu, exportlastige SMI-Titel geraten unter Druck."
+          },
+          {
+            "label": "Kühler (taubenhaft)",
+            "text": "Halten mit unveränderter Sprache und Interventionsbereitschaft: Der Franken bleibt schwächer, kaum Reaktion am Aktienmarkt."
+          }
+        ],
+        "impact": [
+          {
+            "stance": "Bullish",
+            "asset": "Schweizer Franken",
+            "horizon": "kurzfristig",
+            "when": "bei falkischer Überraschung"
+          },
+          {
+            "stance": "Bearish",
+            "asset": "exportlastige SMI-Titel",
+            "horizon": "kurzfristig",
+            "when": "bei falkischer Überraschung"
+          }
+        ],
+        "odds": [
+          {
+            "label": "SNB: keine Änderung",
+            "pct": 79.2,
+            "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          },
+          {
+            "label": "SNB erhöht um 25 bp",
+            "pct": 21.1,
+            "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+            "as_of": "2026-12-02T11:04:00+01:00"
+          }
+        ],
+        "sources": [
+          {
+            "title": "SNB: Terminkalender (10.12.2026, 09:30 und 10:00)",
+            "site": "snb.ch",
+            "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
+          },
+          {
+            "title": "Bloomberg via swissinfo: Schweizer Inflation November",
+            "site": "swissinfo",
+            "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+          },
+          {
+            "title": "FinChiefs: SNB-Vorschau Dezember 2026",
+            "site": "FinChiefs",
+            "url": "https://finchiefs.com/central-banks/swiss-national-bank/meetings/2026-12-10"
+          }
+        ]
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-07",
+        "note": "",
+        "events": [
+          {
+            "time": "laufend",
+            "category": "Geopolitik",
+            "region": "Naher Osten",
+            "title": "Iran und Strasse von Hormus: Waffenruhe und Schiffsverkehr",
+            "consensus": "Kein Termin, keine Prognose. Presseberichte vom 2. Dezember: US-Präsident Trump strebe kein Abkommen mit Iran an, Katar versuche, die Gespräche wiederzubeleben (zu bestätigen, Berichtslage uneinheitlich).",
+            "why": "Der Verkehr durch die Strasse von Hormus ist seit Kriegsbeginn Ende Februar gestört; laut dem russischen Vizepremier Nowak erreichen noch rund 4 Mio. Barrel pro Tag aus den Golfstaaten den Markt nicht (rund 4 % der Weltnachfrage, Reuters, 29. Nov.). Eskalation treibt den Ölpreis und die Inflationserwartungen und stützt damit die falkische Fed. Entspannung wirkt umgekehrt.",
+            "status": "zu bestätigen",
+            "odds": [
+              {
+                "label": "US-Iran-Waffenruhe hält bis 7. Dez.",
+                "pct": 80.5,
+                "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+                "as_of": "2026-12-02T11:00:00+01:00"
+              },
+              {
+                "label": "US-Iran-Waffenruhe hält bis 15. Dez.",
+                "pct": 57.5,
+                "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+                "as_of": "2026-12-02T11:00:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Reuters: OPEC+ ohne Fortschritt, Hormus weiter gestört",
+                "site": "Reuters",
+                "url": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+              },
+              {
+                "title": "Iran-Gesprächs-Tracker (Medienübersicht)",
+                "site": "artesh.com",
+                "url": "https://artesh.com/iran-peace-talks/"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 3-jähriger US-Staatsanleihen",
+            "consensus": "Kein Konsens (Ergebnis ist die Rendite). Vorherige Auktion: 4,627 %.",
+            "why": "Auftakt der Auktionswoche (3, 10 und 30 Jahre) kurz vor dem Fed-Entscheid. Schwache Nachfrage oder höhere Renditen verschärfen den Druck auf Aktien.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt",
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "note": "",
+        "events": [
+          {
+            "time": "04:30",
+            "category": "Notenbank",
+            "region": "Australien",
+            "title": "RBA-Zinsentscheid",
+            "consensus": "Halten bei 4,85 %: alle acht von FinChiefs erfassten Research-Häuser erwarten Halten.",
+            "why": "Der Leitzins liegt bei 4,85 %. Schwaches Wachstum und steigende Arbeitslosigkeit sprechen für eine Pause, anhaltend hohe Inflation für weitere Schritte. Signal für die Zinsstimmung ausserhalb der USA.",
+            "odds": [
+              {
+                "label": "RBA: keine Änderung",
+                "pct": 98.2,
+                "url": "https://polymarket.com/event/reserve-bank-of-australia-decision-in-december-2026",
+                "as_of": "2026-12-02T11:04:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "FinChiefs: RBA-Vorschau 8. Dez. 2026",
+                "site": "FinChiefs",
+                "url": "https://finchiefs.com/central-banks/reserve-bank-of-australia/meetings/2026-12-08"
+              },
+              {
+                "title": "Kapitales: RBA-Entscheid und 4,85 %",
+                "site": "Kapitales",
+                "url": "https://www.kapitales.com.au/articles/trending/rba-rate-decision-will-the-485-cash-rate-hold-as-inflation-stays-hot-021226"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 10-jähriger US-Staatsanleihen",
+            "consensus": "Kein Konsens (Ergebnis ist die Rendite). Vorherige Auktion: 5,02 %.",
+            "why": "Die 10-jährige Rendite bestimmt Hypothekarzinsen und Bewertungen von Wachstumsaktien. Eine schwache Auktion am Vorabend des Fed-Entscheids könnte die Renditen über die Fed-Reaktion hinaus treiben.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt",
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Fed-Tag: Der Zinsentscheid kommt um 20:00 Uhr, Broadcom und Adobe folgen nach US-Börsenschluss.",
+        "events": [
+          {
+            "time": "02:00",
+            "category": "Notenbank",
+            "region": "Neuseeland",
+            "title": "RBNZ-Zinsentscheid mit Geldpolitischem Bericht",
+            "consensus": "Erhöhung um 25 bp von 2,75 % auf 3,00 % (ANZ und Westpac in ihren Vorschauen). Erwartet wird zudem ein Zinspfad mit mindestens einer weiteren Erhöhung 2027.",
+            "why": "Laut LiteFinance hat die RBNZ im Juli 2026 erstmals wieder erhöht. Ein weiterer Schritt bestätigt die globale Straffung, die auch Fed und Bank of Canada betrifft. Relevant für NZD und Zinserwartungen im asiatisch-pazifischen Raum.",
+            "odds": [
+              {
+                "label": "RBNZ erhöht um 25 bp",
+                "pct": 89,
+                "url": "https://polymarket.com/event/reserve-bank-of-new-zealand-decision-in-december-20260908230600001",
+                "as_of": "2026-12-02T11:06:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "ANZ: RBNZ-Vorschau 1. Dez. 2026 (PDF)",
+                "site": "ANZ",
+                "url": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-RBNZ-MPS-Preview-20261201.pdf"
+              },
+              {
+                "title": "Westpac IQ: Vorschau RBNZ Dezember 2026",
+                "site": "Westpac IQ",
+                "url": "https://www.westpaciq.com.au/economics/2026/11/preview-of-rbnz-december-2026-monetary-policy-statement-"
+              },
+              {
+                "title": "LiteFinance: Wochenkalender 7.–13. Dez.",
+                "site": "LiteFinance",
+                "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "02:30",
+            "category": "Daten",
+            "region": "China",
+            "title": "Chinesische Verbraucherpreise November",
+            "consensus": "Kein verifizierter Analystenkonsens. Polymarket sieht die Jahresrate am wahrscheinlichsten bei 0,5–0,6 %.",
+            "why": "Inflation in China beeinflusst die Erwartungen an die PBoC und die Rohstoffnachfrage (Kupfer, Öl) sowie Währungen wie AUD und NZD.",
+            "status": "zu bestätigen",
+            "odds": [
+              {
+                "label": "China-CPI Jahresrate 0,5–0,6 %",
+                "pct": 49.5,
+                "url": "https://polymarket.com/event/november-inflation-china-annual-20261209",
+                "as_of": "2026-12-02T11:06:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Polymarket: China-Inflation November (Termin)",
+                "site": "Polymarket",
+                "url": "https://polymarket.com/event/november-inflation-china-annual-20261209"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "15:45",
+            "category": "Notenbank",
+            "region": "Kanada",
+            "title": "Bank of Canada: Zinsentscheid",
+            "consensus": "Erhöhung um 25 bp von 2,50 % auf 2,75 % (Marktpreis). Der Leitzins wurde am 28. Oktober um 25 bp auf 2,50 % angehoben.",
+            "why": "Zweite Erhöhung in Folge möglich, getrieben von Ölpreis und Inflation. Die Bank of Canada tagt am selben Tag wie die Fed; eine Abweichung bewegt CAD und kanadische Anleihen.",
+            "odds": [
+              {
+                "label": "BoC erhöht um 25 bp",
+                "pct": 90.5,
+                "url": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011",
+                "as_of": "2026-12-02T11:06:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Bank of Canada: Zinssatz und Termine",
+                "site": "bankofcanada.ca",
+                "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "FOMC: Zinsentscheid und Prognosen",
+            "consensus": "+25 bp auf 4,00–4,25 % (rund 94 % im Markt).",
+            "why": "Zinssatz, Dot Plot und Wachstums- und Inflationsprognosen erscheinen gleichzeitig. Das ist der marktbewegendste Termin der Woche.",
+            "priority": "fomc",
+            "odds": [
+              {
+                "label": "Fed erhöht um 25 bp",
+                "pct": 94.4,
+                "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+                "as_of": "2026-12-02T11:04:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Fed-Kalender Dezember 2026",
+                "site": "federalreserve.gov",
+                "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "20:30",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "FOMC-Pressekonferenz mit Fed-Chef Warsh",
+            "consensus": "Kein Konsens. Beachtet wird vor allem, ob Warsh weitere Erhöhungen offenlässt oder eine Pause andeutet.",
+            "why": "Die Fragerunde löst oft die stärksten Marktbewegungen aus (Dollar, Renditen, Aktien). Unerwartete Aussagen können die Reaktion auf den Entscheid um 20:00 Uhr umkehren.",
+            "priority": "fomc",
+            "sources": [
+              {
+                "title": "Fed-Kalender Dezember 2026",
+                "site": "federalreserve.gov",
+                "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt",
+            "odds": []
+          },
+          {
+            "time": "23:00",
+            "time_note": "Telefonkonferenz; die Zahlen erscheinen nach US-Börsenschluss",
+            "category": "Earnings",
+            "region": "AVGO",
+            "title": "Broadcom: Zahlen zum 4. Quartal GJ26",
+            "consensus": "Gewinn je Aktie 3,83 USD (non-GAAP), Umsatz 34,90 Mrd. USD; KI-Chip-Umsatz laut Firmenausblick rund 21,7 Mrd. USD.",
+            "why": "Wichtigster Gradmesser für die Nachfrage nach KI-Beschleunigern ausserhalb von Nvidia. Ausblick, Margen und Finanzierungsfragen entscheiden über die Richtung der KI-Werte.",
+            "priority": "broadcom-adobe",
+            "odds": [
+              {
+                "label": "Broadcom schlägt EPS-Schwelle 3,89 USD",
+                "pct": 59,
+                "url": "https://polymarket.com/event/avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89",
+                "as_of": "2026-12-02T10:56:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Broadcom: Ankündigung der Zahlen",
+                "site": "Broadcom IR",
+                "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+              }
+            ],
+            "status": "bestätigt"
+          },
+          {
+            "time": "23:00",
+            "time_note": "Telefonkonferenz; die Zahlen erscheinen nach US-Börsenschluss",
+            "category": "Earnings",
+            "region": "ADBE",
+            "title": "Adobe: Zahlen zum 4. Quartal GJ26",
+            "consensus": "Gewinn je Aktie 6,33 USD, Umsatz 6,83 Mrd. USD (eigene Prognose 6,30–6,35 USD je Aktie).",
+            "why": "Zeigt, ob KI-Konkurrenz das Softwaregeschäft belastet; der Kurs liegt rund 38 % unter dem 52-Wochen-Hoch.",
+            "priority": "broadcom-adobe",
+            "odds": [
+              {
+                "label": "Adobe schlägt EPS-Schwelle 6,46 USD",
+                "pct": 55,
+                "url": "https://polymarket.com/event/adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46",
+                "as_of": "2026-12-02T11:06:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Adobe: Ankündigung der Zahlen",
+                "site": "Business Wire",
+                "url": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026"
+              }
+            ],
+            "status": "bestätigt"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "note": "",
+        "events": [
+          {
+            "time": "09:30",
+            "category": "Notenbank",
+            "region": "Schweiz",
+            "title": "SNB: Zinsentscheid (Medienkonferenz 10:00 Uhr)",
+            "consensus": "Halten bei 0,0 %.",
+            "why": "Neue bedingte Inflationsprognose und Aussagen zum Franken im Fokus.",
+            "priority": "snb",
+            "odds": [
+              {
+                "label": "SNB: keine Änderung",
+                "pct": 79.2,
+                "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+                "as_of": "2026-12-02T11:04:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "SNB: Terminkalender",
+                "site": "snb.ch",
+                "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Verbraucherpreise (CPI) November",
+            "consensus": "Kern +0,3 % (Continuum) bis +0,2 % (Kalshi-Median); Gesamtindex 0,0 % bis −0,1 %.",
+            "why": "Erste Inflationszahlen nach dem Zinsentscheid; bestimmen die Erwartungen für die Sitzung vom 27.–28. Januar.",
+            "priority": "us-cpi",
+            "odds": [
+              {
+                "label": "Jahresinflation genau 3,7 %",
+                "pct": 44.5,
+                "url": "https://polymarket.com/event/november-inflation-us-annual",
+                "as_of": "2026-12-02T11:00:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BLS: Termin Verbraucherpreise Nov. 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt"
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 30-jähriger US-Staatsanleihen",
+            "consensus": "Kein Konsens (Ergebnis ist die Rendite). Vorherige Auktion: 5,441 %.",
+            "why": "Letzte der drei Auktionen der Woche; zeigt, wie viel Nachfrage es für lange Laufzeiten bei der Renditeschwelle um 5 % gibt.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              }
+            ],
+            "time_note": "",
+            "status": "bestätigt",
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Keine marktbewegenden Termine bestätigt. US-Detailhandelsumsätze folgen erst am 16. Dezember.",
+        "events": []
+      },
+      {
+        "date": "2026-12-12",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-13",
+        "note": "",
+        "events": []
+      }
+    ],
+    "outlook": "Danach: Oracle-Zahlen 14. Dez. (nach US-Börsenschluss), US-Produzentenpreise 15. Dez., US-Detailhandel 16. Dez., EZB-Entscheid 17. Dez. (14:15 Uhr)",
+    "footnote": "Es gibt keine US-Börsenfeiertage in dieser Woche. Grosse Börsengänge konnten nicht bestätigt werden.",
+    "outlook_sources": [
+      {
+        "title": "EZB: Sitzungen des EZB-Rats",
+        "site": "ecb.europa.eu",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      },
+      {
+        "title": "BLS: Termine Dezember 2026",
+        "site": "bls.gov",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      },
+      {
+        "title": "Census: Termine Detailhandel",
+        "site": "census.gov",
+        "url": "https://www.census.gov/retail/release_schedule.html"
+      }
+    ]
+  }
 }

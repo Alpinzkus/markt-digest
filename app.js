@@ -52,10 +52,22 @@
     var d = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12));
     return DAYS[d.getUTCDay()] + " " + p[2] + ". " + MONTHS[p[1] - 1];
   }
+  /* One edition per day: the usual morning edition needs no suffix, tests and evening editions keep theirs. */
   function slotLabel(e) {
-    if (e.label === "Morgenausgabe") return "Morgen";
+    if (e.label === "Morgenausgabe") return "";
     if (e.label === "Abendausgabe") return "Abend";
     return (e.label || "").replace(/ausgabe$/i, "") || e.slot;
+  }
+  function tabText(e) {
+    var parts = [dayLabel(e.date)], sl = slotLabel(e);
+    if (sl) parts.push(sl);
+    if (e.week) parts.push("Woche");
+    return parts.join(" · ");
+  }
+  function asOf(iso) {
+    try {
+      return new Intl.DateTimeFormat("de-CH", { timeZone: "Europe/Zurich", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso)) + " Uhr";
+    } catch (e) { return iso; }
   }
 
   /* ---------- theme ---------- */
@@ -92,7 +104,7 @@
       var active = e.id === state.current;
       $tabs.appendChild(h("button", {
         type: "button", "data-id": e.id, "aria-current": active ? "true" : null,
-        title: e.lead, text: dayLabel(e.date) + " · " + slotLabel(e),
+        title: e.lead, text: tabText(e),
         onclick: function () { show(e.id, true); }
       }));
     });
@@ -152,6 +164,164 @@
   function chip(label, count, sec, onclick) {
     return h("button", { type: "button", class: "chip", "data-sec": sec || null, onclick: onclick }, [
       sec ? h("i") : null, label, count ? h("span", { class: "n", text: String(count) }) : null
+    ]);
+  }
+
+
+  /* ---------- Wochenvorschau (Monday editions) ---------- */
+  var WEEK_ID = "wochenvorschau";
+  var WDAY = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+  var WDAY_SHORT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+  function dayParts(date) {
+    var p = date.split("-").map(Number), d = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12));
+    return { wd: WDAY[d.getUTCDay()], wds: WDAY_SHORT[d.getUTCDay()], day: p[2], mon: MONTHS[p[1] - 1] };
+  }
+  function pctText(n) { return (Math.round(n * 10) / 10).toString().replace(".", ",") + " %"; }
+  function oddsBlock(list) {
+    if (!list || !list.length) return null;
+    var latest = list.reduce(function (a, o) { return o.as_of > a ? o.as_of : a; }, list[0].as_of);
+    return h("div", { class: "odds" }, [
+      h("div", { class: "odds-head", text: "Polymarket-Wahrscheinlichkeiten" })
+    ].concat(list.map(function (o) {
+      return h("div", { class: "odd" }, [
+        h("div", { class: "odd-top" }, [
+          h("a", { class: "odd-l", href: safeUrl(o.url), target: "_blank", rel: "noopener noreferrer", text: o.label }),
+          h("span", { class: "odd-p", text: pctText(o.pct) })
+        ]),
+        h("div", { class: "odd-bar", role: "img", "aria-label": pctText(o.pct) }, [h("i", { style: "width:" + Math.max(1, Math.min(100, o.pct)) + "%" })])
+      ]);
+    })).concat([h("div", { class: "odds-foot" }, ["Marktpreis, kein Konsens. Stand ", asOf(latest), " (Zürich). ",
+      h("a", { href: safeUrl(list[0].url), target: "_blank", rel: "noopener noreferrer", text: "Zum Markt ↗" })])]));
+  }
+  function srcLinks(list) {
+    return h("div", { class: "links" }, (list || []).map(function (s) {
+      return h("a", { href: safeUrl(s.url), target: "_blank", rel: "noopener noreferrer", text: s.title + " · " + (s.site || "Web") });
+    }));
+  }
+  function legs(list) {
+    var el = h("div", { class: "impact" }, [h("span", { class: "lbl", text: "Einschätzung: " })]);
+    list.forEach(function (leg, i) {
+      if (i > 0) el.appendChild(document.createTextNode(" · "));
+      el.appendChild(h("span", { class: leg.stance === "Bullish" ? "bullish" : "bearish", text: leg.stance + ":" }));
+      el.appendChild(document.createTextNode(" " + leg.asset + " (" + leg.horizon + ", " + HORIZON[leg.horizon] + ")" + (leg.when ? " " + leg.when : "")));
+    });
+    return el;
+  }
+  function tag(cat) { return h("span", { class: "tag", "data-cat": cat, text: cat }); }
+
+  function priorityCard(p, n) {
+    var more = h("div", { class: "pr-more", hidden: !state.open["wk-" + p.id] }, [
+      h("p", { class: "pr-why" }, [h("strong", { text: "Warum es zählt: " }), p.why]),
+      h("div", { class: "scen" }, p.scenarios.map(function (x) {
+        return h("div", { class: "sc" }, [h("div", { class: "sc-l", text: x.label }), h("div", { class: "sc-t", text: x.text })]);
+      })),
+      legs(p.impact),
+      srcLinks(p.sources)
+    ]);
+    var btn = h("button", {
+      type: "button", class: "more-btn", "aria-expanded": String(!!state.open["wk-" + p.id]), text: state.open["wk-" + p.id] ? "Weniger" : "+ Mehr: Szenarien und Einordnung",
+      onclick: function () {
+        var open = more.hidden; more.hidden = !open; state.open["wk-" + p.id] = open;
+        btn.textContent = open ? "Weniger" : "+ Mehr: Szenarien und Einordnung"; btn.setAttribute("aria-expanded", String(open));
+      }
+    });
+    return h("div", { class: "card pr", id: "wk-" + p.id, "data-cat": p.category }, [
+      h("div", { class: "pr-top" }, [h("span", { class: "pr-n", text: String(n) }), tag(p.category)]),
+      h("h3", { text: p.title }),
+      h("div", { class: "pr-when", text: p.when }),
+      h("p", { class: "pr-cons" }, [h("strong", { text: "Erwartet: " }), p.consensus]),
+      oddsBlock(p.odds),
+      btn, more
+    ]);
+  }
+
+  var hoverable = window.matchMedia && matchMedia("(hover: hover) and (min-width: 1000px)");
+  var wide = window.matchMedia && matchMedia("(min-width: 1000px)");
+  var evReg = [];   /* open/close handles of the calendar events, to keep only one popover open on wide screens */
+  function closeAllEvents(except) {
+    evReg.forEach(function (r) { if (r !== except && state.open[r.key]) { r.li.__pinned = false; r.li.__hover = false; r.set(false); } });
+  }
+  document.addEventListener("click", function (e) {
+    if (wide && wide.matches && !(e.target.closest && e.target.closest(".ev"))) closeAllEvents(null);
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && wide && wide.matches) closeAllEvents(null); });
+  function eventRow(ev, dayKey, idx, prById) {
+    var key = "ev-" + dayKey + "-" + idx;
+    var pr = ev.priority && prById[ev.priority];
+    var det = h("div", { class: "ev-det", id: key + "-d", hidden: !state.open[key] }, [
+      ev.consensus ? h("p", {}, [h("strong", { text: "Erwartet: " }), ev.consensus]) : null,
+      h("p", {}, [h("strong", { text: "Warum es zählt: " }), ev.why]),
+      oddsBlock(ev.odds),
+      pr ? h("button", { type: "button", class: "ev-pr", text: "Szenarien in den Top 4 ↑", onclick: function (e) { e.stopPropagation(); state.open["wk-" + pr.id] = true; var c = document.getElementById("wk-" + pr.id); if (c) { var m = c.querySelector(".pr-more"), b = c.querySelector(".more-btn"); if (m) m.hidden = false; if (b) { b.textContent = "Weniger"; b.setAttribute("aria-expanded", "true"); } } scrollToId("wk-" + pr.id); } }) : null,
+      srcLinks(ev.sources)
+    ]);
+    var head = h("button", { type: "button", class: "ev-h", "aria-expanded": String(!!state.open[key]), "aria-controls": key + "-d" }, [
+      h("span", { class: "ev-t", text: ev.time }),
+      h("span", { class: "ev-m" }, [
+        h("span", { class: "ev-tags" }, [tag(ev.category), ev.region ? h("span", { class: "ev-r", text: ev.region }) : null, pr ? h("span", { class: "ev-top", text: "Top 4" }) : null, ev.status === "zu bestätigen" ? h("span", { class: "ev-tbc", text: "zu bestätigen" }) : null]),
+        h("span", { class: "ev-ti", text: ev.title }),
+        ev.time_note ? h("span", { class: "ev-tn", text: ev.time_note }) : null
+      ])
+    ]);
+    var li = h("li", { class: "ev", "data-cat": ev.category, "data-open": String(!!state.open[key]) }, [head, det]);
+    function set(open) {
+      if (open && wide && wide.matches) closeAllEvents(reg);
+      det.hidden = !open; state.open[key] = open;
+      li.setAttribute("data-open", String(open)); head.setAttribute("aria-expanded", String(open));
+    }
+    var reg = { key: key, li: li, set: set }; evReg.push(reg);
+    head.addEventListener("click", function () {
+      if (state.open[key] && li.__pinned) { li.__pinned = false; set(false); }
+      else { li.__pinned = true; set(true); }   /* closed -> open+pinned; hover-opened -> pinned */
+    });
+    var t = null;
+    li.addEventListener("mouseenter", function () {
+      if (!hoverable || !hoverable.matches || state.open[key]) return;
+      t = setTimeout(function () { li.__hover = true; set(true); }, 140);
+    });
+    li.addEventListener("mouseleave", function () {
+      clearTimeout(t);
+      if (li.__hover && !li.__pinned) set(false);
+      li.__hover = false;
+    });
+    return li;
+  }
+
+  function weekSection(wa) {
+    evReg.length = 0;
+    var prById = {}; wa.priorities.forEach(function (p) { prById[p.id] = p; });
+    var total = wa.days.reduce(function (n, d) { return n + d.events.length; }, 0);
+    var legendCats = [];
+    wa.days.forEach(function (d) { d.events.forEach(function (e) { if (legendCats.indexOf(e.category) < 0) legendCats.push(e.category); }); });
+    var cal = h("div", { class: "cal" }, wa.days.map(function (d) {
+      var dp = dayParts(d.date);
+      return h("section", { class: "day" + (d.events.length ? "" : " empty") + (wa.days.indexOf(d) >= 3 ? " right" : ""), "aria-label": dp.wd + ", " + dp.day + ". " + dp.mon }, [
+        h("h4", {}, [h("span", { class: "dw", text: dp.wd }), h("span", { class: "dd", text: dp.day + ". " + dp.mon })]),
+        d.note ? h("p", { class: "day-note", text: d.note }) : null,
+        d.events.length ? h("ul", { class: "evs" }, d.events.map(function (e, i) { return eventRow(e, d.date, i, prById); })) : h("p", { class: "day-none", text: "Keine Termine" })
+      ]);
+    }));
+    return h("div", { class: "section week", "data-sec": "woche" }, [
+      h("h2", { id: WEEK_ID, text: "Wochenvorschau" }),
+      h("div", { class: "wk-range", text: wa.range_label }),
+      wa.intro ? h("p", { class: "wk-intro", text: wa.intro }) : null,
+      h("div", { class: "wk-stand", text: "Stand " + asOf(wa.as_of) + " (Zürich) · alle Zeiten Zürcher Zeit · Prognosen sind Erwartungen, keine Zusagen" }),
+      h("h3", { class: "wk-h", text: "Top " + wa.priorities.length + " der Woche" }),
+      h("div", { class: "grid wk-pr" }, wa.priorities.map(function (p, i) { return priorityCard(p, i + 1); })),
+      h("h3", { class: "wk-h", text: "Kalender Montag bis Sonntag" }),
+      h("div", { class: "legend", "aria-label": "Kategorien" }, legendCats.map(tag).concat([h("span", { class: "legend-hint", text: "Termin antippen oder (am Computer) mit der Maus überfahren für Details" })])),
+      cal,
+      wa.outlook ? h("p", { class: "wk-out" }, [h("strong", { text: "Ausblick. " }), wa.outlook]) : null,
+      wa.outlook_sources ? srcLinks(wa.outlook_sources) : null,
+      wa.footnote ? h("p", { class: "wk-foot", text: wa.footnote }) : null
+    ]);
+  }
+  function weekTeaser(wa) {
+    return h("button", { type: "button", class: "wk-tease", onclick: function () { scrollToId(WEEK_ID); } }, [
+      h("span", { class: "k", text: "Wochenvorschau" }),
+      h("span", { class: "tx", text: "Die Woche " + wa.range_label }),
+      h("span", { class: "sub", text: wa.priorities.map(function (p) { return p.short; }).join(" · ") }),
+      h("span", { class: "go", text: "Zur Vorschau ↓" })
     ]);
   }
 
@@ -215,6 +385,8 @@
     if (ed.notice) {
       cover.appendChild(h("div", { class: "notice" }, [h("div", {}, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })])]));
     }
+    var wa = ed.week_ahead || null;
+    if (wa) cover.appendChild(h("div", { class: "wk-tease-wrap" }, [weekTeaser(wa)]));
     var lines = (ed.cover_lines || []).filter(function (l) { return byId[l.item]; });
     if (lines.length) {
       cover.appendChild(h("div", { class: "lines" }, [
@@ -231,6 +403,8 @@
 
     /* --- sticky section banner (swipeable) --- */
     var chipEls = [chip("Titelseite", 0, null, function () { scrollTo({ top: 0, behavior: "smooth" }); })];
+    var weekCount = wa ? wa.days.reduce(function (n, d) { return n + d.events.length; }, 0) : 0;
+    if (wa) chipEls.push(chip("Wochenvorschau", weekCount, "woche", function () { scrollToId(WEEK_ID); }));
     groups.forEach(function (g) {
       chipEls.push(chip(g.sec.label.replace(" und ", " & "), g.items.length, g.sec.key, function () { scrollToId(g.sec.id); }));
     });
@@ -241,6 +415,7 @@
 
     /* --- sections with cards --- */
     var body = h("div", { class: "wrap" }, []);
+    if (wa) body.appendChild(weekSection(wa));
     groups.forEach(function (g) {
       body.appendChild(h("div", { class: "section", "data-sec": g.sec.key }, [
         h("h2", { id: g.sec.id, text: g.sec.label }),
@@ -255,8 +430,8 @@
     $main.appendChild(secnav);
     $main.appendChild(body);
     measure();
-    setupSpy(groups, chipEls);
-    document.title = "Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot });
+    setupSpy((wa ? [{ sec: { id: WEEK_ID } }] : []).concat(groups), chipEls);
+    document.title = ("Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot })).trim();
   }
 
   /* Warm the cache with every image of the open edition so it can be read offline. */

@@ -5,7 +5,7 @@
     python3 tools/publish.py edition.json --no-push            # same, but stop before git
     python3 tools/publish.py edition.json --check              # validate only, write nothing
 
-Input JSON: see app-publish.md (schema 1). Images in the input may be given as
+Input JSON: see app-publish.md (schema 1; Monday editions need the "week_ahead" object = Wochenvorschau). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
 into assets/<edition-id>/ and rewritten to {"src": "assets/<edition-id>/<name>"}.
 Image resolution per item, first success wins: `image`, then `image_fallbacks[]`
@@ -38,6 +38,8 @@ SECTIONS = ["makro", "geopolitik", "aktien", "tech", "krypto"]
 HORIZONS = ["kurzfristig", "mittelfristig", "langfristig"]
 SLOTS = {"morgen": "Morgenausgabe", "abend": "Abendausgabe"}
 IMAGE_SOURCES = ["photo", "video_preview", "article_cover", "quoted_photo", "link_card", "other"]
+WEEK_CATEGORIES = ["Daten", "Notenbank", "Earnings", "Politik", "Geopolitik", "IPO", "Feiertag"]
+WEEK_STATUS = ["bestätigt", "zu bestätigen"]
 MIN_IMAGE_WIDTH = 200
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 PAGES_URL = "https://alpinzkus.github.io/markt-digest/"
@@ -54,6 +56,109 @@ def need(cond, msg):
 
 def is_http(u):
     return isinstance(u, str) and re.match(r"^https?://", u) is not None
+
+
+def _iso_tz(v, what):
+    need(isinstance(v, str), f"{what}: ISO time with zone required")
+    try:
+        d = dt.datetime.fromisoformat(v)
+    except ValueError:
+        raise Bad(f"{what}: not an ISO datetime: {v}")
+    need(d.tzinfo is not None, f"{what}: zone missing (e.g. +01:00)")
+    return d
+
+
+def _odds(lst, what):
+    need(isinstance(lst, list), f"{what}: odds must be a list")
+    for o in lst:
+        need(isinstance(o, dict) and o.get("label"), f"{what}: odds[].label required")
+        need(isinstance(o.get("pct"), (int, float)) and not isinstance(o.get("pct"), bool) and 0 <= o["pct"] <= 100, f"{what}: odds[].pct must be a number 0-100")
+        need(is_http(o.get("url")), f"{what}: odds[].url (link to the market) must be http(s)")
+        _iso_tz(o.get("as_of"), f"{what}: odds[].as_of")
+
+
+def _sources(lst, what):
+    need(isinstance(lst, list) and lst, f"{what}: at least one source link")
+    for s in lst:
+        need(isinstance(s, dict) and is_http(s.get("url")) and s.get("title"), f"{what}: source needs title and http(s) url")
+
+
+def _text(o, key, what, maxlen=700):
+    need(isinstance(o.get(key), str) and o[key].strip(), f"{what}: {key} required")
+    need(len(o[key]) <= maxlen, f"{what}: {key} too long (max {maxlen} characters)")
+
+
+def validate_week_ahead(ed):
+    """Monday editions must carry week_ahead (Wochenvorschau); other days may omit it."""
+    date = dt.date.fromisoformat(ed["date"])
+    wa = ed.get("week_ahead")
+    if wa is None:
+        need(date.weekday() != 0, "week_ahead (Wochenvorschau) is required on Monday editions")
+        return
+    need(isinstance(wa, dict), "week_ahead must be an object")
+    for k in ("range_label", "as_of", "priorities", "days"):
+        need(k in wa, f"week_ahead: missing {k}")
+    need(isinstance(wa["range_label"], str) and wa["range_label"].strip(), "week_ahead.range_label required (e.g. '7.–13. Dezember 2026')")
+    asof = _iso_tz(wa["as_of"], "week_ahead.as_of")
+    pub = dt.datetime.fromisoformat(ed["published"])
+    if date.weekday() == 0 and abs((pub - asof).total_seconds()) > 24 * 3600:
+        print(f"WARN week_ahead.as_of ({wa['as_of']}) is more than 24 h away from published ({ed['published']}): refresh odds and consensus", file=sys.stderr)
+    # days: seven consecutive dates, Monday to Sunday
+    days = wa["days"]
+    need(isinstance(days, list) and len(days) == 7, "week_ahead.days: exactly 7 entries (Monday to Sunday)")
+    first = dt.date.fromisoformat(days[0]["date"])
+    need(first.weekday() == 0, "week_ahead.days[0].date must be a Monday")
+    if date.weekday() == 0:
+        need(first == date, "on a Monday edition, week_ahead.days[0].date must be the edition date")
+    pids = set()
+    need(isinstance(wa["priorities"], list) and 3 <= len(wa["priorities"]) <= 4, "week_ahead.priorities: 3 to 4 entries")
+    for p in wa["priorities"]:
+        w = f"priority {p.get('id', '?')}"
+        need(re.match(r"^[a-z0-9][a-z0-9-]*$", p.get("id", "")), f"{w}: id must be lowercase letters, digits, '-'")
+        need(p["id"] not in pids, f"{w}: duplicate id")
+        pids.add(p["id"])
+        need(isinstance(p.get("short"), str) and 3 <= len(p["short"]) <= 28, f"{w}: short (3-28 characters, for the cover teaser) required")
+        need(p.get("category") in WEEK_CATEGORIES, f"{w}: category must be one of {WEEK_CATEGORIES}")
+        for k in ("title", "when", "consensus", "why"):
+            _text(p, k, w)
+        sc = p.get("scenarios")
+        need(isinstance(sc, list) and 2 <= len(sc) <= 4, f"{w}: scenarios: 2 to 4 entries")
+        for x in sc:
+            need(isinstance(x, dict) and x.get("label") and x.get("text"), f"{w}: scenarios[] need label and text")
+        need(isinstance(p.get("impact"), list) and p["impact"], f"{w}: impact required (with horizon)")
+        for leg in p["impact"]:
+            need(leg.get("stance") in ("Bullish", "Bearish"), f"{w}: stance must be Bullish/Bearish")
+            need(leg.get("asset"), f"{w}: impact asset required")
+            need(leg.get("horizon") in HORIZONS, f"{w}: horizon must be one of {HORIZONS}")
+        _odds(p.get("odds", []), w)
+        p.setdefault("odds", [])
+        _sources(p.get("sources"), w)
+    for i, d in enumerate(days):
+        dd = dt.date.fromisoformat(d["date"])
+        need(dd == first + dt.timedelta(days=i), f"week_ahead.days[{i}].date must be {first + dt.timedelta(days=i)}")
+        d.setdefault("events", [])
+        d.setdefault("note", "")
+        need(isinstance(d["events"], list), f"week_ahead.days[{i}].events must be a list")
+        for e in d["events"]:
+            w = f"event '{str(e.get('title', '?'))[:40]}' on {d['date']}"
+            need(isinstance(e.get("time"), str) and re.match(r"^(\d{2}:\d{2}|laufend|ganztägig)$", e["time"]), f"{w}: time must be HH:MM (Zurich), 'laufend' or 'ganztägig'")
+            need(e.get("category") in WEEK_CATEGORIES, f"{w}: category must be one of {WEEK_CATEGORIES}")
+            _text(e, "title", w, 140)
+            _text(e, "why", w, 600)
+            if e.get("consensus"):
+                _text(e, "consensus", w)
+            e.setdefault("consensus", "")
+            e.setdefault("region", "")
+            e.setdefault("time_note", "")
+            e.setdefault("status", "bestätigt")
+            need(e["status"] in WEEK_STATUS, f"{w}: status must be one of {WEEK_STATUS}")
+            if e.get("priority"):
+                need(e["priority"] in pids, f"{w}: priority must be the id of a week_ahead.priorities entry")
+            _odds(e.get("odds", []), w)
+            e.setdefault("odds", [])
+            _sources(e.get("sources"), w)
+        d["events"].sort(key=lambda e: (e["time"] not in ("laufend", "ganztägig"), e["time"]))
+    need(sum(len(d["events"]) for d in days) >= 3, "week_ahead: fewer than 3 events in the whole week looks incomplete")
 
 
 def validate(ed):
@@ -104,6 +209,7 @@ def validate(ed):
         need(ln["item"] not in seen, "cover_lines: each item at most once")
         seen.add(ln["item"])
         need(isinstance(ln.get("text"), str) and 3 <= len(ln["text"]) <= 80, "cover_lines[].text: 3-80 characters (short Anriss, not the full headline)")
+    validate_week_ahead(ed)
     return ed
 
 
@@ -231,12 +337,15 @@ def materialize(image, ed_id, name, write):
 
 def summarize(ed):
     lead = next(i for i in ed["items"] if i["id"] == ed["lead"]["id"])
-    return {
+    out = {
         "id": ed["id"], "date": ed["date"], "slot": ed["slot"],
         "label": ed.get("label") or SLOTS[ed["slot"]],
         "published": ed["published"], "count": len(ed["items"]),
         "lead": lead["headline"],
     }
+    if ed.get("week_ahead"):
+        out["week"] = ed["week_ahead"]["range_label"]
+    return out
 
 
 def rebuild_index():
