@@ -2153,6 +2153,13 @@
           "text": "They drink your milkshake. They're about to drink it all up."
         }
       ]
+    },
+    "image": {
+      "source": "video_preview",
+      "alt": "Andrew Wilkinson am Mikrofon im Podcast My First Million, vor einem abstrakten Gemälde",
+      "caption": "Andrew Wilkinson im Podcast My First Million, zum gleichen Thema wie der Artikel (1. Dezember 2026)",
+      "ratio": "1200/675",
+      "src": "assets/2026-12-05-vorschau/dd-0.jpg"
     }
   }
 }

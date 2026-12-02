@@ -297,10 +297,8 @@ def validate_deep_dive(ed):
     for n in kn:
         need(isinstance(n, dict) and isinstance(n.get("value"), str) and 1 <= len(n["value"]) <= 14 and isinstance(n.get("label"), str) and 3 <= len(n["label"]) <= 80, f"{w}.key_numbers[]: value (max 14 characters, e.g. '-33 %') and label (max 80) required")
     dd["key_numbers"] = kn
-    # image candidates: video needs a thumbnail (YouTube thumbnails are derived automatically)
-    yt = youtube_id(dd["url"])
-    cands = bool(dd.get("image") or dd.get("image_fallbacks") or dd.get("og_url") or (dd["source_type"] == "video" and yt))
-    need(dd["source_type"] != "video" or cands, f"{w}: video needs a thumbnail (image / image_fallbacks / og_url, or a youtube.com / youtu.be url)")
+    # hero image is required on the cover (typographic cover is only a last-resort render fallback in the app)
+    need(hero_source_available(dd), DD_HERO_HINT)
     dd.setdefault("image_fallbacks", [])
     need((dd.get("image") or {}).get("treatment") in (None, "backdrop"), f"{w}.image.treatment must be omitted or 'backdrop' (blurred backdrop for charts and PDF pages)")
     # dedupe against sent.jsonl and other editions
@@ -569,10 +567,73 @@ def materialize(image, ed_id, name, write):
         return None
 
 
+DD_HERO_HINT = (
+    "deep_dive needs a hero image for the cover (a typographic cover is only a last-resort render fallback in the app, not a valid publish result). "
+    "Supply image, image_fallbacks or og_url, in this order when the source has no cover: "
+    "(1) a chart or graphic from the article itself, "
+    "(2) the first PDF page or a key chart page, "
+    "(3) a video thumbnail, "
+    "(4) a relevant image from a post by the author or source, "
+    "(5) a real photo from a reputable related article (its og:image). "
+    "Never invent a chart."
+)
+
+
+def hero_source_available(dd):
+    """True if publish can resolve a hero image (explicit candidate or an auto-fallback from the original)."""
+    if dd.get("image") or dd.get("image_fallbacks") or dd.get("og_url"):
+        return True
+    if dd.get("source_type") == "video" and youtube_id(dd.get("url") or ""):
+        return True
+    o = dd.get("original") or {}
+    if o.get("type") == "pdf" and (o.get("file") or o.get("pages") or o.get("src")):
+        return True
+    if o.get("type") == "article":
+        for b in o.get("blocks") or []:
+            if b.get("t") == "img" and (b.get("url") or b.get("file") or str(b.get("src", "")).startswith("assets/")):
+                return True
+    return False
+
+
+def auto_hero_candidates(dd):
+    """Fallbacks after explicit image / image_fallbacks / og_url: article graphics, PDF first page, YouTube thumbs."""
+    cands = []
+    o = dd.get("original") or {}
+    title = dd.get("original_title") or dd.get("headline") or ""
+    if o.get("type") == "article":
+        for i, b in enumerate(o.get("blocks") or []):
+            if b.get("t") != "img":
+                continue
+            cand = {k: b[k] for k in ("url", "file", "alt", "caption", "source", "treatment") if k in b}
+            if "file" not in cand and "url" not in cand and str(b.get("src", "")).startswith("assets/"):
+                cand["file"] = os.path.join(ROOT, b["src"])
+            if not (cand.get("file") or cand.get("url")):
+                continue
+            cand.setdefault("source", "article_cover")
+            cand.setdefault("alt", f"Grafik aus dem Artikel «{title}»" if title else "Grafik aus dem Artikel")
+            cands.append((f"original.blocks[{i}]", cand))
+    if o.get("type") == "pdf":
+        pages = o.get("pages") or []
+        if pages and str(pages[0].get("src", "")).startswith("assets/"):
+            p0 = pages[0]
+            cands.append(("original.pages[0]", {
+                "file": os.path.join(ROOT, p0["src"]),
+                "alt": f"Erste Seite des Reports «{title}»" if title else "Erste Seite des Reports",
+                "caption": "Erste Seite: " + dd["source_name"],
+                "source": "article_cover",
+                "treatment": "backdrop",
+            }))
+    yt = youtube_id(dd.get("url") or "")
+    if dd.get("source_type") == "video" and yt:
+        for q in ("maxresdefault", "sddefault", "hqdefault"):
+            cands.append((f"youtube:{q}", {"url": f"https://i.ytimg.com/vi/{yt}/{q}.jpg", "source": "video_preview",
+                                           "alt": "Vorschaubild des Videos «" + title + "»", "caption": "Vorschaubild: " + dd["source_name"]}))
+    return cands
+
+
 def resolve_deep_dive_images(dd, ed_id, write, check):
-    """Hero image (assets/<id>/dd-0.*) and key charts (dd-chart-N.*). Videos must get a thumbnail, everything else may fall back to the typographic cover."""
+    """Hero image (assets/<id>/dd-0.*). Required at publish time. Auto-fallbacks: article graphics, PDF first page, YouTube thumb."""
     out = []
-    yt = youtube_id(dd["url"])
     cands = []
     if dd.get("image"):
         cands.append(("image", dd["image"]))
@@ -580,13 +641,10 @@ def resolve_deep_dive_images(dd, ed_id, write, check):
         cands.append((f"image_fallbacks[{n}]", c))
     if dd.get("og_url"):
         cands.append(("og_url", {"og": dd["og_url"]}))
-    if dd["source_type"] == "video" and yt:
-        for q in ("maxresdefault", "sddefault", "hqdefault"):
-            cands.append((f"youtube:{q}", {"url": f"https://i.ytimg.com/vi/{yt}/{q}.jpg", "source": "video_preview",
-                                           "alt": "Vorschaubild des Videos «" + (dd.get("original_title") or dd["headline"]) + "»", "caption": "Vorschaubild: " + dd["source_name"]}))
+    cands.extend(auto_hero_candidates(dd))
     dd.pop("image", None)
     dd.pop("image_fallbacks", None)
-    og = dd.pop("og_url", None)
+    dd.pop("og_url", None)
     if check:
         out.append("IMAGES: deep_dive: not resolved in --check mode")
         return out
@@ -612,8 +670,8 @@ def resolve_deep_dive_images(dd, ed_id, write, check):
     if img:
         dd["image"] = img
     else:
-        need(dd["source_type"] != "video", "deep_dive: no thumbnail could be loaded for the video (" + " | ".join(attempts) + ")")
-        out.append("IMAGES: deep_dive: TYPOGRAPHIC COVER (no image found)" + (f"; tried: {' | '.join(attempts)}" if attempts else ""))
+        detail = ("no hero image could be loaded: " + " | ".join(attempts)) if attempts else "no hero image candidates given"
+        need(False, detail + ". " + DD_HERO_HINT)
     return out
 
 
@@ -774,9 +832,9 @@ def main():
         it["extra_images"] = [e for e in extras if e]
     dd = ed.get("deep_dive")
     if dd:
-        report.extend(resolve_deep_dive_images(dd, ed_id, write=not a.check, check=a.check))
         if not a.check:
             report.extend(materialize_original(dd, ed_id, write=True))
+        report.extend(resolve_deep_dive_images(dd, ed_id, write=not a.check, check=a.check))
     print("\n".join(report))
     if a.check:
         print(f"OK: {ed_id} valid, {len(ed['items'])} items")

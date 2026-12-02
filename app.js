@@ -529,6 +529,7 @@
     if (coverImg) {
       hero.appendChild(h("img", { class: "hero-img" + (coverImg.treatment === "backdrop" ? " hero-backdrop" : ""), src: coverImg.src, alt: coverImg.alt, decoding: "async", fetchpriority: "high" }));
     } else {
+      /* Last-resort typographic cover only: publish.py requires a hero image. */
       hero.appendChild(h("div", { class: "hero-ph" }));
       if (dd) hero.appendChild(h("div", { class: "hero-handle hero-dd-mark" }, [h("span", { text: "Deep Dive" }), h("small", { text: ddMeta(dd) })]));
       else if (leadItem) hero.appendChild(h("div", { class: "hero-handle" }, ["@" + leadItem.handle, h("small", { text: (leadSec ? leadSec.label : "") + " · Post auf X" })]));
