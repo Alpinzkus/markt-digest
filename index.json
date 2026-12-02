@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T11:45:03+01:00",
+  "updated": "2026-12-02T13:17:58+01:00",
   "editions": [
     {
       "id": "2026-12-02-morgen",
       "date": "2026-12-02",
       "slot": "morgen",
-      "label": "Testausgabe",
-      "published": "2026-12-02T08:30:00+01:00",
-      "count": 7,
+      "label": "Morgenausgabe",
+      "published": "2026-12-02T13:25:00+01:00",
+      "count": 25,
       "lead": "US-Stellenmarkt festigt sich, Wachstumsprognose auf +3,1 % angehoben",
       "week": "30. November – 6. Dezember 2026"
     }
