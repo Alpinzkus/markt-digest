@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "id": "2026-12-02-morgen",
+  "date": "2026-12-02",
+  "slot": "morgen",
+  "published": "2026-12-02T08:30:00+01:00",
+  "label": "Testausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Testausgabe · Mittwoch, 2. Dezember 2026, 08:30 Uhr (Zürich)"
+  },
+  "notice": {
+    "title": "Testlauf",
+    "text": "Diese Ausgabe dient zur Prüfung der neuen Quellen und des Seitenformats. Die Punkte werden nicht als bereits verschickt gespeichert, damit der Digest um 19:00 Uhr (Zürich) vollständig bleibt."
+  },
+  "lead": {
+    "id": "stellenmarkt-gdpnow",
+    "teaser": "Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten."
+  },
+  "items": [
+    {
+      "id": "stellenmarkt-gdpnow",
+      "section": "makro",
+      "headline": "US-Stellenmarkt festigt sich, Wachstumsprognose auf +3,1 % angehoben",
+      "abstract": "Die offenen Stellen stiegen im Oktober auf 7,739 Millionen (erwartet 7,432 Millionen), den höchsten Stand seit Mai 2024; auf jede arbeitslose Person kommen 1,1 offene Stellen. Das Nowcast der Atlanta Fed für das reale BIP im 4. Quartal 2026 wurde von +1,9 % auf +3,1 % angehoben. Festere Daten können die Erwartung weiterer Fed-Zinsschritte stützen — Joseph Wang schreibt, Aktien zu kaufen heisse derzeit, gegen die Fed zu wetten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "US-Zinsen",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Liz Ann Sonders (@LizAnnSonders), Nick Timiraos (@NickTimiraos) und Joseph Wang (@josephwang)",
+      "sources": [
+        {
+          "title": "JOLTS-Zahlen von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127788929172549740"
+        },
+        {
+          "title": "Stellenmarkt-Einordnung von @NickTimiraos",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2127781701451399232"
+        },
+        {
+          "title": "GDPNow von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127818807423218035"
+        },
+        {
+          "title": "ISM-Zahlen von @LizAnnSonders",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2127788773853528075"
+        },
+        {
+          "title": "Fed-Einordnung von @josephwang",
+          "site": "X",
+          "url": "https://x.com/josephwang/status/2127783479958192415"
+        }
+      ],
+      "image": {
+        "alt": "Liniendiagramm der offenen Stellen in den USA (JOLTS) von 2001 bis Oktober 2026, letzter Wert 7739",
+        "caption": "Chart aus dem Post von @LizAnnSonders",
+        "ratio": "1046/548",
+        "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-0.jpg"
+      },
+      "tweets": [
+        {
+          "cite": "@LizAnnSonders",
+          "text": "October job openings rose to 7.739M vs. 7.432M est. & 7.525M prior (rev up from 7.523M), highest reading since May 2024"
+        },
+        {
+          "cite": "@NickTimiraos",
+          "text": "A firming job market: The increase in job openings in October brought the three-month average in unfilled postings to its highest level in more than two years.\n\nThe number of openings for every person counted as unemployed rose to 1.1, the highest since May 2024."
+        },
+        {
+          "cite": "@LizAnnSonders",
+          "text": "Latest 4Q2026 real GDP estimate (a “nowcast,” not a forecast) from @AtlantaFed GDPNow model is +3.1%, up from Nov. 27 read of +1.9%"
+        },
+        {
+          "cite": "@LizAnnSonders",
+          "text": "November ISM Manufacturing PMI rose to 55.4 vs. 55.0 est. & 55.5 prior … new orders up to 56.9 vs. 55.5 prior; prices paid down to 70.2 vs. 75.2 prior … employment up to 54.2 vs. 52.4 prior"
+        },
+        {
+          "cite": "@josephwang",
+          "text": "Market seems to perceive a Fed that will hike until something breaks. Higher equity prices or stronger economic news just prices in more hikes. Buying stocks now is basically fighting the Fed."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Chart der Atlanta Fed GDPNow-Schätzung, die Anfang Dezember wieder auf rund 3 % steigt, neben der Blue-Chip-Konsensspanne",
+          "caption": "Chart aus dem Post von @LizAnnSonders",
+          "ratio": "890/525",
+          "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-1.jpg"
+        },
+        {
+          "alt": "Chart zum ISM-Index für das verarbeitende Gewerbe im November 2026",
+          "caption": "Chart aus dem Post von @LizAnnSonders",
+          "ratio": "1046/548",
+          "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-2.jpg"
+        },
+        {
+          "alt": "Weiterer Chart zu den ISM-Teilindizes im November 2026",
+          "caption": "Chart aus dem Post von @LizAnnSonders",
+          "ratio": "868/763",
+          "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-3.jpg"
+        },
+        {
+          "alt": "Chart von Nick Timiraos zu den offenen Stellen in den USA",
+          "caption": "Chart aus dem Post von @NickTimiraos",
+          "ratio": "600/800",
+          "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-4.png"
+        },
+        {
+          "alt": "Chart von Nick Timiraos zum Verhältnis offener Stellen je arbeitsloser Person",
+          "caption": "Chart aus dem Post von @NickTimiraos",
+          "ratio": "600/800",
+          "src": "assets/2026-12-02-morgen/stellenmarkt-gdpnow-5.png"
+        }
+      ]
+    },
+    {
+      "id": "fed-repos",
+      "section": "makro",
+      "headline": "Fed-Repos steigen am Quartalsende — Alden sieht engere Liquidität",
+      "abstract": "Lyn Alden hält den Anstieg der Fed-Repo-Nutzung für typisch am Quartalsende und erwartet, dass er sich wieder legt. Er zeige dennoch engere Bedingungen; die von August bis November flache Notenbankbilanz dürfte 2027 wieder in eine schrittweise Ausweitung übergehen. Das ist ein Hinweis auf knapper werdende Liquidität, nicht auf eine akute Krise.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Risikoanlagen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Liquidität",
+          "horizon": "langfristig"
+        }
+      ],
+      "byline": "Lyn Alden (@LynAldenContact)",
+      "sources": [
+        {
+          "title": "Post von @LynAldenContact",
+          "site": "X",
+          "url": "https://x.com/LynAldenContact/status/2127879085426680120"
+        }
+      ],
+      "image": {
+        "alt": "FRED-Chart der Übernacht-Repo-Käufe von Treasuries durch die Fed, mit einem markierten Anstieg zum aktuellen Quartalsende",
+        "caption": "Chart aus dem Post von @LynAldenContact",
+        "ratio": "714/450",
+        "src": "assets/2026-12-02-morgen/fed-repos-0.png"
+      },
+      "tweets": [
+        {
+          "cite": "@LynAldenContact",
+          "text": "This spike in Fed repo usage is being sensationalized, but remember it's quarter-end. These spikes happen then.\n\nIt'll relax, but what it signals is that things are getting tighter, and the flat balance sheet of Aug-Nov will likely shift back toward a gradual print in 2027."
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "anleihen",
+      "section": "makro",
+      "headline": "Längster Anleihe-Drawdown seit 1976 — trotzdem November-Rekord bei IG-Emissionen",
+      "abstract": "Der Bloomberg US Aggregate steckt seit August 2020 in einem Drawdown — mit 76 Monaten der mit Abstand längste seit mindestens 1976, maximaler Rückgang bisher -17,2 %. Gleichzeitig erreichte die Emission von US-Investment-Grade-Anleihen im November mit 226 Milliarden Dollar einen November-Rekord. Der Kreditmarkt bleibt offen, Duration schmerzt weiter.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Anleihen",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Kreditmärkte",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello) und Lisa Abramowicz (@lisaabramowicz1)",
+      "sources": [
+        {
+          "title": "Drawdown-Tabelle von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127767735413178513"
+        },
+        {
+          "title": "IG-Emissionen von @lisaabramowicz1",
+          "site": "X",
+          "url": "https://x.com/lisaabramowicz1/status/2127711159394656460"
+        }
+      ],
+      "image": {
+        "alt": "Tabelle der längsten Drawdowns des Bloomberg US Aggregate Bond Index; der laufende Drawdown seit August 2020 dauert 76 Monate und reicht bis -17,2 %",
+        "caption": "Tabelle aus dem Post von @charliebilello",
+        "ratio": "533/405",
+        "src": "assets/2026-12-02-morgen/anleihen-0.png"
+      },
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The US Bond Market has now been in a drawdown for 76 months, by far the longest in history."
+        },
+        {
+          "cite": "@lisaabramowicz1",
+          "text": "Despite last month’s volatility in US equities, credit markets remained quite open. US investment-grade bond issuance hit a new record for November, of $226 billion: @theterminal data"
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Balkendiagramm der US-Investment-Grade-Emissionen jeweils im November, 2026 bei 226,1 Milliarden Dollar",
+          "caption": "Chart aus dem Post von @lisaabramowicz1",
+          "ratio": "1200/682",
+          "src": "assets/2026-12-02-morgen/anleihen-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vix",
+      "section": "aktien",
+      "headline": "VIX bricht um 46 % ein — zweitgrösster Volatilitätssturz seit 1990",
+      "abstract": "Der VIX ist in den letzten sechs Handelstagen um 46 % gefallen, von 35,89 auf 19,26 Punkte — der zweitgrösste solche Rückgang seit 1990 nach dem Einbruch vom 13. August 2024 (-53,0 %). Das kann eine Entspannung nach dem schwachen November anzeigen, macht den Markt aber verwundbarer, falls neue Schocks kommen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Post von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127879238229315845"
+        }
+      ],
+      "image": {
+        "alt": "Tabelle der stärksten Sechs-Tage-Rückgänge des VIX seit 1990; der Rückgang zum 1. Dezember 2026 um 46,3 % steht auf Rang 2",
+        "caption": "Tabelle aus dem Post von @charliebilello",
+        "ratio": "784/670",
+        "src": "assets/2026-12-02-morgen/vix-0.png"
+      },
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history."
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "nvda-aapl",
+      "section": "aktien",
+      "headline": "Nvidia mit halbem Apple-KGV, aber 13-fachem Gewinnwachstum",
+      "abstract": "Das KGV auf Basis der letzten zwölf Monate liegt bei Nvidia bei 16,8x, bei Apple bei 39,2x. Analysten erwarten für das kommende Jahr ein Gewinnwachstum je Aktie von +54 % bei Nvidia und +4 % bei Apple, also rund das 13-Fache. Nach dem schwachen November im Technologiesektor wirkt Nvidia relativ nicht teuer — sofern die Schätzungen halten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Post von @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2127893074487734512"
+        }
+      ],
+      "image": {
+        "alt": "Liniendiagramm der Kurs-Gewinn-Verhältnisse von Apple und Nvidia; Apple endet bei 39,15x, Nvidia bei 16,82x",
+        "caption": "Chart aus dem Post von @charliebilello",
+        "ratio": "1186/708",
+        "src": "assets/2026-12-02-morgen/nvda-aapl-0.jpg"
+      },
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "P/E Ratio (TTM Month EPS)\nApple $AAPL: 39.2x\nNvidia $NVDA: 16.8x\n\nAnalyst Estimates: 1-Year Forward EPS Growth\nApple: +4%\nNvidia: +54%\n\nNvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over the next year. Interesting."
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "amazon-chip",
+      "section": "tech",
+      "headline": "Amazon will 2027 einen eigenen KI-Chip gegen Nvidia bringen",
+      "abstract": "Amazon will 2027 einen eigenen KI-Chip auf den Markt bringen und damit mit Nvidia konkurrieren. Ein Einstieg von Amazon würde den Wettbewerb um KI-Rechenleistung verschärfen und die Preis- und Margenmacht von Nvidia längerfristig infrage stellen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Amazon",
+          "horizon": "langfristig"
+        }
+      ],
+      "byline": "Watcher Guru (@WatcherGuru)",
+      "sources": [
+        {
+          "title": "Post von @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127844899479306417"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027."
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "stablecoins-fidelity",
+      "section": "krypto",
+      "headline": "Banken fordern lockere Stablecoin-Regeln — Fidelity beantragt HYPE-Fonds",
+      "abstract": "Die US-Bankenbranche fordert die Fed auf, die Beschränkungen für Banken beim Halten von Krypto-Stablecoins zu lockern. Gleichzeitig hat Fidelity — von der Quelle mit 7,8 Billionen Dollar beziffert — in Delaware die Registrierung eines Fonds auf den Hyperliquid-Token HYPE eingereicht. Lockerere Regeln und der Vorstoss eines grossen Vermögensverwalters wären ein Schritt zur weiteren Institutionalisierung von Stablecoins und On-Chain-Märkten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Stablecoins",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "HYPE",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "byline": "Watcher Guru (@WatcherGuru)",
+      "sources": [
+        {
+          "title": "Post zu Stablecoins und Banken",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127871324877922674"
+        },
+        {
+          "title": "Post zum Fidelity-Fonds",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2127770048714682600"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Banking industry urges Federal Reserve to ease restrictions on banks holding crypto stablecoins."
+        },
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: $7.8 trillion Fidelity files to register a Hyperliquid $HYPE fund in Delaware."
+        }
+      ],
+      "extra_images": []
+    }
+  ]
+}

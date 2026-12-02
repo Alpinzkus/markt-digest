@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "updated": "2026-12-02T10:26:48+01:00",
+  "editions": [
+    {
+      "id": "2026-12-02-morgen",
+      "date": "2026-12-02",
+      "slot": "morgen",
+      "label": "Testausgabe",
+      "published": "2026-12-02T08:30:00+01:00",
+      "count": 7,
+      "lead": "US-Stellenmarkt festigt sich, Wachstumsprognose auf +3,1 % angehoben"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de-CH" data-theme="hell">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Markt-Digest</title>
+<meta name="description" content="Markt-Digest: Marktrelevante Meldungen, zweimal täglich, als Zeitung.">
+<meta name="theme-color" content="#F7F5F0">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Markt-Digest">
+<script>
+// Theme before first paint: default Hell, remembered choice wins.
+(function () {
+  var t = "hell";
+  try { t = localStorage.getItem("md-theme") === "dunkel" ? "dunkel" : "hell"; } catch (e) {}
+  document.documentElement.setAttribute("data-theme", t);
+  var m = document.querySelector('meta[name="theme-color"]');
+  if (m) m.setAttribute("content", t === "dunkel" ? "#161616" : "#F7F5F0");
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <div class="topbar-row">
+    <a class="brand" href="./" id="brand">Markt-Digest</a>
+    <div class="topbar-right">
+      <button type="button" class="install" id="install" hidden>Installieren</button>
+      <span class="label-darstellung">Darstellung</span>
+      <div class="seg" id="theme-seg" role="group" aria-label="Darstellung">
+        <button type="button" data-theme-value="hell">Hell</button>
+        <button type="button" data-theme-value="dunkel">Dunkel</button>
+      </div>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Ausgaben der letzten 7 Tage"></nav>
+</header>
+<div id="newbar" class="newbar" hidden>
+  <span>Neue Ausgabe verfügbar.</span>
+  <button type="button" id="newbar-btn">Anzeigen</button>
+</div>
+<main id="main" class="wrap" aria-live="polite"><p class="muted">Lade Ausgabe …</p></main>
+<noscript><p class="wrap">Für den Markt-Digest wird JavaScript benötigt.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
