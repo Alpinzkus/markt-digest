@@ -207,6 +207,17 @@
     document.title = "Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot });
   }
 
+  /* Warm the cache with every image of the open edition so it can be read offline. */
+  function prefetchImages(ed) {
+    var urls = [];
+    ed.items.forEach(function (i) {
+      if (i.image) urls.push(i.image.src);
+      i.extra_images.forEach(function (im) { urls.push(im.src); });
+    });
+    var run = function () { urls.forEach(function (u) { fetch(u).catch(function () {}); }); };
+    if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 1500);
+  }
+
   /* ---------- navigation ---------- */
   function show(id, push) {
     state.current = id; state.topic = "alle"; state.open = {};
@@ -214,7 +225,7 @@
     $main.setAttribute("aria-busy", "true");
     return fetchJson("editions/" + id + ".json").then(function (ed) {
       if (state.current !== id) return;
-      state.edition = ed; render(); scrollTo(0, 0);
+      state.edition = ed; render(); scrollTo(0, 0); prefetchImages(ed);
       if (push) history.pushState({ e: id }, "", "?e=" + encodeURIComponent(id));
     }).catch(function () {
       $main.textContent = "";
