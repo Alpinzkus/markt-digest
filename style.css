@@ -378,3 +378,38 @@ html.rd-lock, html.rd-lock body { overflow: hidden; }
   html { scroll-behavior: auto; }
   .ev-shine::after { animation: none; opacity: .35; transform: translateX(20%); }
 }
+
+/* ---------- Breaking News (Black-Swan-Kurzmeldung): Band direkt unter der Titelseite, vor «In diesem Heft» ---------- */
+:root, html[data-theme="hell"] { --brk: #B3141F; }
+html[data-theme="dunkel"] { --brk: #FF7B72; }
+.bk-strip-slot:empty { display: none; }
+.bk-strip { display: flex; align-items: center; gap: 10px; width: 100%; background: #B3141F; color: #fff; border: none; padding: 9px 24px; font-size: 13px; text-align: left; letter-spacing: 0.02em; }
+.bk-strip b { text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; white-space: nowrap; }
+.bk-strip-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .96; }
+.bk-strip-go { font-weight: 800; }
+.bk-strip .bk-dot { background: #fff; }
+.breaking-slot:empty { display: none; }
+.breaking-slot { max-width: 1280px; margin: 0 auto; padding: 18px 24px 0; display: grid; gap: 14px; scroll-margin-top: 12px; }
+.bk { display: grid; gap: 16px; background: color-mix(in srgb, var(--brk) 6%, var(--card)); color: var(--text);
+  border: 1px solid color-mix(in srgb, var(--brk) 38%, var(--border)); border-left: 6px solid var(--brk); border-radius: 14px; padding: 16px 18px 18px; }
+.bk-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-bottom: 8px; }
+.bk-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--brk); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; padding: 4px 11px; border-radius: 3px; }
+html[data-theme="dunkel"] .bk-pill { color: #1a0505; }
+html[data-theme="dunkel"] .bk-pill .bk-dot { background: #1a0505; }
+.bk-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.bk-pill .bk-dot { background: #fff; }
+@media (prefers-reduced-motion: no-preference) {
+  .bk-dot { animation: bkpulse 1.6s ease-in-out infinite; }
+  @keyframes bkpulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+}
+.bk-test { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); border: 1px dashed var(--muted); border-radius: 3px; padding: 2px 7px; }
+.bk-time { font-size: 13px; color: var(--muted); }
+.bk-h { margin: 0 0 8px; font: 800 clamp(24px, 6vw, 34px)/1.12 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+.bk-what { margin: 0 0 8px; font-size: 17px; line-height: 1.45; }
+.bk-why { margin: 0 0 12px; font-size: 16px; line-height: 1.45; color: var(--text); }
+.bk-why b { color: var(--brk); }
+.bk-src { display: inline-block; background: var(--button-bg); color: var(--button-text); border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px; font-size: 14px; font-weight: 600; text-decoration: none; }
+.bk-fig img { width: 100%; height: auto; border-radius: 10px; display: block; background: var(--track); }
+.bk-fig .cap { font-size: 12px; color: var(--muted); margin-top: 6px; }
+@media (min-width: 900px) { .bk.has-img { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; } }
+@media (max-width: 640px) { .breaking-slot { padding: 14px 16px 0; } .bk-strip { padding: 9px 16px; } .bk { padding: 14px 14px 16px; } }

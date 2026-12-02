@@ -20,9 +20,10 @@ Eine Ausgabe pro Tag, ID `<YYYY-MM-DD>-morgen` (Zürcher Datum). `abend` bleibt 
 | --- | --- |
 | `index.html` | Shell: Topbar mit Ausgabe-Tabs und Hell/Dunkel-Schalter, Haupt-Container; setzt das Theme vor dem ersten Rendern (Standard Hell, Wahl in `localStorage` unter `md-theme`) |
 | `style.css` | Gesamtes Layout: Magazin-Titelseite, haftendes Rubrikenband, Karten, Wochenvorschau-Kalender mit Gold-Shine, Deep-Dive-Titelseite, Reader |
-| `app.js` | Rendering aller Ausgaben aus JSON, Routing über `?e=<id>`, Rubrikenband, Wochenvorschau, Deep Dive und Original-Reader, Hinweis «Neue Ausgabe verfügbar», Installieren-Knopf |
+| `app.js` | Rendering aller Ausgaben aus JSON, Routing über `?e=<id>`, Rubrikenband, Wochenvorschau, Deep Dive und Original-Reader, Hinweis «Neue Ausgabe verfügbar», Installieren-Knopf, Breaking-Band, Icon-Badge («Badge aktivieren»-Knopf) |
 | `sw.js` | Service Worker (siehe unten) |
 | `manifest.json` | Web-App-Manifest (Name, Icons inkl. maskable, `display: standalone`, `lang: de-CH`) |
+| `breaking.json` | Breaking-News-Meldungen (von `tools/publish_breaking.py` geschrieben, [10-breaking-und-badge.md](10-breaking-und-badge.md)); `assets/breaking/` enthält deren Bilder |
 | `index.json` | Liste der veröffentlichten Ausgaben (von `publish.py` generiert, nicht von Hand ändern) |
 | `editions/<id>.json` | Eine Ausgabe (Schema: [02-ausgabe-schema.md](02-ausgabe-schema.md)) |
 | `assets/<id>/` | Bilder, PDF-Seiten und Original-Dateien einer Ausgabe (unveränderlich pro Ausgabe) |
@@ -34,13 +35,14 @@ Eine Ausgabe pro Tag, ID `<YYYY-MM-DD>-morgen` (Zürcher Datum). `abend` bleibt 
 
 ## Service Worker und Cache-Versionierung
 
-Aktuelle Cache-Version der App-Shell: **`md-shell-v11`** (Daten-Cache `md-data-v1`).
+Aktuelle Cache-Version der App-Shell: **`md-shell-v12`** (Daten-Cache `md-data-v1`, Meta-Cache `md-meta` für den Gesehen-Stand des Badges).
 
 - **App-Shell** (`./`, `index.html`, `style.css`, `app.js`, `manifest.json`, Icons): wird beim Installieren vorab gecacht und danach **network-first** ausgeliefert (ein Push neuer Dateien erscheint also nach dem nächsten Laden), der Cache dient als Offline-Fallback.
-- **`index.json` und `editions/*.json`:** network-first mit Umgehung des HTTP-Caches, Cache-Fallback offline.
+- **`index.json`, `breaking.json` und `editions/*.json`:** network-first mit Umgehung des HTTP-Caches, Cache-Fallback offline.
 - **`assets/*` und `icons/*`:** cache-first (Bilder sind pro Ausgabe unveränderlich).
 - **Regel:** Ändert sich die Liste der Shell-Dateien (`SHELL_FILES` in `sw.js`) oder muss ein veralteter Cache sicher ersetzt werden, die Version `md-shell-vN` in `sw.js` erhöhen. Alte Caches mit anderem Namen löscht der Service Worker beim Aktivieren selbst.
 - **Doku-Pflicht:** Wird die Version erhöht, diese Zahl hier und im Changelog nachführen; `tools/check_docs.py` meldet sonst eine Abweichung.
+- Der Service Worker beantwortet zusätzlich den Periodic Background Sync `md-check` (Badge/lokale Benachrichtigung bei Neuem) und Klicks auf diese Benachrichtigung ([10-breaking-und-badge.md](10-breaking-und-badge.md)).
 - Offene Apps zeigen «Neue Ausgabe verfügbar», sobald der Index eine neuere Ausgabe nennt.
 
 ## Icons

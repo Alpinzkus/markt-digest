@@ -73,6 +73,15 @@ python3 tools/deepdive_pool.py reject <id-oder-url> --reason "…"
 
 Rastert `icons/icon.svg` und `icons/icon-maskable.svg` mit Chrome headless in alle PNG-Grössen ([01-architektur.md](01-architektur.md)).
 
+## Breaking News veröffentlichen: `tools/publish_breaking.py`
+
+```
+python3 tools/publish_breaking.py --headline "…" --what "…" --why "…" --source-url https://… [--image-url … --image-alt "…"] [--hours 24]
+python3 tools/publish_breaking.py --entry meldung.json | --list | --remove <id> | --check | --no-push | --test
+```
+
+Validiert, dedupliziert (ID/Quell-URL), schreibt `breaking.json` (und optional ein Bild nach `assets/breaking/`), committet und pusht ohne Force. `publish.py` entfernt abgelaufene Meldungen (älter als 7 Tage) mit. Felder, Sichtbarkeit, Test: [10-breaking-und-badge.md](10-breaking-und-badge.md).
+
 ## Doku-Prüfung: `tools/check_docs.py`
 
 ```

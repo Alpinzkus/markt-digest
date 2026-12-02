@@ -4,6 +4,11 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-02
 
+**Breaking News und App-Icon-Badge** ([10-breaking-und-badge.md](10-breaking-und-badge.md))
+- Breaking-News-Band direkt unter der Titelseite, vor «In diesem Heft» (Black-Swan-Kurzmeldung: was passiert ist, «Warum wichtig», Quelle, Zürcher Zeitstempel, optional Bild), plus roter Streifen oben auf der Titelseite. Daten in `breaking.json`, veröffentlicht mit `tools/publish_breaking.py` (Validierung, Dedupe, Commit, Push ohne Force). Sichtbar 24 Stunden (höchstens 48) ab `published`; die Tagesausgabe darf die Meldung regulär aufnehmen, muss aber nichts tun. Testmeldungen nur mit `?test=1`.
+- App-Icon-Badge «1» bei Neuem (neue Ausgabe oder Breaking), gelöscht beim Öffnen; Gesehen-Stand lokal. Grenzen ehrlich dokumentiert: iPhone nur nach Benachrichtigungs-Erlaubnis und nur solange die App läuft; Android hat kein `setAppBadge`; ein echtes Badge bei geschlossener App braucht Web Push, das **nicht gebaut** ist (Optionen mit Aufwand in Abschnitt 3 des Dokuments, Entscheidung beim Owner). Service Worker `md-shell-v12` (neuer Cache `md-meta`, `breaking.json` network-first, Periodic Sync `md-check`).
+- Routine «Black-Swan-Alarm»: Schritt «`publish_breaking.py` ausführen» als **geplant** dokumentiert, der Owner passt den Prompt selbst an.
+
 **Routinen-Prompts wörtlich nachgetragen**
 - Die gespeicherten Prompts der Routinen «Markt-Digest täglich» und «Black-Swan-Alarm» stehen jetzt wörtlich in `docs/routines/` (Status in `VERSIONS.json`: `wörtlich`). Einzige Änderungen am Wortlaut: Name des Lesers und der X-Lese-Verbindung generalisiert (siehe Hinweis in den Dateien).
 - Black-Swan-Kriterien, Nachrichtenformat, Zeitplan (`0 7-23/2 * * *`, ±15 Min.) und Dedupe über `alerts.jsonl` mit dem gespeicherten Prompt abgeglichen; Rekonstruktions-Hinweise entfernt. Betriebsnotiz (zusätzliches Prüfskript, liest zusätzlich @SNB_BNS und @caixin) als eigener Abschnitt, nicht Teil des Prompts.

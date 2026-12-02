@@ -34,7 +34,7 @@ DOCS = os.path.join(ROOT, "docs")
 ROUTINES = os.path.join(DOCS, "routines")
 VERSIONS = os.path.join(ROUTINES, "VERSIONS.json")
 START, END = "<!-- PROMPT-START -->", "<!-- PROMPT-END -->"
-CODE_FILES = ["index.html", "style.css", "app.js", "sw.js", "manifest.json", "tools/publish.py", "tools/deepdive_pool.py",
+CODE_FILES = ["index.html", "style.css", "app.js", "sw.js", "manifest.json", "tools/publish.py", "tools/publish_breaking.py", "tools/deepdive_pool.py",
               "tools/original_from_x.py", "tools/original_from_web.py", "tools/make_icons.py"]
 LISTS = ["SECTIONS", "HORIZONS", "SLOTS", "IMAGE_SOURCES", "WEEK_CATEGORIES", "WEEK_STATUS", "DD_TYPES"]
 

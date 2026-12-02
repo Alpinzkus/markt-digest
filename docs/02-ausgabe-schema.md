@@ -81,6 +81,10 @@ Regeln (alles wird geprüft):
 - `deep_dive` ist Pflicht bei Ausgaben mit Zürcher Datum Samstag oder Sonntag, sonst optional ([06-deep-dive.md](06-deep-dive.md)). Mit Deep Dive darf die Titelgeschichte (`lead`) auch in `cover_lines` stehen.
 - `items[].og_url` bei Nicht-X-Quellen: URL des Artikels, daraus holt `publish.py` das `og:image`.
 
+## Breaking-News-Meldungen
+
+Eigenes, kleines Schema in `breaking.json`, nicht Teil der Ausgabe: [10-breaking-und-badge.md](10-breaking-und-badge.md).
+
 ## Non-X-Quellen (Web)
 
 Das Schema akzeptiert beliebige http(s)-Quellen; `tweets` darf leer bleiben. Die Item-Felder für Web-Meldungen stehen in [04-quellen.md](04-quellen.md) (Abschnitt «Web-Quellen»).

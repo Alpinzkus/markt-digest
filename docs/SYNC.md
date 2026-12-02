@@ -11,6 +11,7 @@ Ziel: Die Doku beschreibt immer den **tatsächlichen** Stand. Nichts darf nur im
 | `sw.js` (Cache-Version, Shell-Dateien) | [01-architektur.md](01-architektur.md) (Version `md-shell-vN`), Changelog |
 | `app.js`, `style.css`, `index.html`, `manifest.json`, Icons | [01-architektur.md](01-architektur.md), [kartenformat.md](kartenformat.md), Changelog |
 | Schema, Validierung in `publish.py` | [02-ausgabe-schema.md](02-ausgabe-schema.md), [05](05-wochenvorschau.md) oder [06](06-deep-dive.md), [07-werkzeuge.md](07-werkzeuge.md), Changelog |
+| Breaking-Band, `breaking.json`, `publish_breaking.py`, Badge-Logik | [10-breaking-und-badge.md](10-breaking-und-badge.md), [07-werkzeuge.md](07-werkzeuge.md), [routines/black-swan-alarm.md](routines/black-swan-alarm.md), Changelog |
 | Rubriken, Filter, Regeln des Owners | [03-inhaltsregeln.md](03-inhaltsregeln.md), betroffene Routine-Prompts, Changelog |
 | Quellen (neu, entfernt, nicht freigegeben) | [04-quellen.md](04-quellen.md), Routine-Prompts, Changelog |
 | Wochenvorschau-Logik | [05-wochenvorschau.md](05-wochenvorschau.md) |

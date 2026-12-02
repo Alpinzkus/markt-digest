@@ -1,6 +1,6 @@
 # Markt-Digest: Dokumentation
 
-Diese Dokumentation beschreibt die **gesamte Logik** des Markt-Digest: die App, das Datenmodell, die Inhaltsregeln, die Quellen, die Wochenvorschau, den Wochenend-Deep-Dive, die Werkzeuge und die beiden geplanten Routinen. Sie ist so geschrieben, dass eine neue Betreiberin oder ein neuer Bot den Digest allein aus diesem Ordner wieder aufbauen und weiterführen kann.
+Diese Dokumentation beschreibt die **gesamte Logik** des Markt-Digest: die App, das Datenmodell, die Inhaltsregeln, die Quellen, die Wochenvorschau, den Wochenend-Deep-Dive, die Werkzeuge, das Breaking-News-Band mit App-Icon-Badge und die beiden geplanten Routinen. Sie ist so geschrieben, dass eine neue Betreiberin oder ein neuer Bot den Digest allein aus diesem Ordner wieder aufbauen und weiterführen kann.
 
 **Sprache:** Deutsch, Schweizer Rechtschreibung (ss statt ß). **Zeiten:** immer Europe/Zurich, mit Zonenangabe.
 
@@ -21,6 +21,7 @@ Diese Dokumentation beschreibt die **gesamte Logik** des Markt-Digest: die App, 
 | [07-werkzeuge.md](07-werkzeuge.md) | `publish.py`, `deepdive_pool.py`, Konverter, Icon-Skript, `check_docs.py` |
 | [08-routinen.md](08-routinen.md) und [routines/](routines/) | Die beiden geplanten Routinen mit Zeitplan und Prompts |
 | [09-changelog.md](09-changelog.md) | Änderungs- und Entscheidungsprotokoll mit Datum |
+| [10-breaking-und-badge.md](10-breaking-und-badge.md) | Breaking-News-Band (Black-Swan-Kurzmeldung), `breaking.json`, `publish_breaking.py`, App-Icon-Badge, Push-Optionen |
 | [kartenformat.md](kartenformat.md) | Seiten- und Kartenformat (Titelseite, Karte, Impact-Zeile; Ursprung der Canvas-Variante) |
 | [SYNC.md](SYNC.md) | Anti-Drift-Regeln |
 

@@ -7,6 +7,8 @@ Zwei geplante Routinen betreiben den Digest. Ihre Prompts liegen als Dateien in 
 | Markt-Digest täglich | täglich 07:00 (`0 7 * * *`), flexibel ±15 Min. | [routines/markt-digest-taeglich.md](routines/markt-digest-taeglich.md) | Eine Ausgabe pro Tag recherchieren, veröffentlichen, 1–2 Zeilen plus Direktlink senden |
 | Black-Swan-Alarm | alle 2 Stunden von 07:00 bis 23:00 (`0 7-23/2 * * *`), flexibel ±15 Min. | [routines/black-swan-alarm.md](routines/black-swan-alarm.md) | Nur bei echten Black-Swan-Ereignissen kurz alarmieren; sonst still |
 
+**Geplant (Stand 2. Dez. 2026):** Der Alarm soll bei einem bestätigten Black Swan zuerst `tools/publish_breaking.py` ausführen, damit die Kurzmeldung sofort als Breaking-Band in der App steht ([10-breaking-und-badge.md](10-breaking-und-badge.md)). Der Owner passt den gespeicherten Prompt dafür selbst an; bis dahin ist der Schritt nur dokumentiert. Die Tagesroutine muss nichts Neues tun.
+
 ## Gemeinsame Regeln
 
 - **X nur lesend:** Nie posten, liken, antworten, reposten oder Direktnachrichten senden; keine Browser-Sitzungen von X. Gelesen wird über öffentliche X-Lesetools (Namespace `x`) oder eine freigegebene Lese-Verbindung (Name der Verbindung bewusst nicht dokumentiert). Vor X-Aufrufen das Skill `x-api-mcp-guide` lesen.

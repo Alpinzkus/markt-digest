@@ -776,6 +776,29 @@ def prune(today):
     return removed
 
 
+def prune_breaking():
+    """Drop breaking.json items that expired more than 7 days ago (and their images). See tools/publish_breaking.py."""
+    path = os.path.join(ROOT, "breaking.json")
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    cutoff = dt.datetime.now(ZoneInfo("Europe/Zurich")) - dt.timedelta(days=7)
+    gone = [i for i in data.get("items", []) if dt.datetime.fromisoformat(i["expires"]) < cutoff]
+    if gone:
+        data["items"] = [i for i in data["items"] if i not in gone]
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        for i in gone:
+            d = os.path.join(ASSETS, "breaking")
+            if os.path.isdir(d):
+                for fn in os.listdir(d):
+                    if fn.rsplit(".", 1)[0] == i["id"]:
+                        os.remove(os.path.join(d, fn))
+    return [i["id"] for i in gone]
+
+
 def record_sent(dd, ed):
     """Remember the deep dive URL in sent.jsonl (dedupe store of the routine). Idempotent per edition."""
     rows = []
@@ -881,6 +904,9 @@ def main():
         mark_pool_used(dd, ed)
     today = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(ZoneInfo("Europe/Zurich")).date()
     removed = prune(today)
+    removed_breaking = prune_breaking()
+    if removed_breaking:
+        print(f"pruned breaking items: {removed_breaking}")
     index = rebuild_index()
     print(f"wrote editions/{ed_id}.json{' (unlisted preview, open with ?e=' + ed_id + ')' if ed['unlisted'] else ''}; week file: {wk_path}; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
     if a.no_push:

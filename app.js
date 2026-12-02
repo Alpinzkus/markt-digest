@@ -25,7 +25,7 @@
   var $main = document.getElementById("main");
   var $tabs = document.getElementById("tabs");
   var $newbar = document.getElementById("newbar");
-  var state = { index: null, current: null, edition: null, open: {} };
+  var state = { index: null, current: null, edition: null, open: {}, breaking: [] };
   var spy = null;
 
   /* ---------- helpers ---------- */
@@ -563,10 +563,11 @@
       story
     ]));
 
-    var cover = h("section", { class: "cover", id: "titelblatt", "aria-label": "Titelseite" }, [hero]);
+    var cover = h("section", { class: "cover", id: "titelblatt", "aria-label": "Titelseite" }, [h("div", { class: "bk-strip-slot", id: "breaking-strip" }), hero]);
     if (ed.notice) {
       cover.appendChild(h("div", { class: "notice" }, [h("div", {}, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })])]));
     }
+    cover.appendChild(h("div", { class: "breaking-slot", id: "breaking-slot" }));
     var wa = ed.week_ahead || null;
     var lines = (ed.cover_lines || []).filter(function (l) { return byId[l.item]; });
     if (lines.length) {
@@ -615,6 +616,119 @@
     measure();
     setupSpy((dd ? [{ sec: { id: DD_ID } }] : []).concat(groups, wa ? [{ sec: { id: WEEK_ID } }] : []), chipEls);
     document.title = ("Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot })).trim();
+    renderBreaking();
+    afterView();
+  }
+
+  /* ---------- Breaking News (breaking.json): band directly under the cover, before "In diesem Heft" ---------- */
+  var TEST_MODE = /[?&]test=1\b/.test(location.search);
+  function breakingActive() {
+    var now = Date.now();
+    return (state.breaking || []).filter(function (i) {
+      return Date.parse(i.expires) > now && Date.parse(i.published) <= now + 60000 && (!i.test || TEST_MODE);
+    }).sort(function (a, b) { return Date.parse(b.published) - Date.parse(a.published); }).slice(0, 3);
+  }
+  function bkTime(iso) {
+    try {
+      return new Date(iso).toLocaleString("de-CH", { timeZone: "Europe/Zurich", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) + " Uhr (Zürich)";
+    } catch (e) { return iso; }
+  }
+  function breakingCard(it) {
+    var img = it.image && it.image.src ? h("div", { class: "bk-fig" }, [h("img", { src: it.image.src, alt: it.image.alt || "", loading: "eager", decoding: "async", style: "aspect-ratio:" + (it.image.ratio || "16/9") }), it.image.caption ? h("div", { class: "cap", text: it.image.caption }) : null]) : null;
+    return h("article", { class: "bk" + (img ? " has-img" : ""), "aria-label": "Breaking News" }, [
+      h("div", { class: "bk-main" }, [
+        h("div", { class: "bk-head" }, [
+          h("span", { class: "bk-pill" }, [h("span", { class: "bk-dot", "aria-hidden": "true" }), "Breaking News"]),
+          it.test ? h("span", { class: "bk-test", text: "Test" }) : null,
+          h("time", { class: "bk-time", datetime: it.published, text: bkTime(it.published) })
+        ]),
+        h("h2", { class: "bk-h", text: it.headline }),
+        h("p", { class: "bk-what", text: it.what }),
+        h("p", { class: "bk-why" }, [h("b", { text: "Warum wichtig: " }), it.why]),
+        it.source && it.source.url ? h("a", { class: "bk-src", href: safeUrl(it.source.url), target: "_blank", rel: "noopener noreferrer" }, ["Quelle: " + (it.source.site || it.source.title) + " ↗"]) : null
+      ]),
+      img
+    ]);
+  }
+  function renderBreaking() {
+    var slot = document.getElementById("breaking-slot");
+    if (!slot) return;
+    var newest = state.index && state.index.editions[0] && state.index.editions[0].id;
+    var items = state.current === newest ? breakingActive() : [];
+    var sig = items.map(function (i) { return i.id; }).join("|");
+    if (slot.getAttribute("data-sig") === sig) return;
+    slot.setAttribute("data-sig", sig);
+    slot.textContent = "";
+    items.forEach(function (i) { slot.appendChild(breakingCard(i)); });
+    /* thin red strip above the cover: Breaking is visible at the very top, tapping jumps to the band */
+    var strip = document.getElementById("breaking-strip");
+    if (strip) {
+      strip.textContent = "";
+      if (items.length) strip.appendChild(h("button", { type: "button", class: "bk-strip", onclick: function () { scrollToId("breaking-slot"); } }, [
+        h("span", { class: "bk-dot", "aria-hidden": "true" }), h("b", { text: "Breaking News" }), h("span", { class: "bk-strip-t", text: items[0].headline }), h("span", { class: "bk-strip-go", text: "↓" })
+      ]));
+    }
+    measure();
+  }
+  function loadBreaking() {
+    return fetchJson("breaking.json").then(function (b) { state.breaking = (b && b.items) || []; }).catch(function () { /* offline or absent: keep what we have */ });
+  }
+
+  /* ---------- "something new" badge on the app icon (Badging API) ----------
+     Unread = the newest edition or an active breaking item the reader has not seen yet. Seen state lives in localStorage
+     (page) and in Cache Storage "md-meta" (service worker, for periodic background sync). Without Web Push the badge can only be
+     set while the page or the service worker runs; see docs/10-breaking-und-badge.md. */
+  var SEEN_KEY = "md-seen";
+  function readSeen() { try { return JSON.parse(localStorage.getItem(SEEN_KEY)) || null; } catch (e) { return null; } }
+  function newestId() { return state.index && state.index.editions[0] && state.index.editions[0].id; }
+  function unreadNow() {
+    var seen = readSeen();
+    if (!seen) return false; /* first run: nothing is "new" yet */
+    var n = newestId();
+    if (n && seen.edition !== n) return true;
+    return breakingActive().some(function (i) { return !i.test && (seen.breaking || []).indexOf(i.id) < 0; });
+  }
+  function saveSeen() {
+    var seen = { edition: newestId() || null, breaking: breakingActive().map(function (i) { return i.id; }), at: new Date().toISOString() };
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
+    if (window.caches) caches.open("md-meta").then(function (c) { return c.put("seen.json", new Response(JSON.stringify(seen), { headers: { "content-type": "application/json" } })); }).catch(function () {});
+  }
+  function setBadge(on) {
+    try {
+      if (on && navigator.setAppBadge) navigator.setAppBadge(1).catch(function () {});
+      else if (!on && navigator.clearAppBadge) navigator.clearAppBadge().catch(function () {});
+    } catch (e) {}
+  }
+  /* Called after every render and every refresh: reading the newest edition marks everything as seen. */
+  function afterView() {
+    if (document.visibilityState !== "visible") return;
+    if (!readSeen() || (state.current === newestId() && state.edition)) saveSeen();
+    setBadge(false);
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") setBadge(unreadNow());
+    else afterView();
+  });
+
+  /* Enable the badge: iOS shows badges only after notification permission; Android shows a dot only for notifications. */
+  var $badgeBtn = document.getElementById("badge-btn");
+  function standalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
+  function offerBadge() {
+    if (!$badgeBtn || !("Notification" in window) || !standalone() || Notification.permission !== "default") return;
+    $badgeBtn.hidden = false;
+    $badgeBtn.onclick = function () {
+      Notification.requestPermission().then(function (p) {
+        $badgeBtn.hidden = true;
+        if (p === "granted") registerPeriodicCheck();
+      }).catch(function () {});
+    };
+  }
+  function registerPeriodicCheck() {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.ready.then(function (reg) {
+      if (!reg.periodicSync) return;
+      return reg.periodicSync.register("md-check", { minInterval: 6 * 3600 * 1000 });
+    }).catch(function () {});
   }
 
   /* Warm the cache with every image of the open edition so it can be read offline. */
@@ -675,7 +789,7 @@
   }
 
   function loadIndex() {
-    return fetchJson("index.json").then(function (idx) {
+    return Promise.all([fetchJson("index.json"), loadBreaking()]).then(function (r) { return r[0]; }).then(function (idx) {
       var firstLoad = !state.index;
       var prevNewest = state.index && state.index.editions[0] && state.index.editions[0].id;
       state.index = idx;
@@ -688,6 +802,8 @@
         return show(start, false).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start)); });
       }
       renderTabs();
+      renderBreaking();
+      if (document.visibilityState !== "visible") setBadge(unreadNow()); else afterView();
       if (newest && prevNewest && newest !== prevNewest && state.current !== newest) {
         $newbar.hidden = false;
         document.getElementById("newbar-btn").onclick = function () { $newbar.hidden = true; show(newest, true); };
@@ -698,6 +814,10 @@
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible" && state.index) loadIndex().catch(function () {});
   });
+  /* Breaking should show up without a manual reload: refresh every 3 minutes while the app is open. */
+  setInterval(function () { if (state.index) loadIndex().catch(function () {}); }, 3 * 60 * 1000);
+  offerBadge();
+  if ("Notification" in window && Notification.permission === "granted") registerPeriodicCheck();
 
   /* ---------- install button + service worker ---------- */
   var deferred = null, $install = document.getElementById("install");

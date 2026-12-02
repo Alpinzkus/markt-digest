@@ -24,6 +24,19 @@ Dedupe: Überspringe Ereignisse, die bereits in /home/box/agent-data/news-bot/al
 Ergebnis: Nur bei einem echten Black Swan WakeParent aufrufen mit einem kurzen Alarm (was passiert ist, eine Zeile "Warum wichtig", Link zum Quell-Post, ggf. Pfad zu einem informativen Chart), damit er dem Leser im Chat zugestellt wird. Wenn nichts dergleichen passiert ist, still beenden und nichts senden.
 <!-- PROMPT-END -->
 
+## Geplante Ergänzung: Breaking-Band in der App (noch nicht im gespeicherten Prompt)
+
+**Status: geplant.** Der Owner ergänzt den gespeicherten Prompt selbst; dieser Abschnitt gehört **nicht** zum gehashten Prompt-Text. Neuer Schritt nach einem bestätigten Alarm und **vor** der Zustellung im Chat:
+
+```
+python3 /home/box/agent-data/news-bot/app/tools/publish_breaking.py \
+  --headline "<sachlicher Titel, 8–120 Zeichen>" --what "<was passiert ist, 20–400 Zeichen>" \
+  --why "<eine Zeile Warum wichtig>" --source-url "<Link zum Quell-Post>" --source-site X \
+  [--image-url "<Bild-URL>" --image-alt "<Bildbeschreibung>"] [--hours 24]
+```
+
+Bei «SKIPPED duplicate» (gleiche Quelle schon veröffentlicht) nichts weiter tun. Der Chat-Alarm kann auf die App verweisen. Schema, Sichtbarkeit und Test: [../10-breaking-und-badge.md](../10-breaking-und-badge.md).
+
 ## Betriebsnotiz
 
 Die Routine läuft inzwischen zusätzlich über ein gespeichertes Prüfskript: Schlüsselwort-Suche in den Kernquellen und in X-News, gesehene IDs merken, Fehler und Rate-Limits abfangen, Dedupe-Status nur nach einem erfolgreichen Lauf nachführen. Das Skript liest zusätzlich @SNB_BNS und @caixin. Diese Betriebsnotiz ist **kein** Bestandteil des gespeicherten Prompts.
