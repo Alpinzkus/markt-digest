@@ -795,6 +795,19 @@ def record_sent(dd, ed):
         f.write("\n".join(rows) + "\n")
 
 
+def mark_pool_used(dd, ed):
+    """Mark the deep dive as verwendet in the persistent candidate pool. Failures are warnings, never block a publish."""
+    try:
+        tools_dir = os.path.dirname(os.path.abspath(__file__))
+        if tools_dir not in sys.path:
+            sys.path.insert(0, tools_dir)
+        import deepdive_pool
+        deepdive_pool.mark_used(dd["url"], ed["id"])
+        print(f"IMAGES: deep_dive pool: marked {dd['url']} as verwendet in {ed['id']}")
+    except Exception as e:
+        print(f"WARN deepdive pool: could not mark used: {e}", file=sys.stderr)
+
+
 def git(*args, check=True):
     return subprocess.run(["git", "-C", ROOT, *args], check=check, text=True, capture_output=True)
 
@@ -848,6 +861,7 @@ def main():
     wk_path = "unchanged (preview)" if ed["unlisted"] else write_week_canonical(ed["week_ahead"], monday)
     if dd and not ed["unlisted"]:
         record_sent(dd, ed)
+        mark_pool_used(dd, ed)
     today = dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(ZoneInfo("Europe/Zurich")).date()
     removed = prune(today)
     index = rebuild_index()
