@@ -108,7 +108,20 @@
   addEventListener("resize", measure);
 
   /* ---------- tabs ---------- */
+  /* The edition tabs live in the top bar, which scrolls away. Never call
+     Element.scrollIntoView on a tab: that scrolls the window to bring the bar
+     back, which jumps the reader to the start. Only adjust $tabs.scrollLeft. */
+  function scrollTabsHorizontally(btn) {
+    if (!btn || !$tabs) return;
+    var cr = $tabs.getBoundingClientRect(), br = btn.getBoundingClientRect();
+    var delta = (br.left + br.right) / 2 - (cr.left + cr.right) / 2;
+    if (Math.abs(delta) >= 1) $tabs.scrollLeft += delta;
+  }
   function renderTabs() {
+    if (!state.index) return;
+    var sig = state.index.editions.map(function (e) { return e.id + "\t" + tabText(e); }).join("|") + "#" + state.current;
+    if ($tabs.getAttribute("data-sig") === sig) return;
+    $tabs.setAttribute("data-sig", sig);
     $tabs.textContent = "";
     state.index.editions.forEach(function (e) {
       var active = e.id === state.current;
@@ -118,8 +131,7 @@
         onclick: function () { show(e.id, true); }
       }));
     });
-    var act = $tabs.querySelector('[aria-current="true"]');
-    if (act && act.scrollIntoView) act.scrollIntoView({ block: "nearest", inline: "center" });
+    scrollTabsHorizontally($tabs.querySelector('[aria-current="true"]'));
   }
 
   /* ---------- rendering ---------- */
@@ -657,6 +669,9 @@
     var items = state.current === newest ? breakingActive() : [];
     var sig = items.map(function (i) { return i.id; }).join("|");
     if (slot.getAttribute("data-sig") === sig) return;
+    /* Keep the same content under the finger when the band or strip is inserted or removed. */
+    var anchor = document.getElementById("secnav") || slot.nextElementSibling;
+    var before = (window.scrollY > 40 && anchor) ? anchor.getBoundingClientRect().top : null;
     slot.setAttribute("data-sig", sig);
     slot.textContent = "";
     items.forEach(function (i) { slot.appendChild(breakingCard(i)); });
@@ -669,6 +684,10 @@
       ]));
     }
     measure();
+    if (before != null && anchor) {
+      var delta = anchor.getBoundingClientRect().top - before;
+      if (Math.abs(delta) >= 1) scrollTo(0, (window.scrollY || 0) + delta);
+    }
   }
   function loadBreaking() {
     return fetchJson("breaking.json").then(function (b) { state.breaking = (b && b.items) || []; }).catch(function () { /* offline or absent: keep what we have */ });
@@ -748,6 +767,46 @@
     if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 4000 }); else setTimeout(run, 1500);
   }
 
+  /* ---------- scroll position (survives a mid-read refresh or iOS PWA resume) ---------- */
+  var SCROLL_KEY = "md-scroll";
+  var scrollTimer = null;
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  function saveScroll() {
+    if (!state.current) return;
+    var rec = { e: state.current, y: window.scrollY || 0 };
+    if (readerEl) {
+      var box = readerEl.querySelector(".rd-scroll");
+      rec.rd = box ? box.scrollTop : 0;
+    }
+    try { sessionStorage.setItem(SCROLL_KEY, JSON.stringify(rec)); } catch (e) {}
+  }
+  function saveScrollSoon() {
+    if (scrollTimer) return;
+    scrollTimer = setTimeout(function () { scrollTimer = null; saveScroll(); }, 400);
+  }
+  function readScroll() {
+    try { return JSON.parse(sessionStorage.getItem(SCROLL_KEY) || "null"); } catch (e) { return null; }
+  }
+  function midRead() {
+    if ((window.scrollY || 0) > 40) return true;
+    var rec = readScroll();
+    return !!(rec && rec.y > 40);
+  }
+  function restoreScroll(id) {
+    var rec = readScroll();
+    if (!rec || rec.e !== id || typeof rec.y !== "number" || rec.y < 1) return false;
+    var y = rec.y;
+    var apply = function () { if (Math.abs((window.scrollY || 0) - y) > 1) scrollTo(0, y); };
+    apply();
+    requestAnimationFrame(function () { apply(); requestAnimationFrame(apply); });
+    setTimeout(apply, 120);
+    setTimeout(apply, 400);
+    return true;
+  }
+  addEventListener("scroll", saveScrollSoon, { passive: true });
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveScroll(); });
+  addEventListener("pagehide", saveScroll);
+
   /* ---------- navigation ---------- */
   function show(id, push) {
     closeReader();
@@ -756,7 +815,10 @@
     $main.setAttribute("aria-busy", "true");
     return fetchJson("editions/" + id + ".json").then(function (ed) {
       if (state.current !== id) return;
-      state.edition = ed; render(); scrollTo(0, 0); prefetchImages(ed);
+      state.edition = ed; render();
+      if (push) { scrollTo(0, 0); saveScroll(); }
+      else if (!restoreScroll(id)) scrollTo(0, 0);
+      prefetchImages(ed);
       if (push) history.pushState({ e: id }, "", "?e=" + encodeURIComponent(id));
     }).catch(function () {
       $main.textContent = "";
@@ -814,8 +876,12 @@
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible" && state.index) loadIndex().catch(function () {});
   });
-  /* Breaking should show up without a manual reload: refresh every 3 minutes while the app is open. */
-  setInterval(function () { if (state.index) loadIndex().catch(function () {}); }, 3 * 60 * 1000);
+  /* Breaking should show up without a manual reload: refresh every 3 minutes while the app is open.
+     The refresh must never rebuild the edition or reset scroll. */
+  setInterval(function () {
+    if (document.visibilityState === "visible" && state.index) loadIndex().catch(function () {});
+  }, 3 * 60 * 1000);
+  window.__mdRefresh = function () { return state.index ? loadIndex() : Promise.resolve(); };
   offerBadge();
   if ("Notification" in window && Notification.permission === "granted") registerPeriodicCheck();
 
@@ -829,8 +895,46 @@
     deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; $install.hidden = true; });
   });
   addEventListener("appinstalled", function () { $install.hidden = true; });
+  /* Service Worker: a new version must not reload the page mid-read.
+     First install activates immediately. An update waits: on a cold start at
+     the top it applies once, otherwise a small «Neue Version» hint lets the
+     reader tap when ready. */
+  function offerShellUpdate(reg) {
+    var bar = document.getElementById("swbar");
+    if (!bar) return;
+    bar.hidden = false;
+    var btn = document.getElementById("swbar-btn");
+    if (!btn) return;
+    btn.onclick = function () { applyWaitingWorker(reg, true); };
+  }
+  function applyWaitingWorker(reg, fromTap) {
+    var w = reg && reg.waiting;
+    if (!w) { if (fromTap) location.reload(); return; }
+    var once = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (once) return; once = true; location.reload();
+    });
+    w.postMessage("md-skip-waiting");
+    setTimeout(function () { if (!once && fromTap) location.reload(); }, 1500);
+  }
+  function watchServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.register("sw.js").then(function (reg) {
+      var consider = function () {
+        if (!reg.waiting || !navigator.serviceWorker.controller) return;
+        if (midRead()) offerShellUpdate(reg);
+        else applyWaitingWorker(reg, false);
+      };
+      consider();
+      reg.addEventListener("updatefound", function () {
+        var inst = reg.installing;
+        if (!inst) return;
+        inst.addEventListener("statechange", function () { if (inst.state === "installed") consider(); });
+      });
+    }).catch(function () {});
+  }
   if ("serviceWorker" in navigator) {
-    addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    addEventListener("load", watchServiceWorker);
   }
 
   loadIndex().catch(function () {

@@ -58,6 +58,8 @@ a { color: var(--link); }
 .tabs button[aria-current="true"] { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
 .newbar { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom)); display: flex; gap: 12px; align-items: center; background: var(--accent); color: var(--accent-text); border-radius: 999px; padding: 8px 8px 8px 16px; font-size: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.28); white-space: nowrap; }
 .newbar button { background: var(--bg); color: var(--text); border: none; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+.swbar { background: var(--card); color: var(--text); border: 1px solid var(--border); box-shadow: 0 6px 24px rgba(0,0,0,.18); }
+.newbar:not([hidden]) ~ .swbar { bottom: calc(64px + env(safe-area-inset-bottom)); }
 
 /* ---------- Titelseite (cover) ---------- */
 .cover { background: var(--bg); }

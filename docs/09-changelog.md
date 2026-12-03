@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verlauf des Repos. Vor dem 2. Dez. 2026 existierte der Digest bereits als Canvas-Seite mit zwei Ausgaben pro Tag (07:00 und 19:00); die PWA kam am 2. Dez. 2026 dazu.
 
+## 2026-12-03
+
+**Scrollsprung während des Lesens behoben** (`md-shell-v13`)
+- Ursache: Die Ausgabentabs sitzen in der Topbar, die beim Lesen wegscrollt. Der Hintergrund-Abruf (alle 3 Minuten und beim Zurückkehren in den Vordergrund) hat die Tabs neu gezeichnet und `scrollIntoView` auf dem aktiven Tab aufgerufen; der Browser hat die Seite daraufhin an den Anfang geholt. Zusätzlich hat ein Wiederanlauf der installierten App (typisch auf dem iPhone) die Ausgabe oben neu geöffnet, weil die Position nicht gemerkt wurde.
+- Korrektur: Hintergrund-Abrufe zeichnen die Ausgabe nicht neu und setzen den Scroll nicht zurück; Tabs werden nur noch horizontal im Tab-Band verschoben; das Breaking-Band wird nur bei geänderten Daten eingesetzt und hält den sichtbaren Text fest; die Leseposition wird in `sessionStorage` gehalten und nach einem Neuladen oder Wiederanlauf wiederhergestellt. Ein Service-Worker-Update lädt die Seite nicht mehr automatisch mitten im Lesen (Hinweis «Neue Version bereit», oder Übernahme beim nächsten Öffnen oben auf der Seite).
+- Prüfung mit Playwright (mobiles Viewport, `tools/test_scroll.mjs`): nach dem Runterscrollen bleiben Aktualisieren, geänderte `breaking.json`, `visibilitychange` und ein wartender Service Worker ohne Sprung; die gemerkte Position übersteht ein Neuladen.
+
 ## 2026-12-02
 
 **Black-Swan-Routine: Breaking News ist aktiv**

@@ -91,6 +91,15 @@ python3 tools/check_docs.py --record routines/markt-digest-taeglich.md --status 
 
 Prüft: (1) SW-Cache-Version steht in der Doku, (2) alle Schema-Schlüssel, Rubriken, Horizonte, Kategorien, Status und Deep-Dive-Typen aus `publish.py` kommen in der Doku vor, (3) jedes Skript in `tools/` ist hier erwähnt, (4) der Prompt-Text jeder Routine in `docs/routines/` stimmt mit dem in `routines/VERSIONS.json` festgehaltenen Hash überein (und warnt, solange der Prompt nur «rekonstruiert» statt «wörtlich» ist), (5) Code neuer als Doku (Git-Zeitstempel), (6) keine E-Mail-Adressen in der Doku. `publish.py --check` ruft die Prüfung auf und gibt nur Warnungen aus; ein Fehler der Doku-Prüfung blockiert **nie** eine Veröffentlichung. Optionaler Git-Hook: `tools/githooks/pre-commit` (warnt nur; Aktivierung `git config core.hooksPath tools/githooks`).
 
+
+## Scroll-Regression: `tools/test_scroll.mjs`
+
+```
+node tools/test_scroll.mjs
+```
+
+Braucht Playwright und Chrome. Startet einen lokalen Server (kein Push, keine Änderung an der produktiven `breaking.json`) und prüft im mobilen Viewport (~390×844), dass ein Hintergrund-Abruf, ein neues Breaking-Band, `visibilitychange` und ein Service-Worker-Update die Leseposition nicht an den Anfang setzen und dass ein Neuladen die gemerkte Position wiederherstellt.
+
 Regeln zur Pflege: [SYNC.md](SYNC.md).
 
 ## Nicht im Repo (Betriebsrechner)

@@ -81,7 +81,7 @@ Der gespeicherte Prompt der Routine «Black-Swan-Alarm» verlangt bei einem best
 Die App merkt sich, was der Leser zuletzt gesehen hat («seen»: neueste Ausgabe und sichtbare Meldungen; `localStorage` `md-seen` und Cache `md-meta`). **Ungelesen** heisst: es gibt eine neuere Ausgabe oder eine aktive Breaking-Meldung, die nicht gesehen wurde. Der Erststart gilt nie als ungelesen.
 
 - Geht die App in den Hintergrund und ist etwas ungelesen, setzt sie `navigator.setAppBadge(1)`; beim Öffnen (und sobald die neueste Ausgabe samt Meldungen gesehen ist) `clearAppBadge()`.
-- Während die App offen ist, prüft sie alle 3 Minuten und beim Zurückkehren in den Vordergrund, ob Neues da ist (Hinweis «Neue Ausgabe verfügbar» wie bisher; Breaking erscheint ohne Neuladen).
+- Während die App offen ist, prüft sie alle 3 Minuten und beim Zurückkehren in den Vordergrund, ob Neues da ist (Hinweis «Neue Ausgabe verfügbar» wie bisher; Breaking erscheint ohne Neuladen). Dieser Abruf darf die Leseposition nicht zurücksetzen und die Ausgabe nicht neu zeichnen: das Breaking-Band und der rote Streifen werden nur eingesetzt, wenn sich die sichtbaren Meldungen wirklich geändert haben, und halten den bereits sichtbaren Text fest.
 - Ein Knopf «Badge aktivieren» (nur in der installierten App und solange die Benachrichtigungs-Erlaubnis noch offen ist) fragt die Benachrichtigungs-Erlaubnis an. Er ist nötig, weil iOS Badges nur nach dieser Erlaubnis zeigt. Nach Erlaubnis meldet die App zusätzlich einen Periodic Background Sync (`md-check`, mindestens alle 6 Stunden) beim Service Worker an.
 - Der Service Worker (`mdCheck()` in `sw.js`) vergleicht im Hintergrund `index.json` und `breaking.json` mit dem «seen»-Stand, setzt wo möglich das Badge und zeigt bei erteilter Erlaubnis eine lautlose lokale Benachrichtigung (ein Tipp öffnet die App).
 
@@ -110,6 +110,6 @@ Entscheidung offen beim Owner: Option A braucht keine neuen Konten, aber die Sub
 
 ## 4. Technische Einzelheiten
 
-- `sw.js`: `breaking.json` wie `index.json` network-first (kein HTTP-Cache); neuer Cache `md-meta` (Seen-Stand) wird beim Aktivieren **nicht** gelöscht; Handler `periodicsync` (Tag `md-check`) und `notificationclick`.
-- `app.js`: Rendering des Bands in `renderBreaking()`, Filter `breakingActive()` (nicht abgelaufen, nicht in der Zukunft, Testmeldungen nur mit `?test=1`, höchstens 3), Seen-/Badge-Logik, 3-Minuten-Poll.
+- `sw.js`: `breaking.json` wie `index.json` network-first (kein HTTP-Cache); neuer Cache `md-meta` (Seen-Stand) wird beim Aktivieren **nicht** gelöscht; Handler `periodicsync` (Tag `md-check`) und `notificationclick`. Eine neue Shell (`md-shell-v13`) aktiviert sich nicht mitten im Lesen: Erstinstallation sofort, Updates über den Hinweis «Neue Version bereit» oder beim nächsten Öffnen oben auf der Seite (`postMessage` `md-skip-waiting`).
+- `app.js`: Rendering des Bands in `renderBreaking()` (nur bei geändertem Inhalt, Scrollausgleich), Filter `breakingActive()` (nicht abgelaufen, nicht in der Zukunft, Testmeldungen nur mit `?test=1`, höchstens 3), Seen-/Badge-Logik, 3-Minuten-Poll ohne Neuzeichnen der Ausgabe, gemerkte Scrollposition (`md-scroll`).
 - `style.css`: Variable `--brk` (hell `#B3141F`, dunkel `#FF7B72`), Klassen `.bk-*`.

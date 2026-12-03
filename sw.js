@@ -4,7 +4,7 @@
  * - assets/* (images, immutable per edition) and icons: cache-first.
  * All paths are relative to the SW scope, so it works under /<repo>/ on GitHub Pages.
  */
-var SHELL = "md-shell-v12";
+var SHELL = "md-shell-v13";
 var META = "md-meta"; /* seen state written by the page, read here for the badge check */
 var DATA = "md-data-v1";
 var SHELL_FILES = ["./", "index.html", "style.css", "app.js", "manifest.json",
@@ -15,7 +15,14 @@ var SHELL_FILES = ["./", "index.html", "style.css", "app.js", "manifest.json",
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(SHELL).then(function (c) {
     return c.addAll(SHELL_FILES.map(function (f) { return new Request(f, { cache: "reload" }); }));
-  }).then(function () { return self.skipWaiting(); }));
+  }).then(function () {
+    /* First install: take control now. An update waits until the page posts
+       md-skip-waiting (cold start at the top, or the reader taps «Neue Version»). */
+    if (!self.registration.active) return self.skipWaiting();
+  }));
+});
+self.addEventListener("message", function (e) {
+  if (e.data === "md-skip-waiting") self.skipWaiting();
 });
 
 self.addEventListener("activate", function (e) {
