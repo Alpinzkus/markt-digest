@@ -241,7 +241,79 @@ async function main() {
     await page.close();
   });
 
-  await test("service worker update does not auto-reload mid-read", async () => {
+  await test("new edition on cold start opens at the cover", async () => {
+    const idx = JSON.parse(fs.readFileSync(path.join(ROOT, "index.json"), "utf8"));
+    const newest = idx.editions[0].id;
+    const older = (idx.editions[1] && idx.editions[1].id) || "2026-01-01-morgen";
+    const page = await ctx.newPage();
+    await page.goto(url, { waitUntil: "load", timeout: 30000 });
+    await waitEdition(page);
+    await page.evaluate(({ older, newest }) => {
+      localStorage.setItem("md-seen", JSON.stringify({ edition: older, breaking: [], at: new Date().toISOString() }));
+      sessionStorage.setItem("md-scroll", JSON.stringify({ e: older, y: 2200 }));
+    }, { older, newest });
+    await page.goto(url, { waitUntil: "load", timeout: 30000 });
+    await waitEdition(page);
+    await page.waitForTimeout(400);
+    const cur = await page.evaluate(() => window.__mdCurrent());
+    if (cur !== newest) throw new Error("expected newest edition " + newest + ", got " + cur);
+    const y = await page.evaluate(() => window.scrollY || 0);
+    if (y > 80) throw new Error("expected cover/top, scrollY=" + y);
+    await page.close();
+  });
+
+  await test("new breaking on long resume scrolls to the band", async () => {
+    writeBreaking([]);
+    const page = await ctx.newPage();
+    await page.goto(url, { waitUntil: "load", timeout: 30000 });
+    await waitEdition(page);
+    await scrollDeep(page);
+    const before = await snap(page);
+    assertNotTop("before long resume", before.y);
+    writeBreaking([activeItem()]);
+    await page.evaluate(() => window.__mdResume(35000));
+    await page.waitForTimeout(700);
+    const hasBand = await page.evaluate(() => !!document.querySelector("#breaking-slot .bk"));
+    if (!hasBand) throw new Error("breaking band did not appear on resume");
+    const top = await page.evaluate(() => {
+      const el = document.getElementById("breaking-slot");
+      return el ? el.getBoundingClientRect().top : 9999;
+    });
+    if (top > 160) throw new Error("expected to land on breaking band, slot top=" + top);
+    const y = await page.evaluate(() => window.scrollY || 0);
+    if (Math.abs(y - before.y) < 80) throw new Error("still at previous reading position, scrollY=" + y);
+    await page.close();
+    writeBreaking([]);
+  });
+
+  await test("short resume with new breaking does not jump", async () => {
+    writeBreaking([]);
+    const page = await ctx.newPage();
+    await page.goto(url, { waitUntil: "load", timeout: 30000 });
+    await waitEdition(page);
+    await scrollDeep(page);
+    const before = await snap(page);
+    assertNotTop("before short resume", before.y);
+    writeBreaking([activeItem()]);
+    await page.evaluate(() => window.__mdResume(2000));
+    await page.waitForTimeout(500);
+    const after = await snap(page);
+    assertNotTop("after short resume", after.y);
+    if (after.top != null && before.top != null) {
+      assertNear("visible content top after short resume", after.top, before.top, 8);
+    }
+    const slotTop = await page.evaluate(() => {
+      const el = document.getElementById("breaking-slot");
+      return el ? el.getBoundingClientRect().top : 0;
+    });
+    if (slotTop > -20 && slotTop < 160) throw new Error("jumped to breaking band on short resume, slot top=" + slotTop);
+    const hasStrip = await page.evaluate(() => !!document.querySelector(".bk-strip, #breaking-slot .bk"));
+    if (!hasStrip) throw new Error("expected breaking hint/band without jump");
+    await page.close();
+    writeBreaking([]);
+  });
+
+    await test("service worker update does not auto-reload mid-read", async () => {
     const page = await ctx.newPage();
     await page.goto(url, { waitUntil: "load", timeout: 30000 });
     await waitEdition(page);
@@ -256,8 +328,8 @@ async function main() {
 
     const swPath = path.join(ROOT, "sw.js");
     let sw = fs.readFileSync(swPath, "utf8");
-    if (!sw.includes('var SHELL = "md-shell-v13"')) throw new Error("expected md-shell-v13 in test copy");
-    sw = sw.replace('var SHELL = "md-shell-v13"', 'var SHELL = "md-shell-v13-test"');
+    if (!sw.includes('var SHELL = "md-shell-v14"')) throw new Error("expected md-shell-v14 in test copy");
+    sw = sw.replace('var SHELL = "md-shell-v14"', 'var SHELL = "md-shell-v14-test"');
     fs.writeFileSync(swPath, sw);
 
     await page.evaluate(async () => {

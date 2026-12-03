@@ -4,6 +4,11 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-03
 
+**Öffnen bei ungesehener Ausgabe oder Breaking News** (`md-shell-v14`)
+- Beim Öffnen und nach mindestens 30 Sekunden im Hintergrund prüft die App den Gesehen-Stand (`md-seen`, derselbe wie beim Badge). Eine ungesehene, noch gültige Breaking-Meldung öffnet die neueste Ausgabe am Breaking-Band (auch wenn zugleich eine neue Ausgabe vorliegt); eine ungesehene neue Ausgabe öffnet bei der Titelseite. Danach gilt der Inhalt als gesehen (Badge wird gelöscht). Gibt es nichts Ungesehenes, bleibt die gemerkte Leseposition.
+- Während des aktiven Lesens (3-Minuten-Abruf) und bei einem kurzen App-Wechsel kein Sprung, nur roter Streifen bzw. «Neue Ausgabe verfügbar».
+- Prüfung in `tools/test_scroll.mjs` um diese Fälle ergänzt.
+
 **Scrollsprung während des Lesens behoben** (`md-shell-v13`)
 - Ursache: Die Ausgabentabs sitzen in der Topbar, die beim Lesen wegscrollt. Der Hintergrund-Abruf (alle 3 Minuten und beim Zurückkehren in den Vordergrund) hat die Tabs neu gezeichnet und `scrollIntoView` auf dem aktiven Tab aufgerufen; der Browser hat die Seite daraufhin an den Anfang geholt. Zusätzlich hat ein Wiederanlauf der installierten App (typisch auf dem iPhone) die Ausgabe oben neu geöffnet, weil die Position nicht gemerkt wurde.
 - Korrektur: Hintergrund-Abrufe zeichnen die Ausgabe nicht neu und setzen den Scroll nicht zurück; Tabs werden nur noch horizontal im Tab-Band verschoben; das Breaking-Band wird nur bei geänderten Daten eingesetzt und hält den sichtbaren Text fest; die Leseposition wird in `sessionStorage` gehalten und nach einem Neuladen oder Wiederanlauf wiederhergestellt. Ein Service-Worker-Update lädt die Seite nicht mehr automatisch mitten im Lesen (Hinweis «Neue Version bereit», oder Übernahme beim nächsten Öffnen oben auf der Seite).

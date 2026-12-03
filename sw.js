@@ -4,7 +4,7 @@
  * - assets/* (images, immutable per edition) and icons: cache-first.
  * All paths are relative to the SW scope, so it works under /<repo>/ on GitHub Pages.
  */
-var SHELL = "md-shell-v13";
+var SHELL = "md-shell-v14";
 var META = "md-meta"; /* seen state written by the page, read here for the badge check */
 var DATA = "md-data-v1";
 var SHELL_FILES = ["./", "index.html", "style.css", "app.js", "manifest.json",

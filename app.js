@@ -700,17 +700,52 @@
   var SEEN_KEY = "md-seen";
   function readSeen() { try { return JSON.parse(localStorage.getItem(SEEN_KEY)) || null; } catch (e) { return null; } }
   function newestId() { return state.index && state.index.editions[0] && state.index.editions[0].id; }
+  function unseenBreaking() {
+    var seen = readSeen();
+    if (!seen) return [];
+    return breakingActive().filter(function (i) { return !i.test && (seen.breaking || []).indexOf(i.id) < 0; });
+  }
   function unreadNow() {
     var seen = readSeen();
     if (!seen) return false; /* first run: nothing is "new" yet */
     var n = newestId();
     if (n && seen.edition !== n) return true;
-    return breakingActive().some(function (i) { return !i.test && (seen.breaking || []).indexOf(i.id) < 0; });
+    return unseenBreaking().length > 0;
   }
-  function saveSeen() {
-    var seen = { edition: newestId() || null, breaking: breakingActive().map(function (i) { return i.id; }), at: new Date().toISOString() };
+  /* Where to land on open or a longer resume: unseen breaking (on the newest
+     edition, at the band) wins over an unseen new edition (cover / top). */
+  function unreadLanding() {
+    if (!readSeen() || !newestId()) return null;
+    if (unseenBreaking().length) return { edition: newestId(), scroll: "breaking" };
+    var seen = readSeen();
+    if (seen.edition !== newestId()) return { edition: newestId(), scroll: "top" };
+    return null;
+  }
+  function writeSeen(seen) {
     try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
     if (window.caches) caches.open("md-meta").then(function (c) { return c.put("seen.json", new Response(JSON.stringify(seen), { headers: { "content-type": "application/json" } })); }).catch(function () {});
+  }
+  function saveSeen() {
+    var seen = { edition: newestId() || null, breaking: breakingActive().filter(function (i) { return !i.test; }).map(function (i) { return i.id; }), at: new Date().toISOString() };
+    writeSeen(seen);
+  }
+  function breakingIdsInView() {
+    if (state.current !== newestId()) return [];
+    var slot = document.getElementById("breaking-slot");
+    if (!slot || !slot.querySelector(".bk")) return [];
+    var r = slot.getBoundingClientRect(), vh = window.innerHeight || 800;
+    if (r.bottom < 60 || r.top > vh - 40) return [];
+    return breakingActive().filter(function (i) { return !i.test; }).map(function (i) { return i.id; });
+  }
+  function markBreakingSeen() {
+    var prev = readSeen() || { edition: null, breaking: [] };
+    var ids = (prev.breaking || []).slice();
+    breakingActive().forEach(function (i) {
+      if (!i.test && ids.indexOf(i.id) < 0) ids.push(i.id);
+    });
+    var n = newestId();
+    writeSeen({ edition: (n && state.current === n) ? n : prev.edition, breaking: ids, at: new Date().toISOString() });
+    setBadge(false);
   }
   function setBadge(on) {
     try {
@@ -718,16 +753,19 @@
       else if (!on && navigator.clearAppBadge) navigator.clearAppBadge().catch(function () {});
     } catch (e) {}
   }
-  /* Called after every render and every refresh: reading the newest edition marks everything as seen. */
+  /* Mark as seen only what the reader has actually looked at. A new breaking
+     item arriving mid-read must stay unseen so the badge and the next open can
+     still point to it. First run marks the current state and is never "unread". */
   function afterView() {
     if (document.visibilityState !== "visible") return;
-    if (!readSeen() || (state.current === newestId() && state.edition)) saveSeen();
+    if (!readSeen()) { saveSeen(); setBadge(false); return; }
+    var prev = readSeen();
+    var seen = { edition: prev.edition || null, breaking: (prev.breaking || []).slice(), at: new Date().toISOString() };
+    if (state.current === newestId() && state.edition) seen.edition = newestId();
+    breakingIdsInView().forEach(function (id) { if (seen.breaking.indexOf(id) < 0) seen.breaking.push(id); });
+    writeSeen(seen);
     setBadge(false);
   }
-  document.addEventListener("visibilitychange", function () {
-    if (document.visibilityState === "hidden") setBadge(unreadNow());
-    else afterView();
-  });
 
   /* Enable the badge: iOS shows badges only after notification permission; Android shows a dot only for notifications. */
   var $badgeBtn = document.getElementById("badge-btn");
@@ -782,7 +820,7 @@
   }
   function saveScrollSoon() {
     if (scrollTimer) return;
-    scrollTimer = setTimeout(function () { scrollTimer = null; saveScroll(); }, 400);
+    scrollTimer = setTimeout(function () { scrollTimer = null; saveScroll(); if (document.visibilityState === "visible") afterView(); }, 400);
   }
   function readScroll() {
     try { return JSON.parse(sessionStorage.getItem(SCROLL_KEY) || "null"); } catch (e) { return null; }
@@ -804,19 +842,37 @@
     return true;
   }
   addEventListener("scroll", saveScrollSoon, { passive: true });
-  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveScroll(); });
   addEventListener("pagehide", saveScroll);
+  function scrollToBreaking() {
+    var el = document.getElementById("breaking-slot");
+    if (!el) { scrollTo(0, 0); return; }
+    var pad = 0;
+    try { pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0; } catch (e) {}
+    var apply = function () {
+      var slot = document.getElementById("breaking-slot");
+      if (!slot) return;
+      var y = Math.max(0, (window.scrollY || 0) + slot.getBoundingClientRect().top - pad);
+      scrollTo(0, y);
+    };
+    apply();
+    requestAnimationFrame(function () { apply(); requestAnimationFrame(apply); });
+    setTimeout(apply, 120);
+    setTimeout(apply, 400);
+  }
 
   /* ---------- navigation ---------- */
-  function show(id, push) {
+  function show(id, push, land) {
     closeReader();
     state.current = id; state.open = {};
     renderTabs();
     $main.setAttribute("aria-busy", "true");
+    if (push) land = land || "top";
+    land = land || "restore";
     return fetchJson("editions/" + id + ".json").then(function (ed) {
       if (state.current !== id) return;
       state.edition = ed; render();
-      if (push) { scrollTo(0, 0); saveScroll(); }
+      if (land === "breaking") { scrollToBreaking(); markBreakingSeen(); saveScroll(); }
+      else if (land === "top") { scrollTo(0, 0); saveScroll(); }
       else if (!restoreScroll(id)) scrollTo(0, 0);
       prefetchImages(ed);
       if (push) history.pushState({ e: id }, "", "?e=" + encodeURIComponent(id));
@@ -850,21 +906,52 @@
     }).catch(function () {});
   }
 
-  function loadIndex() {
+  function goToUnread(landing) {
+    if (!landing || !landing.edition) return Promise.resolve(false);
+    $newbar.hidden = true;
+    var already = state.current === landing.edition && state.edition;
+    var next = already ? Promise.resolve() : show(landing.edition, false, landing.scroll).then(function () {
+      history.replaceState({ e: landing.edition }, "", "?e=" + encodeURIComponent(landing.edition));
+    });
+    return next.then(function () {
+      if (already) {
+        renderBreaking();
+        if (landing.scroll === "breaking") scrollToBreaking();
+        else scrollTo(0, 0);
+        saveScroll();
+      }
+      if (landing.scroll === "breaking") markBreakingSeen();
+      else afterView();
+      return true;
+    });
+  }
+  var RESUME_JUMP_MS = 30000;
+  function loadIndex(opts) {
+    opts = opts || {};
     return Promise.all([fetchJson("index.json"), loadBreaking()]).then(function (r) { return r[0]; }).then(function (idx) {
       var firstLoad = !state.index;
+      var reason = opts.reason || (firstLoad ? "start" : "poll");
+      var hiddenFor = opts.hiddenFor || 0;
       var prevNewest = state.index && state.index.editions[0] && state.index.editions[0].id;
       state.index = idx;
       cleanCaches(idx);
       var newest = idx.editions[0] && idx.editions[0].id;
+      var landing = unreadLanding();
       if (firstLoad) {
         var want = new URLSearchParams(location.search).get("e");
-        var start = idx.editions.some(function (e) { return e.id === want; }) || /^\d{4}-\d{2}-\d{2}-vorschau$/.test(want || "") ? want : newest;
+        var isPreview = /^\d{4}-\d{2}-\d{2}-vorschau$/.test(want || "");
+        var start, land = "restore";
+        if (landing && !isPreview) { start = landing.edition; land = landing.scroll; }
+        else start = idx.editions.some(function (e) { return e.id === want; }) || isPreview ? want : newest;
         if (!start) { $main.textContent = "Noch keine Ausgabe vorhanden."; return; }
-        return show(start, false).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start)); });
+        return show(start, false, land).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start)); });
       }
       renderTabs();
       renderBreaking();
+      /* Jump to unseen breaking or a new edition only on a longer resume, never during an in-view poll. */
+      if (reason === "resume" && hiddenFor >= RESUME_JUMP_MS && document.visibilityState === "visible" && landing) {
+        return goToUnread(landing);
+      }
       if (document.visibilityState !== "visible") setBadge(unreadNow()); else afterView();
       if (newest && prevNewest && newest !== prevNewest && state.current !== newest) {
         $newbar.hidden = false;
@@ -873,15 +960,40 @@
     });
   }
 
+  var hiddenAt = 0, resumeLock = 0;
+  function handleResume(hiddenFor) {
+    if (Date.now() - resumeLock < 400) return Promise.resolve();
+    resumeLock = Date.now();
+    if (state.index) return loadIndex({ reason: "resume", hiddenFor: hiddenFor || 0 }).catch(function () {});
+    afterView();
+    return Promise.resolve();
+  }
   document.addEventListener("visibilitychange", function () {
-    if (document.visibilityState === "visible" && state.index) loadIndex().catch(function () {});
+    if (document.visibilityState === "hidden") {
+      hiddenAt = Date.now();
+      saveScroll();
+      setBadge(unreadNow());
+    } else {
+      var hiddenFor = hiddenAt ? Date.now() - hiddenAt : 0;
+      hiddenAt = 0;
+      handleResume(hiddenFor);
+    }
+  });
+  addEventListener("pageshow", function (e) {
+    if (!e.persisted) return;
+    var hiddenFor = hiddenAt ? Date.now() - hiddenAt : RESUME_JUMP_MS;
+    hiddenAt = 0;
+    handleResume(hiddenFor);
   });
   /* Breaking should show up without a manual reload: refresh every 3 minutes while the app is open.
-     The refresh must never rebuild the edition or reset scroll. */
+     The refresh must never rebuild the edition, reset scroll, or jump to new content. */
   setInterval(function () {
-    if (document.visibilityState === "visible" && state.index) loadIndex().catch(function () {});
+    if (document.visibilityState === "visible" && state.index) loadIndex({ reason: "poll" }).catch(function () {});
   }, 3 * 60 * 1000);
-  window.__mdRefresh = function () { return state.index ? loadIndex() : Promise.resolve(); };
+  window.__mdRefresh = function () { return state.index ? loadIndex({ reason: "poll" }) : Promise.resolve(); };
+  window.__mdResume = function (hiddenFor) { return loadIndex({ reason: "resume", hiddenFor: hiddenFor || 0 }); };
+  window.__mdCurrent = function () { return state.current; };
+
   offerBadge();
   if ("Notification" in window && Notification.permission === "granted") registerPeriodicCheck();
 
