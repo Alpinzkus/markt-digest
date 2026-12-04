@@ -24,6 +24,9 @@ Extra:
 - @jsblokland
 - @josephwang
 - @hasufl
+- @BobEUnlimited: Bob Elliott (ex-Bridgewater, Unlimited). Makro und Cross-Asset (Wachstum, AI-Capex, Öl, Konsum), eigene Einordnung statt reiner Schlagzeilen. Freigegeben 4. Dez. 2026. Hinweis: Newsletter- und Fondswerbung, vereinzelt lockere Posts.
+- @JavierBlas: Javier Blas (Bloomberg). Energie und Rohstoffe (Öl, OPEC, physische Ströme), eigene Berichterstattung. Freigegeben 4. Dez. 2026. Hinweis: einzelne Nachrichten ohne Analyse; Bloomberg-Kolumnen können hinter einer Bezahlschranke liegen.
+- @Schuldensuehner: Holger Zschäpitz (Welt). Daten-Charts zu Deutschland und Europa (Energie, Inflation, Arbeitsmarkt, Fiskal); auch für die Rubrik Europa. Freigegeben 4. Dez. 2026. Hinweis: einzelne US-Schlagzeilen überschneiden sich mit @KobeissiLetter; gelegentlich Welt-Abo-Hinweis.
 
 ## Asien (China-Schwerpunkt, ausgewogen)
 
@@ -113,7 +116,7 @@ Je ein langes Original mit eigener These, Daten und Langfrist-Relevanz. Vom Owne
 Schwerpunkt: Wirtschaft Europas und Russlands, Russlands Ausbau mit China (Handel, Energie, Zahlungsverkehr, Sanktionswirkungen). Krieg nur über den strengen Geopolitik-Filter, ausgewogen und neutral.
 - **The Bell** (unabhängige russische Wirtschafts- und Politikredaktion, Englisch): X @thebell_io, RSS https://thebell.io/en/feed. Handle im Item: `thebell_io` (X) bzw. `The Bell` (Web).
 - **The Moscow Times, Rubrik Business** (unabhängige englischsprachige Zeitung, im Exil): RSS https://www.themoscowtimes.com/rss/business. Nur Wirtschaft, Energie, Sanktionen; Kriegs- und Politikmeldungen ohne Wirtschaftsbezug ausfiltern. Handle: `The Moscow Times`.
-- Zusätzlich decken bestehende Konten Teile ab: @Aligarciaherrer (EU-China-Handel), @jsblokland (Eurozone, Frankreich, EU-Haushalt), @caixin und @michaelxpettis (EU-China-Industrie), @ianbremmer (europäische Politik).
+- Zusätzlich decken bestehende Konten Teile ab: @Aligarciaherrer (EU-China-Handel), @jsblokland (Eurozone, Frankreich, EU-Haushalt), @Schuldensuehner (Deutschland und Europa, Daten-Charts), @caixin und @michaelxpettis (EU-China-Industrie), @ianbremmer (europäische Politik).
 
 ## Asien: Abdeckung über China hinaus (freigegeben von dem Owner 4. Dez. 2026)
 
@@ -129,6 +132,13 @@ China bleibt Hauptfokus; die folgenden Quellen nur nutzen, wenn eine Meldung aus
 Diese Quellen werden **nicht verwendet** (geprüft 4. Dez. 2026, nicht freigegeben):
 - **@bneintellinews** (IntelliNews): Mittel- und Osteuropa, Russland/Eurasien; hohes Volumen.
 - **Bruegel** (Brüsseler Wirtschaftsforschungsinstitut): Website https://www.bruegel.org/publications.
+- **@fwred** (Frederik Ducrozet, Pictet): EZB und europäische Zinsen; hohe Qualität, geringes Volumen.
+- **@glassnode**: Bitcoin-On-Chain-Daten; Produktwerbung.
+- **@EricBalchunas** (Bloomberg ETF Research): ETF-Flows und Produkt-Filings; Signal und Rauschen gemischt.
+- **@SqueezeMetrics**: Positionierung und Markt-Mikrostruktur; technisch, eher niedriges Volumen.
+- **@AndreasSteno** (Andreas Steno Larsen, NowcastIQ): Nowcasts und Semis/AI; Werbung für NowcastIQ, Nowcasts können danebenliegen, sehr hohes Volumen.
+- **@TaviCosta** (Otavio Costa, Azuria Capital): Edelmetalle und Minen-Charts; klare Gold-Bull-These.
+- **@GavinSBaker** (Gavin Baker, Atreides): Tech- und AI-Investorensicht; Rauschen und Advocacy.
 
 ## Nicht freigegeben
 

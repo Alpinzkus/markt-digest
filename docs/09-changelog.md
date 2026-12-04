@@ -4,6 +4,11 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-04
 
+**Drei X-Konten als Ergänzung zu @KobeissiLetter freigegeben**
+- Freigegeben: @BobEUnlimited (Makro/Cross-Asset), @JavierBlas (Energie/Rohstoffe), @Schuldensuehner (Daten-Charts Deutschland/Europa, auch für die Rubrik Europa). Liste in [04-quellen.md](04-quellen.md).
+- Vorgeschlagen, nicht freigegeben (weiterhin ungenutzt): @fwred, @glassnode, @EricBalchunas, @SqueezeMetrics, @AndreasSteno, @TaviCosta, @GavinSBaker.
+- Der Routinen-Prompt «Markt-Digest täglich» verweist auf die Quellenliste und bleibt unverändert; die Live-Routine braucht daher keine Prompt-Aktualisierung.
+
 **Sonntags-Wochenrückblick** (`md-shell-v16`), erster Rückblick am Sonntag, 6. Dez. 2026
 - Neuer Schema-Schlüssel `week_review`: **Sonntagsausgaben** (Zürcher Datum) tragen den Wochenrückblick und **kein** `week_ahead`; Montag bis Samstag bleibt `week_ahead` Pflicht und `week_review` ist nicht erlaubt. Der Deep Dive bleibt am Sonntag Titel und erste Rubrik, der Rückblick steht ganz am Ende (Chip «Wochenrückblick»).
 - Inhalt: ein zusammenhängender Bericht über die Woche (Kalendertermine und Meldungen), nur aus den Morgenausgaben Montag bis Samstag derselben Woche, rückblickend abgeglichen; Belege (`references` + Zitatmarken `[^r1]`) verweisen auf Ausgabe, Meldung bzw. Kalendertermin und Originalquelle. Trends mit Status `neu`, `anhaltend`, `gekippt`, `abgeschwächt`, verglichen mit allen früheren Rückblicken.
