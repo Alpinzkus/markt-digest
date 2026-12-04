@@ -4,6 +4,10 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-04
 
+**Impact-Assets: OAT 10J und OAT-Bund-Spread**
+- Beispiel-Liste der Impact-Assets im Routinen-Prompt «Markt-Digest täglich» um die französische 10-Jahres-OAT-Rendite (`OAT 10J`) und den OAT-Bund-Spread ergänzt, vor allem für Europa- und EZB-Meldungen. Das Schema erlaubt freie Asset-Namen (`asset` ist ein Textfeld, keine Positivliste); `publish.py` und die App bleiben unverändert, der Service Worker ebenfalls.
+- Kopie in `docs/routines/markt-digest-taeglich.md` gleich geändert, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat angeglichen.
+
 **@fwred für die Rubrik Europa freigegeben**
 - @fwred (Frederik Ducrozet, Pictet Wealth Management) von der Vorschlagsliste in die freigegebenen Extra-Quellen verschoben und in der Europa-Sektion vermerkt. Fokus: EZB, Zinspolitik, Eurozone-Spreads/OAT, makroökonomische Einordnung Europas. Hinweis: geringes Volumen. Liste in [04-quellen.md](04-quellen.md).
 - Der Routinen-Prompt «Markt-Digest täglich» verweist auf die Quellenliste und bleibt unverändert; die Live-Routine braucht daher keine Prompt-Aktualisierung.
