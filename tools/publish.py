@@ -5,7 +5,7 @@
     python3 tools/publish.py edition.json --no-push            # same, but stop before git
     python3 tools/publish.py edition.json --check              # validate only, write nothing (also prints docs/ drift warnings, see docs/SYNC.md)
 
-Input JSON: see app-publish.md (schema 1; every edition needs the "week_ahead" object = Wochenvorschau; Saturday and Sunday editions also need the "deep_dive" object = Wochenend-Deep-Dive; "unlisted": true + slot "vorschau" makes a preview that is not listed in index.json). Images in the input may be given as
+Input JSON: see app-publish.md (schema 1; Monday to Saturday editions need the "week_ahead" object = Wochenvorschau; Sunday editions need the "week_review" object = Wochenrückblick instead and must not carry week_ahead; Saturday and Sunday editions also need the "deep_dive" object = Wochenend-Deep-Dive; "unlisted": true + slot "vorschau" makes a preview that is not listed in index.json). Images in the input may be given as
 {"file": "/local/path.png"} or {"url": "https://..."}; they are copied/downloaded
 into assets/<edition-id>/ and rewritten to {"src": "assets/<edition-id>/<name>"}.
 Image resolution per item, first success wins: `image`, then `image_fallbacks[]`
@@ -41,6 +41,9 @@ IMAGE_SOURCES = ["photo", "video_preview", "article_cover", "quoted_photo", "lin
 WEEK_CATEGORIES = ["Daten", "Notenbank", "Earnings", "Politik", "Geopolitik", "IPO", "Feiertag"]
 WEEK_STATUS = ["bestätigt", "zu bestätigen", "verschoben", "abgesagt", "erledigt"]
 WEEK_DIR = os.path.abspath(os.path.join(ROOT, "..", "week"))  # canonical calendar, outside the public repo
+REVIEW_DIR = os.environ.get("MD_REVIEW_DIR") or os.path.abspath(os.path.join(ROOT, "..", "review"))  # persisted Wochenrückblicke, outside the public repo
+REVIEW_STATUS = ["neu", "anhaltend", "gekippt", "abgeschwächt"]
+REF_MARK = re.compile(r"\[\^([A-Za-z0-9][A-Za-z0-9_-]*)\]")  # inline citation in week_review texts, e.g. [^r1]
 MIN_IMAGE_WIDTH = 200
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 PAGES_URL = "https://alpinzkus.github.io/markt-digest/"
@@ -389,6 +392,220 @@ def validate_week_ahead(ed):
                  + f" Compared to {kind} {src}.")
 
 
+# ---------- Wochenrückblick (Sunday editions replace week_ahead) ----------
+def is_sunday(ed):
+    return dt.date.fromisoformat(ed["date"]).weekday() == 6
+
+
+def load_published_edition(ed_id):
+    path = os.path.join(EDITIONS, ed_id + ".json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def edition_source_urls(target):
+    """All source URLs that appear in an edition's items, week_ahead events (incl. results) and deep dive."""
+    urls = []
+    for it in target.get("items") or []:
+        urls += [s.get("url") for s in it.get("sources") or [] if isinstance(s, dict)]
+    for day in (target.get("week_ahead") or {}).get("days") or []:
+        for ev in day.get("events") or []:
+            urls += [s.get("url") for s in ev.get("sources") or [] if isinstance(s, dict)]
+            urls += [s.get("url") for s in (ev.get("result") or {}).get("sources") or [] if isinstance(s, dict)]
+            urls += [o.get("url") for o in ev.get("odds") or [] if isinstance(o, dict)]
+    dd = target.get("deep_dive") or {}
+    if dd.get("url"):
+        urls.append(dd["url"])
+    return {norm_url(u) for u in urls if u}
+
+
+def load_prior_reviews(sunday):
+    """Persisted reviews with a Sunday date before `sunday`, oldest first: [(date, data)]."""
+    out = []
+    if not os.path.isdir(REVIEW_DIR):
+        return out
+    for fn in sorted(os.listdir(REVIEW_DIR)):
+        m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})\.json", fn)
+        if not m:
+            continue
+        d = dt.date.fromisoformat(m.group(1))
+        if d < sunday:
+            try:
+                with open(os.path.join(REVIEW_DIR, fn), encoding="utf-8") as f:
+                    out.append((d, json.load(f)))
+            except ValueError:
+                print(f"WARN review file {fn} is not valid JSON, skipped", file=sys.stderr)
+    return out
+
+
+def write_review(wr, ed):
+    os.makedirs(REVIEW_DIR, exist_ok=True)
+    path = os.path.join(REVIEW_DIR, ed["date"] + ".json")
+    data = dict(wr)
+    data["edition"] = ed["id"]
+    data["published"] = ed["published"]
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return path
+
+
+def validate_week_review(ed):
+    """Sunday editions: week_review (Wochenrückblick) replaces week_ahead. One written report over the week's morning
+    debriefs (published editions Monday-Saturday of the same week) and a trend list compared with all earlier reviews."""
+    date = dt.date.fromisoformat(ed["date"])
+    wr = ed.get("week_review")
+    need(isinstance(wr, dict), "week_review (Wochenrückblick) is required on Sunday editions (it replaces the Wochenvorschau)")
+    w = "week_review"
+    for k in ["title", "period", "body", "trends", "references"]:
+        need(k in wr, f"{w}: missing {k}")
+    _text(wr, "title", w, 160)
+    if wr.get("lead"):
+        _text(wr, "lead", w, 500)
+
+    monday = monday_of(date)
+    saturday = monday + dt.timedelta(days=5)
+    per = wr["period"]
+    need(isinstance(per, dict), f"{w}.period must be an object {{from, to, label}}")
+    try:
+        p_from, p_to = dt.date.fromisoformat(per.get("from", "")), dt.date.fromisoformat(per.get("to", ""))
+    except (TypeError, ValueError):
+        raise Bad(f"{w}.period.from / .to must be YYYY-MM-DD")
+    need(p_from == monday, f"{w}.period.from must be the Monday of this week ({monday})")
+    need(saturday <= p_to <= date, f"{w}.period.to must be the Saturday ({saturday}) or the Sunday ({date}) of this week")
+    need(isinstance(per.get("label"), str) and per["label"].strip(), f"{w}.period.label required (e.g. '30. November – 6. Dezember 2026')")
+
+    # references
+    refs = wr["references"]
+    need(isinstance(refs, list) and refs, f"{w}.references: at least one reference to a morning debrief of this week")
+    ref_ids, cache = set(), {}
+    for i, r in enumerate(refs):
+        need(isinstance(r, dict), f"{w}.references[{i}] must be an object")
+        rw = f"{w}.references[{i}] ({r.get('id', '?')})"
+        need(re.match(r"^[A-Za-z0-9][A-Za-z0-9_-]*$", str(r.get("id", ""))), f"{rw}: id required (letters, digits, '-', '_')")
+        need(r["id"] not in ref_ids, f"{rw}: duplicate reference id")
+        ref_ids.add(r["id"])
+        eid = r.get("edition")
+        need(isinstance(eid, str) and re.match(r"^\d{4}-\d{2}-\d{2}-[a-z]+$", eid), f"{rw}: edition (id of a published edition, e.g. 2026-12-02-morgen) required")
+        if eid not in cache:
+            cache[eid] = load_published_edition(eid)
+        target = cache[eid]
+        need(target is not None, f"{rw}: edition {eid} not found in editions/ (only editions still in the app, i.e. the last 7 days, can be referenced)")
+        need(not target.get("unlisted"), f"{rw}: {eid} is an unlisted preview; reference a published morning debrief")
+        tdate = dt.date.fromisoformat(target["date"])
+        need(monday <= tdate <= saturday, f"{rw}: {eid} ({target['date']}) is not a Monday-Saturday edition of this week ({monday} – {saturday})")
+        has_item, has_event = bool(r.get("item")), bool(r.get("event"))
+        need(has_item != has_event, f"{rw}: exactly one of item (item id) or event (week_ahead event id) required")
+        if has_item:
+            hit = [it for it in target.get("items") or [] if it.get("id") == r["item"]]
+            need(hit, f"{rw}: item {r['item']} not found in edition {eid}")
+            urls = {norm_url(s.get("url")) for s in hit[0].get("sources") or [] if isinstance(s, dict)}
+        else:
+            hit = [ev for day in (target.get("week_ahead") or {}).get("days") or [] for ev in day.get("events") or [] if ev.get("id") == r["event"]]
+            need(hit, f"{rw}: week_ahead event {r['event']} not found in edition {eid}")
+            urls = {norm_url(s.get("url")) for s in (hit[0].get("sources") or []) + ((hit[0].get("result") or {}).get("sources") or []) if isinstance(s, dict)}
+        need(is_http(r.get("url")), f"{rw}: url (original source of the referenced item/event) must be http(s)")
+        need(norm_url(r["url"]) in urls or norm_url(r["url"]) in edition_source_urls(target),
+             f"{rw}: url {r['url']} is not a source link of the referenced {'item' if has_item else 'event'} in {eid} (no outside facts)")
+        if r.get("label"):
+            _text(r, "label", rw, 120)
+
+    def check_marks(text, where, used):
+        for m in REF_MARK.finditer(text or ""):
+            need(m.group(1) in ref_ids, f"{where}: citation [^{m.group(1)}] has no entry in {w}.references")
+            used.add(m.group(1))
+
+    def check_ref_list(lst, where, used):
+        need(isinstance(lst, list), f"{where} must be a list of reference ids")
+        for x in lst:
+            need(x in ref_ids, f"{where}: unknown reference id {x!r}")
+            used.add(x)
+
+    used = set()
+    body = wr["body"]
+    need(isinstance(body, list) and body, f"{w}.body: at least one paragraph (one coherent report)")
+    total = 0
+    for i, para in enumerate(body):
+        pw = f"{w}.body[{i}]"
+        need(isinstance(para, dict), f"{pw} must be an object {{text, heading?, refs?}}")
+        _text(para, "text", pw, 3000)
+        total += len(para["text"])
+        if para.get("heading"):
+            _text(para, "heading", pw, 120)
+        check_marks(para["text"], pw, used)
+        if "refs" in para:
+            check_ref_list(para["refs"], pw + ".refs", used)
+    if total < 1200:
+        print(f"WARN {w}.body is short ({total} characters): the Wochenrückblick is meant to be one coherent report over the week", file=sys.stderr)
+
+    # trends across weeks
+    sunday = date
+    priors = load_prior_reviews(sunday)
+    prior_trends = {}
+    for d, data in priors:
+        for t in (data.get("trends") or []) if isinstance(data, dict) else []:
+            if isinstance(t, dict) and t.get("id"):
+                prior_trends.setdefault(t["id"], []).append((d.isoformat(), t.get("status")))
+    trends = wr["trends"]
+    need(isinstance(trends, list) and trends, f"{w}.trends: at least one trend (status neu/anhaltend/gekippt/abgeschwächt)")
+    tids = set()
+    for i, t in enumerate(trends):
+        tw = f"{w}.trends[{i}]"
+        need(isinstance(t, dict), f"{tw} must be an object")
+        need(re.match(r"^[a-z0-9][a-z0-9-]*$", str(t.get("id", ""))), f"{tw}: id required (lowercase letters, digits, '-'; keep it stable across weeks)")
+        need(t["id"] not in tids, f"{tw}: duplicate trend id {t['id']}")
+        tids.add(t["id"])
+        _text(t, "title", tw, 120)
+        need(t.get("status") in REVIEW_STATUS, f"{tw}: status must be one of {REVIEW_STATUS}")
+        if t.get("note"):
+            _text(t, "note", tw, 400)
+        check_marks(t.get("note", ""), tw + ".note", used)
+        if "refs" in t:
+            check_ref_list(t["refs"], tw + ".refs", used)
+        if priors:
+            seen_before = t["id"] in prior_trends
+            if t["status"] == "neu" and seen_before:
+                print(f"WARN {tw}: status 'neu' but trend id '{t['id']}' appeared in earlier reviews {[d for d, _ in prior_trends[t['id']]]}", file=sys.stderr)
+            if t["status"] != "neu" and not seen_before:
+                print(f"WARN {tw}: status '{t['status']}' but trend id '{t['id']}' is not in any earlier review (use the same id as before, or 'neu')", file=sys.stderr)
+    if priors:
+        missing = sorted(set(prior_trends) - tids)
+        if missing:
+            print(f"WARN {w}.trends: earlier trends not carried on in this review: {missing} (carry them on with anhaltend/gekippt/abgeschwächt, or note that they ended)", file=sys.stderr)
+
+    prior = wr.get("prior_reviews", [])
+    need(isinstance(prior, list) and all(isinstance(x, str) for x in prior), f"{w}.prior_reviews must be a list of Sunday dates (YYYY-MM-DD)")
+    have = [d.isoformat() for d, _ in priors]
+    unknown = sorted(set(prior) - set(have))
+    need(not unknown, f"{w}.prior_reviews: no persisted review for {unknown} in {REVIEW_DIR}")
+    not_listed = sorted(set(have) - set(prior))
+    if not_listed:
+        print(f"WARN {w}.prior_reviews does not list all earlier reviews: {not_listed}", file=sys.stderr)
+    wr["prior_reviews"] = prior
+
+    for i, leg in enumerate(wr.get("impact") or []):
+        need(isinstance(leg, dict) and leg.get("stance") in ("Bullish", "Bearish"), f"{w}.impact[{i}]: stance must be Bullish/Bearish")
+        need(leg.get("asset"), f"{w}.impact[{i}]: asset required")
+        need(leg.get("horizon") in HORIZONS, f"{w}.impact[{i}]: horizon must be one of {HORIZONS}")
+    if wr.get("footnote"):
+        _text(wr, "footnote", w, 400)
+    unused = sorted(ref_ids - used)
+    if unused:
+        print(f"WARN {w}.references not cited in body or trends: {unused}", file=sys.stderr)
+
+
+def validate_week_end(ed):
+    """Monday-Saturday: week_ahead required, no week_review. Sunday: week_review required, week_ahead must be absent."""
+    if is_sunday(ed):
+        need(ed.get("week_ahead") is None, f"week_ahead must be absent on Sunday editions ({ed['date']}): the Wochenrückblick (week_review) replaces the Wochenvorschau on Sunday. The canonical week file stays as last written on Saturday.")
+        validate_week_review(ed)
+    else:
+        need(ed.get("week_review") is None, f"week_review (Wochenrückblick) is only for Sunday editions ({ed['date']} is not a Sunday)")
+        validate_week_ahead(ed)
+
+
 def validate(ed):
     need(isinstance(ed, dict), "edition must be an object")
     for k in ("date", "slot", "published", "masthead", "lead", "items"):
@@ -441,7 +658,7 @@ def validate(ed):
         seen.add(ln["item"])
         need(isinstance(ln.get("text"), str) and 3 <= len(ln["text"]) <= 80, "cover_lines[].text: 3-80 characters (short Anriss, not the full headline)")
     validate_deep_dive(ed)
-    validate_week_ahead(ed)
+    validate_week_end(ed)
     return ed
 
 
@@ -734,6 +951,9 @@ def summarize(ed):
         out["deep_dive"] = {"headline": dd["headline"], "source_name": dd["source_name"], "source_type": dd["source_type"]}
     if ed.get("week_ahead"):
         out["week"] = ed["week_ahead"]["range_label"]
+    elif isinstance(ed.get("week_review"), dict):
+        out["week"] = (ed["week_review"].get("period") or {}).get("label", "")
+        out["week_review"] = True
     return out
 
 
@@ -898,7 +1118,15 @@ def main():
         json.dump(ed, f, ensure_ascii=False, indent=2)
         f.write("\n")
     monday = monday_of(dt.date.fromisoformat(ed["date"]))
-    wk_path = "unchanged (preview)" if ed["unlisted"] else write_week_canonical(ed["week_ahead"], monday)
+    if ed["unlisted"]:
+        wk_path = "unchanged (preview)"
+    elif ed.get("week_ahead"):
+        wk_path = write_week_canonical(ed["week_ahead"], monday)
+    else:  # Sunday: Wochenrückblick instead of week_ahead, the canonical week file is left as last written
+        wk_path = "unchanged (Sunday: no week_ahead)"
+    rv_path = None
+    if isinstance(ed.get("week_review"), dict) and not ed["unlisted"]:
+        rv_path = write_review(ed["week_review"], ed)
     if dd and not ed["unlisted"]:
         record_sent(dd, ed)
         mark_pool_used(dd, ed)
@@ -908,7 +1136,7 @@ def main():
     if removed_breaking:
         print(f"pruned breaking items: {removed_breaking}")
     index = rebuild_index()
-    print(f"wrote editions/{ed_id}.json{' (unlisted preview, open with ?e=' + ed_id + ')' if ed['unlisted'] else ''}; week file: {wk_path}; pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
+    print(f"wrote editions/{ed_id}.json{' (unlisted preview, open with ?e=' + ed_id + ')' if ed['unlisted'] else ''}; week file: {wk_path};{f" review file: {rv_path};" if rv_path else ""} pruned: {removed or 'none'}; index: {[e['id'] for e in index['editions']]}")
     if a.no_push:
         return
 

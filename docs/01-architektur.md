@@ -19,8 +19,8 @@ Eine Ausgabe pro Tag, ID `<YYYY-MM-DD>-morgen` (Zürcher Datum). `abend` bleibt 
 | Pfad | Zweck |
 | --- | --- |
 | `index.html` | Shell: Topbar mit Ausgabe-Tabs und Hell/Dunkel-Schalter, Haupt-Container; setzt das Theme vor dem ersten Rendern (Standard Hell, Wahl in `localStorage` unter `md-theme`) |
-| `style.css` | Gesamtes Layout: Magazin-Titelseite, haftendes Rubrikenband, Karten, Wochenvorschau-Kalender mit Gold-Shine, Deep-Dive-Titelseite, Reader |
-| `app.js` | Rendering aller Ausgaben aus JSON, Routing über `?e=<id>`, Rubrikenband, Wochenvorschau, Deep Dive und Original-Reader, Hinweis «Neue Ausgabe verfügbar», Installieren-Knopf, Breaking-Band, Icon-Badge («Badge aktivieren»-Knopf) |
+| `style.css` | Gesamtes Layout: Magazin-Titelseite, haftendes Rubrikenband, Karten, Wochenvorschau-Kalender mit Gold-Shine, Deep-Dive-Titelseite, Reader, Sonntags-Wochenrückblick |
+| `app.js` | Rendering aller Ausgaben aus JSON, Routing über `?e=<id>`, Rubrikenband, Wochenvorschau, Sonntags-Wochenrückblick mit Beleg-Sprüngen (`?e=<id>&to=<ziel>`), Deep Dive und Original-Reader, Hinweis «Neue Ausgabe verfügbar», Installieren-Knopf, Breaking-Band, Icon-Badge («Badge aktivieren»-Knopf) |
 | `sw.js` | Service Worker (siehe unten) |
 | `manifest.json` | Web-App-Manifest (Name, Icons inkl. maskable, `display: standalone`, `lang: de-CH`) |
 | `breaking.json` | Breaking-News-Meldungen (von `tools/publish_breaking.py` geschrieben, [10-breaking-und-badge.md](10-breaking-und-badge.md)); `assets/breaking/` enthält deren Bilder |
@@ -35,7 +35,7 @@ Eine Ausgabe pro Tag, ID `<YYYY-MM-DD>-morgen` (Zürcher Datum). `abend` bleibt 
 
 ## Service Worker und Cache-Versionierung
 
-Aktuelle Cache-Version der App-Shell: **`md-shell-v15`** (Daten-Cache `md-data-v1`, Meta-Cache `md-meta` für den Gesehen-Stand des Badges).
+Aktuelle Cache-Version der App-Shell: **`md-shell-v16`** (Daten-Cache `md-data-v1`, Meta-Cache `md-meta` für den Gesehen-Stand des Badges).
 
 - **App-Shell** (`./`, `index.html`, `style.css`, `app.js`, `manifest.json`, Icons): wird beim Installieren vorab gecacht und danach **network-first** ausgeliefert (ein Push neuer Dateien erscheint also nach dem nächsten Laden), der Cache dient als Offline-Fallback.
 - **`index.json`, `breaking.json` und `editions/*.json`:** network-first mit Umgehung des HTTP-Caches, Cache-Fallback offline.
@@ -55,7 +55,7 @@ Aktuelle Cache-Version der App-Shell: **`md-shell-v15`** (Daten-Cache `md-data-v
 ## Ausgaben-Index, Aufbewahrung, Vorschauen
 
 - **Rollierendes Fenster:** 7 Kalendertage (Zürcher Datum, heute eingeschlossen). `publish.py` löscht ältere Ausgaben samt Bildern, mindestens die 2 neuesten bleiben. Der Git-Verlauf behält gelöschte Ausgaben, der Arbeitsbaum nicht (ca. 1 MB pro Ausgabe mit Bildern).
-- **`index.json`:** `schema`, `updated`, `editions[]` mit `id`, `date`, `slot`, `label`, `published`, `count`, `lead` (Titel der Titelgeschichte), `week` (Wochenspanne). Wird bei jedem Veröffentlichen aus `editions/*.json` neu aufgebaut.
+- **`index.json`:** `schema`, `updated`, `editions[]` mit `id`, `date`, `slot`, `label`, `published`, `count`, `lead` (Titel der Titelgeschichte), `week` (Wochenspanne; am Sonntag die Spanne des Wochenrückblicks, dazu `week_review: true`). Wird bei jedem Veröffentlichen aus `editions/*.json` neu aufgebaut.
 - **Unlisted Vorschauen:** `"unlisted": true` und `"slot": "vorschau"` (ID `<datum>-vorschau`). Erreichbar über `?e=<id>`, **nicht** im Index, ändern weder den Wochenkalender noch `sent.jsonl` noch den Kandidatenpool, werden nach 7 Tagen entfernt. Zweck: neue Darstellung oder neue Rubrik dem Owner zeigen, ohne die Tagesausgabe zu verändern. Das Datum muss in einer Woche mit vorhandenem Wochenkalender liegen (Mittwoch bis Sonntag; ein Montag braucht eine neue `week_ahead`).
 - Direktlink auf eine Ausgabe: `<App-URL>?e=<id>`.
 

@@ -16,7 +16,7 @@ Die App zeigt die Rubriken immer in dieser Reihenfolge; leere Rubriken entfallen
 7. `schweiz`: Schweiz
 8. `vietnam`: Vietnam
 9. `krypto`: Krypto und DeFi (zuletzt unter den Themen)
-10. **Wochenvorschau** (`week_ahead`, immer ganz am Ende, letzter Chip im Rubrikenband)
+10. **Wochenvorschau** (`week_ahead`, Montag bis Samstag ganz am Ende, letzter Chip im Rubrikenband) bzw. am Sonntag **Wochenrückblick** (`week_review`, ganz am Ende statt der Wochenvorschau)
 
 ## Grundschema und Karten
 
@@ -78,7 +78,8 @@ Regeln (alles wird geprüft):
 ## Weitere Felder (Ergänzungen zum Grundschema)
 
 - `unlisted` (bool) und `slot: "vorschau"` gehören zusammen (Vorschau, nicht im Index).
-- `week_ahead` ist in jeder Ausgabe Pflicht ([05-wochenvorschau.md](05-wochenvorschau.md)).
+- `week_ahead` ist in jeder Ausgabe von Montag bis Samstag Pflicht ([05-wochenvorschau.md](05-wochenvorschau.md)).
+- `week_review` ist in jeder Ausgabe mit Zürcher Datum Sonntag Pflicht und ersetzt dort `week_ahead` (das fehlen muss); Montag bis Samstag ist `week_review` nicht erlaubt ([11-wochenrueckblick.md](11-wochenrueckblick.md)).
 - `deep_dive` ist Pflicht bei Ausgaben mit Zürcher Datum Samstag oder Sonntag, sonst optional ([06-deep-dive.md](06-deep-dive.md)). Mit Deep Dive darf die Titelgeschichte (`lead`) auch in `cover_lines` stehen.
 - `items[].og_url` bei Nicht-X-Quellen: URL des Artikels, daraus holt `publish.py` das `og:image`.
 
@@ -97,3 +98,7 @@ Vollständig in [05-wochenvorschau.md](05-wochenvorschau.md).
 ## Deep-Dive-Schema (`deep_dive`)
 
 Vollständig in [06-deep-dive.md](06-deep-dive.md).
+
+## Wochenrückblick-Schema (`week_review`, nur Sonntag)
+
+Vollständig in [11-wochenrueckblick.md](11-wochenrueckblick.md).

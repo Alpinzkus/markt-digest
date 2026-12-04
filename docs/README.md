@@ -13,15 +13,16 @@ Diese Dokumentation beschreibt die **gesamte Logik** des Markt-Digest: die App, 
 | Datei | Thema |
 | --- | --- |
 | [01-architektur.md](01-architektur.md) | Überblick: statische PWA, Dateien, Service Worker, Icons, Index, Vorschauen, Bilder, Betrieb |
-| [02-ausgabe-schema.md](02-ausgabe-schema.md) | Vollständiges Ausgabe-Schema (Titelseite, Rubriken, Karten, Impact-Zeile, Bilder, `week_ahead`, `deep_dive`) |
+| [02-ausgabe-schema.md](02-ausgabe-schema.md) | Vollständiges Ausgabe-Schema (Titelseite, Rubriken, Karten, Impact-Zeile, Bilder, `week_ahead`, `deep_dive`, `week_review`) |
 | [03-inhaltsregeln.md](03-inhaltsregeln.md) | Themen, Rubriken, Rauschfilter, Geopolitik-Filter, Liquidationsregel, Dedupe, Impact-Horizonte |
 | [04-quellen.md](04-quellen.md) | Freigegebene X-Konten und Web-Quellen je Rubrik, Deep-Dive-Quellen, nicht freigegebene Konten |
-| [05-wochenvorschau.md](05-wochenvorschau.md) | Logik der Wochenvorschau (Montag aufbauen, Dienstag bis Sonntag nur nachführen) |
+| [05-wochenvorschau.md](05-wochenvorschau.md) | Logik der Wochenvorschau (Montag aufbauen, Dienstag bis Samstag nur nachführen; Sonntag Wochenrückblick) |
 | [06-deep-dive.md](06-deep-dive.md) | Wochenend-Deep-Dive, Kandidatenpool, Ranking, Titelbild, Original-Reader |
 | [07-werkzeuge.md](07-werkzeuge.md) | `publish.py`, `deepdive_pool.py`, Konverter, Icon-Skript, `check_docs.py` |
 | [08-routinen.md](08-routinen.md) und [routines/](routines/) | Die beiden geplanten Routinen mit Zeitplan und Prompts |
 | [09-changelog.md](09-changelog.md) | Änderungs- und Entscheidungsprotokoll mit Datum |
 | [10-breaking-und-badge.md](10-breaking-und-badge.md) | Breaking-News-Band (Black-Swan-Kurzmeldung), `breaking.json`, `publish_breaking.py`, App-Icon-Badge, Push-Optionen |
+| [11-wochenrueckblick.md](11-wochenrueckblick.md) | Sonntags-Wochenrückblick (`week_review`): ersetzt am Sonntag die Wochenvorschau, Bericht über die Woche, Trends über Wochen, Belege |
 | [kartenformat.md](kartenformat.md) | Seiten- und Kartenformat (Titelseite, Karte, Impact-Zeile; Ursprung der Canvas-Variante) |
 | [SYNC.md](SYNC.md) | Anti-Drift-Regeln |
 

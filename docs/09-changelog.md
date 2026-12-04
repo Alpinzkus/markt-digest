@@ -4,6 +4,15 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-04
 
+**Sonntags-Wochenrückblick** (`md-shell-v16`), erster Rückblick am Sonntag, 6. Dez. 2026
+- Neuer Schema-Schlüssel `week_review`: **Sonntagsausgaben** (Zürcher Datum) tragen den Wochenrückblick und **kein** `week_ahead`; Montag bis Samstag bleibt `week_ahead` Pflicht und `week_review` ist nicht erlaubt. Der Deep Dive bleibt am Sonntag Titel und erste Rubrik, der Rückblick steht ganz am Ende (Chip «Wochenrückblick»).
+- Inhalt: ein zusammenhängender Bericht über die Woche (Kalendertermine und Meldungen), nur aus den Morgenausgaben Montag bis Samstag derselben Woche, rückblickend abgeglichen; Belege (`references` + Zitatmarken `[^r1]`) verweisen auf Ausgabe, Meldung bzw. Kalendertermin und Originalquelle. Trends mit Status `neu`, `anhaltend`, `gekippt`, `abgeschwächt`, verglichen mit allen früheren Rückblicken.
+- `publish.py`: Validierung von `week_review` (Periode, Belege auf veröffentlichte Montag-bis-Samstag-Ausgaben der Woche, Quellen-URL muss aus der referenzierten Meldung/dem Termin stammen, Trend-Status, `prior_reviews`); speichert echte Sonntags-Rückblicke nach `<Bot-Verzeichnis>/review/<Sonntag>.json`; die kanonische Wochendatei wird am Sonntag nicht mehr überschrieben. `index.json`: Sonntag trägt `week` = Spanne des Rückblicks und `week_review: true`.
+- App: Berichtskarte im Lesestil, Trend-Chips, Belegliste; Beleg-Links öffnen `?e=<ausgabe>&to=<ziel>` und springen zur Meldung bzw. zum Kalendertermin. Ältere Ausgaben rendern unverändert.
+- Doku: neues Kapitel [11-wochenrueckblick.md](11-wochenrueckblick.md), Beispiel `docs/examples/edition-sonntag.json`; 01, 02, 05, 07, README, kartenformat angepasst. Routinen-Prompt «Markt-Digest täglich»: Wochenvorschau-Absatz (Montag bis Samstag), neuer Absatz «Wochenrückblick», Inhalt- und Ergebnis-Satz angepasst; Kopie ausserhalb des Repos und `docs/routines/markt-digest-taeglich.md` gleich geändert, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat angeglichen.
+- Hinweis: Die bestehende unlisted Vorschau `2026-12-06-vorschau` enthält noch `week_ahead` und würde bei einem erneuten `--check` abgelehnt; in der App wird sie unverändert angezeigt.
+
+
 **Neue Rubrik Europa, Asien erweitert** (`md-shell-v15`), gilt ab der Ausgabe vom 5. Dez. 2026
 - Neuer Rubrik-Schlüssel `europa` (Label «Europa», inkl. Russland) in `app.js` und in der Validierung von `publish.py`. Reihenfolge: (Sa/So) Deep Dive, Makro & Notenbanken, Geopolitik, Aktien & Earnings, Tech & KI, **Europa**, Asien, Schweiz, Vietnam, Krypto & DeFi, Wochenvorschau. Eigene Rubrikfarbe: Blau `#00609C` (hell) bzw. `#7FC1EE` (dunkel).
 - Inhalt Europa: Wirtschaft, Industrie, EU-Politik mit Marktwirkung; bei Russland vor allem Wirtschaft und Ausbau mit China (Handel, Energie, Zahlungsverkehr, Sanktionswirkungen). Rund um die Ukraine ausgewogen und neutral. Zentralbank-Entscheide bleiben in Makro und Notenbanken.

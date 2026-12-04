@@ -135,12 +135,16 @@ Seit 2026-12-02 gibt es zusätzlich die öffentliche App https://alpinzkus.githu
 Die App (nicht die Canvas-Page) hat die Titelseite wie ein Magazin: Vollbild-Hero mit dem Bild der Titelgeschichte, grosser Kopf «MARKT-DIGEST» mit Ausgabezeile (Ausgabe, Datum, Morgen/Abend, Zürcher Zeit), grosse Titelzeile, darunter «In diesem Heft» mit 3–5 **Anrissen** (`cover_lines`, kurze typografische Zeilen zu *anderen* Meldungen, klickbar, springen zur Karte). Es gibt keine Liste aller Überschriften und keine doppelte Wiederholung der Karten mehr. Direkt unter der Titelseite sitzt ein **wischbares, beim Scrollen haftendes Rubrikenband** (Titelseite, Makro & Notenbanken, Geopolitik, Aktien & Earnings, Tech & KI, Europa, Asien, Schweiz, Vietnam, Krypto & DeFi, zuletzt Wochenvorschau; leere Rubriken entfallen; Tippen springt zur Rubrik, die aktuelle Rubrik wird beim Scrollen hervorgehoben). Karten ohne Bild bekommen einen rubrikfarbenen Platzhalter mit `@handle`. Bildauflösung und Felder: [02-ausgabe-schema.md](02-ausgabe-schema.md). Jede Ausgabe braucht `cover_lines` (sonst lehnt `publish.py` ab).
 
 
-## Wochenvorschau (jede Ausgabe, ganz am Ende)
+## Wochenvorschau (Montag bis Samstag, ganz am Ende)
 
 Nach der letzten Rubrik «Krypto und DeFi», vor «Nach oben». Im Rubrikenband der letzte Chip. Kein Teaser auf der Titelseite. Inhalt: Kopf mit Wochenspanne und Stand, dann der Kalender Montag bis Sonntag (Handy: Tagesliste; Computer ab 1000 px: Wochenraster). Die wichtigsten Termine (`top: true`) haben eine goldene Kante und einen leisen Schimmer über der Kachel (ohne Bewegung, wenn `prefers-reduced-motion`); das goldene Pill «Wichtig» ersetzt die frühere schwarze «Top 4»-Marke. Ein Antippen (Handy) oder Überfahren bzw. Anklicken (Computer, Popover mit klickbaren Links, Esc schliesst) zeigt Erwartung, Ergebnis falls vorhanden, Warum es zählt, Szenarien, Einschätzung, Quoten und Quellen. Erledigte und abgesagte Termine sind abgeblendet und zeigen in der Kachel eine Ergebniszeile. Kategorie-Farben unverändert (Daten blau, Notenbank violett, Earnings grün, Politik orange, Geopolitik rot, IPO petrol, Feiertag grau). Schema und Recherche: [02-ausgabe-schema.md](02-ausgabe-schema.md).
 
 
 
+
+## Wochenrückblick (Sonntag, ganz am Ende statt der Wochenvorschau)
+
+Am Sonntag steht ganz am Ende statt des Wochenkalenders der Wochenrückblick: eine Berichtskarte mit Kopfzeile «Die Woche im Rückblick · <Wochenspanne>», Titel, optionalem Vorspann, Absätzen mit Zwischenüberschriften und hochgestellten Belegnummern, optionaler Einschätzungs-Zeile, dem Block «Trends über die Wochen» (Status-Chips neu, anhaltend, gekippt, abgeschwächt) und der nummerierten Liste «Belege aus den Morgenausgaben der Woche». Beleg-Links springen zur referenzierten Ausgabe und Meldung bzw. zum Kalendertermin (`?e=<ausgabe>&to=<ziel>`). Im Rubrikenband der letzte Chip «Wochenrückblick». Eigene Rubrikfarbe Braun/Bronze. Der Deep Dive bleibt am Sonntag Titel und erste Rubrik. Schema und Ablauf: [11-wochenrueckblick.md](11-wochenrueckblick.md).
 
 ## Wochenend-Deep-Dive (Kurzverweis)
 

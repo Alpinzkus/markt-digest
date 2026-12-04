@@ -415,3 +415,57 @@ html[data-theme="dunkel"] .bk-pill .bk-dot { background: #1a0505; }
 .bk-fig .cap { font-size: 12px; color: var(--muted); margin-top: 6px; }
 @media (min-width: 900px) { .bk.has-img { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; } }
 @media (max-width: 640px) { .breaking-slot { padding: 14px 16px 0; } .bk-strip { padding: 9px 16px; } .bk { padding: 14px 14px 16px; } }
+
+/* ---------- Wochenrückblick (Sonntag, ganz am Ende, ersetzt die Wochenvorschau) ---------- */
+:root, html[data-theme="hell"] { --c-rueckblick: #7A4A12; --wr-neu: #0B57D0; --wr-anhaltend: #0D6B3D; --wr-gekippt: #B42318; --wr-abgeschwaecht: #8A6A12; }
+html[data-theme="dunkel"] { --c-rueckblick: #E3B27A; --wr-neu: #8AB4F8; --wr-anhaltend: #7BC99A; --wr-gekippt: #F2A0A0; --wr-abgeschwaecht: #E8C56B; }
+[data-sec="rueckblick"] { --sec: var(--c-rueckblick); }
+.review { margin-top: 8px; margin-bottom: 16px; }
+.wr-card { background: var(--card); color: var(--text); border: 1px solid color-mix(in srgb, var(--c-rueckblick) 40%, var(--border)); border-top: 4px solid var(--c-rueckblick); border-radius: 16px; padding: 28px; }
+.wr-kicker { font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--c-rueckblick); margin-bottom: 10px; }
+.wr-title { margin: 0 0 14px; font: 800 clamp(26px, 5vw, 38px)/1.14 var(--serif); letter-spacing: -.01em; text-wrap: balance; max-width: 30ch; }
+.wr-lead { margin: 0 0 22px; font: 500 19px/1.55 var(--serif); max-width: 66ch; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+.wr-body { max-width: 68ch; }
+.wr-p { margin: 0 0 20px; }
+.wr-h { margin: 26px 0 8px; font: 800 13px/1.2 Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--c-rueckblick); display: flex; align-items: center; gap: 10px; }
+.wr-p:first-child .wr-h { margin-top: 0; }
+.wr-h::after { content: ""; flex: 1; height: 1px; background: color-mix(in srgb, var(--c-rueckblick) 30%, var(--border)); }
+.wr-p p { margin: 0; font: 400 17.5px/1.66 var(--serif); }
+.wr-first p::first-letter { font: 800 3em/.82 var(--serif); float: left; margin: 6px 10px 0 0; color: var(--c-rueckblick); }
+sup.wr-cite { line-height: 0; margin-left: 1px; }
+sup.wr-cite a { display: inline-block; min-width: 17px; text-align: center; font: 700 11px/17px Inter, system-ui, sans-serif; color: var(--c-rueckblick); background: color-mix(in srgb, var(--c-rueckblick) 12%, var(--card)); border: 1px solid color-mix(in srgb, var(--c-rueckblick) 40%, var(--border)); border-radius: 999px; padding: 0 4px; text-decoration: none; vertical-align: super; }
+sup.wr-cite a:hover { background: color-mix(in srgb, var(--c-rueckblick) 22%, var(--card)); }
+sup.wr-cite-off a { color: var(--muted); border-style: dashed; }
+.wr-refchips sup.wr-cite { margin-left: 3px; }
+.wr-impact { max-width: 68ch; margin: 4px 0 8px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--c-rueckblick) 7%, var(--bg)); border: 1px solid color-mix(in srgb, var(--c-rueckblick) 25%, var(--border)); }
+.wr-impact .impact { margin: 0; }
+.wr-sub { margin: 30px 0 12px; font: 800 13px/1.2 Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--c-rueckblick); padding-top: 22px; border-top: 1px solid var(--border); }
+.wr-trend-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.wr-trend { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--bg); min-width: 0; }
+.wr-st { flex: 0 0 auto; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; border-radius: 999px; padding: 3px 9px; border: 1px solid currentColor; white-space: nowrap; margin-top: 1px; }
+.wr-st[data-status="neu"] { color: var(--wr-neu); background: color-mix(in srgb, var(--wr-neu) 10%, var(--card)); }
+.wr-st[data-status="anhaltend"] { color: var(--wr-anhaltend); background: color-mix(in srgb, var(--wr-anhaltend) 10%, var(--card)); }
+.wr-st[data-status="gekippt"] { color: var(--wr-gekippt); background: color-mix(in srgb, var(--wr-gekippt) 10%, var(--card)); }
+.wr-st[data-status="abgeschwächt"] { color: var(--wr-abgeschwaecht); background: color-mix(in srgb, var(--wr-abgeschwaecht) 12%, var(--card)); }
+.wr-trend-m { min-width: 0; }
+.wr-trend-t { font-weight: 700; line-height: 1.35; }
+.wr-trend-n { margin: 4px 0 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
+.wr-prior { margin: 12px 0 0; font-size: 13px; color: var(--muted); font-style: italic; }
+.wr-ref-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+.wr-ref { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: var(--bg); min-width: 0; }
+.wr-ref-n { flex: 0 0 auto; min-width: 20px; height: 20px; border-radius: 999px; text-align: center; font: 700 11px/20px Inter, system-ui, sans-serif; color: var(--c-rueckblick); background: color-mix(in srgb, var(--c-rueckblick) 12%, var(--card)); border: 1px solid color-mix(in srgb, var(--c-rueckblick) 40%, var(--border)); }
+.wr-ref-m { min-width: 0; }
+.wr-ref-e { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.wr-ref-t { display: block; font-weight: 600; line-height: 1.35; color: var(--text); text-decoration: none; margin: 2px 0 4px; overflow-wrap: anywhere; }
+a.wr-ref-t:hover { text-decoration: underline; }
+.wr-ref-gone { color: var(--muted); }
+.wr-ref-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
+.wr-foot { margin: 18px 0 0; font-size: 12.5px; color: var(--muted); }
+.wr-target { animation: wr-flash 2.4s ease-out 1; }
+@keyframes wr-flash { 0% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--c-rueckblick) 75%, transparent); } 100% { box-shadow: 0 0 0 3px transparent; } }
+@media (prefers-reduced-motion: reduce) { .wr-target { animation: none; outline: 3px solid color-mix(in srgb, var(--c-rueckblick) 60%, transparent); } }
+@media (max-width: 640px) {
+  .wr-card { padding: 20px 16px; border-radius: 14px; }
+  .wr-p p { font-size: 16.5px; }
+  .wr-lead { font-size: 18px; }
+}

@@ -503,6 +503,171 @@
     ]);
   }
 
+  /* ---------- Wochenrückblick (Sunday editions, at the end, replaces the Wochenvorschau) ---------- */
+  var REVIEW_ID = "wochenrueckblick";
+  var REVIEW_STATUS_LABEL = { neu: "Neu", anhaltend: "Anhaltend", gekippt: "Gekippt", "abgeschwächt": "Abgeschwächt" };
+  var WD_SHORT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+  function editionDayShort(edId) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(edId || "");
+    if (!m) return edId || "";
+    var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], 12));
+    return WD_SHORT[d.getUTCDay()] + " " + (+m[3]) + ". " + MONTHS[+m[2] - 1];
+  }
+  function editionKnown(edId) {
+    if (state.current === edId) return true;
+    var eds = state.index && state.index.editions || [];
+    return eds.some(function (e) { return e.id === edId; });
+  }
+  function refTargetId(r) { return r.item ? r.item : (r.event ? "ev-" + r.event : ""); }
+  function refHref(r) {
+    var t = refTargetId(r);
+    return "?e=" + encodeURIComponent(r.edition) + (t ? "&to=" + encodeURIComponent(t) : "");
+  }
+  /* Jump to the referenced edition and item/event. Same edition: just scroll. */
+  function openReference(r, ev) {
+    if (ev && (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button === 1)) return; /* open in new tab */
+    if (ev) ev.preventDefault();
+    var t = refTargetId(r);
+    if (state.current === r.edition) { if (t) scrollToTarget(t); return; }
+    show(r.edition, true, t ? "target:" + t : "top");
+  }
+  function findTarget(t) {
+    if (!t) return null;
+    var el = document.getElementById(t);
+    if (!el && t.indexOf("ev-") !== 0) el = document.getElementById("ev-" + t);
+    return el;
+  }
+  function scrollToTarget(t) {
+    var el = findTarget(t);
+    if (!el) { scrollTo(0, 0); return false; }
+    if (el.classList.contains("ev") && el.getAttribute("data-open") !== "true") {
+      var btn = el.querySelector(".ev-h");
+      if (btn) btn.click();
+    }
+    var pad = 0;
+    try { pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0; } catch (e) {}
+    var apply = function () {
+      var node = findTarget(t);
+      if (!node) return;
+      var y = Math.max(0, (window.scrollY || 0) + node.getBoundingClientRect().top - pad - 8);
+      scrollTo(0, y);
+    };
+    apply();
+    requestAnimationFrame(function () { apply(); requestAnimationFrame(apply); });
+    setTimeout(apply, 150);
+    setTimeout(function () { apply(); highlightTarget(t); }, 450);
+    return true;
+  }
+  function highlightTarget(t) {
+    var el = findTarget(t);
+    if (!el) return;
+    el.classList.remove("wr-target");
+    void el.offsetWidth;
+    el.classList.add("wr-target");
+    setTimeout(function () { el.classList.remove("wr-target"); }, 2600);
+  }
+  /* Split a report text on [^refId] markers and turn them into superscript citation links. */
+  function richText(text, refMap, refNo) {
+    var out = [], re = /\[\^([A-Za-z0-9][A-Za-z0-9_-]*)\]/g, last = 0, m;
+    text = String(text || "");
+    while ((m = re.exec(text))) {
+      if (m.index > last) out.push(text.slice(last, m.index));
+      var r = refMap[m[1]];
+      if (r) out.push(citeLink(r, refNo[r.id]));
+      last = m.index + m[0].length;
+    }
+    if (last < text.length) out.push(text.slice(last));
+    return out;
+  }
+  function citeLink(r, n) {
+    var known = editionKnown(r.edition);
+    var label = editionDayShort(r.edition) + (r.label ? " · " + r.label : "");
+    if (!known) {
+      return h("sup", { class: "wr-cite wr-cite-off", title: "Ausgabe nicht mehr in der App (älter als 7 Tage). Originalquelle: " + label }, [
+        h("a", { href: safeUrl(r.url), target: "_blank", rel: "noopener noreferrer", "aria-label": "Beleg " + n + ": Originalquelle öffnen" , text: String(n) })
+      ]);
+    }
+    return h("sup", { class: "wr-cite" }, [
+      h("a", { href: refHref(r), title: "Zur Ausgabe " + label, "aria-label": "Beleg " + n + ": " + label, onclick: function (ev) { openReference(r, ev); }, text: String(n) })
+    ]);
+  }
+  function refChips(ids, refMap, refNo) {
+    if (!ids || !ids.length) return null;
+    var seen = {};
+    return h("span", { class: "wr-refchips" }, ids.map(function (id) {
+      if (seen[id] || !refMap[id]) return null; seen[id] = true;
+      return citeLink(refMap[id], refNo[id]);
+    }));
+  }
+  function reviewSection(wr) {
+    var refs = wr.references || [];
+    var refMap = {}, refNo = {};
+    refs.forEach(function (r, i) { refMap[r.id] = r; refNo[r.id] = i + 1; });
+    var per = wr.period || {};
+    var body = h("div", { class: "wr-body" }, (wr.body || []).map(function (p, i) {
+      var marks = [];
+      String(p.text || "").replace(/\[\^([A-Za-z0-9][A-Za-z0-9_-]*)\]/g, function (_, id) { marks.push(id); return _; });
+      var extra = (p.refs || []).filter(function (id) { return marks.indexOf(id) < 0; });
+      return h("div", { class: "wr-p" + (i === 0 && !p.heading ? " wr-first" : "") }, [
+        p.heading ? h("h3", { class: "wr-h", text: p.heading }) : null,
+        h("p", {}, richText(p.text, refMap, refNo).concat(extra.length ? [document.createTextNode(" "), refChips(extra, refMap, refNo)] : []))
+      ]);
+    }));
+    var trends = (wr.trends && wr.trends.length) ? h("div", { class: "wr-trends" }, [
+      h("h3", { class: "wr-sub", text: "Trends über die Wochen" }),
+      h("ul", { class: "wr-trend-list" }, wr.trends.map(function (t) {
+        var st = t.status || "neu";
+        return h("li", { class: "wr-trend", "data-status": st }, [
+          h("span", { class: "wr-st", "data-status": st, text: REVIEW_STATUS_LABEL[st] || st }),
+          h("div", { class: "wr-trend-m" }, [
+            h("div", { class: "wr-trend-t" }, [t.title].concat(t.refs && t.refs.length ? [" ", refChips(t.refs, refMap, refNo)] : [])),
+            t.note ? h("p", { class: "wr-trend-n" }, richText(t.note, refMap, refNo)) : null
+          ])
+        ]);
+      }))
+    ]) : null;
+    var prior = wr.prior_reviews || [];
+    var priorLine = h("p", { class: "wr-prior", text: prior.length
+      ? "Verglichen mit " + prior.length + (prior.length === 1 ? " früherem Rückblick" : " früheren Rückblicken") + " (" + prior.map(editionDayShort).join(", ") + ")."
+      : "Erster Wochenrückblick: Alle Trends sind neu. Ab dem nächsten Sonntag werden sie mit diesem Stand verglichen." });
+    var impact = (wr.impact && wr.impact.length) ? legs(wr.impact) : null;
+    var reflist = refs.length ? h("div", { class: "wr-refs" }, [
+      h("h3", { class: "wr-sub", text: "Belege aus den Morgenausgaben der Woche" }),
+      h("ol", { class: "wr-ref-list" }, refs.map(function (r) {
+        var known = editionKnown(r.edition);
+        var kind = r.event ? "Wochenkalender" : "Meldung";
+        var title = r.label || (r.item || r.event || "");
+        return h("li", { class: "wr-ref", id: "wr-ref-" + r.id }, [
+          h("span", { class: "wr-ref-n", text: String(refNo[r.id]) }),
+          h("div", { class: "wr-ref-m" }, [
+            h("div", { class: "wr-ref-e", text: editionDayShort(r.edition) + " · " + kind }),
+            known
+              ? h("a", { class: "wr-ref-t", href: refHref(r), onclick: function (ev) { openReference(r, ev); }, text: title })
+              : h("span", { class: "wr-ref-t wr-ref-gone", text: title }),
+            h("div", { class: "wr-ref-links" }, [
+              known ? h("a", { href: refHref(r), onclick: function (ev) { openReference(r, ev); }, text: "In der Ausgabe öffnen →" }) : h("span", { class: "muted", text: "Ausgabe nicht mehr in der App" }),
+              h("a", { href: safeUrl(r.url), target: "_blank", rel: "noopener noreferrer", text: "Originalquelle ↗" })
+            ])
+          ])
+        ]);
+      }))
+    ]) : null;
+    return h("div", { class: "section review", "data-sec": "rueckblick" }, [
+      h("h2", { id: REVIEW_ID, text: "Wochenrückblick" }),
+      h("article", { class: "wr-card" }, [
+        h("div", { class: "wr-kicker", text: "Die Woche im Rückblick" + (per.label ? " · " + per.label : "") }),
+        h("h3", { class: "wr-title", text: wr.title || "Wochenrückblick" }),
+        wr.lead ? h("p", { class: "wr-lead" }, richText(wr.lead, refMap, refNo)) : null,
+        body,
+        impact ? h("div", { class: "wr-impact" }, [impact]) : null,
+        trends,
+        trends ? priorLine : null,
+        reflist,
+        wr.footnote ? h("p", { class: "wr-foot", text: wr.footnote }) : null
+      ])
+    ]);
+  }
+
   function setupSpy(groups, chipEls) {
     if (spy) removeEventListener("scroll", spy);
     var heads = groups.map(function (g) { return document.getElementById(g.sec.id); });
@@ -581,7 +746,8 @@
       cover.appendChild(h("div", { class: "notice" }, [h("div", {}, [h("div", { class: "t", text: ed.notice.title }), h("div", { text: ed.notice.text })])]));
     }
     cover.appendChild(h("div", { class: "breaking-slot", id: "breaking-slot" }));
-    var wa = ed.week_ahead || null;
+    var wr = ed.week_review || null;
+    var wa = wr ? null : (ed.week_ahead || null); /* Sunday: the Wochenrückblick replaces the Wochenvorschau */
     var lines = (ed.cover_lines || []).filter(function (l) { return byId[l.item]; });
     if (lines.length) {
       cover.appendChild(h("div", { class: "lines" }, [
@@ -604,6 +770,7 @@
     });
     var weekCount = wa ? wa.days.reduce(function (n, d) { return n + d.events.length; }, 0) : 0;
     if (wa) chipEls.push(chip("Wochenvorschau", weekCount, "woche", function () { scrollToId(WEEK_ID); }));
+    if (wr) chipEls.push(chip("Wochenrückblick", 0, "rueckblick", function () { scrollToId(REVIEW_ID); }));
     var chipsBox = h("div", { class: "chips", id: "chips", role: "tablist" }, chipEls);
     var themeBtn = h("button", { type: "button", class: "theme-btn", "aria-label": "Hell/Dunkel wechseln", title: "Hell/Dunkel wechseln", text: "◐",
       onclick: function () { setTheme(document.documentElement.getAttribute("data-theme") === "dunkel" ? "hell" : "dunkel", true); } });
@@ -619,6 +786,7 @@
       ]));
     });
     if (wa) body.appendChild(weekSection(wa));
+    if (wr) body.appendChild(reviewSection(wr));
     body.appendChild(h("button", { type: "button", class: "up-btn", text: "Nach oben", onclick: function () { scrollTo({ top: 0, behavior: "smooth" }); } }));
     body.appendChild(h("div", { class: "foot", text: "Einschätzungen sind eigene Einordnungen der Meldungen, keine Anlageberatung. Quellen: öffentliche Posts auf X" + (dd ? " sowie die Deep-Dive-Quelle." : ".") }));
 
@@ -627,7 +795,7 @@
     $main.appendChild(secnav);
     $main.appendChild(body);
     measure();
-    setupSpy((dd ? [{ sec: { id: DD_ID } }] : []).concat(groups, wa ? [{ sec: { id: WEEK_ID } }] : []), chipEls);
+    setupSpy((dd ? [{ sec: { id: DD_ID } }] : []).concat(groups, wa ? [{ sec: { id: WEEK_ID } }] : [], wr ? [{ sec: { id: REVIEW_ID } }] : []), chipEls);
     document.title = ("Markt-Digest · " + dayLabel(ed.date) + " " + slotLabel({ label: ed.label, slot: ed.slot })).trim();
     renderBreaking();
     afterView();
@@ -872,11 +1040,13 @@
     return fetchJson("editions/" + id + ".json").then(function (ed) {
       if (state.current !== id) return;
       state.edition = ed; render();
+      var to = typeof land === "string" && land.indexOf("target:") === 0 ? land.slice(7) : null;
       if (land === "breaking") { scrollToBreaking(); markBreakingSeen(); saveScroll(); }
+      else if (to) { scrollToTarget(to); saveScroll(); }
       else if (land === "top") { scrollTo(0, 0); saveScroll(); }
       else if (!restoreScroll(id)) scrollTo(0, 0);
       prefetchImages(ed);
-      if (push) history.pushState({ e: id }, "", "?e=" + encodeURIComponent(id));
+      if (push) history.pushState({ e: id, to: to }, "", "?e=" + encodeURIComponent(id) + (to ? "&to=" + encodeURIComponent(to) : ""));
     }).catch(function () {
       $main.textContent = "";
       $main.appendChild(h("div", { class: "err" }, [h("div", {}, [
@@ -888,9 +1058,10 @@
   }
   addEventListener("popstate", function () {
     if (readerEl) { closeReader(); return; }
-    var id = new URLSearchParams(location.search).get("e");
+    var q = new URLSearchParams(location.search);
+    var id = q.get("e"), to = q.get("to");
     var eds = state.index ? state.index.editions : [];
-    show(eds.some(function (e) { return e.id === id; }) ? id : (eds[0] && eds[0].id), false);
+    show(eds.some(function (e) { return e.id === id; }) ? id : (eds[0] && eds[0].id), false, to ? "target:" + to : undefined);
   });
 
   function cleanCaches(index) {
@@ -940,12 +1111,14 @@
       var landing = unreadLanding();
       if (firstLoad) {
         var want = new URLSearchParams(location.search).get("e");
+        var wantTo = new URLSearchParams(location.search).get("to");
         var isPreview = /^\d{4}-\d{2}-\d{2}-vorschau$/.test(want || "");
         var start, land = "restore";
-        if (landing && !isPreview) { start = landing.edition; land = landing.scroll; }
+        if (wantTo && want && (idx.editions.some(function (e) { return e.id === want; }) || isPreview)) { start = want; land = "target:" + wantTo; }
+        else if (landing && !isPreview) { start = landing.edition; land = landing.scroll; }
         else start = idx.editions.some(function (e) { return e.id === want; }) || isPreview ? want : newest;
         if (!start) { $main.textContent = "Noch keine Ausgabe vorhanden."; return; }
-        return show(start, false, land).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start)); });
+        return show(start, false, land).then(function () { history.replaceState({ e: start }, "", "?e=" + encodeURIComponent(start) + (land && land.indexOf("target:") === 0 ? "&to=" + encodeURIComponent(land.slice(7)) : "")); });
       }
       renderTabs();
       renderBreaking();
