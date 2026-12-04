@@ -66,9 +66,9 @@ Web (RSS geprüft 2. Dez. 2026):
 - VnExpress Business: https://e.vnexpress.net/news/business, RSS https://e.vnexpress.net/rss/business.rss
 - VnExpress Traffic (Infrastruktur und Verkehr, im News-Feed): https://e.vnexpress.net/news/news/traffic, RSS https://e.vnexpress.net/rss/news.rss
 
-## Web-Quellen lesen und einordnen (Schweiz und Vietnam)
+## Web-Quellen lesen und einordnen (Schweiz, Vietnam, Europa und Asien)
 
-Neben den X-Konten liest die Routine für Schweiz und Vietnam auch freigegebene Web-Seiten (Liste und Links oben). Das Schema akzeptiert beliebige http(s)-Quellen; `tweets` darf leer bleiben.
+Neben den X-Konten liest die Routine für Schweiz, Vietnam, Europa und Asien auch freigegebene Web-Seiten (Liste und Links oben). Das Schema akzeptiert beliebige http(s)-Quellen; `tweets` darf leer bleiben.
 
 **Lesen:** Zuerst den RSS-Feed holen, falls einer bekannt und erreichbar ist, sonst die Übersichtsseite und einzelne Artikel per WebFetch. Geprüfte Feeds (Stand 2. Dez. 2026):
 
@@ -76,15 +76,19 @@ Neben den X-Konten liest die Routine für Schweiz und Vietnam auch freigegebene 
 - Vietnam Investment Review: `https://vir.com.vn/rss_feed/`
 - VnExpress Business: `https://e.vnexpress.net/rss/business.rss`
 - VnExpress News (darin die Traffic-/Infrastruktur-Stücke): `https://e.vnexpress.net/rss/news.rss`
+- The Bell (Europa/Russland): `https://thebell.io/en/feed`
+- The Moscow Times Business (Europa/Russland): `https://www.themoscowtimes.com/rss/business`
+- Nikkei Asia (Asien): `https://asia.nikkei.com/rss/feed/nar`
+- ASEAN Briefing (Asien): kein brauchbarer RSS; `https://www.aseanbriefing.com/news/` per WebFetch lesen.
 - admin.ch Abstimmungstermine (`https://www.admin.ch/de/abstimmungstermine`) und Resultate (`https://abstimmungen.admin.ch/overview`): kein RSS gefunden. Immer per WebFetch lesen (ein direkter Abruf von `www.admin.ch` kann HTTP 403 liefern).
 
-**Auswahl:** Nur Artikel, die seit der letzten Digest-Ausgabe erschienen sind (PubDate bzw. Datum auf der Seite). Zum Fokus der Rubrik passend (Schweiz: Abstimmungen und Wirkung auf Einwohner, Wirtschaftsstandort, Neutralität, SNB/CHF; Vietnam: Infrastruktur, Steuern/Regulierung, Standort, FDI, Freihandelszonen/FTAs). Jeden ausgewählten Link öffnen und prüfen, dass er lädt (HTTP 200) und Titel, Datum und der zitierte Inhalt auf der Seite stehen.
+**Auswahl:** Nur Artikel, die seit der letzten Digest-Ausgabe erschienen sind (PubDate bzw. Datum auf der Seite). Zum Fokus der Rubrik passend (Schweiz: Abstimmungen und Wirkung auf Einwohner, Wirtschaftsstandort, Neutralität, SNB/CHF; Vietnam: Infrastruktur, Steuern/Regulierung, Standort, FDI, Freihandelszonen/FTAs; Europa: Wirtschaft Europas und Russlands, Russland-China; Asien: China zuerst, übrige Länder nur wenn nötig). Jeden ausgewählten Link öffnen und prüfen, dass er lädt (HTTP 200) und Titel, Datum und der zitierte Inhalt auf der Seite stehen.
 
 **Deduplizieren:** In `sent.jsonl` die **Artikel-URL als `id`** speichern (nicht einen erfundenen Kurzschlüssel). Vor der Aufnahme prüfen, ob diese URL schon vorkommt. `handle` ist der Seitenname.
 
 **Item-Felder für Nicht-X-Meldungen:**
 
-- `handle`: Seitenname ohne `@` (z. B. `TheInvestor`, `VIR`, `VnExpress`, `admin.ch`)
+- `handle`: Seitenname ohne `@` (z. B. `TheInvestor`, `VIR`, `VnExpress`, `admin.ch`, `The Bell`, `The Moscow Times`, `Nikkei Asia`, `ASEAN Briefing`)
 - `byline`: Autorin/Autor falls genannt, sonst der Seitenname
 - `sources`: mindestens ein Eintrag, `url` = Artikel-URL, `title` beschreibend, `site` = Seitenname (nicht `X`)
 - `tweets`: `[]`
@@ -104,29 +108,27 @@ Je ein langes Original mit eigener These, Daten und Langfrist-Relevanz. Vom Owne
 - **@RaoulGMI** (Raoul Pal): X-Artikel (14 seit August 2026, letzter 1.11.2026), gleiche Suche wie oben. **Real Vision** (@RealVision, YouTube-Kanal `UCGXWKlq1Oxr3ddEtmKhAkPg`, überwiegend Interviews) und Global Macro Investor (bezahlt) nur, wenn öffentlich lesbar.
 - Vorschläge für weitere Quellen: noch keine; vor der Aufnahme den Owner fragen.
 
-## Europa (inkl. Russland)
+## Europa (inkl. Russland, freigegeben von dem Owner 4. Dez. 2026)
 
-Noch keine eigene freigegebene Quelle. Indirekt decken bestehende freigegebene Konten Teile ab (Stand 4. Dez. 2026): @Aligarciaherrer (EU-China-Handel), @jsblokland (Eurozone, Frankreich, EU-Haushalt), @caixin und @michaelxpettis (EU-China-Industrie), @ianbremmer (europäische Politik, Russland eher politisch). Zur russischen **Wirtschaft** gibt es keine freigegebene Quelle.
+Schwerpunkt: Wirtschaft Europas und Russlands, Russlands Ausbau mit China (Handel, Energie, Zahlungsverkehr, Sanktionswirkungen). Krieg nur über den strengen Geopolitik-Filter, ausgewogen und neutral.
+- **The Bell** (unabhängige russische Wirtschafts- und Politikredaktion, Englisch): X @thebell_io, RSS https://thebell.io/en/feed. Handle im Item: `thebell_io` (X) bzw. `The Bell` (Web).
+- **The Moscow Times, Rubrik Business** (unabhängige englischsprachige Zeitung, im Exil): RSS https://www.themoscowtimes.com/rss/business. Nur Wirtschaft, Energie, Sanktionen; Kriegs- und Politikmeldungen ohne Wirtschaftsbezug ausfiltern. Handle: `The Moscow Times`.
+- Zusätzlich decken bestehende Konten Teile ab: @Aligarciaherrer (EU-China-Handel), @jsblokland (Eurozone, Frankreich, EU-Haushalt), @caixin und @michaelxpettis (EU-China-Industrie), @ianbremmer (europäische Politik).
 
-## Asien: Abdeckung über China hinaus
+## Asien: Abdeckung über China hinaus (freigegeben von dem Owner 4. Dez. 2026)
 
-Die freigegebenen Asien-Konten sind auf China ausgerichtet. Gelegentlich kommen Meldungen zu Japan, Südkorea und Taiwan von @KobeissiLetter (Südkorea-Exporte), @Brad_Setser (Yen, Taiwan-Dollar), @jsblokland (Yen) und @kyleichan (TSMC). Zu Indien gibt es kaum etwas. Vietnam hat eigene Quellen (unten).
-
-## Vorgeschlagen, noch nicht freigegeben (Europa/Russland und erweitertes Asien)
-
-Diese Quellen sind **nicht freigegeben** und werden **nicht verwendet**, bis der Owner sie freigibt. Geprüft am 4. Dez. 2026 (X nur lesend über öffentliche Lesetools, Web per curl).
-
-Europa und Russland:
-- **The Bell** (unabhängige russische Wirtschafts- und Politikredaktion, Englisch): X @thebell_io, RSS https://thebell.io/en/feed (aktuell, z. B. «Kremlin-linked think tank weighs Russia's path back into the global economy»). Passt zum Wunsch «Russland: Wirtschaft».
-- **The Moscow Times, Rubrik Business** (unabhängige englischsprachige Zeitung, im Exil): RSS https://www.themoscowtimes.com/rss/business (aktuell). Russische Wirtschaft, Energie, Sanktionen; eher sachlich, Filter gegen Kriegs- und Politikmeldungen nötig.
-- **@bneintellinews** (IntelliNews): Wirtschafts- und Finanznachrichten aus Mittel- und Osteuropa, Russland/Eurasien und Asien; hohes Volumen und viele Randthemen, nur mit strengem Filter.
-- **Bruegel** (Brüsseler Wirtschaftsforschungsinstitut, EU-Wirtschaftspolitik): Website https://www.bruegel.org/publications; das X-Konto @Bruegel_org ist inaktiv, der RSS-Feed veraltet (August 2026), also die Seite lesen.
-
-Erweitertes Asien:
-- **@NikkeiAsia** (Nikkei Asia): Japan, Indien, Südkorea, Südostasien, Wirtschaft; RSS https://asia.nikkei.com/rss/feed/nar (aktuell). Hohes Volumen, viele Lifestyle-Stücke, Filter nötig.
-- **@dnystedt** (Dan Nystedt, Taipeh): Halbleiter aus Taiwan und Südkorea (TSMC, Samsung, SK Hynix), faktenreich, aber sehr häufig und teils US-Chip-Politik.
+China bleibt Hauptfokus; die folgenden Quellen nur nutzen, wenn eine Meldung aus Indien, Japan, Südkorea, Taiwan oder Südostasien den Filter erfüllt. Vietnam hat eigene Quellen (oben).
+- **@NikkeiAsia** (Nikkei Asia): Japan, Indien, Südkorea, Südostasien, Wirtschaft; RSS https://asia.nikkei.com/rss/feed/nar. Hohes Volumen, viele Lifestyle-Stücke: streng filtern.
+- **@dnystedt** (Dan Nystedt, Taipeh): Halbleiter aus Taiwan und Südkorea (TSMC, Samsung, SK Hynix); sehr häufig, nur Meldungen mit Gewicht.
 - **@RBI** (Reserve Bank of India, offiziell): indische Geldpolitik und Regulierung; Notenbank-Entscheide gehören in Makro und Notenbanken.
-- **ASEAN Briefing** (Dezan Shira, Schwester von Vietnam Briefing): Südostasien, FDI, Regulierung; Website https://www.aseanbriefing.com/news/ (kein brauchbarer RSS gefunden).
+- **ASEAN Briefing** (Dezan Shira, Schwester von Vietnam Briefing): Südostasien, FDI, Regulierung; Website https://www.aseanbriefing.com/news/ per WebFetch (kein brauchbarer RSS). Handle: `ASEAN Briefing`.
+- Gelegentlich auch von bestehenden Konten: @KobeissiLetter (Südkorea-Exporte), @Brad_Setser (Yen, Taiwan-Dollar), @jsblokland (Yen), @kyleichan (TSMC).
+
+## Vorgeschlagen, noch nicht freigegeben
+
+Diese Quellen werden **nicht verwendet** (geprüft 4. Dez. 2026, nicht freigegeben):
+- **@bneintellinews** (IntelliNews): Mittel- und Osteuropa, Russland/Eurasien; hohes Volumen.
+- **Bruegel** (Brüsseler Wirtschaftsforschungsinstitut): Website https://www.bruegel.org/publications.
 
 ## Nicht freigegeben
 
