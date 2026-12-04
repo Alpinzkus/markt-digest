@@ -4,6 +4,10 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-04
 
+**@fwred für die Rubrik Europa freigegeben**
+- @fwred (Frederik Ducrozet, Pictet Wealth Management) von der Vorschlagsliste in die freigegebenen Extra-Quellen verschoben und in der Europa-Sektion vermerkt. Fokus: EZB, Zinspolitik, Eurozone-Spreads/OAT, makroökonomische Einordnung Europas. Hinweis: geringes Volumen. Liste in [04-quellen.md](04-quellen.md).
+- Der Routinen-Prompt «Markt-Digest täglich» verweist auf die Quellenliste und bleibt unverändert; die Live-Routine braucht daher keine Prompt-Aktualisierung.
+
 **Drei X-Konten als Ergänzung zu @KobeissiLetter freigegeben**
 - Freigegeben: @BobEUnlimited (Makro/Cross-Asset), @JavierBlas (Energie/Rohstoffe), @Schuldensuehner (Daten-Charts Deutschland/Europa, auch für die Rubrik Europa). Liste in [04-quellen.md](04-quellen.md).
 - Vorgeschlagen, nicht freigegeben (weiterhin ungenutzt): @fwred, @glassnode, @EricBalchunas, @SqueezeMetrics, @AndreasSteno, @TaviCosta, @GavinSBaker.
