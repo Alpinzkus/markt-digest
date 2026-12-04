@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T07:20:22+01:00",
+  "updated": "2026-12-04T07:27:12+01:00",
   "editions": [
+    {
+      "id": "2026-12-04-morgen",
+      "date": "2026-12-04",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-04T07:26:00+01:00",
+      "count": 13,
+      "lead": "Post-Quanten-Umstieg: Cloudflare, Chrome und Bitcoin-Entwickler legen nach, NIST kündigt schärferen Fahrplan an – was die KI-Funde betreffen, bleibt offen",
+      "week": "30. November – 6. Dezember 2026"
+    },
     {
       "id": "2026-12-03-morgen",
       "date": "2026-12-03",
