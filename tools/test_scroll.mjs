@@ -145,7 +145,8 @@ async function main() {
   writeBreaking([]);
   const server = await startServer(ROOT, 0);
   const port = server.address().port;
-  const url = "http://127.0.0.1:" + port + "/?e=2026-12-03-morgen";
+  const newestId = JSON.parse(fs.readFileSync(path.join(ROOT, "index.json"), "utf8")).editions[0].id;
+  const url = "http://127.0.0.1:" + port + "/?e=" + newestId;
   const browser = await chromium.launch({
     channel: "chrome",
     headless: true,
@@ -328,8 +329,9 @@ async function main() {
 
     const swPath = path.join(ROOT, "sw.js");
     let sw = fs.readFileSync(swPath, "utf8");
-    if (!sw.includes('var SHELL = "md-shell-v14"')) throw new Error("expected md-shell-v14 in test copy");
-    sw = sw.replace('var SHELL = "md-shell-v14"', 'var SHELL = "md-shell-v14-test"');
+    const m = sw.match(/var SHELL = "(md-shell-v\d+)"/);
+    if (!m) throw new Error("expected md-shell-vN in test copy");
+    sw = sw.replace(m[0], 'var SHELL = "' + m[1] + '-test"');
     fs.writeFileSync(swPath, sw);
 
     await page.evaluate(async () => {

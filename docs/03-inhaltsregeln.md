@@ -14,12 +14,13 @@ Marktrelevante Meldungen als Zeitung: nicht Vollständigkeit, sondern **Einordnu
 | Geopolitik | Nur Fakten mit Gewicht, die den Status quo ändern (strenger Filter unten) |
 | Aktien und Earnings | Zahlen und Ereignisse mit Marktwirkung (Mega-Caps, Banken, KI/Chips); keine blossen Kursbewegungen |
 | Tech und KI | Chips, Modelle, Regulierung, Kapitalflüsse, Industrie |
-| Asien | **China-Schwerpunkt, ausgewogen**: Makro, Handel, Industrie, Exportkontrollen, EU-China. Keine Propaganda, kein Alarmismus; Singapur-Berichterstattung gilt als ausgewogen. |
+| Europa (inkl. Russland) | Seit 5. Dez. 2026. **Europa:** Wirtschaft, Industrie, EU-Politik mit Marktwirkung; Europa im Schatten des Ukraine-Kriegs sichtbar machen. **Russland:** vor allem Wirtschaft und der Ausbau der Beziehungen mit China (Handel, Energie, Zahlungsverkehr, Sanktionswirkungen). Zentralbank-Entscheide (EZB, russische Zentralbank) bleiben in Makro und Notenbanken. Rund um die Ukraine **ausgewogen und neutral**: sachlich, ohne Wertungen, ohne Parteinahme, ohne emotionale Schlagzeilen. Der Krieg selbst nur, wenn er den strengen Geopolitik-Filter erfüllt (wie beim Iran-Krieg). |
+| Asien | **China-Schwerpunkt, ausgewogen**: Makro, Handel, Industrie, Exportkontrollen, EU-China. Keine Propaganda, kein Alarmismus; Singapur-Berichterstattung gilt als ausgewogen. Seit 5. Dez. 2026 **wenn nötig** auch Indien, Japan, Südkorea, Taiwan und Südostasien, mit demselben Filter; keine eigenen Länder-Rubriken, China bleibt Hauptfokus. Die Zahl der Meldungen in Asien darf dafür zunehmen. Vietnam bleibt in der eigenen Rubrik Vietnam (nicht doppelt in Asien). |
 | Schweiz | Volksabstimmungen und ihre Wirkung auf die Einwohnerinnen und Einwohner (Steuern, Mieten, AHV, Krankenkassen, Verhältnis zur EU), Wirtschaftsstandort, Neutralität, SNB und Franken |
 | Vietnam | Infrastrukturprojekte (Flughafen Long Thanh, Hochgeschwindigkeitsstrecke, Metro, Energie/PDP8), Steuern und Regulierung, Wirtschaftsstandort, ausländische Direktinvestitionen (FDI), Freihandelszonen und Freihandelsabkommen |
 | Krypto und DeFi | Marktstruktur, Regulierung, Protokolle, grosse Kapitalflüsse |
 
-Die drei Regionalrubriken (Asien, Schweiz, Vietnam) sind **gleich substanziell** wie die übrigen: Einordnung und Zusammenhang, keine blossen Schlagzeilen. Sie bleiben unsichtbar, wenn sie leer sind.
+Die Regionalrubriken (Europa, Asien, Schweiz, Vietnam) sind **gleich substanziell** wie die übrigen: Einordnung und Zusammenhang, keine blossen Schlagzeilen. Sie bleiben unsichtbar, wenn sie leer sind.
 
 **Titelgeschichte (`lead`):** die marktbewegendste Meldung der Ausgabe (breiteste Wirkung auf Zinsen, Risikoanlagen oder Politik), nicht pauschal die erste Krypto-Story, möglichst mit Bild. Der Geopolitik-Filter gilt auch für sie.
 
@@ -44,7 +45,9 @@ Aufnehmen nur **echte Fakten mit Gewicht, die den Status quo verändern.** Prüf
 - «Ein Deal ist um die Ecke» (Hoffnung, Gerüchte, Rhetorik, Drohungen).
 - Einzelne Zwischenfälle wie Angriffe auf Öltanker.
 
-Die Regel gilt auch für Geopolitik in den Regionalrubriken und für die Titelgeschichte. Wenn nach dem Filter nichts bleibt, bleibt die Rubrik leer (bei der Neuerstellung der Ausgabe vom 2. Dez. 2026 blieb genau eine Meldung: die Unterzeichnung der US-Aserbaidschan-Strategiecharta mit Inkrafttreten der Aufhebung von Sektion 907).
+Die Regel gilt auch für Geopolitik in den Regionalrubriken und für die Titelgeschichte.
+
+**Abgrenzung Geopolitik / Europa (seit 5. Dez. 2026):** Reine Kriegs- und Friedens-Statusänderungen (auch zum Ukraine-Krieg) bleiben in **Geopolitik**, wenn sie den strengen Filter erfüllen; Europa nimmt sie nicht zusätzlich auf (keine Dublette). Wirtschaftliche Folgen für Europa und Russland (Sanktionswirkungen, Energie, Handel und Zahlungsverkehr mit China, Industrie) gehören in **Europa**. Schweizer Themen mit EU-Bezug bleiben in Schweiz. Wenn nach dem Filter nichts bleibt, bleibt die Rubrik leer (bei der Neuerstellung der Ausgabe vom 2. Dez. 2026 blieb genau eine Meldung: die Unterzeichnung der US-Aserbaidschan-Strategiecharta mit Inkrafttreten der Aufhebung von Sektion 907).
 
 ## Liquidationen und Crashes
 

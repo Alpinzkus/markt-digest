@@ -104,6 +104,30 @@ Je ein langes Original mit eigener These, Daten und Langfrist-Relevanz. Vom Owne
 - **@RaoulGMI** (Raoul Pal): X-Artikel (14 seit August 2026, letzter 1.11.2026), gleiche Suche wie oben. **Real Vision** (@RealVision, YouTube-Kanal `UCGXWKlq1Oxr3ddEtmKhAkPg`, überwiegend Interviews) und Global Macro Investor (bezahlt) nur, wenn öffentlich lesbar.
 - Vorschläge für weitere Quellen: noch keine; vor der Aufnahme den Owner fragen.
 
+## Europa (inkl. Russland)
+
+Noch keine eigene freigegebene Quelle. Indirekt decken bestehende freigegebene Konten Teile ab (Stand 4. Dez. 2026): @Aligarciaherrer (EU-China-Handel), @jsblokland (Eurozone, Frankreich, EU-Haushalt), @caixin und @michaelxpettis (EU-China-Industrie), @ianbremmer (europäische Politik, Russland eher politisch). Zur russischen **Wirtschaft** gibt es keine freigegebene Quelle.
+
+## Asien: Abdeckung über China hinaus
+
+Die freigegebenen Asien-Konten sind auf China ausgerichtet. Gelegentlich kommen Meldungen zu Japan, Südkorea und Taiwan von @KobeissiLetter (Südkorea-Exporte), @Brad_Setser (Yen, Taiwan-Dollar), @jsblokland (Yen) und @kyleichan (TSMC). Zu Indien gibt es kaum etwas. Vietnam hat eigene Quellen (unten).
+
+## Vorgeschlagen, noch nicht freigegeben (Europa/Russland und erweitertes Asien)
+
+Diese Quellen sind **nicht freigegeben** und werden **nicht verwendet**, bis der Owner sie freigibt. Geprüft am 4. Dez. 2026 (X nur lesend über öffentliche Lesetools, Web per curl).
+
+Europa und Russland:
+- **The Bell** (unabhängige russische Wirtschafts- und Politikredaktion, Englisch): X @thebell_io, RSS https://thebell.io/en/feed (aktuell, z. B. «Kremlin-linked think tank weighs Russia's path back into the global economy»). Passt zum Wunsch «Russland: Wirtschaft».
+- **The Moscow Times, Rubrik Business** (unabhängige englischsprachige Zeitung, im Exil): RSS https://www.themoscowtimes.com/rss/business (aktuell). Russische Wirtschaft, Energie, Sanktionen; eher sachlich, Filter gegen Kriegs- und Politikmeldungen nötig.
+- **@bneintellinews** (IntelliNews): Wirtschafts- und Finanznachrichten aus Mittel- und Osteuropa, Russland/Eurasien und Asien; hohes Volumen und viele Randthemen, nur mit strengem Filter.
+- **Bruegel** (Brüsseler Wirtschaftsforschungsinstitut, EU-Wirtschaftspolitik): Website https://www.bruegel.org/publications; das X-Konto @Bruegel_org ist inaktiv, der RSS-Feed veraltet (August 2026), also die Seite lesen.
+
+Erweitertes Asien:
+- **@NikkeiAsia** (Nikkei Asia): Japan, Indien, Südkorea, Südostasien, Wirtschaft; RSS https://asia.nikkei.com/rss/feed/nar (aktuell). Hohes Volumen, viele Lifestyle-Stücke, Filter nötig.
+- **@dnystedt** (Dan Nystedt, Taipeh): Halbleiter aus Taiwan und Südkorea (TSMC, Samsung, SK Hynix), faktenreich, aber sehr häufig und teils US-Chip-Politik.
+- **@RBI** (Reserve Bank of India, offiziell): indische Geldpolitik und Regulierung; Notenbank-Entscheide gehören in Makro und Notenbanken.
+- **ASEAN Briefing** (Dezan Shira, Schwester von Vietnam Briefing): Südostasien, FDI, Regulierung; Website https://www.aseanbriefing.com/news/ (kein brauchbarer RSS gefunden).
+
 ## Nicht freigegeben
 
 @karpathy, @_Checkmatey_, @jasonzweigwsj, @WhaleGuru

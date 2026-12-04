@@ -2,6 +2,17 @@
 
 Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verlauf des Repos. Vor dem 2. Dez. 2026 existierte der Digest bereits als Canvas-Seite mit zwei Ausgaben pro Tag (07:00 und 19:00); die PWA kam am 2. Dez. 2026 dazu.
 
+## 2026-12-04
+
+**Neue Rubrik Europa, Asien erweitert** (`md-shell-v15`), gilt ab der Ausgabe vom 5. Dez. 2026
+- Neuer Rubrik-Schlüssel `europa` (Label «Europa», inkl. Russland) in `app.js` und in der Validierung von `publish.py`. Reihenfolge: (Sa/So) Deep Dive, Makro & Notenbanken, Geopolitik, Aktien & Earnings, Tech & KI, **Europa**, Asien, Schweiz, Vietnam, Krypto & DeFi, Wochenvorschau. Eigene Rubrikfarbe: Blau `#00609C` (hell) bzw. `#7FC1EE` (dunkel).
+- Inhalt Europa: Wirtschaft, Industrie, EU-Politik mit Marktwirkung; bei Russland vor allem Wirtschaft und Ausbau mit China (Handel, Energie, Zahlungsverkehr, Sanktionswirkungen). Rund um die Ukraine ausgewogen und neutral. Zentralbank-Entscheide bleiben in Makro und Notenbanken.
+- **Abgrenzung zu Geopolitik:** Reine Kriegs- und Friedens-Statusänderungen (auch Ukraine) bleiben in Geopolitik, wenn sie den strengen Filter erfüllen; Europa nimmt sie nicht zusätzlich auf. Wirtschaftliche Folgen gehören in Europa.
+- Asien: China bleibt Hauptfokus; wenn nötig auch Indien, Japan, Südkorea, Taiwan und Südostasien, gleicher Filter, keine Länder-Rubriken; die Zahl der Meldungen darf zunehmen. Vietnam bleibt eigene Rubrik.
+- Quellen: Vorschlagsliste «Vorgeschlagen, noch nicht freigegeben» in [04-quellen.md](04-quellen.md); nichts davon wird ohne Freigabe verwendet.
+- Routinen-Prompt «Markt-Digest täglich»: Themen-Absatz (Europa, erweitertes Asien), Geopolitik-Filter (Europa, Abgrenzung) und Rubrikreihenfolge angepasst; gespeicherte Kopie ausserhalb des Repos und `docs/routines/markt-digest-taeglich.md` gleich geändert, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat mit dieser Kopie angeglichen.
+- `tools/test_scroll.mjs`: öffnet die neueste Ausgabe und erkennt die SW-Version selbst. Playwright 8/8 bestanden; lokale Testausgabe mit Europa-Karte rendert in der richtigen Reihenfolge (mobil hell, Desktop dunkel).
+
 ## 2026-12-03
 
 **Öffnen bei ungesehener Ausgabe oder Breaking News** (`md-shell-v14`)

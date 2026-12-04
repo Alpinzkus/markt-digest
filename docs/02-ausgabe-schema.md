@@ -11,11 +11,12 @@ Die App zeigt die Rubriken immer in dieser Reihenfolge; leere Rubriken entfallen
 2. `geopolitik`: Geopolitik
 3. `aktien`: Aktien und Earnings
 4. `tech`: Tech und KI
-5. `asien`: Asien (China-Schwerpunkt)
-6. `schweiz`: Schweiz
-7. `vietnam`: Vietnam
-8. `krypto`: Krypto und DeFi (zuletzt unter den Themen)
-9. **Wochenvorschau** (`week_ahead`, immer ganz am Ende, letzter Chip im Rubrikenband)
+5. `europa`: Europa (inkl. Russland)
+6. `asien`: Asien (China-Schwerpunkt, dazu Indien, Japan, Südkorea, Taiwan, Südostasien)
+7. `schweiz`: Schweiz
+8. `vietnam`: Vietnam
+9. `krypto`: Krypto und DeFi (zuletzt unter den Themen)
+10. **Wochenvorschau** (`week_ahead`, immer ganz am Ende, letzter Chip im Rubrikenband)
 
 ## Grundschema und Karten
 
@@ -62,7 +63,7 @@ Die App zeigt die Rubriken immer in dieser Reihenfolge; leere Rubriken entfallen
 
 Regeln (alles wird geprüft):
 - `slot`: `morgen` oder `abend`; `label`: `Morgenausgabe` / `Abendausgabe` (oder z. B. `Testausgabe`; Tab zeigt dann `Test`). `published` mit Zeitzone (`+01:00`, im Sommer `+02:00`).
-- `section`: genau eines von `makro`, `geopolitik`, `aktien`, `tech`, `asien`, `schweiz`, `vietnam`, `krypto`. Die App zeigt sie fix in dieser Reihenfolge (Asien mit China-Schwerpunkt, dann Schweiz, dann Vietnam, Krypto zuletzt unter den Themen; die Wochenvorschau kommt danach). Leere Rubriken entfallen von selbst.
+- `section`: genau eines von `makro`, `geopolitik`, `aktien`, `tech`, `europa`, `asien`, `schweiz`, `vietnam`, `krypto`. Die App zeigt sie fix in dieser Reihenfolge (Europa nach Tech und KI, Asien mit China-Schwerpunkt, dann Schweiz, dann Vietnam, Krypto zuletzt unter den Themen; die Wochenvorschau kommt danach). Leere Rubriken entfallen von selbst.
 - `lead.id` zeigt auf eine `items[].id` (die marktbewegendste Meldung, möglichst eine mit Bild). Item-IDs: Kleinbuchstaben, Ziffern, `-`, eindeutig.
 - `impact`: mindestens ein Bein; `stance` `Bullish`/`Bearish`; `horizon` nur `kurzfristig` / `mittelfristig` / `langfristig` (die App schreibt `(kurzfristig, Tage–Wochen)` etc. selbst). Die App stellt `Einschätzung:` voran, das ist die eigene Einordnung.
 - `sources`: mindestens ein Link mit `title` und `url` (http/https).

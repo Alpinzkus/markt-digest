@@ -30,12 +30,13 @@ Immer in dieser Reihenfolge; eine Rubrik nur rendern, wenn sie mindestens eine M
 2. Geopolitik
 3. Aktien und Earnings
 4. Tech und KI
-5. Asien (China-Schwerpunkt)
-6. Schweiz
-7. Vietnam
-8. Krypto und DeFi (zuletzt unter den Themen, vor der Wochenvorschau)
+5. Europa (inkl. Russland)
+6. Asien (China-Schwerpunkt, dazu Indien, Japan, Südkorea, Taiwan, Südostasien)
+7. Schweiz
+8. Vietnam
+9. Krypto und DeFi (zuletzt unter den Themen, vor der Wochenvorschau)
 
-Krypto/DeFi bleibt bewusst hinter den Themenrubriken. Asien steht vor der Schweiz, weil China den globalen Risikoappetit, Schweizer Exporte und Luxusgüter systemisch bewegt. Die Schweiz steht vor Vietnam: SNB, Franken, SMI und die heimische Konjunktur treffen ein Schweizer Portfolio typischerweise unmittelbarer als vietnamesische Nachrichten.
+Krypto/DeFi bleibt bewusst hinter den Themenrubriken. Europa steht zwischen Tech & KI und Asien (Wunsch des Owners vom 4. Dez. 2026, gilt ab der Ausgabe vom 5. Dez. 2026). Asien steht vor der Schweiz, weil China den globalen Risikoappetit, Schweizer Exporte und Luxusgüter systemisch bewegt. Die Schweiz steht vor Vietnam: SNB, Franken, SMI und die heimische Konjunktur treffen ein Schweizer Portfolio typischerweise unmittelbarer als vietnamesische Nachrichten.
 
 ```ts
 const rubrics: Rubric[] = [
@@ -43,6 +44,7 @@ const rubrics: Rubric[] = [
   { topic: "geopolitik", sectionId: "geopolitik", label: "Geopolitik", short: "Geopolitik", stories: geopolitik },
   { topic: "aktien", sectionId: "aktien-earnings", label: "Aktien und Earnings", short: "Aktien", stories: aktien },
   { topic: "tech", sectionId: "tech-ki", label: "Tech und KI", short: "Tech", stories: tech },
+  { topic: "europa", sectionId: "europa", label: "Europa", short: "Europa", stories: europa },
   { topic: "asien", sectionId: "asien", label: "Asien", short: "Asien", stories: asien },
   { topic: "schweiz", sectionId: "schweiz", label: "Schweiz", short: "Schweiz", stories: schweiz },
   { topic: "vietnam", sectionId: "vietnam", label: "Vietnam", short: "Vietnam", stories: vietnam },
@@ -130,7 +132,7 @@ Seit 2026-12-02 gibt es zusätzlich die öffentliche App https://alpinzkus.githu
 
 ## App-Titelseite und Rubrikenband (Stand 2026-12-02, v2)
 
-Die App (nicht die Canvas-Page) hat die Titelseite wie ein Magazin: Vollbild-Hero mit dem Bild der Titelgeschichte, grosser Kopf «MARKT-DIGEST» mit Ausgabezeile (Ausgabe, Datum, Morgen/Abend, Zürcher Zeit), grosse Titelzeile, darunter «In diesem Heft» mit 3–5 **Anrissen** (`cover_lines`, kurze typografische Zeilen zu *anderen* Meldungen, klickbar, springen zur Karte). Es gibt keine Liste aller Überschriften und keine doppelte Wiederholung der Karten mehr. Direkt unter der Titelseite sitzt ein **wischbares, beim Scrollen haftendes Rubrikenband** (Titelseite, Makro & Notenbanken, Geopolitik, Aktien & Earnings, Tech & KI, Asien, Schweiz, Vietnam, Krypto & DeFi, zuletzt Wochenvorschau; leere Rubriken entfallen; Tippen springt zur Rubrik, die aktuelle Rubrik wird beim Scrollen hervorgehoben). Karten ohne Bild bekommen einen rubrikfarbenen Platzhalter mit `@handle`. Bildauflösung und Felder: [02-ausgabe-schema.md](02-ausgabe-schema.md). Jede Ausgabe braucht `cover_lines` (sonst lehnt `publish.py` ab).
+Die App (nicht die Canvas-Page) hat die Titelseite wie ein Magazin: Vollbild-Hero mit dem Bild der Titelgeschichte, grosser Kopf «MARKT-DIGEST» mit Ausgabezeile (Ausgabe, Datum, Morgen/Abend, Zürcher Zeit), grosse Titelzeile, darunter «In diesem Heft» mit 3–5 **Anrissen** (`cover_lines`, kurze typografische Zeilen zu *anderen* Meldungen, klickbar, springen zur Karte). Es gibt keine Liste aller Überschriften und keine doppelte Wiederholung der Karten mehr. Direkt unter der Titelseite sitzt ein **wischbares, beim Scrollen haftendes Rubrikenband** (Titelseite, Makro & Notenbanken, Geopolitik, Aktien & Earnings, Tech & KI, Europa, Asien, Schweiz, Vietnam, Krypto & DeFi, zuletzt Wochenvorschau; leere Rubriken entfallen; Tippen springt zur Rubrik, die aktuelle Rubrik wird beim Scrollen hervorgehoben). Karten ohne Bild bekommen einen rubrikfarbenen Platzhalter mit `@handle`. Bildauflösung und Felder: [02-ausgabe-schema.md](02-ausgabe-schema.md). Jede Ausgabe braucht `cover_lines` (sonst lehnt `publish.py` ab).
 
 
 ## Wochenvorschau (jede Ausgabe, ganz am Ende)

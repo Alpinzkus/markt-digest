@@ -98,7 +98,7 @@ Prüft: (1) SW-Cache-Version steht in der Doku, (2) alle Schema-Schlüssel, Rubr
 node tools/test_scroll.mjs
 ```
 
-Braucht Playwright und Chrome. Startet einen lokalen Server (kein Push, keine Änderung an der produktiven `breaking.json`) und prüft im mobilen Viewport (~390×844): Hintergrund-Abruf, neues Breaking-Band, `visibilitychange` und ein Service-Worker-Update setzen die Leseposition nicht an den Anfang; ein Neuladen stellt die gemerkte Position wieder her, sofern nichts Ungesehenes vorliegt; eine ungesehene neue Ausgabe öffnet bei der Titelseite, ungesehenes Breaking nach einer längeren Pause am Band.
+Braucht Playwright und Chrome. Startet einen lokalen Server (kein Push, keine Änderung an der produktiven `breaking.json`) und prüft im mobilen Viewport (~390×844): Hintergrund-Abruf, neues Breaking-Band, `visibilitychange` und ein Service-Worker-Update setzen die Leseposition nicht an den Anfang; ein Neuladen stellt die gemerkte Position wieder her, sofern nichts Ungesehenes vorliegt; eine ungesehene neue Ausgabe öffnet bei der Titelseite, ungesehenes Breaking nach einer längeren Pause am Band. Der Test öffnet die jeweils neueste Ausgabe aus `index.json` und erkennt die SW-Version `md-shell-vN` selbst (vorher waren Ausgabe vom 3. Dez. und `md-shell-v14` fest eingetragen).
 
 Regeln zur Pflege: [SYNC.md](SYNC.md).
 

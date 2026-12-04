@@ -35,7 +35,7 @@ Eine Ausgabe pro Tag, ID `<YYYY-MM-DD>-morgen` (Zürcher Datum). `abend` bleibt 
 
 ## Service Worker und Cache-Versionierung
 
-Aktuelle Cache-Version der App-Shell: **`md-shell-v14`** (Daten-Cache `md-data-v1`, Meta-Cache `md-meta` für den Gesehen-Stand des Badges).
+Aktuelle Cache-Version der App-Shell: **`md-shell-v15`** (Daten-Cache `md-data-v1`, Meta-Cache `md-meta` für den Gesehen-Stand des Badges).
 
 - **App-Shell** (`./`, `index.html`, `style.css`, `app.js`, `manifest.json`, Icons): wird beim Installieren vorab gecacht und danach **network-first** ausgeliefert (ein Push neuer Dateien erscheint also nach dem nächsten Laden), der Cache dient als Offline-Fallback.
 - **`index.json`, `breaking.json` und `editions/*.json`:** network-first mit Umgehung des HTTP-Caches, Cache-Fallback offline.

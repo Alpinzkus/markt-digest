@@ -5,7 +5,7 @@
   --callout-bg: #E8F1FB; --callout-text: #0B3A66; --callout-border: #C5D4E8;
   --quote-bg: #F3F1EC; --button-bg: #EFECE6; --button-text: #1A1A1A; --track: #EFECE6;
   --bullish: #0D6B3D; --bearish: #B42318;
-  --c-makro: #1F4E8C; --c-geopolitik: #9B2C2C; --c-aktien: #1B6B47; --c-tech: #5B3E96; --c-asien: #3A3F8F; --c-schweiz: #B91C2C; --c-vietnam: #A34B2E; --c-krypto: #A85F00; --c-woche: #0E6E7E;
+  --c-makro: #1F4E8C; --c-geopolitik: #9B2C2C; --c-aktien: #1B6B47; --c-tech: #5B3E96; --c-europa: #00609C; --c-asien: #3A3F8F; --c-schweiz: #B91C2C; --c-vietnam: #A34B2E; --c-krypto: #A85F00; --c-woche: #0E6E7E;
   --gold: #B68A1A; --gold-shine: rgba(255, 244, 200, .95);
   --k-daten: #1F4E8C; --k-notenbank: #5B3E96; --k-earnings: #1B6B47; --k-politik: #A85F00; --k-geopolitik: #9B2C2C; --k-ipo: #0E6E7E; --k-feiertag: #5A5A5A;
   color-scheme: light;
@@ -16,7 +16,7 @@ html[data-theme="dunkel"] {
   --callout-bg: #1C2A3A; --callout-text: #C5D9F0; --callout-border: #2A4A66;
   --quote-bg: #2A2A2A; --button-bg: #2E2E2E; --button-text: #F3F3F3; --track: #2E2E2E;
   --bullish: #7BC99A; --bearish: #F2A0A0;
-  --c-makro: #7FAEE8; --c-geopolitik: #E89A9A; --c-aktien: #74CBA0; --c-tech: #BBA3F2; --c-asien: #A9AEF0; --c-schweiz: #F09AA6; --c-vietnam: #E8A68C; --c-krypto: #F0B35A; --c-woche: #6FCADB;
+  --c-makro: #7FAEE8; --c-geopolitik: #E89A9A; --c-aktien: #74CBA0; --c-tech: #BBA3F2; --c-europa: #7FC1EE; --c-asien: #A9AEF0; --c-schweiz: #F09AA6; --c-vietnam: #E8A68C; --c-krypto: #F0B35A; --c-woche: #6FCADB;
   --gold: #E8C56B; --gold-shine: rgba(255, 226, 150, .7);
   --k-daten: #7FAEE8; --k-notenbank: #BBA3F2; --k-earnings: #74CBA0; --k-politik: #F0B35A; --k-geopolitik: #E89A9A; --k-ipo: #6FCADB; --k-feiertag: #B4B4B4;
   color-scheme: dark;
@@ -36,11 +36,11 @@ a { color: var(--link); }
 [hidden] { display: none !important; }
 [data-sec="makro"] { --sec: var(--c-makro); } [data-sec="geopolitik"] { --sec: var(--c-geopolitik); }
 [data-sec="aktien"] { --sec: var(--c-aktien); } [data-sec="woche"] { --sec: var(--c-woche); }
-[data-sec="tech"] { --sec: var(--c-tech); } [data-sec="asien"] { --sec: var(--c-asien); }
+[data-sec="tech"] { --sec: var(--c-tech); } [data-sec="europa"] { --sec: var(--c-europa); } [data-sec="asien"] { --sec: var(--c-asien); }
 [data-sec="schweiz"] { --sec: var(--c-schweiz); } [data-sec="vietnam"] { --sec: var(--c-vietnam); }
 [data-sec="krypto"] { --sec: var(--c-krypto); } [data-sec="deepdive"] { --sec: var(--gold); }
 .hero[data-sec="makro"] { --sech: #1F4E8C; } .hero[data-sec="geopolitik"] { --sech: #9B2C2C; } .hero[data-sec="aktien"] { --sech: #1B6B47; }
-.hero[data-sec="tech"] { --sech: #5B3E96; } .hero[data-sec="asien"] { --sech: #2E3378; } .hero[data-sec="schweiz"] { --sech: #9B1724; }
+.hero[data-sec="tech"] { --sech: #5B3E96; } .hero[data-sec="europa"] { --sech: #00538A; } .hero[data-sec="asien"] { --sech: #2E3378; } .hero[data-sec="schweiz"] { --sech: #9B1724; }
 .hero[data-sec="vietnam"] { --sech: #8A3D24; } .hero[data-sec="deepdive"] { --sech: #B68A1A; } .hero[data-sec="krypto"] { --sech: #A85F00; }
 
 /* top bar (scrolls away) + edition tabs */

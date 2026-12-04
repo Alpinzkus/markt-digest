@@ -7,6 +7,7 @@
     { key: "geopolitik", label: "Geopolitik", short: "Geopolitik", id: "geopolitik" },
     { key: "aktien", label: "Aktien und Earnings", short: "Aktien", id: "aktien-earnings" },
     { key: "tech", label: "Tech und KI", short: "Tech", id: "tech-ki" },
+    { key: "europa", label: "Europa", short: "Europa", id: "europa" },
     { key: "asien", label: "Asien", short: "Asien", id: "asien" },
     { key: "schweiz", label: "Schweiz", short: "Schweiz", id: "schweiz" },
     { key: "vietnam", label: "Vietnam", short: "Vietnam", id: "vietnam" },
