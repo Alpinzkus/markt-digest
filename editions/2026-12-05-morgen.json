@@ -1,0 +1,1584 @@
+{
+  "schema": 1,
+  "id": "2026-12-05-morgen",
+  "date": "2026-12-05",
+  "slot": "morgen",
+  "published": "2026-12-05T07:17:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Samstag, 5. Dezember 2026, 07:17 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "us-stellenbericht-november",
+    "cover_headline": "Jobs fallen, Quote sinkt: Die Fed bleibt auf Inflationskurs",
+    "teaser": "Die US-Wirtschaft verliert im November 6 000 Stellen, die Arbeitslosenquote sinkt trotzdem auf 4,0 %. Für die Fed zählt weiter die Inflation, nächste Woche wird eine Zinserhöhung erwartet."
+  },
+  "cover_lines": [
+    {
+      "item": "bitcoin-crash-unter-42000",
+      "text": "Bitcoin unter 42 000 Dollar"
+    },
+    {
+      "item": "nvidia-10q-verzoegerung",
+      "text": "Nvidia verschiebt Quartalsbericht"
+    },
+    {
+      "item": "oracle-cds-rekord",
+      "text": "Oracle: Rekord bei Ausfallprämien"
+    },
+    {
+      "item": "nationalrat-budget-2027",
+      "text": "Nationalrat kippt das Budget"
+    },
+    {
+      "item": "rbi-zinserhoehung",
+      "text": "Indien: Zinsschritt um 0,5 Punkte"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-stellenbericht-november",
+      "section": "makro",
+      "headline": "US-Stellenbericht: 6 000 Stellen weniger statt 90 000 mehr – die Arbeitslosenquote sinkt trotzdem auf 4,0 %",
+      "abstract": "Die US-Wirtschaft hat im November 6 000 Stellen abgebaut (Konsens: rund plus 90 000), die Arbeitslosenquote fiel auf 4,0 % (erwartet 4,1 %), weil die Erwerbsbeteiligung auf 61,8 % sank. Für September und Oktober wurden zusammen 78 000 Stellen gestrichen. Warum wichtig: Nick Timiraos (WSJ) schreibt, für die Fed zähle die Quote mehr, also bleibe die Inflation massgeblich; Bob Elliott nennt es die schlechteste Kombination, weil die Fed keinen Grund zur Lockerung sieht. Charlie Bilello rechnet für nächste Woche mit einer Zinserhöhung um 25 Basispunkte. Der S&P 500 verlor im Handel bis zu 1,5 %, schloss die Woche aber praktisch unverändert (minus 0,01 %).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Aktien (Einschätzung: Wachstumssorgen bei weiter hohem Zinspfad)",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter), Nick Timiraos (@NickTimiraos), Holger Zschäpitz (@Schuldensuehner), Bob Elliott (@BobEUnlimited)",
+      "sources": [
+        {
+          "title": "Stellenbericht November von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128844686378827875"
+        },
+        {
+          "title": "«Ein rätselhafter Stellenbericht» von @NickTimiraos",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2128865683492450607"
+        },
+        {
+          "title": "Daten-Grafik von @Schuldensuehner",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2128853117022130279"
+        },
+        {
+          "title": "«Schlechteste Kombination» von @BobEUnlimited",
+          "site": "X",
+          "url": "https://x.com/BobEUnlimited/status/2128859007192375758"
+        },
+        {
+          "title": "Zinserhöhung nächste Woche, @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2128849168248824084"
+        },
+        {
+          "title": "S&P 500 Wochenschluss, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128959465185571311"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The US economy unexpectedly loses -6,000 jobs in November, well below expectations of +92,000.\n\nThe unemployment rate fell to 4.0%, below expectations of 4.1%.\n\nOctober's job number was also revised down by -21,000 jobs.\n\nThis marks the 4th negative jobs number since"
+        },
+        {
+          "cite": "@NickTimiraos",
+          "text": "A puzzling jobs report: payrolls fell, but so did the unemployment rate.\n\nFor the Fed, the jobless rate is the better gauge, so inflation is still calling the shots.\n\nBut the labor-market acceleration story can go on vacation until next month. https://t.co/RfWIEBs9Gv"
+        },
+        {
+          "cite": "@Schuldensuehner",
+          "text": "US labor market stalls: Payrolls fell 6,000 in Nov vs +90,000 expected, w/another 70,000 jobs erased from Sept–Oct. Unemployment dipped to 4.0% for the wrong reason: the labor force shrank by 178,000 as participation fell to 61.8%. Household employment rose just 22,000. Wage https://t.co/ZPBpF8tF9N"
+        },
+        {
+          "cite": "@BobEUnlimited",
+          "text": "Kinda the worst payrolls data combo you could get. Cycle lows in nominal income growth but also a falling unemployment rate which means the Fed has no urgency to shift to easing. https://t.co/m2G07dRrR7"
+        },
+        {
+          "cite": "@charliebilello",
+          "text": "The US Unemployment Rate moved down to 4.0% in November, its lowest level since January 2025. The Fed will hike rates 25 bps next week (up to 4.00-4.25%). https://t.co/L7tKBB381Q"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik zum US-Stellenbericht November mit Beschäftigungsabbau und sinkender Erwerbsbeteiligung",
+        "caption": "Grafik aus dem Post von @Schuldensuehner",
+        "ratio": "1199/304",
+        "src": "assets/2026-12-05-morgen/us-stellenbericht-november-0.png"
+      }
+    },
+    {
+      "id": "us-entlassungen-november",
+      "section": "makro",
+      "headline": "US-Stellenstreichungen steigen im November um 71 % auf 75 321 – höchster November-Wert seit 2022",
+      "abstract": "Laut Kobeissi Letter stiegen die angekündigten US-Stellenstreichungen im November gegenüber dem Vormonat um 71 % auf 75 321, 59 % über dem November-Durchschnitt von 2015 bis 2025. Konsumgüterfirmen führten mit 16 807 Streichungen. Warum wichtig: Die Zahl passt zum schwachen Stellenbericht vom Freitag und stützt die Sicht eines abkühlenden Arbeitsmarkts.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Konsumwerte (Einschätzung)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Staatsanleihen (Einschätzung: schwächerer Arbeitsmarkt)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter)",
+      "sources": [
+        {
+          "title": "Entlassungszahlen November von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2129036032079269990"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: US job cut announcements surged +71% MoM in November, to 75,321, the highest November total since 2022, and +59% above the 2015-2025 average for the month.\n\nConsumer Products companies led last month’s layoffs with 16,807 cuts, the largest monthly total since at least https://t.co/mafxqmd16m"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik der angekündigten US-Stellenstreichungen im November 2026",
+        "caption": "Grafik aus dem Post von @KobeissiLetter",
+        "ratio": "1200/808",
+        "src": "assets/2026-12-05-morgen/us-entlassungen-november-0.jpg"
+      }
+    },
+    {
+      "id": "geldmarktfonds-rekord",
+      "section": "makro",
+      "headline": "Geldmarktfonds erreichen mit 8,5 Billionen Dollar einen Rekord",
+      "abstract": "Das Vermögen der US-Geldmarktfonds stieg in der Woche bis 1. Dezember um 94 Mrd. auf einen Rekord von 8,5 Billionen Dollar; seit Jahresbeginn sind es über 400 Mrd. (plus 5 %) nach je rund 8 % in den Jahren 2024 und 2025. Warum wichtig: Viel Kapital parkt in kurzlaufenden Anlagen; das ist je nach Lage Vorsicht oder Munition für spätere Käufe (Einschätzung).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Risikoanlagen (Einschätzung: Kapital sucht Sicherheit)",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500 (Einschätzung: Liquidität an der Seitenlinie)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter)",
+      "sources": [
+        {
+          "title": "Geldmarktfonds-Rekord von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128915487631225258"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Assets in US money market funds jumped +$94 billion in the week ending December 1st, to a record $8.5 trillion.\n\nSo far in 2026, money market fund assets have surged over +$400 billion, or +5%.\n\nThis builds on growth of ~8% in both 2024 and 2025.\n\nSince 2019, money https://t.co/Dj7lixAfFK"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik zum Vermögen der US-Geldmarktfonds mit Rekord von 8,5 Billionen Dollar",
+        "caption": "Grafik aus dem Post von @KobeissiLetter",
+        "ratio": "1200/778",
+        "src": "assets/2026-12-05-morgen/geldmarktfonds-rekord-0.jpg"
+      }
+    },
+    {
+      "id": "rbi-zinserhoehung",
+      "section": "makro",
+      "headline": "Indiens Notenbank erhöht den Leitzins um 0,5 Punkte auf 6 % – die grösste Anhebung seit über vier Jahren",
+      "abstract": "Die Reserve Bank of India hob am Freitag den Leitzins von 5,5 % auf 6 % an, um die hohe Inflation zu bremsen, bei weiterhin robustem Wachstum (Prognose 7,5 % für das Geschäftsjahr bis März 2027, laut Bildunterschrift von Nikkei Asia). Warum wichtig: Noch ein grosser Emerging-Market-Zentralbankschritt in Richtung Straffung, im selben Takt wie die erwartete Fed-Erhöhung.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "INR",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Sensex/Nifty (Einschätzung: höhere Finanzierungskosten)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Soumyajit Saha, Nikkei Asia (@NikkeiAsia)",
+      "sources": [
+        {
+          "title": "India raises rates by 50 basis points to 6%, biggest hike in 4 years",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/central-banks/india-raises-rates-by-50-basis-points-to-6-biggest-hike-in-4-years"
+        },
+        {
+          "title": "Post von @NikkeiAsia",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2128859379067748524"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "India raises rates by 50 basis points to 6%, biggest hike in 4 years\n\nRobust economic growth provides room for 50 basis points hike to focus on consumer prices\nhttps://t.co/pt1gVWABEy"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "Indiens Notenbank erhöht den Leitzins um 0,5 Punkte auf 6 % – die grösste Anhebung seit über vier Jahren",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-05-morgen/rbi-zinserhoehung-0.jpg"
+      }
+    },
+    {
+      "id": "nvidia-10q-verzoegerung",
+      "section": "aktien",
+      "headline": "Nvidia kann das 10-Q nicht fristgerecht einreichen und nennt «wesentliche Schwächen» in der internen Kontrolle",
+      "abstract": "Nvidia teilte mit, den Quartalsbericht (10-Q) nicht bis zur Frist am 4. Dezember (17:30 Uhr New Yorker Zeit) einzureichen; er soll innerhalb der üblichen Fünf-Tage-Verlängerung, bis 9. Dezember, folgen. Das Unternehmen nennt «wesentliche Schwächen» (material weaknesses) in der internen Kontrolle der Finanzberichterstattung und prüft seine Angaben nach den jüngsten Anhörungen im US-Senat neu; laut der Zusammenfassung von Kobeissi Letter wurden bisher keine Fehler früherer Abschlüsse festgestellt. Die Aktie fiel vor der Mitteilung um über 7 %. Warum wichtig: Nvidia ist der Taktgeber der KI-Börse; Präsident Trump sagte, er wolle Huang nicht verlieren.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq 100 (Einschätzung: Klumpenrisiko KI)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter), @WatcherGuru",
+      "sources": [
+        {
+          "title": "Nvidia: Verzögerung des 10-Q, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128971250064388556"
+        },
+        {
+          "title": "Zusammenfassung der Nvidia-Mitteilung, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128972322115584353"
+        },
+        {
+          "title": "Trump zu Huang, @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2128849407873548459"
+        }
+      ],
+      "image_missing_reason": "reine Textposts, geprüft: keine Medien, kein Zitat, keine Karte, kein Link",
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, says it will be unable to file its 10-Q by the 5:30 PM ET deadline on December 4th, but expects to file within the standard 5-day extension window.\n\nNvidia says it is also re-evaluating and reviewing its disclosures following recent hearings before US"
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "SUMMARY OF NVIDIA'S, $NVDA, STATEMENT ON 10-Q DELAY:\n\n1. Nvidia now expects to file its 10-Q by December 9th\n\n2. Identifies \"material weaknesses\" in internal controls over financial reporting\n\n3. No misstatements of previously issued financial statements identified as a result of"
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "oracle-cds-rekord",
+      "section": "aktien",
+      "headline": "Oracle fällt 71 % unter das Rekordhoch, die Kreditausfallprämien erreichen einen neuen Höchststand",
+      "abstract": "Die Oracle-Aktie liegt laut Kobeissi Letter 71 % unter ihrem Rekordhoch und handelt auf dem tiefsten Stand seit Mai 2023; die Fünfjahres-Kreditausfallswaps (CDS) stiegen auf ein Rekordniveau. Warum wichtig: Der Markt verlangt mehr Schutz gegen einen Zahlungsausfall des KI-Rechenzentrumsbauers (Einschätzung: Finanzierungsdruck bei der KI-Infrastruktur).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Oracle",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Kreditspreads von KI-Infrastrukturfirmen (Einschätzung)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter)",
+      "sources": [
+        {
+          "title": "Oracle und CDS-Spreads, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128879171405258983"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Oracle stock, $ORCL, extends losses to -71% from its record high, now trading at its lowest level since May 2023.\n\nOracle's 5-year credit default swap spreads have widened to a new record high. https://t.co/hue9NW5Mlu"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik zum Oracle-Kurs und den CDS-Spreads",
+        "caption": "Grafik aus dem Post von @KobeissiLetter",
+        "ratio": "440/574",
+        "src": "assets/2026-12-05-morgen/oracle-cds-rekord-0.png"
+      }
+    },
+    {
+      "id": "tsmc-arizona-ausbau",
+      "section": "asien",
+      "headline": "TSMC baut in Arizona fünf Werke gleichzeitig – der 265-Milliarden-Dollar-Standort soll schneller wachsen",
+      "abstract": "Taiwan Semiconductor Manufacturing (TSMC) beschleunigt laut Nikkei Asia den Ausbau in den USA und baut fünf Fabriken zugleich auf dem 265 Mrd. Dollar teuren Campus in Phoenix, dem grössten Produktionsstandort ausserhalb Taiwans; Auslöser ist die rasant steigende KI-Nachfrage. Präsident Trump besuchte den Standort am 4. Dezember. Warum wichtig: Die wichtigste Chipfertigung der Welt verlagert mehr Kapazität in die USA (Einschätzung: Lieferketten- und Taiwan-Risiko sinkt langfristig leicht).",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "TSMC und Chipausrüster (Einschätzung)",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "TAIEX",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Cheng Ting-Fang und Yifan Yu, Nikkei Asia (@NikkeiAsia)",
+      "sources": [
+        {
+          "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-factory-expansion-at-265bn-arizona-site"
+        },
+        {
+          "title": "Post von @NikkeiAsia",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2128852840764297522"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "TSMC to accelerate US factory expansion at $265bn Arizona site https://t.co/MgYbHwevUG"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "TSMC baut in Arizona fünf Werke gleichzeitig – der 265-Milliarden-Dollar-Standort soll schneller wachsen",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-05-morgen/tsmc-arizona-ausbau-0.jpg"
+      }
+    },
+    {
+      "id": "vanke-anleihe-verlaengerung",
+      "section": "asien",
+      "headline": "Vanke bittet zum zweiten Mal um Fristverlängerung: 5 % sofort, der Rest bis Dezember 2029",
+      "abstract": "Der chinesische Immobilienkonzern Vanke will eine Anleihe mit 1,2 Mrd. Yuan Restschuld ein zweites Mal verlängern und bietet an, 5 % sofort zurückzuzahlen und den Rest bis Dezember 2029 zu stunden. Die Gläubiger stimmen am 8. Dezember ab. Warum wichtig: Ein weiterer Härtetest für Chinas Immobilienkreditmarkt; der Betrag ist klein, das Muster der Streckung zählt (Einschätzung).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Chinesische Immobilienwerte und -anleihen (Einschätzung)",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300 (Einschätzung: Vertrauen in den Immobiliensektor)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "Vanke seeks second bond extension with 5% upfront payment",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-05/vanke-seeks-second-bond-extension-with-5-upfront-payment-102511933.html"
+        },
+        {
+          "title": "Post von @caixin",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2128899378517872644"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "Vanke is seeking a second extension on a bond with 1.2 billion yuan outstanding, offering to repay 5% upfront and defer the rest until December 2029. Bondholders are scheduled to meet Dec. 8 https://t.co/p7NcQ2ADlj"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "Vanke bittet zum zweiten Mal um Fristverlängerung: 5 % sofort, der Rest bis Dezember 2029",
+        "caption": "Bild von www.caixinglobal.com",
+        "source": "link_card",
+        "ratio": "560/373",
+        "src": "assets/2026-12-05-morgen/vanke-anleihe-verlaengerung-0.jpg"
+      }
+    },
+    {
+      "id": "nationalrat-budget-2027",
+      "section": "schweiz",
+      "headline": "Nationalrat lehnt das Bundesbudget 2027 mit 113 zu 65 Stimmen ab – erst zum zweiten Mal seit 1974",
+      "abstract": "SVP, SP und Grüne brachten das Budget 2027 am Donnerstag zu Fall, nur FDP, Mitte und GLP stimmten Ja. Der Ständerat berät am Dienstag von vorn, ausgehend vom Entwurf des Bundesrats; stimmt er zu, entscheidet der Nationalrat am 14. Dezember erneut. Bei einem zweiten Nein muss der Bundesrat ein Übergangsbudget vorlegen, das das Parlament noch in der Session verabschieden müsste. Warum wichtig: Die Finanzministerin warnt vor einem budgetlosen Zustand als schlechtem Zeichen für den Wirtschaftsstandort.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Schweizer Bundesobligationen (Einschätzung: nur bei budgetlosem Zustand)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "swissinfo",
+      "byline": "Keystone-SDA / SWI swissinfo.ch (@swissinfo_de)",
+      "sources": [
+        {
+          "title": "Nationalrat lehnt Voranschlag 2027 mit klarem Mehr ab",
+          "site": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/ger/nationalrat-lehnt-voranschlag-2027-mit-klarem-mehr-ab/92484137"
+        },
+        {
+          "title": "Nationalrat sagt Nein zum Bundeshaushalt 2027",
+          "site": "SRF",
+          "url": "https://www.srf.ch/news/schweiz/nein-zum-voranschlag-2027-nationalrat-kippt-bundesbudget-2027-staenderat-am-zug"
+        },
+        {
+          "title": "SVP, SP und Grüne bringen das Budget 2027 zu Fall",
+          "site": "Parlament.ch",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261203183123317194158159026_bsd169.aspx"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Nationalrat lehnt das Bundesbudget 2027 mit 113 zu 65 Stimmen ab – erst zum zweiten Mal seit 1974",
+        "caption": "Bild von www.swissinfo.ch",
+        "source": "link_card",
+        "ratio": "1200/900",
+        "src": "assets/2026-12-05-morgen/nationalrat-budget-2027-0.jpg"
+      }
+    },
+    {
+      "id": "techcombank-konsortialkredit",
+      "section": "vietnam",
+      "headline": "Techcombank sichert 1,45 Mrd. Dollar – Vietnams grösster internationaler Konsortialkredit 2026",
+      "abstract": "Techcombank erhielt von 28 internationalen Banken einen Konsortialkredit über 1,45 Mrd. Dollar (Laufzeiten drei und vier Jahre), 45 % über dem Ziel von 1 Mrd. Standard Chartered und UOB führten das Konsortium. Warum wichtig: Ein Signal für das Auslandsvertrauen in Vietnams Banken und für den Zugang zu Dollar-Finanzierung; die Bank will damit kurzfristige Refinanzierung reduzieren.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index (Banken, Einschätzung)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "VND (Einschätzung: Kapitalzufluss)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "Thy An, VnExpress International",
+      "sources": [
+        {
+          "title": "Techcombank secures $1.45B in Vietnam's largest international syndicated loan of 2026",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/companies/techcombank-secures-1-45b-in-vietnam-s-largest-international-syndicated-loan-of-2026-5151951.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Techcombank sichert 1,45 Mrd. Dollar – Vietnams grösster internationaler Konsortialkredit 2026",
+        "caption": "Bild von e.vnexpress.net",
+        "source": "link_card",
+        "ratio": "680/408",
+        "src": "assets/2026-12-05-morgen/techcombank-konsortialkredit-0.jpg"
+      }
+    },
+    {
+      "id": "bitcoin-crash-unter-42000",
+      "section": "krypto",
+      "headline": "Bitcoin stürzt unter 42 000 Dollar: über 1 Mrd. Dollar Hebelpositionen in unter 10 Minuten liquidiert",
+      "abstract": "Zwischen 17:35 und 18:10 Uhr New Yorker Zeit (Samstag 23:35 bis 00:10 Uhr Zürich) fiel Bitcoin laut Kobeissi Letter von 48 000 auf 42 000 Dollar, am Tagestief fast 20 % im Minus; über 1 Mrd. Dollar Hebelpositionen wurden liquidiert, der Angst-und-Gier-Index fiel auf 2, den tiefsten Wert seit Beginn der Aufzeichnung (WatcherGuru). Bitcoin liegt über 60 % unter dem Oktober-2025-Hoch, die längste Verlustphase vom Hoch zum Tief überhaupt (424 Tage, Charlie Bilello), der Tages-RSI fiel auf 14, den tiefsten Wert seit November 2018. Die Marktkapitalisierung von Bitcoin liegt unter 1 Billion Dollar. Warum wichtig: Als Auslöser gelten Warnungen vor Quantenrechnern und KI-Angriffen auf die Verschlüsselung; Nic Carter spricht von Kapitulation, Fortschritte bei Quanten-Updates gelten als Voraussetzung für eine Erholung.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "BTC",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "ETH",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "BTC (Einschätzung: stark überverkaufte Lage, nur falls ein Quanten-Update kommt)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter), @WatcherGuru, Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Bitcoin unter 42 000 Dollar, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128990749308162437"
+        },
+        {
+          "title": "1 Mrd. Dollar in 35 Minuten liquidiert, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2129002357438710157"
+        },
+        {
+          "title": "Angst-und-Gier-Index bei 2, @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2129019335100477683"
+        },
+        {
+          "title": "Bitcoin über 60 % unter dem Hoch, @charliebilello",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2128851047166996592"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Bitcoin crashes below $42,000, now down nearly -20% on the day.\n\n$2 billion worth of levered positions have been liquidated over the last 60 minutes. https://t.co/LKIcjsZ4wf"
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Absolutely incredible.\n\nBetween 5:30 PM ET and 6:30 PM ET, over $1 billion worth of levered crypto positions were just liquidated.\n\nAnd, between 5:35 PM ET and 6:10 PM ET, Bitcoin fell from $48,000 to $42,000.\n\nThis resulted in the loss of -$220 billion worth of market cap in 35"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Kurschart von Bitcoin beim Absturz unter 42 000 Dollar",
+        "caption": "Grafik aus dem Post von @KobeissiLetter",
+        "ratio": "821/1200",
+        "src": "assets/2026-12-05-morgen/bitcoin-crash-unter-42000-0.jpg"
+      }
+    },
+    {
+      "id": "strategy-trump-media-verluste",
+      "section": "krypto",
+      "headline": "Strategy sitzt auf rund 23 Mrd. Dollar Buchverlust, Trump Media bedient einen Margin Call",
+      "abstract": "Die Aktie von Strategy (MicroStrategy) liegt 88 % unter dem Rekordhoch; der unrealisierte Verlust auf den Bitcoin-Bestand nähert sich 23 Mrd. Dollar. Trump Media erhielt einen Margin Call auf ein Bitcoin-besichertes Darlehen und überwies 25 Mio. Dollar; zuvor hatte das Unternehmen 450 Mio. Dollar Bitcoin-besicherte Kredite aufgenommen, um 883,5 Mio. Dollar Schulden vor der Frist am 30. November zu tilgen. Warum wichtig: Bitcoin-Treasury-Firmen sind Zwangsverkäufer-Kandidaten, wenn der Kurs weiter fällt (Einschätzung).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Strategy (MSTR)",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "BTC (Einschätzung: Risiko von Zwangsverkäufen)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter), @WatcherGuru",
+      "sources": [
+        {
+          "title": "Strategy: Verlust nahe 23 Mrd. Dollar, @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2128930687721877601"
+        },
+        {
+          "title": "Trump Media: Margin Call, @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2128996851970162906"
+        },
+        {
+          "title": "Trump Media: Bitcoin-besicherte Kredite, @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2128921668190159322"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: MicroStrategy, $MSTR, extends losses to nearly -10% on the day as unrealized losses on the company’s Bitcoin holdings near -$23 billion.\n\nThe stock is now down -88% from its record high. https://t.co/A86fV8EEAj"
+        },
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇺🇸 Trump Media company receives margin call on its Bitcoin-backed loan and transfers $25,000,000 to cover it. https://t.co/6VeUcppiV2"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik zum Kurs von Strategy (MicroStrategy) und dem unrealisierten Bitcoin-Verlust",
+        "caption": "Grafik aus dem Post von @KobeissiLetter",
+        "ratio": "809/1199",
+        "src": "assets/2026-12-05-morgen/strategy-trump-media-verluste-0.jpg"
+      }
+    }
+  ],
+  "deep_dive": {
+    "headline": "Software hat die Welt gefressen. Jetzt verhungert sie.",
+    "original_title": "Software Ate the World. Now It’s Starving to Death.",
+    "teaser": "Der Investor Andrew Wilkinson hält Software als Kategorie für erledigt: KI-Labore erzeugen das Werkzeug direkt im Chatfenster, Margen und Burggräben verschwinden. Übrig bleiben Rechenleistung im grossen Stil und echte Vermögenswerte.",
+    "author": "Andrew Wilkinson (@awilkinson)",
+    "source_name": "Andrew Wilkinson (@awilkinson)",
+    "source_type": "x-article",
+    "url": "https://x.com/awilkinson/status/2127434438682542350",
+    "source_date": "2026-11-30",
+    "length": {
+      "kind": "read",
+      "minutes": 11,
+      "detail": "2 500 Wörter"
+    },
+    "key_numbers": [
+      {
+        "value": "-99 %",
+        "label": "Stack-Overflow-Fragen pro Monat gegenüber dem Höchststand"
+      },
+      {
+        "value": "285 Mrd. $",
+        "label": "SaaS-Börsenwert in 48 Stunden vernichtet («Claude Cowork»)"
+      },
+      {
+        "value": "~10 Tage",
+        "label": "Open-Source-Nachbau von sieben Adobe-Apps mit Claude"
+      },
+      {
+        "value": "8 Sek.",
+        "label": "Dauer für ein Excel im Jahr 2031, falls das Tempo anhält"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bearish",
+        "asset": "Software-Aktien mit Preismodell pro Nutzer (SaaS)",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bullish",
+        "asset": "Anbieter von Rechenleistung und KI-Infrastruktur",
+        "horizon": "langfristig"
+      }
+    ],
+    "note": "Wilkinson ist selbst Software-Investor (Tiny) und beschreibt, was er in seinem Umfeld sieht. Der Artikel ist eine These, keine Datenanalyse. Auf X über 3 Mio. Aufrufe.",
+    "summary": "Der Investor Andrew Wilkinson hält Software als Kategorie für erledigt: Wenn KI-Anbieter das passende Werkzeug direkt im Chatfenster erzeugen, verschwinden Margen und Wechselkosten. Übrig bleiben laut ihm Anbieter mit billiger Rechenleistung im grossen Massstab und Firmen mit echten Vermögenswerten und eigenem Vertrieb. Der Text ist eine These aus Sicht eines Software-Investors, keine Datenanalyse.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Even typing this makes me squirm a little, because I’ve spent the last twenty years building, buying, and holding internet and software businesses."
+        },
+        {
+          "t": "p",
+          "text": "I love software. I made my whole career buying what I like to call the dry cleaners and car washes of the internet—profitable, unglamorous software companies with sticky recurring revenue—and leaving them alone to compound."
+        },
+        {
+          "t": "p",
+          "text": "For two decades, SaaS was the greatest business model on earth. High margins, locked-in customers, predictable cash flow. Whole private equity empires—Vista, Thoma Bravo, Constellation Software—built tens of billions in wealth treating software subscriptions like invincible, inflation-protected tollbooths."
+        },
+        {
+          "t": "p",
+          "text": "Now? I think software is basically over as a category."
+        },
+        {
+          "t": "p",
+          "text": "We’re a bunch of portrait painters, and the camera just came out."
+        },
+        {
+          "t": "p",
+          "text": "Fifteen years ago, Marc Andreessen famously wrote that software is eating the world."
+        },
+        {
+          "t": "p",
+          "text": "Soon, OpenAI, Anthropic, and Google are going to eat software."
+        },
+        {
+          "t": "p",
+          "text": "Investor Brad Gerstner recently shared a simple mental model for investing right now: “You want to own businesses that get better as the models get smarter.”"
+        },
+        {
+          "t": "p",
+          "text": "When I heard him say this, it stopped me in my tracks."
+        },
+        {
+          "t": "p",
+          "text": "Sit with it for a second. Which software businesses actually get better when the AI models can do more?"
+        },
+        {
+          "t": "p",
+          "text": "I look around at 95% of the software industry and I struggle to think of many."
+        },
+        {
+          "t": "p",
+          "text": "Whenever I bring this up at dinners, founder friends immediately point to all the stuff that won’t go away—zombie subscriptions from older customers who never cancel, Fortune 500 bloatware, extreme compliance niches, or 40-year-old mainframe code nobody dares touch."
+        },
+        {
+          "t": "p",
+          "text": "Then they always cap it off with the same line: “Relax. People said streaming would kill vinyl, too, and there are still record shops!”"
+        },
+        {
+          "t": "p",
+          "text": "Sure. The difference is, the guy who owned a chain of record stores in 1995 flew around on a private jet. Today, he drives a beat-up Ford Taurus."
+        },
+        {
+          "t": "p",
+          "text": "Software isn’t disappearing—in fact, there’s going to be more of it than ever."
+        },
+        {
+          "t": "p",
+          "text": "What’s dying are the margins, the moats, and the fortunes of the people who make it."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Feature Not a Product"
+        },
+        {
+          "t": "p",
+          "text": "You don’t even have to squint into the future to see this happening. Just look at the trail of wreckage over the last two years as OpenAI and Anthropic casually shipped minor product updates that turned billion-dollar companies, hot VC categories, and public SaaS darlings into checkboxes:"
+        },
+        {
+          "t": "p",
+          "text": "Stack Overflow: Monthly questions collapsed by 99% from its peak—falling from over 200,000 a month to around 1,400—because developers stopped leaving their terminals."
+        },
+        {
+          "t": "p",
+          "text": "AI Coding Startups: First, AI coding wrappers ate traditional dev tools. Now the frontier labs are eating the wrappers. Anthropic launched Claude Code (capturing over half of enterprise AI coding spend practically overnight) and OpenAI shipped Codex, stepping right in front of dozens of VC-backed coding startups. Windsurf (Codeium) saw its CEO poached by Google before getting chopped up and absorbed into Devin; Accel-backed vibe-coding rival Rocket—which was just chasing a $500M valuation—announced it’s shutting down completely."
+        },
+        {
+          "t": "p",
+          "text": "Chegg: ChatGPT absorbed its entire reason to exist. Chegg laid off two-thirds of its staff and lost 99% of its $14 billion market cap, trading around a buck a share."
+        },
+        {
+          "t": "p",
+          "text": "Character.ai: Went from a multi-billion-dollar unicorn darling to filing for bankruptcy once ChatGPT Voice, Memory, and custom personas became native features."
+        },
+        {
+          "t": "p",
+          "text": "Tome: Raised tens of millions from top-tier VCs to be the future of AI slide decks, only to shut down its presentation app completely once Claude Artifacts and ChatGPT started generating decks and docs inline."
+        },
+        {
+          "t": "p",
+          "text": "Jasper & Copywriting SaaS: Jasper raised at a $1.5 billion valuation, then got gutted the moment ChatGPT Canvas and Claude Projects turned marketing copy and tone-editing into a free default."
+        },
+        {
+          "t": "p",
+          "text": "Notion Mail: Notion launched its own hyped AI email app, then quietly shut it down after realizing users were bypassing inbox apps altogether and letting standalone AI agents manage their email directly."
+        },
+        {
+          "t": "p",
+          "text": "The $285 Billion \"Claude Cowork\" Wipeout: Earlier this year, Anthropic dropped Claude Cowork alongside 11 open-source plugins for sales, finance, legal, and data. A journalist filmed himself building a working Monday.com Kanban clone in under ten minutes, and Wall Street panicked—erasing $285 billion in SaaS market cap in 48 hours."
+        },
+        {
+          "t": "p",
+          "text": "Research Wrappers: Hundreds of Y Combinator startups built around document Q&A, audio summaries (like Huxe, built by ex-NotebookLM devs, which just shut down), and market research got vaporized overnight by giant context windows and OpenAI’s Deep Research."
+        },
+        {
+          "t": "p",
+          "text": "Website Builders: Inside our own portfolio, we used to spend thousands of dollars a month on Webflow. Now we spend a fraction of that using ChatGPT sites or Vercel because AI handles the build end-to-end, making hosts like Wix and Webflow feel completely unnecessary."
+        },
+        {
+          "t": "p",
+          "text": "One Guy With Claude Just Cloned Adobe’s Entire Deca-Billion-Dollar Software Suite in Ten Days"
+        },
+        {
+          "t": "p",
+          "text": "Everyone already accepts the bloodbath at the low end—calorie trackers, habit apps, basic to-do lists. Instant race to the bottom."
+        },
+        {
+          "t": "p",
+          "text": "Right now, smart technical founders comfort themselves by looking further up the stack."
+        },
+        {
+          "t": "p",
+          "text": "They say, “Sure, vibe coding kills wrapper apps. Try using Claude to rebuild Adobe Creative Cloud, or Microsoft Office, or Supabase. You’d be insane—it took thousands of genius engineers decades to build that stuff.”"
+        },
+        {
+          "t": "p",
+          "text": "Except one guy just did exactly this."
+        },
+        {
+          "t": "p",
+          "text": "Recently, an engineer named Brandon Thomas used Claude to build clean-room, open-source, native Rust clones of seven flagship Adobe apps in about ten days under a project called ArtCraft—Photoshop (PhotoCraft), Premiere, After Effects, Illustrator, Lightroom, InDesign, and Acrobat. PhotoCraft racked up tens of thousands of GitHub stars almost overnight, opens layered .psd files, puts the shortcuts right where your hands expect them, and comes pre-wired so AI agents can drive the whole app."
+        },
+        {
+          "t": "p",
+          "text": "Then, just for fun, he dropped open-source clones of Word, Excel, and PowerPoint a few days later, with AutoCAD and SolidWorks next on his hit list."
+        },
+        {
+          "t": "p",
+          "text": "Predictably, software engineers jumped into the replies to scoff: “I downloaded it and the brush tool is laggy! It’s only 60% of Photoshop! Not ready for client work!”"
+        },
+        {
+          "t": "p",
+          "text": "Talk about missing the point. One guy with an AI subscription recreated sixty percent of Adobe’s $200-billion empire in ten days and handed it to an army of developers whose own coding agents are now submitting pull requests around the clock."
+        },
+        {
+          "t": "p",
+          "text": "But even the people freaking out about open-source clones are still thinking too small."
+        },
+        {
+          "t": "p",
+          "text": "Open-source knockoffs are just a three-year bridge. A free Photoshop clone on GitHub, or an open-source CRM, still has one massive point of friction: it requires you to switch. You still have to go find it, download it, host it, migrate your files, and learn a new tool. Inertia is a powerful drug, and plenty of businesses would still pay Adobe or Salesforce just to avoid the headache."
+        },
+        {
+          "t": "p",
+          "text": "The real extinction event is what happens next—when you don't \"switch\" software at all, because ChatGPT and Claude intercept your intent upstream and simply generate the tool inline."
+        },
+        {
+          "t": "p",
+          "text": "Think about what happens today when you Google \"flights to New York.\" You don’t click through to Expedia, create an account, and learn their interface anymore. Google upstreamed the query and put a live flight-booking engine right inside the search box."
+        },
+        {
+          "t": "p",
+          "text": "Now apply that to every piece of software on earth."
+        },
+        {
+          "t": "p",
+          "text": "Soon it will take 8 seconds to generate Microsoft Excel."
+        },
+        {
+          "t": "p",
+          "text": "Fable 5.2 just rebuilt a working version of Microsoft Excel—complete with formulas and pivot tables—from scratch in roughly 50 hours (via @MatthewBerman)."
+        },
+        {
+          "t": "p",
+          "text": "Look at what happens if that rate of improvement simply holds:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "2027: 7 hours",
+            "2028: 57 minutes",
+            "2029: 8 minutes",
+            "2030: 1 minute",
+            "2031: 8 seconds"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "ChatGPT already tipped its hand by launching generative interfaces right inside chat results—ask a question today, and instead of a wall of text, it dynamically builds the cleanest way to interact with the answer, whether that’s an interactive map or a custom data view."
+        },
+        {
+          "t": "p",
+          "text": "Within three to five years, when you drop a messy CSV into Claude or tell ChatGPT you need to edit a video or track sales leads, it won’t send you a link to Excel, Premiere, or HubSpot. It won’t even tell you to go download an open-source clone. It will spin up the exact interface and underlying software you need right inside the window—in less time than it takes to microwave a burrito."
+        },
+        {
+          "t": "p",
+          "text": "You don't switch to a competitor. You never even leave the prompt box."
+        },
+        {
+          "t": "p",
+          "text": "How long until that climbs the rest of the stack and comes for Vercel itself? Or Supabase? PostHog? Even Stripe?"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "The End of Focus as a Moat"
+        },
+        {
+          "t": "p",
+          "text": "For my entire career, the single best defense a small software company had against Big Tech was focus."
+        },
+        {
+          "t": "p",
+          "text": "Whenever people worried that Google, Microsoft, or Apple would crush their startup, the classic startup advice was always the same: “Don’t worry. Big companies can’t focus on your tiny $50-million niche. They only have so many A-player PMs, designers, and engineers, and putting them on a small market is a distraction from their core business.”"
+        },
+        {
+          "t": "p",
+          "text": "Look at how old-school Google gutted TripAdvisor over a decade:"
+        },
+        {
+          "t": "p",
+          "text": "2010: You Google \"hotels in New York\" → Google sends you to TripAdvisor."
+        },
+        {
+          "t": "p",
+          "text": "2020: You Google \"hotels in New York\" → Google displays its own hotel booking widget right at the top of the page and keeps the toll for itself. RIP TripAdvisor (go check their stock chart from 2015 to today)."
+        },
+        {
+          "t": "p",
+          "text": "Google made hundreds of billions watching what people searched for and building vertical products on top of the highest-traffic keywords."
+        },
+        {
+          "t": "p",
+          "text": "The only reason B2B software companies survived that era was scarcity of talent and attention. Even Google couldn't justify pulling fifty $500k-a-year engineers, PMs, and UX designers off Search Ads to go build niche software for dry cleaners, veterinary clinics, or mid-market CRMs. Focus was a zero-sum game. Saying yes to flights and hotels meant saying no to ten thousand smaller verticals."
+        },
+        {
+          "t": "p",
+          "text": "Now, focus is irrelevant."
+        },
+        {
+          "t": "p",
+          "text": "When programmers, product managers, and designers stop being scarce human headcount and become unlimited background compute, opportunity cost disappears."
+        },
+        {
+          "t": "p",
+          "text": "OpenAI, Anthropic, and Gemini-era Google don’t have to choose between building a spreadsheet, a CRM, a whiteboard tool, or niche dental software. They can spin up ten thousand autonomous product teams overnight for the cost of electricity."
+        },
+        {
+          "t": "p",
+          "text": "When the marginal cost to design, code, ship, and maintain software drops near zero, you don’t stop at flights and hotels. You swallow everything, on demand:"
+        },
+        {
+          "t": "p",
+          "text": "Yesterday: Ask ChatGPT for the best CRM → It recommends Attio, Pipedrive, and Zoho."
+        },
+        {
+          "t": "p",
+          "text": "Tomorrow: Ask ChatGPT for the best CRM → It builds one tailored to your exact business, migrates your data in thirty seconds, and runs it for pennies on the dollar."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "The Per-Seat Implosion & The \"Agent API\" Delusion"
+        },
+        {
+          "t": "p",
+          "text": "Even if your customers don't rip out your software for an AI-generated replacement tomorrow, SaaS is walking into a brutal math problem: the death of per-seat pricing."
+        },
+        {
+          "t": "p",
+          "text": "For twenty years, B2B software printed money by charging $100 a month per human eyeball. What happens when one smart manager supervising five AI agents does the work of a thirty-person customer support or sales team? Even if that company keeps its Zendesk or Salesforce contract, they just canceled twenty-nine seats."
+        },
+        {
+          "t": "p",
+          "text": "And remember why we needed forty different SaaS subscriptions in the first place: humans can’t read raw databases."
+        },
+        {
+          "t": "p",
+          "text": "Most enterprise software is just a maze of menus and pretty buttons sitting on top of SQL so human brains can click things. AI agents don’t need pretty Kanban boards or onboarding tooltips. When humans step out of the loop, 90% of \"UI\" stops needing to exist."
+        },
+        {
+          "t": "p",
+          "text": "Which brings me to Silicon Valley’s favorite new cope."
+        },
+        {
+          "t": "p",
+          "text": "Ten years ago, the advice was “Learn to code.”"
+        },
+        {
+          "t": "p",
+          "text": "Two years ago, it was “Learn to prompt.”"
+        },
+        {
+          "t": "p",
+          "text": "Today, the pivot is: “Build agent-friendly APIs! Optimize your SEO so AI agents buy your tool!”"
+        },
+        {
+          "t": "p",
+          "text": "Play that forward five minutes. Where do ruthlessly rational, unemotional AI agents send their dollars over the long run?"
+        },
+        {
+          "t": "p",
+          "text": "To the absolute lowest-cost commodity provider."
+        },
+        {
+          "t": "p",
+          "text": "Or worse—if the model is smart enough, the agent bypasses you completely and writes the code itself. Frontier models are already capable of rebuilding most of the APIs we pay for every month; we just haven't handed them enough permissions yet."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Software Is Aluminum Foil"
+        },
+        {
+          "t": "p",
+          "text": "The best historical parallel I’ve heard for what’s happening to software isn’t the printing press or the internet. It’s aluminum."
+        },
+        {
+          "t": "p",
+          "text": "Two hundred years ago, aluminum was one of the rarest, most precious metals on earth."
+        },
+        {
+          "t": "p",
+          "text": "Kings literally served state dinners on aluminum plates while lesser guests ate off gold, and master artisans made a fortune crafting it."
+        },
+        {
+          "t": "p",
+          "text": "Then chemists figured out how to extract aluminum cheaply from bauxite."
+        },
+        {
+          "t": "p",
+          "text": "Today, we tear off a sheet of aluminum foil, wrap a leftover sandwich in it, and throw it in the garbage."
+        },
+        {
+          "t": "p",
+          "text": "Here’s the funny thing: the global aluminum industry is infinitely bigger today than it was in the 1800s."
+        },
+        {
+          "t": "p",
+          "text": "Aluminum is in everything."
+        },
+        {
+          "t": "p",
+          "text": "Yet every single artisan who made luxury aluminum plates for kings went away."
+        },
+        {
+          "t": "p",
+          "text": "Today, nobody has a moat just because they know how to make aluminum. The only way to make money in aluminum is owning cheap electricity and massive industrial scale."
+        },
+        {
+          "t": "p",
+          "text": "AI is doing the exact same thing to code. Soon, spinning up custom software will feel like tearing off a sheet of aluminum foil. Even taste—the last refuge product designers love to cling to—is getting absorbed straight into the models."
+        },
+        {
+          "t": "p",
+          "text": "After all, what do great designers do with their clients?"
+        },
+        {
+          "t": "p",
+          "text": "There’s a line I love: “Consulting is the art of picking your client’s pocket watch to tell them the time.”"
+        },
+        {
+          "t": "p",
+          "text": "A great designer simply asks a ton of questions to learn about the client’s desires, then translates it into their work."
+        },
+        {
+          "t": "p",
+          "text": "AI is far better than any human at doing this."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "They’re Going to Drink Your Milkshake"
+        },
+        {
+          "t": "p",
+          "text": "So what does the software business actually look like on the other side of this?"
+        },
+        {
+          "t": "p",
+          "text": "It’s going to look a lot like e-commerce: razor-thin margins, unlimited competition, and a brutal way to make a living."
+        },
+        {
+          "t": "p",
+          "text": "Right now, most founders think \"vibe coding\" just means indie hackers launching cheap SaaS clones on third-party hosting. Everyone gets that vibe coding equals infinite competition."
+        },
+        {
+          "t": "p",
+          "text": "What people aren't pricing in is what happens when OpenAI, Anthropic, and Google finish building out their own vertical infrastructure to run the software they generate seamlessly under the hood."
+        },
+        {
+          "t": "p",
+          "text": "Think Claude’s Artifacts, grown up into secure, self-hosted, self-healing enterprise software."
+        },
+        {
+          "t": "p",
+          "text": "For twenty years, the dirty secret of SaaS—and the entire thesis behind every software roll-up—was that the moat was never the code."
+        },
+        {
+          "t": "p",
+          "text": "The moat was switching costs, messy data migrations, and lock-in."
+        },
+        {
+          "t": "p",
+          "text": "None of those things are actually good for the consumer, it’s just that consumers—unlike AI agents—are lazy."
+        },
+        {
+          "t": "p",
+          "text": "When an AI can rebuild your product inline and migrate a customer’s database automatically, that moat evaporates. Worse, the AI labs own the prompt box—they're taking your customer before that customer ever even goes looking for you."
+        },
+        {
+          "t": "p",
+          "text": "Software isn't going away. There’s going to be a billion times more of it in ten years than there is today."
+        },
+        {
+          "t": "p",
+          "text": "But it’s turning into e-commerce and tin foil—a brutal, near-zero-margin knife fight for everyone except the giants with cheap compute at massive scale, or the rare businesses with real-world assets, proprietary networks, and distribution that don’t rely on an AI gatekeeper to stay alive."
+        },
+        {
+          "t": "p",
+          "text": "They drink your milkshake. They're about to drink it all up."
+        }
+      ]
+    },
+    "image": {
+      "source": "video_preview",
+      "alt": "Andrew Wilkinson am Mikrofon im Podcast My First Million, vor einem abstrakten Gemälde",
+      "caption": "Andrew Wilkinson im Podcast My First Million, zum gleichen Thema wie der Artikel (1. Dezember 2026)",
+      "ratio": "1200/675",
+      "src": "assets/2026-12-05-morgen/dd-0.jpg"
+    }
+  },
+  "week_ahead": {
+    "range_label": "30. November – 6. Dezember 2026",
+    "as_of": "2026-12-05T07:17:00+01:00",
+    "intro": "Letzte volle Handelswoche vor dem Fed-Entscheid vom 9. Dezember. Bereits da: festere JOLTS-Zahlen, ein hoher ISM-Industrieindex, die Schweizer Teuerung von 1,4 %, am Donnerstag deutlich weniger Erstanträge (181 000) und ein stärkerer ISM-Dienstleistungsindex (55,8). Am Freitag kam der Stellenbericht: minus 6 000 Stellen bei einer auf 4,0 % gesunkenen Arbeitslosenquote.",
+    "days": [
+      {
+        "date": "2026-11-30",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-01",
+        "note": "",
+        "events": [
+          {
+            "id": "ism-mfg",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "ISM-Industrieindex November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurde 55,0 nach 55,5 im Oktober (CNBC, Konsens).",
+            "why": "Der ISM-Industrieindex gilt als früher Indikator für Konjunktur und Preisdruck in der Industrie. Werte über 50 bedeuten Expansion. Zusammen mit den JOLTS-Zahlen am selben Morgen prägt er die Erwartungen an den Stellenbericht und die Fed.",
+            "result": {
+              "actual": "55,4 nach 55,5 im Oktober (Konsens 55,0).",
+              "vs": "knapp über dem Konsens, praktisch unverändert zum Vormonat",
+              "taken_as": "Die Industrie bleibt im elften Monat in der Expansion. Neue Aufträge stiegen auf 56,9, die Beschäftigung auf 54,2; der Preisindex fiel von 75,2 auf 70,2, bleibt aber hoch. CNBC sprach von einem Wert «a touch ahead of the consensus for 55».",
+              "sources": [
+                {
+                  "title": "ISM: Manufacturing PMI 55,4 % im November",
+                  "site": "PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+                },
+                {
+                  "title": "CNBC: JOLTS und ISM vom 1. Dezember",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klarer Anstieg oder ein Preisindex, der oben bleibt: zusätzliche Nahrung für eine falkische Fed, Renditen und Dollar steigen."
+              },
+              {
+                "label": "Kühler",
+                "text": "Rückfall Richtung 50 oder ein deutlich tieferer Preisindex: Spekulationen auf eine Fed-Pause nehmen zu."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei anhaltend hohem Preisindex"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei klarem Rückgang"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "ISM: Manufacturing PMI 55,4 % im November",
+                "site": "PR Newswire",
+                "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+              },
+              {
+                "title": "CNBC: JOLTS und ISM vom 1. Dezember",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "jolts",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "JOLTS: offene Stellen Oktober",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurden 7,432 Millionen offene Stellen (UBP; Dow Jones laut früherer Berichtslage rund 7,4 Millionen) nach revidiert 7,525 Millionen im September.",
+            "why": "Die offenen Stellen messen die Arbeitskräftenachfrage. Ein fester Bericht stützt die These eines engen Stellenmarkts — und damit die Erwartung weiterer Fed-Schritte. Das Verhältnis offene Stellen zu Arbeitslosen lag zuvor bei 1,1.",
+            "result": {
+              "actual": "7,739 Millionen offene Stellen, plus 214 000 zum Vormonat. Höchster Stand seit Mai 2024. Einstellung 5,365 Millionen (minus 104 000), Kündigungsrate 2,1 %.",
+              "vs": "klar über dem Konsens von etwa 7,4 Millionen",
+              "taken_as": "Festere Nachfrage nach Arbeitskräften, besonders in Finanzen, unternehmensnahen Diensten und Gesundheit. Die Einstellungen gingen zugleich zurück. Das stützt die Erwartung einer Zinserhöhung am 9. Dezember und hält den Blick auf den Stellenbericht vom Freitag scharf.",
+              "sources": [
+                {
+                  "title": "CNBC: Offene Stellen auf höchstem Stand seit Mai 2024",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+                },
+                {
+                  "title": "UBP: JOLTS 7739k gegen 7432k erwartet",
+                  "site": "UBP",
+                  "url": "https://www.ubp.com/en/news-insights/daily-macro-update"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Deutlich über dem Konsens: enger Stellenmarkt, mehr Gewicht für eine falkische Fed."
+              },
+              {
+                "label": "Kühler",
+                "text": "Unter dem Konsens und sinkende Einstellungen: Zweifel, ob der Markt noch so fest ist, Renditen geben nach."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem Wert klar über dem Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Aktien (kurzfristig)",
+                "horizon": "kurzfristig",
+                "when": "wenn der Bericht die Erhöhungswahrscheinlichkeit stützt"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "CNBC: Offene Stellen auf höchstem Stand seit Mai 2024",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+              },
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ],
+            "time_note": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "note": "",
+        "events": [
+          {
+            "id": "swiss-cpi",
+            "time": "08:30",
+            "category": "Daten",
+            "region": "Schweiz",
+            "title": "Landesindex der Konsumentenpreise November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wurde plus 1,4 % zum Vorjahr (Median der Bloomberg-Umfrage) nach 1,5 % im Oktober; zum Vormonat minus 0,3 %.",
+            "why": "Letzte Inflationszahl vor der SNB-Lagebeurteilung am 10. Dezember. Eine Abkühlung innerhalb des Zielbands von 0–2 % stützt ein Belassen des Leitzinses bei 0 %.",
+            "result": {
+              "actual": "Minus 0,3 % zum Vormonat, plus 1,4 % zum Vorjahr (Oktober: 1,5 %). Kerninflation 1 plus 0,6 % zum Vorjahr (Oktober: 0,5 %), 0,0 % zum Vormonat. Indexstand 101,4 (Dezember 2025 = 100).",
+              "vs": "im Einklang mit dem Konsens",
+              "taken_as": "Erste Verlangsamung seit vier Monaten, getrieben von Energie und Hotels. Bloomberg Economics bleibt bei einem SNB-Halten am 10. Dezember und einer ersten Erhöhung erst im Juni 2027.",
+              "sources": [
+                {
+                  "title": "BFS: Konsumentenpreise minus 0,3 % im November",
+                  "site": "bfs.admin.ch",
+                  "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+                },
+                {
+                  "title": "Bloomberg via swissinfo: Inflation 1,4 %, im Einklang mit dem Konsens",
+                  "site": "swissinfo",
+                  "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+                }
+              ]
+            },
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Über 1,5 % oder steigende Kernrate: Marktpreise für eine frühere SNB-Erhöhung ziehen an, der Franken legt zu."
+              },
+              {
+                "label": "Kühler",
+                "text": "Im Konsens oder darunter: Halten bei 0 % bleibt das Basisszenario für den 10. Dezember."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "SNB-Erhöhungswahrscheinlichkeit",
+                "horizon": "kurzfristig",
+                "when": "bei einem Wert im Konsens oder darunter"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Schweizer Franken",
+                "horizon": "kurzfristig",
+                "when": "bei einer Überraschung nach oben"
+              }
+            ],
+            "odds": [],
+            "sources": [
+              {
+                "title": "BFS: Konsumentenpreise minus 0,3 % im November",
+                "site": "bfs.admin.ch",
+                "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+              },
+              {
+                "title": "Bloomberg via swissinfo: Inflation 1,4 %",
+                "site": "swissinfo",
+                "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+              }
+            ],
+            "time_note": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "note": "",
+        "events": [
+          {
+            "id": "jobless",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Erstanträge auf Arbeitslosenhilfe",
+            "top": false,
+            "status": "erledigt",
+            "consensus": "Erwartet werden 188 000 (Econvitals, Investing.com) bis 195 000 (WiseView, TD/Bloomberg: 193 000) nach 189 000 in der Vorwoche.",
+            "why": "Wöchentlicher Frühindikator für den Stellenmarkt, einen Tag vor dem offiziellen Stellenbericht. Ein klarer Anstieg kann den Bericht vom Freitag vorsichtiger einpreisen.",
+            "sources": [
+              {
+                "title": "TD Economics: Wochenkalender 30. Nov.–4. Dez.",
+                "site": "TD Economics",
+                "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm"
+              },
+              {
+                "title": "Investing.com: Key economic data week of Nov 30–Dec 4",
+                "site": "Investing.com",
+                "url": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
+              },
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ],
+            "time_note": "",
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "181 000 Erstanträge; fortlaufende Anträge 1,730 Mio. (Vorwoche 191 000 bzw. 1,686 Mio.).",
+              "vs": "unter dem Konsens (192 000 Erstanträge; fortlaufend 1,708 Mio.)",
+              "taken_as": "Laut @LizAnnSonders ist der historisch niedrige Wert wahrscheinlich durch die Feiertagswoche beeinflusst.",
+              "sources": [
+                {
+                  "title": "Erstanträge 181 000 vs. 192 000, @LizAnnSonders",
+                  "site": "X",
+                  "url": "https://x.com/LizAnnSonders/status/2128486223911977254"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ism-services",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "ISM-Dienstleistungsindex November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Erwartet wird 54,5 nach 54,5 im Oktober (TD Economics/Bloomberg, Investing.com, WiseView, Econvitals).",
+            "why": "Der Dienstleistungssektor macht den Grossteil der US-Wirtschaft aus. Der Index erscheint einen Tag vor dem Stellenbericht. Werte über 50 bedeuten Expansion; der Preis- und Beschäftigungsunterindex können die Fed-Erwartungen bewegen.",
+            "sources": [
+              {
+                "title": "TD Economics: Wochenkalender 30. Nov.–4. Dez.",
+                "site": "TD Economics",
+                "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm"
+              },
+              {
+                "title": "Finance Calendar: ISM Services 3. Dez., 10:00 ET",
+                "site": "Finance Calendar",
+                "url": "https://www.financecalendar.com/event/us-ism-services-pmi-december-2026/"
+              },
+              {
+                "title": "FXMARE: Konsens 54,6 (Forex Factory)",
+                "site": "FXMARE",
+                "url": "https://www.fxmare.com/economic-calendar/us-ism-services-pmi-december-2026"
+              }
+            ],
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klar über 55 oder ein fester Preis- und Beschäftigungsindex: stützt die falkische Seite vor dem Stellenbericht."
+              },
+              {
+                "label": "Kühler",
+                "text": "Rückfall Richtung 50: Zweifel an der Breite der Expansion, Renditen können nachgeben."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem klar festeren Bericht"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "US-Zinsen",
+                "horizon": "kurzfristig",
+                "when": "bei einem Rückfall Richtung 50"
+              }
+            ],
+            "time_note": "",
+            "odds": [],
+            "result": {
+              "actual": "ISM-Dienstleistungsindex November 55,8 (Oktober 54,5); Auftragseingang 61,9 (zuvor 55,9); Beschäftigung 48,9 (zuvor 51,4, Kontraktion); Preise 68,5 (zuvor 73,0).",
+              "vs": "über dem Konsens (54,6)",
+              "taken_as": "Stärkere Nachfrage bei sinkenden Preisen, aber schrumpfende Beschäftigung (Daten laut @LizAnnSonders).",
+              "sources": [
+                {
+                  "title": "ISM Services PMI November, @LizAnnSonders",
+                  "site": "X",
+                  "url": "https://x.com/LizAnnSonders/status/2128512950168375624"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "note": "Stellenbericht: Stellen minus 6 000, Quote 4,0 %. Damit sind die Daten vor dem Fed-Entscheid vom 9. Dezember durch.",
+        "events": [
+          {
+            "id": "us-nfp",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Stellenbericht November",
+            "top": true,
+            "status": "erledigt",
+            "consensus": "Ökonomen: plus 88 000 Stellen (Econoday) bis plus 90 000 (LSEG/Reuters), Arbeitslosenquote 4,1 %, Stundenlöhne plus 0,3 % zum Vormonat und 3,0 % zum Vorjahr. Im Oktober: plus 165 000 Stellen, Quote 4,1 %, Löhne plus 0,4 % bzw. 3,1 %. Prognosemärkte liegen etwas höher: Kalshi-Median 100 000–125 000 Stellen. Stand 3. Dez.: Econvitals nennt +92 000.",
+            "why": "Letzter grosser Arbeitsmarktbericht vor der FOMC-Sitzung vom 8. und 9. Dezember. Eine Erhöhung um 25 Basispunkte gilt als weitgehend eingepreist; der Bericht entscheidet vor allem darüber, ob im Januar ein weiterer Schritt diskutiert wird. Zu hohe Lohnzuwächse würden die falkische Seite stärken.",
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Klar über 125 000 Stellen oder Löhne über 0,3 % zum Vormonat: Spekulationen auf weitere Erhöhungen im Januar nehmen zu, Renditen und Dollar steigen, Aktien und Krypto geraten unter Druck."
+              },
+              {
+                "label": "Kühler",
+                "text": "Deutlich unter 80 000 Stellen oder eine höhere Arbeitslosenquote: Die Tür zu einer Pause nach dem Dezember-Schritt geht auf, Aktien und Anleihen erhalten Rückenwind."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Aktien und Krypto",
+                "horizon": "kurzfristig",
+                "when": "bei einem heissen Bericht, besonders bei den Löhnen"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "US-Anleihen",
+                "horizon": "kurzfristig",
+                "when": "bei einem klar schwächeren Bericht"
+              }
+            ],
+            "odds": [
+              {
+                "label": "75 000–100 000 neue Stellen",
+                "pct": 22.5,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-04T07:26:00+01:00"
+              },
+              {
+                "label": "100 000–125 000 neue Stellen",
+                "pct": 20.0,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-04T07:26:00+01:00"
+              },
+              {
+                "label": "150 000 oder mehr neue Stellen",
+                "pct": 29.5,
+                "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
+                "as_of": "2026-12-04T07:26:00+01:00"
+              },
+              {
+                "label": "Arbeitslosenquote genau 4,1 %",
+                "pct": 36.0,
+                "url": "https://polymarket.com/event/november-unemployment-rate-2026",
+                "as_of": "2026-12-04T07:26:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Econoday: Stellenbericht 4. Dez., Konsens 88 000",
+                "site": "Econoday",
+                "url": "https://us.econoday.com/byevent?cust=us+++&fid=667028&lid=0&year=2026"
+              },
+              {
+                "title": "LSEG-Konsens 90 000 Stellen, Quote 4,1 %",
+                "site": "Page Twenty-One",
+                "url": "https://www.pagetwentyone.com/post/november-jobs-report-2026-what-to-expect"
+              },
+              {
+                "title": "Kalshi: Median 100 000–125 000 Stellen",
+                "site": "Kalshi",
+                "url": "https://kalshi.com/economics/jobs-report-predictions"
+              },
+              {
+                "title": "BLS-Termine Dezember 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              }
+            ],
+            "time_note": "14:30 Uhr Zürich (8:30 Uhr ET); veröffentlicht am 4. Dezember.",
+            "result": {
+              "actual": "November: minus 6 000 Stellen (Konsens plus 90 000; Oktober revidiert auf plus 144 000 von plus 165 000, September und Oktober zusammen minus 78 000). Arbeitslosenquote 4,0 % (4,028 % nach 4,141 %, Konsens 4,1 %), tiefster Stand seit Januar 2025. Stundenlöhne plus 0,2 % zum Vormonat (Konsens plus 0,3 %), plus 3,0 % zum Vorjahr. Erwerbsbeteiligung 61,8 %.",
+              "vs": "Stellen deutlich unter dem Konsens, Quote unter dem Konsens, Löhne leicht unter dem Konsens",
+              "taken_as": "Nick Timiraos (WSJ): Für die Fed zähle die Quote, die Inflation bleibe massgeblich. Bob Elliott: Die Kombination gebe der Fed keinen Anlass zur Lockerung. Gold und Silber stiegen laut @KobeissiLetter, der S&P 500 verlor im Handel bis zu 1,5 % und schloss die Woche praktisch unverändert (minus 0,01 %).",
+              "sources": [
+                {
+                  "title": "Stellenbericht, @NickTimiraos",
+                  "site": "X",
+                  "url": "https://x.com/NickTimiraos/status/2128844980341084671"
+                },
+                {
+                  "title": "Zahlen im Detail, @LizAnnSonders",
+                  "site": "X",
+                  "url": "https://x.com/LizAnnSonders/status/2128845388266529223"
+                },
+                {
+                  "title": "Einordnung, @NickTimiraos",
+                  "site": "X",
+                  "url": "https://x.com/NickTimiraos/status/2128865683492450607"
+                },
+                {
+                  "title": "Reaktion Gold und Silber, @KobeissiLetter",
+                  "site": "X",
+                  "url": "https://x.com/KobeissiLetter/status/2128845448265990201"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-06",
+        "note": "",
+        "events": []
+      }
+    ],
+    "footnote": "Keine US- oder Schweizer Börsenfeiertage in dieser Woche. Die Folgewoche (ab 7. Dezember) bringt den Fed-Entscheid, den US-CPI, die SNB sowie Broadcom und Adobe."
+  },
+  "unlisted": false
+}

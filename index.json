@@ -1,7 +1,22 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T07:27:12+01:00",
+  "updated": "2026-12-05T07:17:55+01:00",
   "editions": [
+    {
+      "id": "2026-12-05-morgen",
+      "date": "2026-12-05",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-05T07:17:00+01:00",
+      "count": 12,
+      "lead": "Software hat die Welt gefressen. Jetzt verhungert sie.",
+      "deep_dive": {
+        "headline": "Software hat die Welt gefressen. Jetzt verhungert sie.",
+        "source_name": "Andrew Wilkinson (@awilkinson)",
+        "source_type": "x-article"
+      },
+      "week": "30. November – 6. Dezember 2026"
+    },
     {
       "id": "2026-12-04-morgen",
       "date": "2026-12-04",
