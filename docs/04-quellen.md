@@ -28,6 +28,7 @@ Extra:
 - @JavierBlas: Javier Blas (Bloomberg). Energie und Rohstoffe (Öl, OPEC, physische Ströme), eigene Berichterstattung. Freigegeben 4. Dez. 2026. Hinweis: einzelne Nachrichten ohne Analyse; Bloomberg-Kolumnen können hinter einer Bezahlschranke liegen.
 - @Schuldensuehner: Holger Zschäpitz (Welt). Daten-Charts zu Deutschland und Europa (Energie, Inflation, Arbeitsmarkt, Fiskal); auch für die Rubrik Europa. Freigegeben 4. Dez. 2026. Hinweis: einzelne US-Schlagzeilen überschneiden sich mit @KobeissiLetter; gelegentlich Welt-Abo-Hinweis.
 - @fwred: Frederik Ducrozet (Pictet Wealth Management). EZB, Zinspolitik, Eurozone-Spreads/OAT, makroökonomische Einordnung Europas; für die Rubrik Europa. Freigegeben 4. Dez. 2026. Hinweis: geringes Volumen (wenige Originalposts pro Woche).
+- @benjamincowen: Benjamin Cowen (Gründer von Into The Cryptoverse). Krypto-Zyklen, Risiko und Makro-zu-Krypto (Liquidität, Fed, Dollar, BTC-Dominanz); für die Rubrik Krypto & DeFi. Freigegeben 5. Dez. 2026. Strenger Filter: nur substanzielle Takes (Zyklus- und Risikoanalyse, Makro-zu-Krypto-Verbindungen, BTC-Dominanz- und Altcoin-Saison-Argumente mit Begründung, lange Beiträge oder Artikel); keine reinen Kursprognosen, keine Charts ohne These, keine Video- oder Kanalwerbung, keine Gewinnspiele und kein Engagement-Köder.
 
 ## Asien (China-Schwerpunkt, ausgewogen)
 

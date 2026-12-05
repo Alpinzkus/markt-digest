@@ -2,6 +2,12 @@
 
 Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verlauf des Repos. Vor dem 2. Dez. 2026 existierte der Digest bereits als Canvas-Seite mit zwei Ausgaben pro Tag (07:00 und 19:00); die PWA kam am 2. Dez. 2026 dazu.
 
+## 2026-12-05
+
+**@benjamincowen für die Rubrik Krypto & DeFi freigegeben**
+- @benjamincowen (Benjamin Cowen, Gründer von Into The Cryptoverse) als Extra-Quelle aufgenommen. Fokus: Krypto-Zyklen, Risiko, Makro-zu-Krypto. Strenger Filter: nur substanzielle Takes; keine reinen Kursprognosen, Charts ohne These, Kanalwerbung, Gewinnspiele oder Engagement-Köder. Liste in [04-quellen.md](04-quellen.md).
+- Der Routinen-Prompt «Markt-Digest täglich» verweist auf die Quellenliste und bleibt unverändert; die Live-Routine braucht daher keine Prompt-Aktualisierung.
+
 ## 2026-12-04
 
 **Impact-Assets: OAT 10J und OAT-Bund-Spread**
