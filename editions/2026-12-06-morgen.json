@@ -11,8 +11,8 @@
   },
   "lead": {
     "id": "gold-zentralbanken",
-    "cover_headline": "Zentralbanken horten weiter Gold – Deep Dive zur Krypto-Panik",
-    "teaser": "Zum siebten Mal in Folge kaufen die Zentralbanken Gold, im Oktober netto 40 Tonnen, angeführt von China. Der Sonntags-Deep-Dive der Kobeissi Letter fragt, ob KI und Kryptografie das Ende von Krypto bedeuten."
+    "cover_headline": "Zentralbanken horten weiter Gold – Deep Dive zum Goldzyklus",
+    "teaser": "Zum siebten Mal in Folge kaufen die Zentralbanken Gold, im Oktober netto 40 Tonnen, angeführt von China. Der Sonntags-Deep-Dive von Myrmikan Research sieht das Ende des Kreditzyklus und den Beginn des nächsten Goldzyklus."
   },
   "cover_lines": [
     {
@@ -517,496 +517,81 @@
     }
   ],
   "deep_dive": {
-    "headline": "KI und Kryptografie: «Ende von Krypto» oder Chance? Kobeissi sieht Panik statt Faktenwende",
-    "original_title": "AI and Cryptography: \"The End\" of Crypto or An Opportunity?",
-    "teaser": "Nach der NSA-Warnung verlor der Kryptomarkt 200 Milliarden Dollar in 48 Stunden. Die Kobeissi Letter argumentiert: Der Markt bepreist ein Risiko, dessen Details niemand kennt; die US-Regierung sieht keine unmittelbare, breite Gefahr, und KI hilft auch bei der Lösung.",
-    "summary": "Die Kobeissi Letter ordnet den Krypto-Ausverkauf nach der NSA-Mitteilung vom 2. Dezember ein: Neu sei vor allem die wahrgenommene Dringlichkeit, nicht die Faktenlage, denn die US-Regierung sieht keine unmittelbare und breite Bedrohung und hält ihre empfohlenen Algorithmen unverändert. Bitcoin-Entwickler und andere Netzwerke arbeiten bereits an quantenresistenten Verfahren, kurzfristig rechnet der Letter aber mit weiterem Verkaufsdruck. Gold nennt er als Profiteur, weil es von KI-Fortschritt unabhängig sei.",
-    "author": "The Kobeissi Letter",
-    "source_name": "The Kobeissi Letter (@KobeissiLetter)",
-    "source_type": "x-article",
-    "url": "https://x.com/KobeissiLetter/status/2128484444998664623",
-    "source_date": "2026-12-03",
+    "headline": "Der Goldzyklus dreht: Das Ende der grössten Kreditblase rückt näher",
+    "original_title": "The Gold Cycle Turns",
+    "teaser": "Myrmikan-Gründer Daniel Oliver sieht das Ende des grössten Kreditzyklus der Geschichte nahe und damit den Beginn des nächsten Goldzyklus, obwohl Goldminen im Oktober stark fielen.",
+    "summary": "Daniel Oliver von Myrmikan Capital sieht nach gut vier Jahren Zinserhöhungen seit 2022 das Ende des grössten Kreditzyklus der Geschichte nahen und damit den Start des nächsten Goldzyklus, obwohl der Goldminen-Index HUI im Oktober um 12 % fiel. Als Belege nennt er Rücknahmeanträge bei privaten Kreditfonds (Blue-Owl-Technologiefonds: 39 %) und sinkende Bewertungen im KI-Sektor. Wie Gold kurzfristig reagiert, könne er nicht vorhersagen; Verkäufe zur Schuldentilgung seien möglich.",
+    "author": "Daniel Oliver",
+    "source_name": "Myrmikan Research",
+    "source_type": "pdf",
+    "url": "https://www.myrmikan.com/pub/Myrmikan_Research_2026_11_10.pdf",
+    "source_date": "2026-11-10",
     "length": {
       "kind": "read",
-      "minutes": 9,
-      "detail": "2 070 Wörter, 13 Grafiken"
+      "minutes": 10,
+      "detail": "4 Seiten"
     },
-    "key_numbers": [
-      {
-        "value": "-200 Mrd. $",
-        "label": "Krypto-Börsenwert in 48 Stunden verloren"
-      },
-      {
-        "value": "1 200–1 450",
-        "label": "logische Qubits für einen Angriff auf Bitcoin-Kryptografie (Google-Schätzung)"
-      },
-      {
-        "value": "31.3.2027",
-        "label": "Solanas Ziel für Post-Quanten-Schutz der Bestände"
-      },
-      {
-        "value": "18 500",
-        "label": "Transaktionen pro Sekunde im Solana-Prototyp mit Post-Quanten-Signaturen"
-      }
-    ],
+    "note": "Myrmikan betreibt einen Goldfonds und hat ein Eigeninteresse an dieser These. Stand der Quelle: 10. November 2026.",
     "impact": [
-      {
-        "stance": "Bearish",
-        "asset": "Krypto-Märkte (laut Letter: weiterer Verkaufsdruck)",
-        "horizon": "kurzfristig"
-      },
-      {
-        "stance": "Bullish",
-        "asset": "Kryptowährungen mit Post-Quanten-Plan (z. B. Solana)",
-        "horizon": "mittelfristig"
-      },
       {
         "stance": "Bullish",
         "asset": "Gold",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "Private-Credit-Fonds und KI-Bewertungen",
         "horizon": "mittelfristig"
       }
     ],
-    "note": "Interessenkonflikt: Die Kobeissi Letter verkauft einen bezahlten Letter und wirbt im Text dafür; die Einschätzungen sind ihre eigenen. Stand der Quelle ist der 3. Dezember (Bitcoin damals unter 52 000 Dollar); seither ist er weiter gefallen.",
+    "key_numbers": [
+      {
+        "value": "-12 %",
+        "label": "Goldminen-Index HUI im Oktober"
+      },
+      {
+        "value": "5 595 $",
+        "label": "Gold-Höchststand laut Report (danach rund 4 000 $)"
+      },
+      {
+        "value": "39 %",
+        "label": "Rücknahmeanträge beim Blue-Owl-Technologiefonds"
+      },
+      {
+        "value": "17,8 %",
+        "label": "Rendite von CCC-Anleihen"
+      }
+    ],
     "original": {
-      "type": "article",
+      "type": "pdf",
       "lang": "en",
-      "blocks": [
+      "src": "assets/2026-12-06-morgen/original.pdf",
+      "pages": [
         {
-          "t": "p",
-          "text": "Over the last 48 hours, crypto has faced one of its biggest fundamental tests since inception, erasing -$200 billion worth of market cap. But, are these concerns justified?  In the below analysis, we provide a comprehensive breakdown of what is happening, what has changed, and what we see next. Bookmark this Article and use it as your guide for future reference."
+          "src": "assets/2026-12-06-morgen/dd-page-1.jpg",
+          "ratio": "1500/1942"
         },
         {
-          "t": "p",
-          "text": "Before we begin, it is important to understand why the advancement of AI is even relevant to the crypto market, in simple terms."
+          "src": "assets/2026-12-06-morgen/dd-page-2.jpg",
+          "ratio": "1500/1942"
         },
         {
-          "t": "p",
-          "text": "Cryptocurrencies rely on complex mathematical problems that are easy for computers to verify, but extremely difficult to solve in reverse. This is what allows you to own Bitcoin without anyone else being able to access or spend your Bitcoin without your permission."
+          "src": "assets/2026-12-06-morgen/dd-page-3.jpg",
+          "ratio": "1500/1942"
         },
         {
-          "t": "p",
-          "text": "For years, the biggest concern was that quantum computers would eventually become powerful *enough* to solve some of these complex problems that have always seemed \"impossible\" to solve. That's where the recent encryption and security concerns come into play."
-        },
-        {
-          "t": "p",
-          "text": "Recent advancements in AI suggest there may be another way to solve these problems. Suggest is a key word here. This has prompted concerns around the acceleration of the timeline that the crypto industry has been working against for years."
-        },
-        {
-          "t": "p",
-          "text": "Since November 2022, we have been highly bullish on AI, calling it the biggest technological revolution in history. We are now seeing another example of just how disruptive this technology can be, this time to an asset class that was built on technological disruption itself."
-        },
-        {
-          "t": "h",
-          "level": 2,
-          "text": "A Timeline of the Last 48 Hours"
-        },
-        {
-          "t": "p",
-          "text": "Before we begin, it is important to contextualize what is happening right now. Below is a timeline of events over the last 48 hours. Notice how the information driving prices lower over the last ~12 hours is not necessarily new. A lot of this is sentiment driven."
-        },
-        {
-          "t": "p",
-          "text": "Roughly 24 hours ago, on December 2nd, the National Security Agency (NSA) called for an immediate acceleration of the transition to post-quantum cryptography, citing recent discoveries that American AI companies had \"privately disclosed to the US government.\""
-        },
-        {
-          "t": "p",
-          "text": "Shortly after, a joint statement from the NSA, the Office of the National Cyber Director, and the Cybersecurity and Infrastructure Security Agency (CISA) confirmed that the latest generation of AI models had demonstrated the ability to solve some of the most complex and previously unsolved problems in mathematics."
-        },
-        {
-          "t": "p",
-          "text": "This was followed by a series of press releases, posts, and comments from a variety of companies, billionaires, and leaders of the AI Revolution which appear to have induced this fear-based decline in crypto assets."
-        },
-        {
-          "t": "p",
-          "text": "That leaves us where we are now. Bitcoin is below $52,000 for the first time since August 2024."
-        },
-        {
-          "t": "h",
-          "level": 2,
-          "text": "What Has Fundamentally Changed?"
-        },
-        {
-          "t": "p",
-          "text": "If you read our analysis, you've likely heard us say this many times. In times of fear, panic, and rapid shifts in sentiment, you must zoom out and ask yourself: fundamentally, what has changed? As an investor, this is effectively an existential way of thinking in today's markets."
-        },
-        {
-          "t": "p",
-          "text": "The reality is that we are seeing the market attempt to quantify a risk without knowing the underlying details of that risk, which is partially why the reaction in the crypto market has been so severe."
-        },
-        {
-          "t": "p",
-          "text": "There is one portion of the joint statement that we believe is particularly important and has been largely overlooked by the market:"
-        },
-        {
-          "t": "p",
-          "text": "The US government's assessment itself, which was also conducted in consultation with AI companies, is that recent advancements do not present an \"immediate and widespread threat\" to existing cryptography."
-        },
-        {
-          "t": "p",
-          "text": "In our view, markets are attempting to quantify a risk that is effectively impossible to quantify."
-        },
-        {
-          "t": "p",
-          "text": "Furthermore, the US government has yet to disclose which specific cryptographic algorithms are affected, what the nature of these discoveries is, and how much computing power would be required to exploit them."
-        },
-        {
-          "t": "p",
-          "text": "The discussion surrounding quantum computing and its implications for the crypto market is NOT new. This information is not new. It is simply getting more attention."
-        },
-        {
-          "t": "p",
-          "text": "Therefore, the answer to the question of \"what has fundamentally changed\" is that there has been a shift in perceived risk around encryption, and this shift is real, but it does not necessarily mean nothing can be done about it."
-        },
-        {
-          "t": "p",
-          "text": "This is not a binary situation, and it is not the \"end of crypto\" in our view, but sentiment is a powerful drug."
-        },
-        {
-          "t": "h",
-          "level": 2,
-          "text": "What Would It Take To \"Break\" Bitcoin?"
-        },
-        {
-          "t": "p",
-          "text": "Research published by Google estimates that compromising the type of cryptography used by Bitcoin would require roughly 1,200 to 1,450 logical qubits."
-        },
-        {
-          "t": "p",
-          "text": "To put this into perspective, this is a level of quantum computing capability that has yet to be publicly demonstrated."
-        },
-        {
-          "t": "p",
-          "text": "Quantum computers being developed in a way that is capable of compromising Bitcoin's cryptography has always been a long-term challenge that the crypto industry knew about. We believe what has shifted is that the \"long-term\" qualifier of that statement has become a little less long-term."
-        },
-        {
-          "t": "p",
-          "text": "What is concerning about the announcements from the US government this week is that advancements in AI may allow researchers to find ways around some of these computational requirements."
-        },
-        {
-          "t": "p",
-          "text": "In other words, the crypto industry can no longer rely exclusively on projections of quantum computing capabilities when determining how quickly it needs to upgrade its infrastructure."
-        },
-        {
-          "t": "p",
-          "text": "~7 hours ago, Elon Musk weighed in on the situation, stating that Bitcoin is safe \"for now.\""
-        },
-        {
-          "t": "p",
-          "text": "The uncertainty surrounding the latter two words of Elon Musk's response is what the market is struggling to price in right now."
-        },
-        {
-          "t": "p",
-          "text": "Like all market downturns in today's environment, this has resulted in a domino-effect collapse in sentiment around the crypto industry."
-        },
-        {
-          "t": "h",
-          "text": "Our View: Bitcoin Is Not Dead, But There Is Work To Be Done",
-          "level": 2
-        },
-        {
-          "t": "p",
-          "text": "Over the last 48 hours, we have seen countless calls for the \"end of Bitcoin.\" We disagree. To take this view is effectively assuming that advancements in AI and quantum computing will render Bitcoin's current cryptography obsolete before Bitcoin developers are able to implement a solution."
-        },
-        {
-          "t": "p",
-          "text": "We believe the market is overlooking the latter portion of that assumption."
-        },
-        {
-          "t": "p",
-          "text": "Bitcoin developers have already been discussing potential upgrades to the network for years, including the Bitcoin Improvement Proposal 360 (BIP 360), which lays some of the groundwork for making Bitcoin more resistant to quantum computing attacks."
-        },
-        {
-          "t": "p",
-          "text": "Furthermore, not all Bitcoin holdings are equally vulnerable to such an attack. Bitcoin held in certain types of addresses where the public key has yet to be revealed on the blockchain would be more difficult to compromise than Bitcoin where the public key is already publicly available."
-        },
-        {
-          "t": "p",
-          "text": "Of course, the compromise of ANY Bitcoin would be catastrophic, but we do not believe this is certain, or even likely, at this point."
-        },
-        {
-          "t": "p",
-          "text": "There is a path forward for Bitcoin, but the decentralized nature of Bitcoin, which has historically been one of its biggest strengths, makes implementing major changes to the network a rather complex and lengthy process."
-        },
-        {
-          "t": "p",
-          "text": "We are already seeing changes in different parts of the crypto industry in response to these developments."
-        },
-        {
-          "t": "p",
-          "text": "The Solana Foundation announced that its developers are targeting March 31st, 2027 for asset holders to be able to secure their assets with post-quantum cryptography."
-        },
-        {
-          "t": "p",
-          "text": "Much of the groundwork for this was laid well before this week's announcements from the US government."
-        },
-        {
-          "t": "p",
-          "text": "In October 2026, a prototype Solana network successfully processed 18,500 transactions per second using post-quantum signatures."
-        },
-        {
-          "t": "p",
-          "text": "We believe one of the biggest catalysts for the crypto market over the coming weeks will be similar announcements from other major cryptocurrencies."
-        },
-        {
-          "t": "p",
-          "text": "Historically, much of the discussion surrounding crypto valuations has been centered around adoption, scarcity, decentralization, and transaction speeds."
-        },
-        {
-          "t": "p",
-          "text": "Looking ahead into 2027, we believe the ability of cryptocurrencies to adapt to advancements in AI and quantum computing will be critical."
-        },
-        {
-          "t": "h",
-          "text": "Volatility Brings Opportunity Across Markets",
-          "level": 2
-        },
-        {
-          "t": "p",
-          "text": "Even if the risk of Bitcoin's cryptography being compromised over the next 12 months remains relatively low, the market has become far less certain about what that risk looks like over the next 5 to 10 years. But, this has also come to benefit other parts of the market."
-        },
-        {
-          "t": "p",
-          "text": "Take a look at the divergence between gold and Bitcoin this morning:"
-        },
-        {
-          "t": "p",
-          "text": "As bullish as we have been on AI over the last 4 years, we also believe the pace at which AI is advancing will increase demand for certain assets that are largely independent of technological change."
-        },
-        {
-          "t": "p",
-          "text": "Gold is arguably the best example of such an asset. Regardless of what mathematical problems the next generation of AI models is able to solve, the fundamental properties of physical gold will remain the same."
-        },
-        {
-          "t": "p",
-          "text": "On November 30th, we published the below analysis on gold prices in The Kobeissi Letter, reiterating our bullish stance on the commodity. Below is our analysis:"
-        },
-        {
-          "t": "p",
-          "text": "The polarity in sentiment we are seeing across markets right now is an exceptional opportunity, in our view. Consider subscribing to gain access to our analysis here."
-        },
-        {
-          "t": "p",
-          "text": "We also emphasize the role of leverage in the swings in crypto prices as liquidations amid shifts in the market remain excessively high. Crypto just saw a top 20 liquidation event on a casual Wednesday night."
-        },
-        {
-          "t": "p",
-          "text": "Near-term swings in asset prices are being amplified by the abundance of leverage in all parts of the market right now, which is a separate topic, but dangerous in itself. Many traders are capitalizing on these swings."
-        },
-        {
-          "t": "p",
-          "text": "We will continue to update our analysis on this topic over the coming days and weeks."
-        },
-        {
-          "t": "h",
-          "text": "Our View: AI Is Both The Problem And The Solution",
-          "level": 2
-        },
-        {
-          "t": "p",
-          "text": "One of the more interesting aspects of the recent drawdown in crypto is that the market is pricing in the acceleration of AI's ability to identify problems with existing cryptography, but seemingly assigning little value to AI's ability to help develop solutions to those very problems."
-        },
-        {
-          "t": "p",
-          "text": "We believe the problem is the solution."
-        },
-        {
-          "t": "p",
-          "text": "If the advancement of AI is going to expedite years worth of mathematical research into a matter of months, why would we assume that the process of developing and testing new cryptographic systems would not also be expedited?"
-        },
-        {
-          "t": "p",
-          "text": "It is also worth noting that the NSA's recommended post-quantum cryptographic algorithms remain unchanged following the discoveries disclosed by AI companies."
-        },
-        {
-          "t": "p",
-          "text": "While this does not necessarily mean these algorithms will remain secure indefinitely, the entire field of modern cryptography does NOT need to be rebuilt from scratch."
-        },
-        {
-          "t": "p",
-          "text": "We would be cautious about assuming that technological innovation will mark the end of an asset class that was built on technological innovation."
-        },
-        {
-          "t": "h",
-          "level": 2,
-          "text": "In Conclusion: What Comes Next?"
-        },
-        {
-          "t": "p",
-          "text": "This brings us back to our original question: Does the advancement of AI mark the beginning of the end of crypto?"
-        },
-        {
-          "t": "p",
-          "text": "Our answer is no."
-        },
-        {
-          "t": "p",
-          "text": "There is no question that the fundamental outlook for crypto has changed. However, we believe the market has begun pricing in a more pessimistic outcome than what the information available to the public currently suggests."
-        },
-        {
-          "t": "p",
-          "text": "There are two major variables that will determine the direction of the crypto market from here: the pace at which AI and quantum computing advance, and the pace at which the crypto industry is able to adapt to these advancements. The market has largely been focused on the former over the last 48 hours."
-        },
-        {
-          "t": "p",
-          "text": "Fears will likely persist and this is not necessarily a call for a bottom right now. But, ultimately we believe the dust will settle and the best investors will capitalize on this sentiment shift."
-        },
-        {
-          "t": "p",
-          "text": "The short-term will come with more selling pressure. However, we remain constructive on the long-term outlook for crypto, particularly for cryptocurrencies that are well positioned to adapt to the aforementioned."
-        },
-        {
-          "t": "p",
-          "text": "In the meantime, we believe this disruption will continue to yield opportunity in different parts of the market."
-        },
-        {
-          "t": "p",
-          "text": "Don't forget: there is always a bull market somewhere."
-        },
-        {
-          "t": "p",
-          "text": "We also remain highly bullish on the AI Revolution itself. If anything, the discoveries disclosed to the US government this week suggest that the pace of innovation in AI is even stronger than what many investors had anticipated heading into 2027."
-        },
-        {
-          "t": "p",
-          "text": "Asset owners will continue to win in the long run."
-        },
-        {
-          "t": "p",
-          "text": "More about our strategy: Remaining objective and following a process during times of disruption are key to being a successful investor."
-        },
-        {
-          "t": "p",
-          "text": "An objective and systematic approach is what has led to our outperformance of market benchmarks."
-        },
-        {
-          "t": "p",
-          "text": "As shown below, our investment strategy has returned nearly five times the S&P 500 since 2020."
-        },
-        {
-          "t": "p",
-          "text": "If you are interested in receiving our premium daily analysis, you may do so by joining our service here."
-        },
-        {
-          "t": "p",
-          "text": "Follow us @KobeissiLetter for real time analysis as this develops."
-        },
-        {
-          "t": "h",
-          "level": 2,
-          "text": "Grafiken aus dem Artikel"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 1 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 1 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "919/368",
-          "src": "assets/2026-12-06-morgen/dd-orig-1.jpg"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 2 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 2 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "680/345",
-          "src": "assets/2026-12-06-morgen/dd-orig-2.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 3 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 3 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "575/409",
-          "src": "assets/2026-12-06-morgen/dd-orig-3.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 4 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 4 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "851/572",
-          "src": "assets/2026-12-06-morgen/dd-orig-4.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 5 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 5 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "1124/442",
-          "src": "assets/2026-12-06-morgen/dd-orig-5.jpg"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 6 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 6 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "762/528",
-          "src": "assets/2026-12-06-morgen/dd-orig-6.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 7 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 7 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "549/340",
-          "src": "assets/2026-12-06-morgen/dd-orig-7.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 8 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 8 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "762/530",
-          "src": "assets/2026-12-06-morgen/dd-orig-8.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 9 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 9 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "860/409",
-          "src": "assets/2026-12-06-morgen/dd-orig-9.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 10 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 10 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "592/359",
-          "src": "assets/2026-12-06-morgen/dd-orig-10.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 11 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 11 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "763/527",
-          "src": "assets/2026-12-06-morgen/dd-orig-11.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 12 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 12 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "645/468",
-          "src": "assets/2026-12-06-morgen/dd-orig-12.png"
-        },
-        {
-          "t": "img",
-          "alt": "Grafik 13 aus dem Artikel «AI and Cryptography: \"The End\" of Crypto or An Opportunity? »",
-          "caption": "Grafik 13 von 13 (Original-Artikel)",
-          "source": "article_cover",
-          "ratio": "690/385",
-          "src": "assets/2026-12-06-morgen/dd-orig-13.png"
+          "src": "assets/2026-12-06-morgen/dd-page-4.jpg",
+          "ratio": "1500/1942"
         }
       ]
     },
     "image": {
+      "alt": "Grafik aus dem Report: Staatsdefizit der USA über die Zyklen seit 1960 mit Projektion",
+      "caption": "Seite 2 des Reports von Myrmikan Research",
       "source": "article_cover",
-      "alt": "Titelbild des Kobeissi-Letter-Artikels «AI and Cryptography»",
-      "caption": "Titelbild des Artikels der Kobeissi Letter",
-      "ratio": "919/368",
-      "src": "assets/2026-12-06-morgen/dd-0.jpg"
+      "treatment": "backdrop",
+      "ratio": "935/1210",
+      "src": "assets/2026-12-06-morgen/dd-0.png"
     }
   },
   "week_review": {

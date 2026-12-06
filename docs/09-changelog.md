@@ -4,6 +4,10 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-06
 
+**Sonntags-Deep-Dive: Myrmikan «The Gold Cycle Turns» statt Kobeissi Letter**
+- Die veröffentlichte Ausgabe `2026-12-06-morgen` trägt jetzt den Myrmikan-Research-Report vom 10. November 2026 («The Gold Cycle Turns», Daniel Oliver) als Deep Dive, so wie er bereits in der unlisted Vorschau `2026-12-04-vorschau` vorbereitet war. Der Kobeissi-Letter-Artikel zu KI und Kryptografie wird in den Pool zurückgelegt (`offen`), damit er an einem anderen Wochenende verwendet werden kann. Meldungen und Wochenrückblick der Ausgabe bleiben unverändert; die Titelseite nennt den Goldzyklus statt der Krypto-Panik.
+- Anlass: Der Dedupe-Fehler (unlisted Vorschauen zählten als verwendet) hatte die geplante Veröffentlichung von Myrmikan diese Woche blockiert; die Korrektur in `publish.py` (`08d12ba`) gilt damit bereits für dieses Wochenende.
+
 **@KobeissiLetter: Höchstzahl, Originalquellen, ein Deep Dive pro Wochenende; Vorschauen zählen nicht als verwendet**
 - Höchstens 3 Meldungen pro Ausgabe mit @KobeissiLetter als primärem Handle (ab 7. Dez. 2026); die drei stärksten Takes, den restlichen Platz anderen freigegebenen Quellen. Als stützende Quelle in der Byline («via») zählt die Meldung nicht gegen die Grenze. Gibt der Account fremde Daten weiter (z. B. World Gold Council, BLS, Filings), die Originalquelle nennen, den Link öffnen und die Zahl prüfen, @KobeissiLetter als «via» behalten; Zahlen nie erfinden oder verändern.
 - Deep Dive: Kobeissi Letter höchstens einmal pro Wochenende (Samstag oder Sonntag); der andere Tag eine andere freigegebene Quelle. Bleibt zugelassene Deep-Dive-Quelle.

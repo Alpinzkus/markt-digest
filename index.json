@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T08:46:06+01:00",
+  "updated": "2026-12-06T09:24:55+01:00",
   "editions": [
     {
       "id": "2026-12-06-morgen",
@@ -9,11 +9,11 @@
       "label": "Morgenausgabe",
       "published": "2026-12-06T07:00:00+01:00",
       "count": 11,
-      "lead": "KI und Kryptografie: «Ende von Krypto» oder Chance? Kobeissi sieht Panik statt Faktenwende",
+      "lead": "Der Goldzyklus dreht: Das Ende der grössten Kreditblase rückt näher",
       "deep_dive": {
-        "headline": "KI und Kryptografie: «Ende von Krypto» oder Chance? Kobeissi sieht Panik statt Faktenwende",
-        "source_name": "The Kobeissi Letter (@KobeissiLetter)",
-        "source_type": "x-article"
+        "headline": "Der Goldzyklus dreht: Das Ende der grössten Kreditblase rückt näher",
+        "source_name": "Myrmikan Research",
+        "source_type": "pdf"
       },
       "week": "30. November – 6. Dezember 2026",
       "week_review": true
