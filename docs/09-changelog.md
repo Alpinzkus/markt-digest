@@ -4,6 +4,13 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-06
 
+**@KobeissiLetter: Höchstzahl, Originalquellen, ein Deep Dive pro Wochenende; Vorschauen zählen nicht als verwendet**
+- Höchstens 3 Meldungen pro Ausgabe mit @KobeissiLetter als primärem Handle (ab 7. Dez. 2026); die drei stärksten Takes, den restlichen Platz anderen freigegebenen Quellen. Als stützende Quelle in der Byline («via») zählt die Meldung nicht gegen die Grenze. Gibt der Account fremde Daten weiter (z. B. World Gold Council, BLS, Filings), die Originalquelle nennen, den Link öffnen und die Zahl prüfen, @KobeissiLetter als «via» behalten; Zahlen nie erfinden oder verändern.
+- Deep Dive: Kobeissi Letter höchstens einmal pro Wochenende (Samstag oder Sonntag); der andere Tag eine andere freigegebene Quelle. Bleibt zugelassene Deep-Dive-Quelle.
+- `publish.py` prüft die Höchstzahl und die Wochenend-Regel ab dem 7. Dez. 2026 (ältere Ausgaben bleiben gültig). Die veröffentlichte Ausgabe vom 6. Dez. 2026 wurde nicht geändert.
+- Bugfix: Unlisted Vorschauen (z. B. `2026-12-04-vorschau` mit dem Myrmikan-PDF) zählten in `sent_deep_dive_keys` fälschlich als «bereits verwendet» und blockierten die echte Veröffentlichung. Künftig zählen nur `sent.jsonl` und veröffentlichte Ausgaben; `deepdive_pool.py` (`used_elsewhere`) ebenso. Myrmikan bleibt im Pool `offen`.
+- Routinen-Prompt «Markt-Digest täglich» und Kopie in `docs/routines/markt-digest-taeglich.md` angepasst, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat angeglichen. Doku: [04-quellen.md](04-quellen.md), [06-deep-dive.md](06-deep-dive.md), 02, 07, kartenformat.
+
 **Wochenrückblick: kurzer Überblick statt Artikelliste** (`md-shell-v17`)
 - Nach der ersten Sonntagsausgabe (6. Dez. 2026): Der Rückblick ist ein kurzer, einordnender Überblick, kein Bericht, der jede Meldung der Woche unterbringt. `lead` (4–6 Sätze) beantwortet, in welche Richtung sich die Welt und die Märkte bewegen; danach höchstens 3–5 Themen, jeweils als haltend (`anhaltend`), sich verstärkend (`verstärkt`), sich abschwächend (`abgeschwächt`) oder als Umbruch (`umbruch`) eingeordnet, mit 1–2 Sätzen Kontext und nur den 1–2 aussagekräftigsten Belegen. Eigene Einordnung als «Einschätzung» kennzeichnen.
 - `publish.py`: `lead` Pflicht (max. 1800 Zeichen), `body` darf fehlen oder leer sein (Warnung, wenn es länger als 800 Zeichen wird; die alte 1200-Zeichen-Mindestlänge entfällt), höchstens 5 Themen, neue Status `verstärkt` und `umbruch` neben den bisherigen; beim ersten Rückblick keine Warnung, wenn ein Thema nicht `neu` heisst. Ältere Ausgaben mit langem `body` bleiben gültig.

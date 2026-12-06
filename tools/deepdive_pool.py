@@ -168,7 +168,8 @@ def find_by_key(data, key):
 
 
 def used_elsewhere(key):
-    """URLs already used as a published deep dive (sent.jsonl) or in any edition, including previews."""
+    """URLs already used as a published deep dive: sent.jsonl or a listed edition.
+    Unlisted previews do not count, so a previewed piece can still be picked and published."""
     hits = []
     if os.path.isfile(SENT):
         with open(SENT, encoding="utf-8") as f:
@@ -191,10 +192,11 @@ def used_elsewhere(key):
                     e = json.load(f)
             except ValueError:
                 continue
+            if e.get("unlisted"):
+                continue
             dd = e.get("deep_dive") or {}
             if isinstance(dd, dict) and dd.get("url") and norm_url(dd["url"]) == key:
-                kind = "Vorschau" if e.get("unlisted") else "Ausgabe"
-                hits.append(f"{kind} {fn[:-5]}")
+                hits.append(f"Ausgabe {fn[:-5]}")
     return hits
 
 

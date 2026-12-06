@@ -167,8 +167,49 @@ def youtube_id(u):
     return k[3:] if k.startswith("yt:") else None
 
 
+KOBEISSI_HANDLE = "kobeissiletter"
+KL_RULES_FROM = dt.date(2026, 12, 7)  # max 3 primary KL items; KL deep dive at most once per weekend
+MAX_KL_PRIMARY = 3
+
+
+def is_kobeissi_handle(h):
+    return (h or "").lstrip("@").lower() == KOBEISSI_HANDLE
+
+
+def is_kobeissi_deep_dive(dd):
+    """True if this deep dive is a Kobeissi Letter piece (URL, author, source_name or handle)."""
+    if not isinstance(dd, dict):
+        return False
+    if is_kobeissi_handle(dd.get("handle")):
+        return True
+    text = " ".join(str(dd.get(k) or "") for k in ("url", "author", "source_name")).lower()
+    return "kobeissiletter" in text.replace(" ", "")
+
+
+def listed_editions_on(day):
+    """Published (not unlisted) editions in editions/ whose date is day."""
+    out = []
+    if not os.path.isdir(EDITIONS):
+        return out
+    want = day.isoformat() if hasattr(day, "isoformat") else str(day)
+    for fn in os.listdir(EDITIONS):
+        if not fn.endswith(".json"):
+            continue
+        try:
+            with open(os.path.join(EDITIONS, fn), encoding="utf-8") as f:
+                e = json.load(f)
+        except ValueError:
+            continue
+        if not isinstance(e, dict) or e.get("unlisted"):
+            continue
+        if e.get("date") == want:
+            out.append(e)
+    return out
+
+
 def sent_deep_dive_keys(skip_edition):
-    """URL keys of deep dives that were already used: sent.jsonl (routine dedupe store) and every other edition in the app."""
+    """URL keys of deep dives already used: sent.jsonl and every other published (listed) edition.
+    Unlisted previews do not count — a pool pick must still be publishable after a mid-week preview."""
     keys = {}
     if os.path.isfile(SENT):
         with open(SENT, encoding="utf-8") as f:
@@ -192,6 +233,8 @@ def sent_deep_dive_keys(skip_edition):
                     with open(os.path.join(EDITIONS, fn), encoding="utf-8") as f:
                         e = json.load(f)
                 except ValueError:
+                    continue
+                if e.get("unlisted"):
                     continue
                 dd = e.get("deep_dive")
                 if isinstance(dd, dict) and dd.get("url"):
@@ -304,10 +347,24 @@ def validate_deep_dive(ed):
     need(hero_source_available(dd), DD_HERO_HINT)
     dd.setdefault("image_fallbacks", [])
     need((dd.get("image") or {}).get("treatment") in (None, "backdrop"), f"{w}.image.treatment must be omitted or 'backdrop' (blurred backdrop for charts and PDF pages)")
-    # dedupe against sent.jsonl and other editions
+    # dedupe against sent.jsonl and other published editions (unlisted previews do not count)
     key = norm_url(dd["url"])
     used = sent_deep_dive_keys(ed.get("id"))
     need(key not in used, f"{w}.url was already used as a deep dive or sent item: {used.get(key)}. Pick a different source")
+    # @KobeissiLetter deep dive at most once per weekend (Sat/Sun), from 2026-12-07 (older editions unchanged)
+    date = dt.date.fromisoformat(ed["date"])
+    if date >= KL_RULES_FROM and date.weekday() >= 5 and is_kobeissi_deep_dive(dd):
+        mon = monday_of(date)
+        other = mon + dt.timedelta(days=5 if date.weekday() == 6 else 6)
+        for other_ed in listed_editions_on(other):
+            if other_ed.get("id") == ed.get("id"):
+                continue
+            if is_kobeissi_deep_dive(other_ed.get("deep_dive")):
+                need(False, (
+                    f"{w}: @KobeissiLetter may be used as the deep dive at most once per weekend "
+                    f"(Saturday or Sunday). {other_ed['id']} already uses a Kobeissi Letter deep dive. "
+                    "Pick a different approved source for this day. @KobeissiLetter remains an approved deep-dive source."
+                ))
 
 
 def validate_week_ahead(ed):
@@ -657,6 +714,15 @@ def validate(ed):
             need(m, f"item {it['id']}: handle missing and no @handle in byline")
             it["handle"] = m.group(1)
         it["handle"] = it["handle"].lstrip("@")
+    # @KobeissiLetter as primary handle: at most 3 items, from 2026-12-07 (older editions unchanged)
+    if dt.date.fromisoformat(ed["date"]) >= KL_RULES_FROM:
+        kl_ids = [it["id"] for it in ed["items"] if is_kobeissi_handle(it.get("handle"))]
+        need(len(kl_ids) <= MAX_KL_PRIMARY, (
+            f"at most {MAX_KL_PRIMARY} items may have @KobeissiLetter as the primary handle "
+            f"(got {len(kl_ids)}: {', '.join(kl_ids)}). Pick the {MAX_KL_PRIMARY} strongest and give "
+            "the rest of the space to other approved sources. @KobeissiLetter may still appear as a "
+            "supporting source in the byline (then handle is the original source, and the item does not count against the cap)."
+        ))
     need(ed["lead"].get("id") in ids, "lead.id must be the id of one item")
     lines = ed.get("cover_lines")
     need(isinstance(lines, list) and lines, "cover_lines required: 3-5 short teasers (Anrisse) for other top stories")

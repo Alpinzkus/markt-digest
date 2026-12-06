@@ -5,7 +5,7 @@ Freigegeben sind **nur** die hier genannten Quellen; neue Konten werden vorgesch
 ## Haupt- und Zusatzkonten (X)
 
 Core:
-- @KobeissiLetter
+- @KobeissiLetter — Hinweis (ab 7. Dez. 2026): Höchstens 3 Meldungen pro Ausgabe als primärer Handle; als stützende Quelle («via») in der Byline unbegrenzt. Wenn der Account fremde Daten weitergibt (z. B. World Gold Council, japanisches Finanzministerium, BLS, Unternehmensberichte), die Originalquelle nennen und verlinken, den Link öffnen und die Zahl dort prüfen, @KobeissiLetter als «via» behalten. Zahlen nie erfinden oder verändern.
 - @WatcherGuru (ersetzt @WhaleGuru, das war das falsche Konto)
 
 Extra:
@@ -108,7 +108,7 @@ Je ein langes Original mit eigener These, Daten und Langfrist-Relevanz. Vom Owne
 
 - **Andrei Jikh** (YouTube, @AndreiJikh, channel_id `UCGy7SkBjcIAgTiwkXEtPnYg`): nur lange Videos (über ca. 20 Min.). RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UCGy7SkBjcIAgTiwkXEtPnYg (enthält auch kurze Clips). Beispiel: https://youtu.be/6CN5UBeEwrU. Transkripte lassen sich von der Box aus oft nicht abrufen (HTTP 429): Video nur nehmen, wenn ein Transkript abrufbar ist, sonst überspringen.
 - **Myrmikan Research** (Daniel Oliver, Goldfonds-Betreiber, im Hinweis nennen): monatliche PDFs `https://www.myrmikan.com/pub/Myrmikan_Research_YYYY_MM_DD.pdf` (gefunden: 2026_08_14, 2026_10_08, 2026_11_10 «The Gold Cycle Turns»). Keine Übersichtsseite; neue Ausgabe per Datumsprobe (curl, ca. 8.–17. des Monats). Lesen mit `pdftotext`, Grafiken als Seitenbild (`pdftoppm`).
-- **Kobeissi Letter** (@KobeissiLetter): nur öffentliche X-Artikel (der Abo-Letter ist bezahlt). Finden: `search_posts_all` mit `from:KobeissiLetter url:"x.com/i/article"`; Text per `get_posts_by_id` mit `post.fields=article` und `expansions=article.cover_media,article.media_entities`. Beispiele: 20.11.2026 «-$6 Trillion In 45 Days», 15.10.2026.
+- **Kobeissi Letter** (@KobeissiLetter): nur öffentliche X-Artikel (der Abo-Letter ist bezahlt). Höchstens einmal pro Wochenende (Samstag oder Sonntag) als Deep Dive; der andere Tag eine andere freigegebene Quelle. Bleibt freigegebene Deep-Dive-Quelle. Finden: `search_posts_all` mit `from:KobeissiLetter url:"x.com/i/article"`; Text per `get_posts_by_id` mit `post.fields=article` und `expansions=article.cover_media,article.media_entities`. Beispiele: 20.11.2026 «-$6 Trillion In 45 Days», 15.10.2026.
 - **@awilkinson** (Andrew Wilkinson, Tiny): X-Artikel, Beispiel https://x.com/awilkinson/status/2127434438682542350 (30.11.2026). Oft ohne Artikel-Cover: Titelbild dann aus einem themenverwandten Post des Autors oder `og:image` einer seriösen verwandten Seite ([06-deep-dive.md](06-deep-dive.md)).
 - **@RaoulGMI** (Raoul Pal): X-Artikel (14 seit August 2026, letzter 1.11.2026), gleiche Suche wie oben. **Real Vision** (@RealVision, YouTube-Kanal `UCGXWKlq1Oxr3ddEtmKhAkPg`, überwiegend Interviews) und Global Macro Investor (bezahlt) nur, wenn öffentlich lesbar.
 - Vorschläge für weitere Quellen: noch keine; vor der Aufnahme den Owner fragen.

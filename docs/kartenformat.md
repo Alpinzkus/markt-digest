@@ -58,7 +58,7 @@ Die Titelgeschichte ist die marktbewegendste Meldung der Ausgabe (breiteste Wirk
 
 ## Karte
 
-Reihenfolge in jeder Karte: Bild (falls vorhanden), Titel, Abstract (1–2 Sätze inkl. warum es wichtig ist), **Impact-Zeile**, Handle/Autor, Quellenlinks, «+ Mehr» (voller Tweet und Extra-Bilder eingeklappt). Wurzel ist ein `div` mit `id={story.id}`, Farben aus der Palette (`p.card`, `p.text`, `p.border`).
+Reihenfolge in jeder Karte: Bild (falls vorhanden), Titel, Abstract (1–2 Sätze inkl. warum es wichtig ist), **Impact-Zeile**, Handle/Autor, Quellenlinks, «+ Mehr» (voller Tweet und Extra-Bilder eingeklappt). Gibt @KobeissiLetter fremde Daten weiter, stehen die geprüfte Originalquelle und «via @KobeissiLetter» in Byline und Quellenlinks; als primärer Handle höchstens dreimal pro Ausgabe (ab 7. Dez. 2026). Wurzel ist ein `div` mit `id={story.id}`, Farben aus der Palette (`p.card`, `p.text`, `p.border`).
 
 ## Impact-Zeile (Pflicht, mit Zeithorizont)
 
