@@ -1010,96 +1010,53 @@
     }
   },
   "week_review": {
-    "title": "Starke Daten bis Donnerstag, Bruch am Freitag: Arbeitsmarkt, KI-Risse und der Krypto-Schock prägen die Woche",
+    "title": "Weg von der ungebrochenen Stärke: Arbeitsmarkt, KI-Finanzierung und Krypto-Vertrauen werden geprüft",
     "period": {
       "from": "2026-11-30",
       "to": "2026-12-05",
       "label": "30. November – 6. Dezember 2026"
     },
-    "lead": "Feste US-Zahlen bis Donnerstag, dann ein Stellenbericht mit minus 6 000 Stellen; daneben prägten die Kryptografie-Warnung der NSA und erste Risse im KI-Boom die Märkte.",
-    "body": [
-      {
-        "heading": "Der Arbeitsmarkt kippt am Freitag – die Fed bleibt dennoch im Fokus",
-        "text": "Die Woche begann mit festen Daten: Die offenen Stellen stiegen im Oktober auf 7,739 Millionen (erwartet etwa 7,4 Millionen), den höchsten Stand seit Mai 2024[^r1], und die Atlanta Fed hob ihre BIP-Schätzung für das vierte Quartal von 1,9 auf 3,1 % an[^r2]. Auch der ISM-Industrieindex kam mit 55,4 knapp über dem Konsens von 55,0[^r3], der ISM-Dienstleistungsindex mit 55,8 klar über den erwarteten 54,6, wenn auch mit einem Beschäftigungsteil von 48,9 in der Kontraktion[^r4]; die Erstanträge fielen auf 181 000 statt der erwarteten 192 000[^r5]. Diese Lesart eines festen Arbeitsmarkts hielt bis Donnerstag. Am Freitag kam der Bruch: Der Stellenbericht meldete minus 6 000 Stellen statt der erwarteten plus 90 000, bei einer auf 4,0 % gesunkenen Arbeitslosenquote[^r6], weil die Erwerbsbeteiligung auf 61,8 % fiel; für September und Oktober wurden zusammen 78 000 Stellen gestrichen[^r7]. Die angekündigten Stellenstreichungen stiegen im November um 71 % auf 75 321[^r8]. Trump hatte vor dem Bericht gesagt, Fed-Chef Warsh habe «hohe» Zahlen erwartet; das ist eine Aussage Trumps, von der Fed nicht bestätigt, und das Ergebnis lag weit darunter[^r9]. Für die Fed zählte laut der Ausgabe vom Samstag die Arbeitslosenquote mehr als die Stellenzahl; die Zinserhöhung um 25 Basispunkte beim Entscheid vom 9. Dezember blieb das erwartete Szenario[^r7]."
-      },
-      {
-        "heading": "Kryptografie-Schock und Krypto-Ausverkauf",
-        "text": "Der zweite grosse Strang der Woche war die Mitteilung der NSA vom 2. Dezember, die einen sofortigen Umstieg auf quantenresistente Kryptografie fordert, weil Frontier-KI-Labore Entdeckungen gemeldet hatten[^r10]. Nic Carter las sie als Hinweis auf einen klassischen Angriff auf ECC oder RSA statt auf Quantencomputer[^r11]. Die Industrie zog nach: Cloudflare nennt 2027 statt 2029 als Ziel, Chrome stoppt ab dem 15. März 2027 das Vertrauen in P-256-Schlüssel[^r12]. Am Freitagabend fiel Bitcoin unter 42 000 Dollar, über 1 Milliarde Dollar Hebelpositionen wurden liquidiert und der Angst-und-Gier-Index sank auf 2[^r13]. Strategy sass auf einem Buchverlust von fast 23 Milliarden Dollar, Trump Media erhielt einen Margin Call[^r14]; Metaplanet erlaubte sich zudem den Verkauf eines Teils seiner Bitcoin[^r15]. Die Einordnung der Freitagsausgabe, ONCD, NSA und CISA sähen keine unmittelbare und breite Bedrohung, sondern einen zügigen Umstieg, blieb bestehen; der Markt preiste das Risiko dennoch heftig."
-      },
-      {
-        "heading": "KI-Boom: Rekordinvestitionen, wachsende Risse",
-        "text": "Die Bauausgaben für US-Rechenzentren erreichten im Oktober mit 105,2 Milliarden Dollar annualisiert einen Rekord (plus 94 %)[^r20], und Anthropic wird am 21. Dezember in den Nasdaq-100 aufgenommen[^r21]. Gleichzeitig mehrten sich die Warnzeichen: Joachim Klement hatte alle Aktien verkauft und beobachtet die Finanzierungskosten der Hyperscaler[^r16], das Verhältnis von Aktienvermögen zu verfügbarem Einkommen der US-Haushalte lag bei einem Rekord von 309 %[^r17], Nvidia konnte sein 10-Q wegen «wesentlicher Schwächen» in der internen Kontrolle nicht fristgerecht einreichen[^r18], und die Kreditausfallprämien von Oracle erreichten einen Rekord[^r19]."
-      },
-      {
-        "heading": "Asien, Europa, Schweiz, Vietnam",
-        "text": "In China warnte die Notenbank vor schuldenfinanzierten KI-Investitionen[^r22], die Gesamtverschuldung lag laut BIZ bei 305 % des BIP[^r23], und Vanke bat ein zweites Mal um Fristverlängerung (Abstimmung am 8. Dezember)[^r24]. Südkoreas Exporte verdoppelten sich im November[^r25], TSMC baut in Arizona fünf Werke zugleich[^r27], und Indiens Notenbank erhöhte den Leitzins um 0,5 Punkte auf 6 %[^r26]. Europas Werkzeugkasten gegenüber China wurde als Zeitgewinn, nicht als Lösung beschrieben[^r34]. In der Schweiz bestätigte die Teuerung von 1,4 % den Konsens[^r28], Economiesuisse rechnete mit einer SNB-Erhöhung auf 0,25 %[^r29], und der Nationalrat lehnte das Budget 2027 ab[^r30]. In Vietnam stiegen die ausgezahlten Auslandsinvestitionen auf ein Fünfjahreshoch[^r31], Techcombank sicherte sich einen Konsortialkredit von 1,45 Milliarden Dollar[^r32], während die Airlines um eine Verschiebung der Eröffnung von Long Thanh baten[^r33]."
-      },
-      {
-        "heading": "Einordnung",
-        "text": "Dies ist der erste Wochenrückblick, daher gibt es keinen Vergleich mit früheren Rückblicken; alle Trends sind als neu markiert und werden ab nächster Woche fortgeführt. Das Muster der Woche: Daten, die bis Donnerstag Stärke zeigten, brachen am Freitag, während das Kapitalmarkt-Thema KI zugleich Rekordinvestitionen und erste Kredit- und Kontrollrisse zeigte. Die Krypto-Märkte trugen die Last eines Vertrauensschocks, der weniger aus neuen Fakten als aus Unsicherheit über ein unbekanntes Risiko kam."
-      }
-    ],
+    "lead": "Die Woche drehte sich um die Frage, ob Wirtschaft und Kapitalmärkte noch von Stärke oder schon von Rissen geprägt sind. Bis Donnerstag stützten feste US-Daten — offene Stellen auf 7,739 Millionen, eine BIP-Schätzung der Atlanta Fed von 3,1 % für das vierte Quartal — das Bild eines robusten Arbeitsmarkts und einer Fed, die am 9. Dezember um 25 Basispunkte straffen würde. Am Freitag kippte diese Lesart: Der Stellenbericht zeigte minus 6 000 Stellen statt plus 90 000, bei einer Arbeitslosenquote von 4,0 %, weil die Erwerbsbeteiligung sank; die Erwartung einer Erhöhung blieb laut der Samstagsausgabe dennoch bestehen, weil die Quote mehr zählte als die Stellenzahl. Parallel dazu hielt der KI-Boom bei den Investitionen an (Rechenzentren im Oktober 105,2 Milliarden Dollar annualisiert), während sich Kredit- und Kontrollrisiken mehrten. An den Krypto-Märkten wurde aus einer NSA-Aufforderung zum raschen Umstieg auf quantenresistente Verfahren ein Vertrauensschock; Bitcoin fiel unter 42 000 Dollar. Einschätzung: Die Welt bewegt sich von einer Erzählung ungebrochener Stärke hin zu einer, in der Arbeitsmarkt, KI-Finanzierung und digitales Vertrauen gleichzeitig auf ihre Belastbarkeit geprüft werden.",
+    "body": [],
     "trends": [
       {
         "id": "us-arbeitsmarkt-fed",
-        "title": "US-Arbeitsmarkt: feste Daten bis Donnerstag, dann Stellenabbau; Fed bleibt auf Straffungskurs",
-        "status": "neu",
-        "note": "Erster Rückblick, kein Vergleich möglich.",
+        "title": "US-Arbeitsmarkt: Das Bild der Stärke bricht am Freitag, die Fed bleibt auf Straffungskurs",
+        "status": "umbruch",
+        "note": "Bis Donnerstag stützten offene Stellen von 7,739 Millionen das Bild eines festen Markts.[^r1] Der Freitagsbericht mit minus 6 000 Stellen statt plus 90 000 ist der Bruch; die erwartete Erhöhung um 25 Basispunkte am 9. Dezember blieb dennoch das Szenario, weil die Arbeitslosenquote auf 4,0 % sank.[^r2] Einschätzung: Entscheidend ist, ob die Fed die Straffung über einen schwächeren Stellenmarkt stellt.",
         "refs": [
           "r1",
-          "r6",
-          "r8"
+          "r2"
         ]
       },
       {
         "id": "ki-kapitalzyklus-risse",
-        "title": "KI-Boom: Rekordinvestitionen bei wachsenden Kredit- und Kontrollrisiken",
-        "status": "neu",
+        "title": "KI-Boom: Rekordinvestitionen halten, Kredit- und Kontrollrisiken werden sichtbar",
+        "status": "umbruch",
+        "note": "Die Bauausgaben für US-Rechenzentren erreichten im Oktober mit 105,2 Milliarden Dollar annualisiert einen Rekord.[^r3] Zugleich konnte Nvidia das 10-Q wegen «wesentlicher Schwächen» in der internen Kontrolle nicht fristgerecht einreichen.[^r4] Einschätzung: Der Kapitalzyklus läuft weiter, aber Finanzierung und Aufsicht werden zur Schwachstelle.",
         "refs": [
-          "r20",
-          "r18",
-          "r19",
-          "r16"
+          "r3",
+          "r4"
         ]
       },
       {
         "id": "post-quanten-krypto",
-        "title": "Post-Quanten-Umstieg wird Branchenthema und belastet Krypto-Märkte",
-        "status": "neu",
+        "title": "Post-Quanten-Umstieg wird zum Vertrauensschock an den Krypto-Märkten",
+        "status": "umbruch",
+        "note": "Die NSA forderte am 2. Dezember einen sofortigen Umstieg auf quantenresistente Kryptografie.[^r5] Der Markt preiste das als Risiko: Bitcoin fiel unter 42 000 Dollar, über 1 Milliarde Dollar Hebelpositionen wurden liquidiert.[^r6] Einschätzung: Der Schock kam vor allem aus Unsicherheit über ein noch unscharfes Risiko.",
         "refs": [
-          "r10",
-          "r12",
-          "r13"
+          "r5",
+          "r6"
         ]
       },
       {
         "id": "china-schulden-ki",
-        "title": "China: hohe Gesamtverschuldung, KI-Finanzierung und Immobilienstress im Blick",
-        "status": "neu",
+        "title": "China: Hohe Verschuldung und der KI-Schub bleiben der Rahmen",
+        "status": "anhaltend",
+        "note": "Die Gesamtverschuldung lag laut BIZ bei 305 % des BIP, so hoch wie noch nie in dieser Reihe.[^r7] Die chinesische Notenbank warnte vor schuldenfinanzierten KI-Investitionen.[^r8] Einschätzung: Das ist der anhaltende Hintergrund, vor dem Chinas KI-Schub steht, kein neues Thema dieser Woche.",
         "refs": [
-          "r22",
-          "r23",
-          "r24"
-        ]
-      },
-      {
-        "id": "schweiz-snb-budget",
-        "title": "Schweiz: Zinserhöhungserwartung der SNB und Budgetstreit im Parlament",
-        "status": "neu",
-        "refs": [
-          "r28",
-          "r29",
-          "r30"
-        ]
-      },
-      {
-        "id": "vietnam-fdi-kredit",
-        "title": "Vietnam: Auslandsinvestitionen und Kreditzugang stark, Infrastrukturtermin Long Thanh wackelt",
-        "status": "neu",
-        "refs": [
-          "r31",
-          "r32",
-          "r33"
+          "r7",
+          "r8"
         ]
       }
     ],
@@ -1113,234 +1070,52 @@
       },
       {
         "id": "r2",
-        "edition": "2026-12-02-morgen",
-        "item": "stellenmarkt-gdpnow",
-        "url": "https://x.com/LizAnnSonders/status/2127788929172549740",
-        "label": "US-Stellenmarkt festigt sich, Wachstumsprognose auf +3,1 % angehoben"
-      },
-      {
-        "id": "r3",
-        "edition": "2026-12-05-morgen",
-        "event": "ism-mfg",
-        "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
-        "label": "Kalender: ISM-Industrieindex November"
-      },
-      {
-        "id": "r4",
-        "edition": "2026-12-05-morgen",
-        "event": "ism-services",
-        "url": "https://x.com/LizAnnSonders/status/2128512950168375624",
-        "label": "Kalender: ISM-Dienstleistungsindex November"
-      },
-      {
-        "id": "r5",
-        "edition": "2026-12-05-morgen",
-        "event": "jobless",
-        "url": "https://x.com/LizAnnSonders/status/2128486223911977254",
-        "label": "Kalender: Erstanträge auf Arbeitslosenhilfe"
-      },
-      {
-        "id": "r6",
-        "edition": "2026-12-05-morgen",
-        "event": "us-nfp",
-        "url": "https://x.com/NickTimiraos/status/2128844980341084671",
-        "label": "Kalender: US-Stellenbericht November"
-      },
-      {
-        "id": "r7",
         "edition": "2026-12-05-morgen",
         "item": "us-stellenbericht-november",
         "url": "https://x.com/KobeissiLetter/status/2128844686378827875",
         "label": "US-Stellenbericht: 6 000 Stellen weniger statt 90 000 mehr – die Arbeitslosenquote sinkt t"
       },
       {
-        "id": "r8",
-        "edition": "2026-12-05-morgen",
-        "item": "us-entlassungen-november",
-        "url": "https://x.com/KobeissiLetter/status/2129036032079269990",
-        "label": "US-Stellenstreichungen steigen im November um 71 % auf 75 321 – höchster November-Wert sei"
-      },
-      {
-        "id": "r9",
-        "edition": "2026-12-04-morgen",
-        "item": "trump-warsh-stellenbericht",
-        "url": "https://x.com/NickTimiraos/status/2128589107299565891",
-        "label": "Trump: Fed-Chef Warsh habe «hohe» Stellenzahlen angekündigt – heute 14:30 Uhr der Stellenb"
-      },
-      {
-        "id": "r10",
-        "edition": "2026-12-03-morgen",
-        "item": "kryptografie-nsa",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "label": "NSA verlangt sofortigen Umstieg auf Post-Quanten-Kryptografie – KI-Labore meldeten neue En"
-      },
-      {
-        "id": "r11",
-        "edition": "2026-12-03-morgen",
-        "item": "krypto-ecc-btc",
-        "url": "https://x.com/nic_carter/status/2128185222915060062",
-        "label": "Nic Carter: Hinter der NSA-Warnung steckt wohl ein klassischer Angriff auf ECC oder RSA – "
-      },
-      {
-        "id": "r12",
-        "edition": "2026-12-04-morgen",
-        "item": "post-quanten-krypto",
-        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-        "label": "Post-Quanten-Umstieg: Cloudflare, Chrome und Bitcoin-Entwickler legen nach, NIST kündigt s"
-      },
-      {
-        "id": "r13",
-        "edition": "2026-12-05-morgen",
-        "item": "bitcoin-crash-unter-42000",
-        "url": "https://x.com/KobeissiLetter/status/2128990749308162437",
-        "label": "Bitcoin stürzt unter 42 000 Dollar: über 1 Mrd. Dollar Hebelpositionen in unter 10 Minuten"
-      },
-      {
-        "id": "r14",
-        "edition": "2026-12-05-morgen",
-        "item": "strategy-trump-media-verluste",
-        "url": "https://x.com/KobeissiLetter/status/2128930687721877601",
-        "label": "Strategy sitzt auf rund 23 Mrd. Dollar Buchverlust, Trump Media bedient einen Margin Call"
-      },
-      {
-        "id": "r15",
-        "edition": "2026-12-04-morgen",
-        "item": "metaplanet-bitcoin-verkauf",
-        "url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
-        "label": "Metaplanet erlaubt sich den Verkauf von bis zu 15 % seiner Bitcoin und streicht das Ziel v"
-      },
-      {
-        "id": "r16",
-        "edition": "2026-12-03-morgen",
-        "item": "klement-baisse",
-        "url": "https://themarket.ch/makro-maerkte/die-erholung-sollte-man-nutzen-um-risiken-abzubauen-ld.10080984",
-        "label": "Klement: Die KI-Blase ist nahe am Ende – Erholung zum Risikoabbau nutzen"
-      },
-      {
-        "id": "r17",
-        "edition": "2026-12-03-morgen",
-        "item": "haushalte-aktienquote",
-        "url": "https://x.com/KobeissiLetter/status/2128326972946162045",
-        "label": "US-Haushalte halten Aktien im Wert von 309 % des verfügbaren Einkommens – Rekord"
-      },
-      {
-        "id": "r18",
-        "edition": "2026-12-05-morgen",
-        "item": "nvidia-10q-verzoegerung",
-        "url": "https://x.com/KobeissiLetter/status/2128971250064388556",
-        "label": "Nvidia kann das 10-Q nicht fristgerecht einreichen und nennt «wesentliche Schwächen» in de"
-      },
-      {
-        "id": "r19",
-        "edition": "2026-12-05-morgen",
-        "item": "oracle-cds-rekord",
-        "url": "https://x.com/KobeissiLetter/status/2128879171405258983",
-        "label": "Oracle fällt 71 % unter das Rekordhoch, die Kreditausfallprämien erreichen einen neuen Höc"
-      },
-      {
-        "id": "r20",
+        "id": "r3",
         "edition": "2026-12-03-morgen",
         "item": "rechenzentren-bau",
         "url": "https://x.com/KobeissiLetter/status/2128288755643482138",
         "label": "US-Rechenzentrumsbau erstmals über 100 Milliarden Dollar: +94 % zum Vorjahr"
       },
       {
-        "id": "r21",
-        "edition": "2026-12-04-morgen",
-        "item": "anthropic-nasdaq-100",
-        "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-        "label": "Anthropic kommt am 21. Dezember in den Nasdaq-100 – Aktie auf Rekordhoch, über 1,6 Billion"
+        "id": "r4",
+        "edition": "2026-12-05-morgen",
+        "item": "nvidia-10q-verzoegerung",
+        "url": "https://x.com/KobeissiLetter/status/2128971250064388556",
+        "label": "Nvidia kann das 10-Q nicht fristgerecht einreichen und nennt «wesentliche Schwächen» in de"
       },
       {
-        "id": "r22",
-        "edition": "2026-12-04-morgen",
-        "item": "pboc-ki-finanzierung",
-        "url": "https://www.caixinglobal.com/2026-12-03/china-central-bank-chief-warns-ai-debt-risks-could-spill-across-borders-102511345.html",
-        "label": "PBoC-Chef Pan warnt: Schulden-finanzierte KI-Investitionen könnten über Grenzen hinweg Ris"
+        "id": "r5",
+        "edition": "2026-12-03-morgen",
+        "item": "kryptografie-nsa",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "label": "NSA verlangt sofortigen Umstieg auf Post-Quanten-Kryptografie – KI-Labore meldeten neue En"
       },
       {
-        "id": "r23",
+        "id": "r6",
+        "edition": "2026-12-05-morgen",
+        "item": "bitcoin-crash-unter-42000",
+        "url": "https://x.com/KobeissiLetter/status/2128990749308162437",
+        "label": "Bitcoin stürzt unter 42 000 Dollar: über 1 Mrd. Dollar Hebelpositionen in unter 10 Minuten"
+      },
+      {
+        "id": "r7",
         "edition": "2026-12-04-morgen",
         "item": "china-schuldenquote-bis",
         "url": "https://x.com/KobeissiLetter/status/2128701075276677388",
         "label": "Chinas Gesamtverschuldung erreicht laut BIZ 305 % der Wirtschaftsleistung – so hoch wie ni"
       },
       {
-        "id": "r24",
-        "edition": "2026-12-05-morgen",
-        "item": "vanke-anleihe-verlaengerung",
-        "url": "https://www.caixinglobal.com/2026-12-05/vanke-seeks-second-bond-extension-with-5-upfront-payment-102511933.html",
-        "label": "Vanke bittet zum zweiten Mal um Fristverlängerung: 5 % sofort, der Rest bis Dezember 2029"
-      },
-      {
-        "id": "r25",
-        "edition": "2026-12-03-morgen",
-        "item": "suedkorea-exporte",
-        "url": "https://x.com/KobeissiLetter/status/2128267975392211056",
-        "label": "Südkorea: Exporte verdoppeln sich im November auf Rekord 121,6 Milliarden Dollar"
-      },
-      {
-        "id": "r26",
-        "edition": "2026-12-05-morgen",
-        "item": "rbi-zinserhoehung",
-        "url": "https://asia.nikkei.com/economy/central-banks/india-raises-rates-by-50-basis-points-to-6-biggest-hike-in-4-years",
-        "label": "Indiens Notenbank erhöht den Leitzins um 0,5 Punkte auf 6 % – die grösste Anhebung seit üb"
-      },
-      {
-        "id": "r27",
-        "edition": "2026-12-05-morgen",
-        "item": "tsmc-arizona-ausbau",
-        "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-factory-expansion-at-265bn-arizona-site",
-        "label": "TSMC baut in Arizona fünf Werke gleichzeitig – der 265-Milliarden-Dollar-Standort soll sch"
-      },
-      {
-        "id": "r28",
-        "edition": "2026-12-05-morgen",
-        "event": "swiss-cpi",
-        "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7",
-        "label": "Kalender: Landesindex der Konsumentenpreise November"
-      },
-      {
-        "id": "r29",
-        "edition": "2026-12-03-morgen",
-        "item": "economiesuisse-prognose",
-        "url": "https://x.com/finews_ch/status/2128121816069652885",
-        "label": "Economiesuisse hebt Wachstumsprognose auf 1,9 % an und erwartet Zinsschritt der SNB"
-      },
-      {
-        "id": "r30",
-        "edition": "2026-12-05-morgen",
-        "item": "nationalrat-budget-2027",
-        "url": "https://www.swissinfo.ch/ger/nationalrat-lehnt-voranschlag-2027-mit-klarem-mehr-ab/92484137",
-        "label": "Nationalrat lehnt das Bundesbudget 2027 mit 113 zu 65 Stimmen ab – erst zum zweiten Mal se"
-      },
-      {
-        "id": "r31",
+        "id": "r8",
         "edition": "2026-12-04-morgen",
-        "item": "vietnam-fdi-fuenfjahreshoch",
-        "url": "https://theinvestor.vn/vietnams-fdi-disbursement-hits-five-year-high-in-11-months-d20577.html",
-        "label": "Vietnam: Ausgezahlte Auslandsinvestitionen auf Fünfjahreshoch – zugesagtes Kapital +72,5 %"
-      },
-      {
-        "id": "r32",
-        "edition": "2026-12-05-morgen",
-        "item": "techcombank-konsortialkredit",
-        "url": "https://e.vnexpress.net/news/business/companies/techcombank-secures-1-45b-in-vietnam-s-largest-international-syndicated-loan-of-2026-5151951.html",
-        "label": "Techcombank sichert 1,45 Mrd. Dollar – Vietnams grösster internationaler Konsortialkredit "
-      },
-      {
-        "id": "r33",
-        "edition": "2026-12-02-morgen",
-        "item": "long-thanh-verschiebung",
-        "url": "https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",
-        "label": "Long Thanh: Airlines wollen die Eröffnung vom 24. Dezember verschieben"
-      },
-      {
-        "id": "r34",
-        "edition": "2026-12-04-morgen",
-        "item": "eu-china-werkzeugkasten",
-        "url": "https://www.theparliamentmagazine.eu/news/article/opinion-essay-europes-china-toolbox-buys-time-not-competitiveness",
-        "label": "García-Herrero: Europas neues China-Instrument «kauft Zeit, keine Wettbewerbsfähigkeit»"
+        "item": "pboc-ki-finanzierung",
+        "url": "https://www.caixinglobal.com/2026-12-03/china-central-bank-chief-warns-ai-debt-risks-could-spill-across-borders-102511345.html",
+        "label": "PBoC-Chef Pan warnt: Schulden-finanzierte KI-Investitionen könnten über Grenzen hinweg Ris"
       }
     ],
     "impact": [
