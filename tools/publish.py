@@ -67,6 +67,18 @@ def is_http(u):
     return isinstance(u, str) and re.match(r"^https?://", u) is not None
 
 
+def is_x_url(u):
+    """True for x.com / twitter.com URLs (status or /i/article)."""
+    if not is_http(u):
+        return False
+    host = urllib.parse.urlparse(u).netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if host.startswith("mobile."):
+        host = host[len("mobile."):]
+    return host in ("x.com", "twitter.com")
+
+
 def _iso_tz(v, what):
     need(isinstance(v, str), f"{what}: ISO time with zone required")
     try:
@@ -312,6 +324,10 @@ def validate_deep_dive(ed):
         _text(dd, "note", w, 300)
     need(dd["source_type"] in DD_TYPES, f"{w}.source_type must be one of {DD_TYPES}")
     need(is_http(dd["url"]), f"{w}.url must be http(s) (the original document, video or article)")
+    if is_x_url(dd["url"]):
+        need(dd["source_type"] == "x-article", f"{w}: X Deep Dives must be genuine X Articles (source_type 'x-article'), not a regular post or thread")
+    if dd["source_type"] == "x-article":
+        need(is_x_url(dd["url"]), f"{w}: source_type 'x-article' requires an x.com or twitter.com URL")
     try:
         sd = dt.date.fromisoformat(dd["source_date"])
     except (TypeError, ValueError):

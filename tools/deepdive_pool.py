@@ -220,7 +220,7 @@ def add_candidate(args):
     pub = dt.date.fromisoformat(args.published)
     found = dt.date.fromisoformat(args.found) if args.found else today_zurich(getattr(args, "date", None) or getattr(args, "today", None))
     if not (args.source or "").strip():
-        raise Error("source is required (stable id, e.g. awilkinson, myrmikan, raoulgmi)")
+        raise Error("source is required (stable id, e.g. awilkinson, myrmikan, howardmarks, pettis, raydalio)")
     if not (args.theme or "").strip():
         raise Error("theme is required (slug; Saturday and Sunday must differ in source and theme)")
     if not (args.thesis or "").strip():
@@ -504,7 +504,7 @@ def build_parser():
 
     a = add_date(sub.add_parser("add", help="add a candidate (deduped by URL against the pool and sent.jsonl)"))
     a.add_argument("--url", required=True)
-    a.add_argument("--source", required=True, help="stable source id (awilkinson, kobeissi, myrmikan, raoulgmi, andreijikh)")
+    a.add_argument("--source", required=True, help="stable source id (awilkinson, kobeissi, myrmikan, raoulgmi, andreijikh, themarket, howardmarks, apricitas, pettis, gmo, ecbblog, raydalio)")
     a.add_argument("--source-name", default="", help="display name")
     a.add_argument("--type", required=True, choices=list(TYPES) + list(TYPE_ALIASES))
     a.add_argument("--title", required=True)

@@ -12,6 +12,35 @@ from bs4 import BeautifulSoup
 
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
 
+def p_text_len(el):
+    """Total characters in all nested <p> tags (not only direct children)."""
+    if el is None:
+        return 0
+    return sum(len(p.get_text(" ", strip=True)) for p in el.find_all("p"))
+
+
+def choose_root(soup):
+    """Pick the tightest container that still holds most of the article text.
+
+    The first <article> is often a teaser or related-story card (e.g. Carnegie
+    'China Financial Markets' pages). Scoring only direct-child <p> also misses
+    nested article bodies. Prefer the deepest container that keeps at least 80%
+    of the longest candidate's paragraph text.
+    """
+    cands = []
+    for el in soup.find_all(["article", "main", "div", "section"]):
+        n = p_text_len(el)
+        if n >= 400:
+            cands.append((n, el))
+    if not cands:
+        return soup.body or soup
+    best = max(n for n, _ in cands)
+    tight = [(n, el) for n, el in cands if n >= 0.8 * best]
+    # deepest = most parents; among those, the smaller text is the tighter wrap
+    return max(tight, key=lambda c: (len(list(c[1].parents)), -c[0]))[1]
+
+
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -22,10 +51,7 @@ def main():
     soup = BeautifulSoup(html, "lxml")
     for t in soup(["script", "style", "nav", "aside", "footer", "form", "noscript", "iframe", "header", "svg", "button"]):
         t.decompose()
-    root = soup.find("article")
-    if root is None:
-        cands = soup.find_all(["main", "div", "section"])
-        root = max(cands, key=lambda c: sum(len(p.get_text(" ", strip=True)) for p in c.find_all("p", recursive=False)) + 0, default=soup.body)
+    root = choose_root(soup)
     blocks, seen = [], set()
     for el in root.find_all(["h2", "h3", "p", "blockquote", "ul", "ol", "img", "figure"]):
         if el.name == "figure":

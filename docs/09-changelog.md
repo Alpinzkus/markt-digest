@@ -4,6 +4,12 @@ Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verl
 
 ## 2026-12-06
 
+**Sechs neue Deep-Dive-Quellen; von X nur echte X-Artikel**
+- Vom Owner am 6. Dez. 2026 freigegeben: Howard-Marks-Memos (Oaktree; Podcast-RSS als Signal, Memo-Seite und freies PDF), Apricitas Economics (RSS, nur freie Beiträge), Michael Pettis / China Financial Markets (Carnegie-Seite und Substack-Feed), GMO Quarterly Letter (PDF per Datums-/Quartalsprobe), EZB-Blog (RSS, nur substanzielle Beiträge) und @RayDalio (nur echte X-Artikel). Interessenkonflikte in [04-quellen.md](04-quellen.md).
+- Regel: Ein X-Deep-Dive muss ein echter X-Artikel sein (`x.com/i/article` bzw. ein Status mit Artikel-Inhalt, `source_type` `x-article`), nie ein gewöhnlicher Post oder Thread. `publish.py` lehnt eine X-URL ab, die nicht als `x-article` erfasst ist (bestehende Status-URLs mit Artikel-Inhalt bleiben gültig).
+- `original_from_web.py` wählt den engsten Container mit dem meisten Absatztext, nicht das erste `<article>` (behebt zu kurze Carnegie-Extrakte).
+- Tägliche Pool-Sammlung und Routinen-Prompt «Markt-Digest täglich» um die neuen Quellen und Entdeckungswege ergänzt; Kopie in `docs/routines/markt-digest-taeglich.md`, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat angeglichen. Doku: [04-quellen.md](04-quellen.md), [06-deep-dive.md](06-deep-dive.md), 07.
+
 **Sonntags-Deep-Dive: Myrmikan «The Gold Cycle Turns» statt Kobeissi Letter**
 - Die veröffentlichte Ausgabe `2026-12-06-morgen` trägt jetzt den Myrmikan-Research-Report vom 10. November 2026 («The Gold Cycle Turns», Daniel Oliver) als Deep Dive, so wie er bereits in der unlisted Vorschau `2026-12-04-vorschau` vorbereitet war. Der Kobeissi-Letter-Artikel zu KI und Kryptografie wird in den Pool zurückgelegt (`offen`), damit er an einem anderen Wochenende verwendet werden kann. Meldungen und Wochenrückblick der Ausgabe bleiben unverändert; die Titelseite nennt den Goldzyklus statt der Krypto-Panik.
 - Anlass: Der Dedupe-Fehler (unlisted Vorschauen zählten als verwendet) hatte die geplante Veröffentlichung von Myrmikan diese Woche blockiert; die Korrektur in `publish.py` (`08d12ba`) gilt damit bereits für dieses Wochenende.
