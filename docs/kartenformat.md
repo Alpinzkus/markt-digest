@@ -144,7 +144,7 @@ Nach der letzten Rubrik «Krypto und DeFi», vor «Nach oben». Im Rubrikenband 
 
 ## Wochenrückblick (Sonntag, ganz am Ende statt der Wochenvorschau)
 
-Am Sonntag steht ganz am Ende statt des Wochenkalenders der Wochenrückblick: eine Berichtskarte mit Kopfzeile «Die Woche im Rückblick · <Wochenspanne>», Titel, optionalem Vorspann, Absätzen mit Zwischenüberschriften und hochgestellten Belegnummern, optionaler Einschätzungs-Zeile, dem Block «Trends über die Wochen» (Status-Chips neu, anhaltend, gekippt, abgeschwächt) und der nummerierten Liste «Belege aus den Morgenausgaben der Woche». Beleg-Links springen zur referenzierten Ausgabe und Meldung bzw. zum Kalendertermin (`?e=<ausgabe>&to=<ziel>`). Im Rubrikenband der letzte Chip «Wochenrückblick». Eigene Rubrikfarbe Braun/Bronze. Der Deep Dive bleibt am Sonntag Titel und erste Rubrik. Schema und Ablauf: [11-wochenrueckblick.md](11-wochenrueckblick.md).
+Am Sonntag steht ganz am Ende statt des Wochenkalenders der Wochenrückblick: eine Karte mit Kopfzeile «Die Woche im Rückblick · <Wochenspanne>», Titel, Vorspann (4–6 Sätze zur Richtung von Welt und Märkten), optionalen kurzen Absätzen, hochgestellten Belegnummern, optionaler Einschätzungs-Zeile, dem Block «Themen der Woche» (höchstens 3–5 Themen, Status-Chips neu, hält, verstärkt, abgeschwächt, gekippt, Umbruch) und der nummerierten Liste «Belege aus den Morgenausgaben der Woche». Beleg-Links springen zur referenzierten Ausgabe und Meldung bzw. zum Kalendertermin (`?e=<ausgabe>&to=<ziel>`). Im Rubrikenband der letzte Chip «Wochenrückblick». Eigene Rubrikfarbe Braun/Bronze. Der Deep Dive bleibt am Sonntag Titel und erste Rubrik. Schema und Ablauf: [11-wochenrueckblick.md](11-wochenrueckblick.md).
 
 ## Wochenend-Deep-Dive (Kurzverweis)
 

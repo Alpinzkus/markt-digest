@@ -505,7 +505,7 @@
 
   /* ---------- Wochenrückblick (Sunday editions, at the end, replaces the Wochenvorschau) ---------- */
   var REVIEW_ID = "wochenrueckblick";
-  var REVIEW_STATUS_LABEL = { neu: "Neu", anhaltend: "Anhaltend", gekippt: "Gekippt", "abgeschwächt": "Abgeschwächt" };
+  var REVIEW_STATUS_LABEL = { neu: "Neu", anhaltend: "Hält", "verstärkt": "Verstärkt", "abgeschwächt": "Abgeschwächt", gekippt: "Gekippt", umbruch: "Umbruch" };
   var WD_SHORT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
   function editionDayShort(edId) {
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(edId || "");
@@ -604,7 +604,8 @@
     var refMap = {}, refNo = {};
     refs.forEach(function (r, i) { refMap[r.id] = r; refNo[r.id] = i + 1; });
     var per = wr.period || {};
-    var body = h("div", { class: "wr-body" }, (wr.body || []).map(function (p, i) {
+    var paras = wr.body || [];
+    var body = paras.length ? h("div", { class: "wr-body" }, paras.map(function (p, i) {
       var marks = [];
       String(p.text || "").replace(/\[\^([A-Za-z0-9][A-Za-z0-9_-]*)\]/g, function (_, id) { marks.push(id); return _; });
       var extra = (p.refs || []).filter(function (id) { return marks.indexOf(id) < 0; });
@@ -612,9 +613,9 @@
         p.heading ? h("h3", { class: "wr-h", text: p.heading }) : null,
         h("p", {}, richText(p.text, refMap, refNo).concat(extra.length ? [document.createTextNode(" "), refChips(extra, refMap, refNo)] : []))
       ]);
-    }));
+    })) : null;
     var trends = (wr.trends && wr.trends.length) ? h("div", { class: "wr-trends" }, [
-      h("h3", { class: "wr-sub", text: "Trends über die Wochen" }),
+      h("h3", { class: "wr-sub", text: "Themen der Woche" }),
       h("ul", { class: "wr-trend-list" }, wr.trends.map(function (t) {
         var st = t.status || "neu";
         return h("li", { class: "wr-trend", "data-status": st }, [
@@ -629,7 +630,7 @@
     var prior = wr.prior_reviews || [];
     var priorLine = h("p", { class: "wr-prior", text: prior.length
       ? "Verglichen mit " + prior.length + (prior.length === 1 ? " früherem Rückblick" : " früheren Rückblicken") + " (" + prior.map(editionDayShort).join(", ") + ")."
-      : "Erster Wochenrückblick: Alle Trends sind neu. Ab dem nächsten Sonntag werden sie mit diesem Stand verglichen." });
+      : "Erster Wochenrückblick: Die Themen werden ab dem nächsten Sonntag mit diesem Stand verglichen." });
     var impact = (wr.impact && wr.impact.length) ? legs(wr.impact) : null;
     var reflist = refs.length ? h("div", { class: "wr-refs" }, [
       h("h3", { class: "wr-sub", text: "Belege aus den Morgenausgaben der Woche" }),

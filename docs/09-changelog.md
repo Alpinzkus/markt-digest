@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Alle Daten Europe/Zurich. Commit-Hashes aus dem Git-Verlauf des Repos. Vor dem 2. Dez. 2026 existierte der Digest bereits als Canvas-Seite mit zwei Ausgaben pro Tag (07:00 und 19:00); die PWA kam am 2. Dez. 2026 dazu.
 
+## 2026-12-06
+
+**Wochenrückblick: kurzer Überblick statt Artikelliste** (`md-shell-v17`)
+- Nach der ersten Sonntagsausgabe (6. Dez. 2026): Der Rückblick ist ein kurzer, einordnender Überblick, kein Bericht, der jede Meldung der Woche unterbringt. `lead` (4–6 Sätze) beantwortet, in welche Richtung sich die Welt und die Märkte bewegen; danach höchstens 3–5 Themen, jeweils als haltend (`anhaltend`), sich verstärkend (`verstärkt`), sich abschwächend (`abgeschwächt`) oder als Umbruch (`umbruch`) eingeordnet, mit 1–2 Sätzen Kontext und nur den 1–2 aussagekräftigsten Belegen. Eigene Einordnung als «Einschätzung» kennzeichnen.
+- `publish.py`: `lead` Pflicht (max. 1800 Zeichen), `body` darf fehlen oder leer sein (Warnung, wenn es länger als 800 Zeichen wird; die alte 1200-Zeichen-Mindestlänge entfällt), höchstens 5 Themen, neue Status `verstärkt` und `umbruch` neben den bisherigen; beim ersten Rückblick keine Warnung, wenn ein Thema nicht `neu` heisst. Ältere Ausgaben mit langem `body` bleiben gültig.
+- App: Überschrift «Themen der Woche», Labels Hält / Verstärkt / Umbruch, angepasster Hinweis im ersten Rückblick. Service Worker `md-shell-v17`.
+- Routinen-Prompt «Markt-Digest täglich»: Absatz Wochenrückblick neu formuliert; Kopie in `docs/routines/markt-digest-taeglich.md` gleich geändert, neuer Hash in `VERSIONS.json`. Die Live-Routine wird separat angeglichen. Doku: [11-wochenrueckblick.md](11-wochenrueckblick.md), 07, kartenformat, README, Beispiel `docs/examples/edition-sonntag.json`.
+
 ## 2026-12-05
 
 **@benjamincowen für die Rubrik Krypto & DeFi freigegeben**

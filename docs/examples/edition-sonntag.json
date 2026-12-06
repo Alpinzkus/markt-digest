@@ -1747,79 +1747,36 @@
       "to": "2026-12-06",
       "label": "30. November – 6. Dezember 2026"
     },
-    "lead": "Die Woche vor dem Fed-Entscheid vom 9. Dezember brachte fast durchwegs festere US-Arbeitsmarktdaten, während Krypto durch die Post-Quanten-Debatte unter Druck geriet.",
-    "body": [
-      {
-        "heading": "Was die Woche geprägt hat",
-        "text": "Das bestimmende Thema der Woche war die Frage, ob die Fed am 9. Dezember die Zinsen erhöht. Schon am Mittwoch meldete der Digest offene Stellen von 7,739 Millionen, den höchsten Stand seit Mai 2024, und eine Anhebung der Atlanta-Fed-Wachstumsprognose auf +3,1 %.[^r1] Der Kalender bestätigte das Bild: JOLTS lag klar über dem Konsens von etwa 7,4 Millionen.[^r2] Am Donnerstag folgten mit 181 000 Erstanträgen ein Wert unter dem Konsens und ein ISM-Dienstleistungsindex von 55,8, über dem erwarteten Wert.[^r3][^r4] Fast alle Arbeitsmarktdaten der Woche fielen damit fester aus als erwartet."
-      },
-      {
-        "heading": "Erwartung und Ergebnis",
-        "text": "Rückblickend hat sich die am Mittwoch formulierte Einschätzung, festere Daten könnten die Erwartung weiterer Fed-Schritte stützen, über die Woche gehalten.[^r1] Ein Gegengewicht kam vom Konsum: Die realen US-Konsumausgaben fielen im Oktober annualisiert um 0,4 %, so stark wie seit Januar nicht mehr.[^r5] Die Woche zeigte also einen festen Arbeitsmarkt neben einem schwächeren Konsum, und genau diese Spannung geht in den Stellenbericht und den Fed-Entscheid. Der Stellenbericht vom Freitag war in den Morgenausgaben noch nicht mit einem Ergebnis eingetragen.[^r6]"
-      },
-      {
-        "heading": "Anleihen, Liquidität und Aktien",
-        "text": "Am Anleihemarkt blieb der lange Drawdown das Hintergrundrauschen: Der Bloomberg US Aggregate steckt seit August 2020 im Minus, mit 76 Monaten der längste Rückgang seit mindestens 1976.[^r7] Gleichzeitig deuteten steigende Fed-Repos auf engere Liquidität hin, laut Lyn Alden aber ohne akute Krise.[^r8] Bei den Aktien stand nach dem schwächsten November seit 2008 ein VIX, der in sechs Handelstagen um 46 % gefallen war; der Digest wertete das als Entspannung, die den Markt aber verwundbarer macht.[^r9] Die These eines starken Dezembers nach schwachem November bleibt bis zum Monatsende offen.[^r10]"
-      },
-      {
-        "heading": "Krypto: Post-Quanten-Debatte",
-        "text": "Das zweite grosse Thema begann am Donnerstag mit der NSA-Aufforderung, den Umstieg auf quantenresistente Kryptografie sofort zu beschleunigen.[^r11] Am Freitag zogen Cloudflare, Chrome, NIST und die Bitcoin-Entwickler nach; Bitcoin war laut Reuters am 3. Dezember um 12 % auf ein Zweijahrestief gefallen.[^r12] Welche Verfahren die Funde betreffen, blieb in beiden Ausgaben offen. Die Einordnung verschob sich damit von der Frage, ob es ernst ist, zur Frage, wie schnell der Umstieg kommt."
-      },
-      {
-        "heading": "Schweiz und Europa",
-        "text": "In der Schweiz lag die Teuerung im November bei 1,4 %, im Einklang mit dem Konsens; Economiesuisse rechnet mit einer SNB-Erhöhung von 0,00 auf 0,25 %.[^r13] Für Europa blieb das Verhältnis zu China das Dauerthema: Das Warendefizit von rund 360 Milliarden Euro und die Debatte über Abwehrinstrumente zogen sich vom Mittwoch bis zum Freitag durch die Ausgaben.[^r14][^r15]"
-      },
-      {
-        "heading": "Blick über die Woche hinaus",
-        "text": "Dieser Rückblick ist der erste seiner Art; alle Trends unten sind deshalb neu. Ab dem nächsten Sonntag werden sie mit diesem Stand verglichen, um anhaltende Trends, neue Trends und Trendwenden zu erkennen."
-      }
-    ],
+    "lead": "Die Woche vor dem Fed-Entscheid vom 9. Dezember drehte sich um die Frage, ob die US-Daten eine Zinserhöhung tragen. Offene Stellen von 7,739 Millionen und eine Anhebung der Atlanta-Fed-Wachstumsprognose auf 3,1 % stützten das Bild eines festen Arbeitsmarkts. Ein Gegengewicht kam vom Konsum: Die realen US-Konsumausgaben fielen im Oktober annualisiert um 0,4 %, so stark wie seit Januar nicht mehr. An den Krypto-Märkten wurde aus der NSA-Aufforderung zum raschen Umstieg auf quantenresistente Verfahren das zweite bestimmende Thema. Einschätzung: Die Welt bewegt sich auf den Fed-Termin zu mit festeren Arbeitsmarktdaten, während digitales Vertrauen unter Druck steht.",
+    "body": [],
     "trends": [
       {
         "id": "us-arbeitsmarkt-fed",
-        "title": "Fester US-Arbeitsmarkt stützt Zinserhöhungserwartungen",
+        "title": "Fester US-Arbeitsmarkt stützt die Erwartung einer Zinserhöhung",
         "status": "neu",
-        "note": "JOLTS, Erstanträge und ISM-Dienstleistungen fielen über dem bzw. unter dem Konsens im Sinne eines festen Arbeitsmarkts aus.",
+        "note": "Offene Stellen von 7,739 Millionen, den höchsten Stand seit Mai 2024, und die Anhebung der Atlanta-Fed-Prognose auf 3,1 % stützten das Bild eines festen Markts.[^r1][^r2] Einschätzung: Für die längere Frist zählt, ob diese Stärke bis zum Fed-Entscheid am 9. Dezember trägt.",
         "refs": [
-          "r2",
-          "r3",
-          "r4"
-        ]
-      },
-      {
-        "id": "us-anleihen-drawdown",
-        "title": "Langer Drawdown am US-Anleihemarkt",
-        "status": "neu",
-        "note": "76 Monate Drawdown im Bloomberg US Aggregate.",
-        "refs": [
-          "r7"
+          "r1",
+          "r2"
         ]
       },
       {
         "id": "post-quanten-umstieg",
-        "title": "Beschleunigter Umstieg auf Post-Quanten-Kryptografie",
-        "status": "neu",
-        "note": "Von der NSA-Aufforderung am Donnerstag zu Nachzügen von Industrie und Aufsehern am Freitag.",
+        "title": "Post-Quanten-Umstieg wird zum Risiko für digitales Vertrauen",
+        "status": "umbruch",
+        "note": "Die NSA forderte einen sofortigen Umstieg auf quantenresistente Kryptografie; Industrie und Aufseher zogen nach.[^r11][^r12] Einschätzung: Der Umbruch liegt in der Beschleunigung des Umstiegs, noch bevor der Markt das Risiko vollständig einpreist.",
         "refs": [
           "r11",
           "r12"
         ]
       },
       {
-        "id": "europa-china-handel",
-        "title": "Europa sucht Antworten auf das Handelsdefizit mit China",
+        "id": "us-konsum-gegenwind",
+        "title": "Schwächerer US-Konsum als Gegengewicht zu den Arbeitsmarktdaten",
         "status": "neu",
+        "note": "Die realen US-Konsumausgaben fielen im Oktober annualisiert um 0,4 %, so stark wie seit Januar nicht mehr.[^r5] Einschätzung: Das bleibt der sichtbare Riss in einem sonst festen Datenbild.",
         "refs": [
-          "r14",
-          "r15"
-        ]
-      },
-      {
-        "id": "snb-zinswende",
-        "title": "SNB vor möglichem Ende der Nullzinsphase",
-        "status": "neu",
-        "refs": [
-          "r13"
+          "r5"
         ]
       }
     ],
@@ -1839,60 +1796,11 @@
         "label": "Kalender: JOLTS, offene Stellen Oktober"
       },
       {
-        "id": "r3",
-        "edition": "2026-12-04-morgen",
-        "event": "jobless",
-        "url": "https://x.com/LizAnnSonders/status/2128486223911977254",
-        "label": "Kalender: Erstanträge auf Arbeitslosenhilfe"
-      },
-      {
-        "id": "r4",
-        "edition": "2026-12-04-morgen",
-        "event": "ism-services",
-        "url": "https://x.com/LizAnnSonders/status/2128512950168375624",
-        "label": "Kalender: ISM-Dienstleistungsindex November"
-      },
-      {
         "id": "r5",
         "edition": "2026-12-03-morgen",
         "item": "us-konsum-pce",
         "url": "https://x.com/KobeissiLetter/status/2128311041998127119",
         "label": "US-Konsum verliert an Schwung"
-      },
-      {
-        "id": "r6",
-        "edition": "2026-12-04-morgen",
-        "event": "us-nfp",
-        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-        "label": "Kalender: US-Stellenbericht November"
-      },
-      {
-        "id": "r7",
-        "edition": "2026-12-02-morgen",
-        "item": "anleihen",
-        "url": "https://x.com/charliebilello/status/2127767735413178513",
-        "label": "Längster Anleihe-Drawdown seit 1976"
-      },
-      {
-        "id": "r8",
-        "edition": "2026-12-02-morgen",
-        "item": "fed-repos",
-        "url": "https://x.com/LynAldenContact/status/2127879085426680120",
-        "label": "Fed-Repos steigen am Quartalsende"
-      },
-      {
-        "id": "r9",
-        "edition": "2026-12-02-morgen",
-        "item": "vix",
-        "url": "https://x.com/charliebilello/status/2127879238229315845",
-        "label": "VIX bricht um 46 % ein"
-      },
-      {
-        "id": "r10",
-        "edition": "2026-12-02-morgen",
-        "item": "november-santa-rally",
-        "url": "https://x.com/KobeissiLetter/status/2127801586046873916",
-        "label": "Schwächster November seit 2008"
       },
       {
         "id": "r11",
@@ -1907,27 +1815,6 @@
         "item": "post-quanten-krypto",
         "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
         "label": "Post-Quanten-Umstieg: Cloudflare, Chrome und Bitcoin-Entwickler legen nach"
-      },
-      {
-        "id": "r13",
-        "edition": "2026-12-04-morgen",
-        "event": "swiss-cpi",
-        "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7",
-        "label": "Kalender: Landesindex der Konsumentenpreise November"
-      },
-      {
-        "id": "r14",
-        "edition": "2026-12-02-morgen",
-        "item": "eu-china-defizit",
-        "url": "https://x.com/Aligarciaherrer/status/2127986331121004910",
-        "label": "EU hat 360 Milliarden Euro Warendefizit mit China"
-      },
-      {
-        "id": "r15",
-        "edition": "2026-12-04-morgen",
-        "item": "eu-china-werkzeugkasten",
-        "url": "https://www.theparliamentmagazine.eu/news/article/opinion-essay-europes-china-toolbox-buys-time-not-competitiveness",
-        "label": "Europas neues China-Instrument «kauft Zeit, keine Wettbewerbsfähigkeit»"
       }
     ],
     "impact": [

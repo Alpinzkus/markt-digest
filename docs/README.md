@@ -22,7 +22,7 @@ Diese Dokumentation beschreibt die **gesamte Logik** des Markt-Digest: die App, 
 | [08-routinen.md](08-routinen.md) und [routines/](routines/) | Die beiden geplanten Routinen mit Zeitplan und Prompts |
 | [09-changelog.md](09-changelog.md) | Änderungs- und Entscheidungsprotokoll mit Datum |
 | [10-breaking-und-badge.md](10-breaking-und-badge.md) | Breaking-News-Band (Black-Swan-Kurzmeldung), `breaking.json`, `publish_breaking.py`, App-Icon-Badge, Push-Optionen |
-| [11-wochenrueckblick.md](11-wochenrueckblick.md) | Sonntags-Wochenrückblick (`week_review`): ersetzt am Sonntag die Wochenvorschau, Bericht über die Woche, Trends über Wochen, Belege |
+| [11-wochenrueckblick.md](11-wochenrueckblick.md) | Sonntags-Wochenrückblick (`week_review`): ersetzt am Sonntag die Wochenvorschau, kurzer Überblick und Themen (hält / verstärkt / abgeschwächt / Umbruch), Belege |
 | [kartenformat.md](kartenformat.md) | Seiten- und Kartenformat (Titelseite, Karte, Impact-Zeile; Ursprung der Canvas-Variante) |
 | [SYNC.md](SYNC.md) | Anti-Drift-Regeln |
 

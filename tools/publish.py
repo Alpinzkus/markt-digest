@@ -42,7 +42,7 @@ WEEK_CATEGORIES = ["Daten", "Notenbank", "Earnings", "Politik", "Geopolitik", "I
 WEEK_STATUS = ["bestätigt", "zu bestätigen", "verschoben", "abgesagt", "erledigt"]
 WEEK_DIR = os.path.abspath(os.path.join(ROOT, "..", "week"))  # canonical calendar, outside the public repo
 REVIEW_DIR = os.environ.get("MD_REVIEW_DIR") or os.path.abspath(os.path.join(ROOT, "..", "review"))  # persisted Wochenrückblicke, outside the public repo
-REVIEW_STATUS = ["neu", "anhaltend", "gekippt", "abgeschwächt"]
+REVIEW_STATUS = ["neu", "anhaltend", "verstärkt", "abgeschwächt", "gekippt", "umbruch"]
 REF_MARK = re.compile(r"\[\^([A-Za-z0-9][A-Za-z0-9_-]*)\]")  # inline citation in week_review texts, e.g. [^r1]
 MIN_IMAGE_WIDTH = 200
 UA = "Mozilla/5.0 (compatible; markt-digest-publisher)"
@@ -453,17 +453,22 @@ def write_review(wr, ed):
 
 
 def validate_week_review(ed):
-    """Sunday editions: week_review (Wochenrückblick) replaces week_ahead. One written report over the week's morning
-    debriefs (published editions Monday-Saturday of the same week) and a trend list compared with all earlier reviews."""
+    """Sunday editions: week_review (Wochenrückblick) replaces week_ahead. A short interpretive
+    overview of the week's morning debriefs (published editions Monday-Saturday) plus a handful
+    of themes compared with all earlier reviews."""
     date = dt.date.fromisoformat(ed["date"])
     wr = ed.get("week_review")
     need(isinstance(wr, dict), "week_review (Wochenrückblick) is required on Sunday editions (it replaces the Wochenvorschau)")
     w = "week_review"
-    for k in ["title", "period", "body", "trends", "references"]:
+    for k in ["title", "period", "trends", "references"]:
         need(k in wr, f"{w}: missing {k}")
     _text(wr, "title", w, 160)
-    if wr.get("lead"):
-        _text(wr, "lead", w, 500)
+    need(wr.get("lead"), f"{w}.lead required: a short overview (about 4–6 sentences) on the direction of the world and markets")
+    _text(wr, "lead", w, 1800)
+    if len(wr["lead"]) < 400:
+        print(f"WARN {w}.lead is short ({len(wr['lead'])} characters): aim for about 4–6 sentences", file=sys.stderr)
+    if len(wr["lead"]) > 1600:
+        print(f"WARN {w}.lead is long ({len(wr['lead'])} characters): keep the overview to about 4–6 sentences", file=sys.stderr)
 
     monday = monday_of(date)
     saturday = monday + dt.timedelta(days=5)
@@ -524,8 +529,9 @@ def validate_week_review(ed):
             used.add(x)
 
     used = set()
-    body = wr["body"]
-    need(isinstance(body, list) and body, f"{w}.body: at least one paragraph (one coherent report)")
+    check_marks(wr.get("lead", ""), w + ".lead", used)
+    body = wr.get("body") or []
+    need(isinstance(body, list), f"{w}.body must be a list of paragraphs (may be empty: the overview belongs in lead)")
     total = 0
     for i, para in enumerate(body):
         pw = f"{w}.body[{i}]"
@@ -537,10 +543,10 @@ def validate_week_review(ed):
         check_marks(para["text"], pw, used)
         if "refs" in para:
             check_ref_list(para["refs"], pw + ".refs", used)
-    if total < 1200:
-        print(f"WARN {w}.body is short ({total} characters): the Wochenrückblick is meant to be one coherent report over the week", file=sys.stderr)
+    if total > 800:
+        print(f"WARN {w}.body is long ({total} characters): the Wochenrückblick is a short overview in lead plus a few themes, not an article-by-article recap", file=sys.stderr)
 
-    # trends across weeks
+    # themes across weeks
     sunday = date
     priors = load_prior_reviews(sunday)
     prior_trends = {}
@@ -549,7 +555,8 @@ def validate_week_review(ed):
             if isinstance(t, dict) and t.get("id"):
                 prior_trends.setdefault(t["id"], []).append((d.isoformat(), t.get("status")))
     trends = wr["trends"]
-    need(isinstance(trends, list) and trends, f"{w}.trends: at least one trend (status neu/anhaltend/gekippt/abgeschwächt)")
+    need(isinstance(trends, list) and trends, f"{w}.trends: at least one theme (status neu/anhaltend/verstärkt/abgeschwächt/gekippt/umbruch)")
+    need(len(trends) <= 5, f"{w}.trends: at most 5 themes (got {len(trends)}; pick the ones that carry the week's direction)")
     tids = set()
     for i, t in enumerate(trends):
         tw = f"{w}.trends[{i}]"
@@ -560,20 +567,27 @@ def validate_week_review(ed):
         _text(t, "title", tw, 120)
         need(t.get("status") in REVIEW_STATUS, f"{tw}: status must be one of {REVIEW_STATUS}")
         if t.get("note"):
-            _text(t, "note", tw, 400)
+            _text(t, "note", tw, 600)
+        else:
+            print(f"WARN {tw}: note recommended (1–2 sentences of context and why the theme matters longer term)", file=sys.stderr)
         check_marks(t.get("note", ""), tw + ".note", used)
         if "refs" in t:
             check_ref_list(t["refs"], tw + ".refs", used)
+            if len(t["refs"]) > 2:
+                print(f"WARN {tw}.refs: {len(t['refs'])} references (cite only the 1–2 most telling pieces of evidence)", file=sys.stderr)
+        cited = set(REF_MARK.findall(t.get("note") or "")) | set(t.get("refs") or [])
+        if len(cited) > 2:
+            print(f"WARN {tw}: {len(cited)} distinct citations (cite only the 1–2 most telling pieces of evidence)", file=sys.stderr)
         if priors:
             seen_before = t["id"] in prior_trends
             if t["status"] == "neu" and seen_before:
                 print(f"WARN {tw}: status 'neu' but trend id '{t['id']}' appeared in earlier reviews {[d for d, _ in prior_trends[t['id']]]}", file=sys.stderr)
-            if t["status"] != "neu" and not seen_before:
-                print(f"WARN {tw}: status '{t['status']}' but trend id '{t['id']}' is not in any earlier review (use the same id as before, or 'neu')", file=sys.stderr)
+            if t["status"] in ("anhaltend", "verstärkt", "abgeschwächt", "gekippt") and not seen_before:
+                print(f"WARN {tw}: status '{t['status']}' but trend id '{t['id']}' is not in any earlier review (use the same id as before, or 'neu'/'umbruch')", file=sys.stderr)
     if priors:
         missing = sorted(set(prior_trends) - tids)
         if missing:
-            print(f"WARN {w}.trends: earlier trends not carried on in this review: {missing} (carry them on with anhaltend/gekippt/abgeschwächt, or note that they ended)", file=sys.stderr)
+            print(f"WARN {w}.trends: earlier themes not carried on in this review: {missing} (carry them on with anhaltend/verstärkt/abgeschwächt/gekippt/umbruch, or note that they ended)", file=sys.stderr)
 
     prior = wr.get("prior_reviews", [])
     need(isinstance(prior, list) and all(isinstance(x, str) for x in prior), f"{w}.prior_reviews must be a list of Sunday dates (YYYY-MM-DD)")
@@ -593,8 +607,7 @@ def validate_week_review(ed):
         _text(wr, "footnote", w, 400)
     unused = sorted(ref_ids - used)
     if unused:
-        print(f"WARN {w}.references not cited in body or trends: {unused}", file=sys.stderr)
-
+        print(f"WARN {w}.references not cited in lead, body or trends: {unused}", file=sys.stderr)
 
 def validate_week_end(ed):
     """Monday-Saturday: week_ahead required, no week_review. Sunday: week_review required, week_ahead must be absent."""
