@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T09:24:55+01:00",
+  "updated": "2026-12-07T07:22:30+01:00",
   "editions": [
+    {
+      "id": "2026-12-07-morgen",
+      "date": "2026-12-07",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-07T07:30:00+01:00",
+      "count": 10,
+      "lead": "Fed vor zweiter Zinserhöhung: Trump verlangt eine «riesige» Senkung, die Märkte sehen über 94 % für plus 25 Basispunkte",
+      "week": "7.–13. Dezember 2026"
+    },
     {
       "id": "2026-12-06-morgen",
       "date": "2026-12-06",
