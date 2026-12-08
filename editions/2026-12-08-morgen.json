@@ -1,0 +1,1154 @@
+{
+  "schema": 1,
+  "id": "2026-12-08-morgen",
+  "date": "2026-12-08",
+  "slot": "morgen",
+  "published": "2026-12-08T07:30:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Dienstag, 8. Dezember 2026, 07:30 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "china-politbuero-handelsueberschuss",
+    "cover_headline": "China verspricht mehr Stützung – der Exportüberschuss bleibt riesig",
+    "teaser": "Das Politbüro setzt für 2027 auf eine aktivere Fiskalpolitik und eine «moderat lockere» Geldpolitik. Gleichzeitig liegt der Handelsüberschuss im November mit 117,54 Mrd. Dollar unter den Erwartungen, weil die Importe noch stärker zulegten als die Exporte."
+  },
+  "cover_lines": [
+    {
+      "item": "tesla-spacex-fusionsgespraeche-beendet",
+      "text": "Tesla und SpaceX: Fusion vorerst vom Tisch"
+    },
+    {
+      "item": "fed-warsh-kommunikation",
+      "text": "Fed-Woche: Warsh und der Streit um den Zinspfad"
+    },
+    {
+      "item": "china-maschinen-deutschland",
+      "text": "Maschinenbau: China überholt Deutschland"
+    },
+    {
+      "item": "freihandel-schweiz-grossbritannien",
+      "text": "Schweiz und Grossbritannien: neues Freihandelsabkommen"
+    },
+    {
+      "item": "long-thanh-sonderwirtschaftszone",
+      "text": "Vietnam: Sonderwirtschaftszone um Long Thanh"
+    }
+  ],
+  "items": [
+    {
+      "id": "china-politbuero-handelsueberschuss",
+      "section": "asien",
+      "headline": "China: Politbüro setzt für 2027 auf mehr Fiskalpolitik und «moderat lockere» Geldpolitik – Handelsüberschuss im November unter den Erwartungen",
+      "abstract": "Das Politbüro unter Xi Jinping hat am 7. Dezember für 2027 eine «aktivere und wirksamere» Fiskalpolitik und eine «moderat lockere» Geldpolitik beschlossen und stellt Binnennachfrage und Beschäftigung in den Mittelpunkt; auch der Immobilienmarkt soll stabilisiert werden. Am Dienstag meldete die Zollbehörde für November einen Warenhandelsüberschuss von 117,54 Mrd. Dollar, unter der Markterwartung von 121,9 Mrd. Dollar: Die Exporte stiegen um 30,2 %, die Importe aber um 41,8 %. Von Januar bis November erreicht der Überschuss 1,16 Billionen Dollar. Warum wichtig: Die Führung verspricht mehr Stützung der Binnennachfrage, während der Exportüberschuss hoch bleibt – das erhöht den Handelsdruck aus Europa und den USA.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "CSI 300 und Hang Seng",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "europäische Industrieaktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Brad_Setser",
+      "byline": "Brad Setser (@Brad_Setser) und Caixin Global (@caixin), Zolldaten via Zaobao und @WatcherGuru",
+      "sources": [
+        {
+          "title": "Caixin Global: China’s Politburo Calls for More Active Fiscal Policy in 2027",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-08/chinas-politburo-calls-for-more-active-fiscal-policy-in-2027-102513020.html"
+        },
+        {
+          "title": "Chinesische Regierung (Xinhua): Politbüro-Sitzung zur Wirtschaftspolitik 2027",
+          "site": "gov.cn",
+          "url": "https://english.www.gov.cn/news/202612/07/content_WS6b165ab7c6d00ca5f9a0ec77.html"
+        },
+        {
+          "title": "Zaobao: China’s November exports rise 30.2% year on year as trade surplus hits record in first 11 months",
+          "site": "Zaobao",
+          "url": "https://www.zaobao.com.sg/en/news/china/chinas-november-exports-rise-30-2-year-year-trade-surplus-hits-record-first-11-months"
+        },
+        {
+          "title": "Thread von @Brad_Setser zu den chinesischen Handelsdaten im November",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2130152792706986170"
+        },
+        {
+          "title": "Post von @caixin zur Politbüro-Sitzung",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2130173026604056995"
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Grafik: Chinas Fahrzeughandel in Millionen Fahrzeugen, Exporte und Importe, 2010 bis 2026",
+          "caption": "Grafik aus dem Thread von @Brad_Setser zum Automobilhandel",
+          "ratio": "1423/1034",
+          "src": "assets/2026-12-08-morgen/china-politbuero-handelsueberschuss-1.png"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China’s top leaders called for more active and effective fiscal policy and moderately loose monetary policy in 2027, putting domestic demand and employment at the center of an agenda aimed at stabilizing investment, business and markets."
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "Maybe the best place to start analyzing the Chinese November trade data is with autos.   Vehicle exports again easily topped 1 million a month, while imports where around 25,000. 12m a year v 400K.  Y/y growth in the trailing 12m sum is 50%/ 4m cars ...\n\n1/"
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "Imports were also generally solid in November.  But there is no mystery there -- China imports (and exports) a lot of chips, and chip prices are way up.   Crude import volumes also recovered to pre-war levels, and imports of oil were $18b more than in November last year\n\n2/"
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "Take out that $18b monthly increase in China's oil import bill and the y/y increase is the surplus is more like $25b -- the underlying surplus is thus still trend up\n\n3/"
+        },
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇨🇳 China records $117,539,000,000 trade surplus in November, below expectations."
+        }
+      ],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik: Chinas Warenhandelsüberschuss laut Zolldaten in Mrd. Dollar, Monatswerte annualisiert und Summe der letzten 12 Monate, 2000 bis 2026",
+        "caption": "Grafik aus dem Thread von @Brad_Setser",
+        "ratio": "1423/1034",
+        "src": "assets/2026-12-08-morgen/china-politbuero-handelsueberschuss-0.png"
+      }
+    },
+    {
+      "id": "fed-warsh-kommunikation",
+      "section": "makro",
+      "headline": "Vor dem Fed-Entscheid: Warsh will weniger kommunizieren, doch seine Kollegen verhandeln den Zinspfad öffentlich",
+      "abstract": "Nick Timiraos beschreibt, dass Fed-Chef Kevin Warsh sechs Monate nach Amtsantritt zwischen der Fed steht, die er will, und der, die er hat: eine Notenbank, die weniger sagt und sich nicht auf einen Zinspfad festlegt. Ohne diese Klarheit wird die Abstimmung öffentlich geführt – Dallas-Fed-Präsidentin Logan sprach von «mindestens zwei weiteren» Erhöhungen, Gouverneur Waller stellte eine Erhöhung um 50 Basispunkte in Aussicht, falls es kein Signal für Januar gibt. Warum wichtig: Am Mittwoch entscheiden die Mitglieder nicht nur über eine Erhöhung, sondern auch darüber, was sie über den weiteren Pfad sagen; das prägt Renditen und Dollar.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "US-Dollar",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen (Kurse)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NickTimiraos",
+      "byline": "Nick Timiraos (@NickTimiraos)",
+      "sources": [
+        {
+          "title": "WSJ: Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+          "site": "Wall Street Journal",
+          "url": "https://www.wsj.com/economy/central-banking/six-months-in-kevin-warsh-is-struggling-to-sell-his-vision-for-the-fed-dfbb1673"
+        },
+        {
+          "title": "Post von @NickTimiraos: Warsh zwischen der Fed, die er will, und der, die er hat",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2129899670260383861"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NickTimiraos",
+          "text": "Six months in, Kevin Warsh is caught between the Fed he wants and the Fed he has. \n\nHe wants a Fed that makes better decisions because it says less and doesn't tie its hands. Many colleagues share his wariness of promising a rate path but think it's still their job to explain how they see the economy and how they'd respond.\n\nFOMC decisions have long rested on a bargain: officials defer to the chair in exchange for clarity about what would move the committee their way. Without that clarity, the negotiation has gone public: Lorie Logan laying out \"at least two more\" hikes days after the October hold, and Chris Waller floating a 50 bps hike if no signal on January.\n\nIt comes to a head Wednesday, when officials vote not just on a hike but on what to say about what comes next."
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "tesla-spacex-fusionsgespraeche-beendet",
+      "section": "aktien",
+      "headline": "Tesla und SpaceX beenden die Fusionsgespräche – die Sonderausschüsse konnten sich nicht auf den Preis einigen",
+      "abstract": "Tesla und SpaceX haben am Montag mitgeteilt, dass sie die Gespräche über einen Zusammenschluss beenden. Laut Teslas Meldung an die Börsenaufsicht SEC konnten sich die im Oktober eingesetzten Sonderausschüsse nicht auf die Bedingungen einigen, darunter die Bewertung; SpaceX schreibt, es konzentriere sich auf seine eigenständige Strategie. Anfang Dezember war noch berichtet worden, beide Seiten wollten sich vor Weihnachten einigen. Warum wichtig: Ein Zusammenschluss der beiden von Elon Musk geführten Konzerne wäre der grösste Deal der Geschichte gewesen; die Absage nimmt diese Bündelung vorerst vom Tisch.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Tesla",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "Watcher.Guru (@WatcherGuru), Original: Mitteilungen von Tesla (SEC) und SpaceX",
+      "sources": [
+        {
+          "title": "SpaceX: SpaceX Discontinues Evaluation of Potential Tesla Combination (7. Dez. 2026)",
+          "site": "SpaceX IR",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/"
+        },
+        {
+          "title": "CNBC: SpaceX and Tesla terminate merger talks after valuation clash",
+          "site": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "title": "Post von @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2129908237768237408"
+        }
+      ],
+      "extra_images": [],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Tesla $TSLA ends merger talks with SpaceX $SPCX after failing to agree on valuation."
+        }
+      ],
+      "image": {
+        "source": "link_card",
+        "alt": "Elon Musk vor einer Raketen-Fertigungshalle",
+        "caption": "Bild von CNBC (Getty Images/AFP)",
+        "ratio": "1920/1080",
+        "src": "assets/2026-12-08-morgen/tesla-spacex-fusionsgespraeche-beendet-0.jpg"
+      }
+    },
+    {
+      "id": "china-maschinen-deutschland",
+      "section": "europa",
+      "headline": "VDMA: 2026 dürfte China erstmals mehr Maschinen nach Deutschland liefern, als es von dort bezieht",
+      "abstract": "Bertram Kawlath, Präsident des Verbands Deutscher Maschinen- und Anlagenbau (VDMA), sagte am Montag, das laufende Jahr werde wohl das erste sein, in dem mehr Maschinen von China nach Deutschland gingen als umgekehrt. In den ersten neun Monaten stiegen die Importe chinesischer Maschinen nach Deutschland um rund 12 % auf 10,8 Mrd. Euro, während die deutschen Maschinenexporte nach China um rund 12 % auf 10,7 Mrd. Euro sanken. Warum wichtig: Der Maschinenbau galt lange als Kern der deutschen Exportstärke; der VDMA fordert von der EU schnellere und breitere Instrumente gegen Subventionen und Dumping.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "deutsche Maschinenbau-Aktien",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "Kyle Chan (@kyleichan), Original: VDMA via AFP",
+      "sources": [
+        {
+          "title": "AFP via Yahoo Finance: China to send more factory gear to Germany than vice versa: association",
+          "site": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/china-send-more-factory-gear-130708539.html"
+        },
+        {
+          "title": "Post von @kyleichan: industrielle «China-Wende» für Deutschland",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2130111882132443168"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "This is an industrial “China wende” for Germany.\n\nFor decades, China bought billions of dollars worth of German machinery. But China invested heavily in making its own equipment and is now exporting more to Germany."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Arbeiter an einer Maschine in einer Fabrikhalle",
+        "caption": "Bild von AFP (via Yahoo Finance)",
+        "ratio": "768/511",
+        "src": "assets/2026-12-08-morgen/china-maschinen-deutschland-0.jpg"
+      }
+    },
+    {
+      "id": "freihandel-schweiz-grossbritannien",
+      "section": "schweiz",
+      "headline": "Schweiz und Grossbritannien unterzeichnen modernisiertes Freihandelsabkommen – in Kraft voraussichtlich Ende 2028",
+      "abstract": "Bundespräsident Guy Parmelin und der britische Premierminister Andy Burnham haben am Montag in London ein modernisiertes Freihandelsabkommen unterzeichnet, das das Abkommen von 2019 ablöst. Es sichert die Präferenzen im Warenhandel und erweitert den Rechtsrahmen für Dienstleistungen, Investitionen, die Mobilität von Dienstleistungserbringenden und den digitalen Handel; Firmen müssen etwa ihre Daten nicht mehr im jeweils anderen Land speichern. Grossbritannien ist mit 26,3 Mrd. Franken (2025) der drittwichtigste Schweizer Handelspartner bei Dienstleistungen. Beide Parlamente müssen zustimmen, das Inkrafttreten ist voraussichtlich Ende 2028. Warum wichtig: Die Schweiz baut ihre Handelsbeziehungen ausserhalb der EU aus, während die Bilateralen III im Parlament beraten werden.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Schweizer Exportwirtschaft (Dienstleistungen)",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "nzzwirtschaft",
+      "byline": "NZZ Wirtschaft (@nzzwirtschaft) und SRF News (@srfnews)",
+      "sources": [
+        {
+          "title": "NZZ: Die Schweiz und Grossbritannien trotzen dem Trend zum Protektionismus – und setzen auf Freihandel",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/wirtschaft/die-schweiz-und-grossbritannien-widersetzen-sich-dem-trend-zum-protektionismus-ld.10082934"
+        },
+        {
+          "title": "SRF: Schweiz und Grossbritannien unterzeichnen Freihandelsabkommen",
+          "site": "SRF",
+          "url": "https://www.srf.ch/news/schweiz/downingstreet-london-parmelin-trifft-burnham-und-unterzeichnet-freihandelsabkommen"
+        },
+        {
+          "title": "Post von @nzzwirtschaft",
+          "site": "X",
+          "url": "https://x.com/nzzwirtschaft/status/2129990584307765338"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@srfnews",
+          "text": "Das Freihandelsabkommen zwischen der Schweiz und Grossbritannien verbessert laut Bund den Zugang zum britischen Markt und stärkt die Rechtssicherheit für Schweizer Firmen."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Der britische Premierminister Andy Burnham und Bundespräsident Guy Parmelin geben sich vor der Tür von 10 Downing Street die Hand",
+        "caption": "Bild der NZZ (Neil Hall / EPA)",
+        "ratio": "960/674",
+        "src": "assets/2026-12-08-morgen/freihandel-schweiz-grossbritannien-0.jpg"
+      }
+    },
+    {
+      "id": "long-thanh-sonderwirtschaftszone",
+      "section": "vietnam",
+      "headline": "Politbüro billigt Sonderwirtschaftszone Long Thanh um den neuen Grossflughafen – Schwerpunkt Luftfahrt, Halbleiter und KI",
+      "abstract": "Das vietnamesische Politbüro hat die Einrichtung der Sonderwirtschaftszone Long Thanh in der Stadt Dong Nai genehmigt, mit dem neuen internationalen Flughafen Long Thanh im Zentrum. Die Zone soll ein Zentrum für Wissenschaft, Technologie und Hochtechnologie werden, mit Schwerpunkten Luft- und Raumfahrt, Halbleiter und KI, sowie ein internationaler Finanzplatz für die Luftfahrt. Der Verwaltungsbezirk Long Thanh soll vor dem 25. Dezember gebildet und vor dem 31. Dezember als Sonderwirtschaftszone anerkannt werden, damit die Zone zusammen mit dem Flughafen den Betrieb aufnehmen kann. Warum wichtig: Long Thanh ist für bis zu 100 Millionen Passagiere pro Jahr ausgelegt und soll Vietnams wichtigstes internationales Luftfahrtdrehkreuz und ein Magnet für Investitionen in Hochtechnologie werden.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress International (Vu Tuan)",
+      "sources": [
+        {
+          "title": "VnExpress: Vietnam plans aerospace, chip and AI hub around Long Thanh mega airport",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/news/vietnam-plans-aerospace-chip-and-ai-hub-around-long-thanh-mega-airport-5153452.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Politbüro billigt Sonderwirtschaftszone Long Thanh um den neuen Grossflughafen – Schwerpunkt Luftfahrt, Halbleiter und KI",
+        "caption": "Bild von e.vnexpress.net",
+        "source": "link_card",
+        "ratio": "680/408",
+        "src": "assets/2026-12-08-morgen/long-thanh-sonderwirtschaftszone-0.jpg"
+      }
+    },
+    {
+      "id": "ibit-wochenabfluss-rekord",
+      "section": "krypto",
+      "headline": "Bitcoin-ETF IBIT: 1,6 Milliarden Dollar Abfluss in einer Woche – der grösste Wochenabfluss seit dem Start 2024",
+      "abstract": "Der Bitcoin-ETF IBIT von BlackRock verzeichnete in der Woche bis 4. Dezember einen Abfluss von 1,6 Mrd. Dollar, den grössten Wochenabfluss seit seiner Lancierung im Januar 2024 (Koyfin-Daten via The Kobeissi Letter). Es ist die fünfte Abflusswoche in Folge, zusammen 6,5 Mrd. Dollar; die in den USA kotierten Spot-Bitcoin-ETFs verloren in derselben Woche 1,8 Mrd. Dollar. Warum wichtig: Nach dem Kursrückgang der vergangenen Wochen ziehen Anleger weiter Geld aus den Bitcoin-ETFs ab – ein Zeichen, dass die Nachfrage institutioneller Anleger vorerst schwach bleibt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "BTC",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter), Daten: Koyfin",
+      "sources": [
+        {
+          "title": "Post von @KobeissiLetter zu den IBIT-Abflüssen (Koyfin-Grafik)",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2129962678571377011"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024.\n\nThis also marks its 5th consecutive weekly outflow, totaling -$6.5 billion.\n\nOn Friday alone, $IBIT saw -$571 million in outflows, its 2nd-largest daily withdrawal on record.\n\nThe fund has posted outflows in 23 out of the last 25 trading days.\n\nMeanwhile, US-listed spot Bitcoin ETFs recorded -$1.8 billion in outflows last week, their 2nd-largest on record.\n\nThis follows a record -$6.0 billion outflow for the full month of November.\n\nBitcoin ETFs are experiencing massive redemptions."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Balkendiagramm der wöchentlichen Zu- und Abflüsse des Bitcoin-ETF IBIT von Oktober bis Dezember 2026, letzte Woche minus 1,6 Mrd. Dollar",
+        "caption": "Grafik aus dem Post von @KobeissiLetter (Quelle: Koyfin)",
+        "ratio": "1560/1041",
+        "src": "assets/2026-12-08-morgen/ibit-wochenabfluss-rekord-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "7.–13. Dezember 2026",
+    "as_of": "2026-12-08T07:20:00+01:00",
+    "intro": "Die Woche gehört der Fed: Am Mittwochabend wird eine Zinserhöhung um 25 Basispunkte erwartet (Polymarket 97,75 %), am Donnerstag folgen die US-Inflationszahlen und die SNB. Die RBA hat am Dienstag wie erwartet bei 4,85 % gehalten, die 3-jährige US-Anleihe fand am Montag solide Nachfrage. Dazu Broadcom und Adobe nach US-Börsenschluss, Nvidias verspäteter Quartalsbericht und die Bundesratsersatzwahl am Mittwoch. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-07",
+        "note": "",
+        "events": [
+          {
+            "time": "laufend",
+            "category": "Geopolitik",
+            "region": "Naher Osten",
+            "title": "Iran und Strasse von Hormus: Waffenruhe und Schiffsverkehr",
+            "consensus": "Kein Termin, keine Prognose. Presseberichte vom 2. Dezember: US-Präsident Trump strebe kein Abkommen mit Iran an, Katar versuche, die Gespräche wiederzubeleben (zu bestätigen, Berichtslage uneinheitlich). Stand 7. Dez.: Iran knüpft eine Öffnung der Strasse von Hormus laut Hindustan Times an sieben US-Bedingungen; eine Zusage der USA ist nicht bekannt.",
+            "why": "Der Verkehr durch die Strasse von Hormus ist seit Kriegsbeginn Ende Februar gestört; laut dem russischen Vizepremier Nowak erreichen noch rund 4 Mio. Barrel pro Tag aus den Golfstaaten den Markt nicht (rund 4 % der Weltnachfrage, Reuters, 29. Nov.). Eskalation treibt den Ölpreis und die Inflationserwartungen und stützt damit die falkische Fed. Entspannung wirkt umgekehrt.",
+            "status": "zu bestätigen",
+            "odds": [
+              {
+                "label": "US-Iran-Waffenruhe hält bis 15. Dez.",
+                "pct": 67.5,
+                "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Reuters: OPEC+ ohne Fortschritt, Hormus weiter gestört",
+                "site": "Reuters",
+                "url": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+              },
+              {
+                "title": "Iran-Gesprächs-Tracker (Medienübersicht)",
+                "site": "artesh.com",
+                "url": "https://artesh.com/iran-peace-talks/"
+              },
+              {
+                "title": "Hindustan Times: Iran offers to reopen Strait of Hormuz in 2 days if US meets 7 demands",
+                "site": "Hindustan Times",
+                "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html"
+              }
+            ],
+            "id": "hormuz",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 3-jähriger US-Staatsanleihen",
+            "consensus": "Volumen laut Treasury: 58 Mrd. Dollar; alle drei Auktionen (3, 10, 30 Jahre; zusammen 119 Mrd.) werden am 15. Dez. abgerechnet.",
+            "why": "Auftakt der Auktionswoche (3, 10 und 30 Jahre) kurz vor dem Fed-Entscheid. Schwache Nachfrage oder höhere Renditen verschärfen den Druck auf Aktien.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              },
+              {
+                "title": "Treasury lines up $119 billion of 3-, 10- and 30-year debt sales (Wochenvorschau)",
+                "site": "FedPolicy.org",
+                "url": "https://fedpolicy.org/releases/2026-12-03/3-10-30-year-auctions-announced-dec-3-2026/"
+              }
+            ],
+            "id": "us-3y",
+            "top": false,
+            "status": "erledigt",
+            "odds": [],
+            "scenarios": [],
+            "impact": [],
+            "time_note": "",
+            "result": {
+              "actual": "Höchstrendite 4,819 %, Bid-to-Cover 2,74, Volumen 58 Mrd. Dollar.",
+              "vs": "Rendite leicht unter dem When-Issued-Satz von 4,827 % zum Auktionszeitpunkt; Bid-to-Cover über dem Sechsmonatsschnitt von 2,64",
+              "taken_as": "Solide Nachfrage: Indirekte Bieter (darunter ausländische Käufer) nahmen 70,2 % der zugeteilten Gebote, über dem Zwölfmonatsschnitt von 62,8 %. Die Höchstrendite war laut Dow Jones die höchste seit Oktober (Dow Jones via Morningstar).",
+              "sources": [
+                {
+                  "title": "US-Finanzministerium: Auktionsresultate (TreasuryDirect)",
+                  "site": "TreasuryDirect",
+                  "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=5"
+                },
+                {
+                  "title": "Dow Jones via Morningstar: U.S. Treasury Auctions 3-Year Notes Amid Robust Demand",
+                  "site": "Morningstar",
+                  "url": "https://www.morningstar.com/news/dow-jones/202612076028/us-treasury-auctions-3-year-notes-amid-robust-demand"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "note": "",
+        "events": [
+          {
+            "time": "04:30",
+            "category": "Notenbank",
+            "region": "Australien",
+            "title": "RBA-Zinsentscheid",
+            "consensus": "Halten bei 4,85 %: alle acht von FinChiefs erfassten Research-Häuser erwarten Halten.",
+            "why": "Der Leitzins liegt bei 4,85 %. Schwaches Wachstum und steigende Arbeitslosigkeit sprechen für eine Pause, anhaltend hohe Inflation für weitere Schritte. Signal für die Zinsstimmung ausserhalb der USA.",
+            "odds": [],
+            "sources": [
+              {
+                "title": "FinChiefs: RBA-Vorschau 8. Dez. 2026",
+                "site": "FinChiefs",
+                "url": "https://finchiefs.com/central-banks/reserve-bank-of-australia/meetings/2026-12-08"
+              },
+              {
+                "title": "Kapitales: RBA-Entscheid und 4,85 %",
+                "site": "Kapitales",
+                "url": "https://www.kapitales.com.au/articles/trending/rba-rate-decision-will-the-485-cash-rate-hold-as-inflation-stays-hot-021226"
+              }
+            ],
+            "id": "rba",
+            "top": false,
+            "status": "erledigt",
+            "scenarios": [],
+            "impact": [],
+            "time_note": "",
+            "result": {
+              "actual": "Unverändert bei 4,85 %, einstimmiger Entscheid.",
+              "vs": "im Konsens (alle acht erfassten Research-Häuser erwarteten Halten)",
+              "taken_as": "Pause nach fünf Erhöhungen 2026: Die RBA sieht die Inflation weiter erhöht und breit abgestützt, die Finanzierungsbedingungen restriktiv und die Arbeitsnachfrage nachlassend. Die Inflation soll laut RBA Ende 2027 an den oberen Rand des Zielbands von 2–3 % zurückkehren.",
+              "sources": [
+                {
+                  "title": "RBA: Statement by the Monetary Policy Board, 8. Dezember 2026",
+                  "site": "RBA",
+                  "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+                }
+              ]
+            }
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 10-jähriger US-Staatsanleihen",
+            "consensus": "Volumen laut Treasury: 39 (Wiederöffnung) Mrd. Dollar; alle drei Auktionen (3, 10, 30 Jahre; zusammen 119 Mrd.) werden am 15. Dez. abgerechnet.",
+            "why": "Die 10-jährige Rendite bestimmt Hypothekarzinsen und Bewertungen von Wachstumsaktien. Eine schwache Auktion am Vorabend des Fed-Entscheids könnte die Renditen über die Fed-Reaktion hinaus treiben.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              },
+              {
+                "title": "Treasury lines up $119 billion of 3-, 10- and 30-year debt sales (Wochenvorschau)",
+                "site": "FedPolicy.org",
+                "url": "https://fedpolicy.org/releases/2026-12-03/3-10-30-year-auctions-announced-dec-3-2026/"
+              }
+            ],
+            "id": "us-10y",
+            "top": false,
+            "status": "bestätigt",
+            "odds": [],
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Fed-Tag: Der Zinsentscheid kommt um 20:00 Uhr, Broadcom und Adobe folgen nach US-Börsenschluss.",
+        "events": [
+          {
+            "id": "bundesratswahl",
+            "time": "ganztägig",
+            "time_note": "Wahl in der Vereinigten Bundesversammlung; Beginn laut Programm am Vormittag, genaue Uhrzeit zu bestätigen",
+            "category": "Politik",
+            "region": "Schweiz",
+            "title": "Bundesratsersatzwahl für Guy Parmelin",
+            "status": "bestätigt",
+            "consensus": "Das SVP-Zweierticket besteht nach dem Rückzug von Michael Graber aus Thomas Aeschi und dem Tessiner Ständerat Marco Chiesa, den die SVP-Fraktion am 7. Dezember mit 44 Stimmen nachnominierte. Die Grünen haben Delphine Klopfenstein Broggini nominiert. Gewählt werden kann laut Medien auch eine nicht nominierte Person.",
+            "why": "Die Wahl entscheidet, wer die Nachfolge im Bundesrat antritt und welches Departement die SVP-Seite führen könnte; für die Märkte ist sie kaum bewegend, für die Bilateralen III und die Asylpolitik aber richtungsweisend.",
+            "sources": [
+              {
+                "title": "Parlament.ch: Ersatzwahl Bundesrat Guy Parmelin",
+                "site": "parlament.ch",
+                "url": "https://www.parlament.ch/de/ratsbetrieb/wahlen/ersatzwahl-br-parmelin"
+              },
+              {
+                "title": "SRF: Parmelin-Nachfolge – Michael Graber zieht Bundesratskandidatur zurück",
+                "site": "SRF",
+                "url": "https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste"
+              },
+              {
+                "title": "SVP Schweiz: SVP-Fraktion bleibt beim Zweierticket und nominiert Ständerat Marco Chiesa (7. Dez.)",
+                "site": "SVP",
+                "url": "https://www.svp.ch/aktuell/publikationen/medienmitteilungen/svp-fraktion-bleibt-beim-zweierticket-und-nominiert-staenderat-marco-chiesa/"
+              }
+            ],
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "time": "02:00",
+            "category": "Notenbank",
+            "region": "Neuseeland",
+            "title": "RBNZ-Zinsentscheid mit Geldpolitischem Bericht",
+            "consensus": "Erhöhung um 25 bp von 2,75 % auf 3,00 % (ANZ und Westpac in ihren Vorschauen). Erwartet wird zudem ein Zinspfad mit mindestens einer weiteren Erhöhung 2027.",
+            "why": "Laut LiteFinance hat die RBNZ im Juli 2026 erstmals wieder erhöht. Ein weiterer Schritt bestätigt die globale Straffung, die auch Fed und Bank of Canada betrifft. Relevant für NZD und Zinserwartungen im asiatisch-pazifischen Raum.",
+            "odds": [
+              {
+                "label": "RBNZ erhöht um 25 bp",
+                "pct": 97.7,
+                "url": "https://polymarket.com/event/reserve-bank-of-new-zealand-decision-in-december-20260908230600001",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "ANZ: RBNZ-Vorschau 1. Dez. 2026 (PDF)",
+                "site": "ANZ",
+                "url": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-RBNZ-MPS-Preview-20261201.pdf"
+              },
+              {
+                "title": "Westpac IQ: Vorschau RBNZ Dezember 2026",
+                "site": "Westpac IQ",
+                "url": "https://www.westpaciq.com.au/economics/2026/11/preview-of-rbnz-december-2026-monetary-policy-statement-"
+              },
+              {
+                "title": "LiteFinance: Wochenkalender 7.–13. Dez.",
+                "site": "LiteFinance",
+                "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-07122026-13122026/"
+              }
+            ],
+            "id": "rbnz",
+            "top": false,
+            "status": "bestätigt",
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          },
+          {
+            "time": "02:30",
+            "category": "Daten",
+            "region": "China",
+            "title": "Chinesische Verbraucherpreise November",
+            "consensus": "Kein verifizierter Analystenkonsens. Polymarket sieht die Jahresrate am wahrscheinlichsten bei 0,5–0,6 %.",
+            "why": "Inflation in China beeinflusst die Erwartungen an die PBoC und die Rohstoffnachfrage (Kupfer, Öl) sowie Währungen wie AUD und NZD.",
+            "status": "zu bestätigen",
+            "odds": [
+              {
+                "label": "China-CPI Jahresrate 0,5–0,6 %",
+                "pct": 53.5,
+                "url": "https://polymarket.com/event/november-inflation-china-annual-20261209",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Polymarket: China-Inflation November (Termin)",
+                "site": "Polymarket",
+                "url": "https://polymarket.com/event/november-inflation-china-annual-20261209"
+              }
+            ],
+            "id": "china-cpi",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          },
+          {
+            "time": "15:45",
+            "category": "Notenbank",
+            "region": "Kanada",
+            "title": "Bank of Canada: Zinsentscheid",
+            "consensus": "Erhöhung um 25 bp von 2,50 % auf 2,75 % (Marktpreis). Der Leitzins wurde am 28. Oktober um 25 bp auf 2,50 % angehoben.",
+            "why": "Zweite Erhöhung in Folge möglich, getrieben von Ölpreis und Inflation. Die Bank of Canada tagt am selben Tag wie die Fed; eine Abweichung bewegt CAD und kanadische Anleihen.",
+            "odds": [
+              {
+                "label": "BoC erhöht um 25 bp",
+                "pct": 96.45,
+                "url": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Bank of Canada: Zinssatz und Termine",
+                "site": "bankofcanada.ca",
+                "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+              }
+            ],
+            "id": "boc",
+            "top": false,
+            "status": "bestätigt",
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          },
+          {
+            "id": "us-home-sales",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verkäufe bestehender Häuser November",
+            "status": "bestätigt",
+            "consensus": "Konsens laut Vorschauen (Continuum Economics, FXEmpire): 3,68 Millionen Einheiten. Veröffentlichung durch NAR um 10:00 Uhr ET.",
+            "why": "Zeigt, wie stark die höheren Zinsen den Häusermarkt bremsen; Trump nannte den Häusermarkt am Wochenende wegen der Fed «tot».",
+            "sources": [
+              {
+                "title": "NAR: Statistical News Release Schedule",
+                "site": "nar.realtor",
+                "url": "https://www.nar.realtor/press-releases/nar-statistical-news-release-schedule"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "FOMC: Zinsentscheid und Prognosen",
+            "consensus": "Erwartet wird eine Anhebung um 25 Basispunkte von 3,75–4,00 % auf 4,00–4,25 %. Laut CME FedWatch (Stand 6. Dez., via Yahoo Finance) liegen die Chancen bei 94,6 % für 25 bp und 5,4 % für 50 bp. Reuters erwartet im Dot Plot rund zwei weitere Erhöhungen 2027; mehr wäre ein falkisches Signal.",
+            "why": "Im Oktober blieb der Zins bei einem 10:2-Votum unverändert. Seither hat Gouverneur Waller einen halben Punkt im Dezember als möglich bezeichnet, Dallas-Fed-Präsidentin Logan sieht zwei weitere Erhöhungen, die New Yorker Fed (Williams) äussert Sorge um die Inflation. Am Mittwoch erscheinen zusätzlich die Zins- und Wachstumsprognosen (Dot Plot). Entscheidend ist deshalb weniger der Schritt selbst als das Signal für 2027. Präsident Trump verlangte am 6. Dezember öffentlich eine «riesige» Zinssenkung; die Märkte rechnen nicht damit.",
+            "odds": [
+              {
+                "label": "Fed erhöht um 25 bp",
+                "pct": 97.75,
+                "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              },
+              {
+                "label": "Fed erhöht um 50 bp oder mehr",
+                "pct": 0.75,
+                "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Fed-Kalender Dezember 2026",
+                "site": "federalreserve.gov",
+                "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+              },
+              {
+                "title": "CFO Dive: Futures sehen Erhöhung am 9. Dez. bei 100 %",
+                "site": "CFO Dive",
+                "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/"
+              },
+              {
+                "title": "CNBC: Oktober-CPI, Waller und Logan",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
+              },
+              {
+                "title": "NBC News: Trump demands «giant» Fed rate cut, days before an expected hike",
+                "site": "NBC News",
+                "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+              }
+            ],
+            "id": "fomc",
+            "top": true,
+            "status": "bestätigt",
+            "scenarios": [
+              {
+                "label": "Heisser (falkisch)",
+                "text": "50 bp oder ein Dot Plot mit mehreren weiteren Erhöhungen: Renditen und US-Dollar steigen, Tech-Aktien und Krypto geraten kurzfristig unter Druck."
+              },
+              {
+                "label": "Kühler (taubenhaft)",
+                "text": "25 bp und das Signal einer baldigen Pause: Renditen geben nach, Aktien, Gold und Krypto erhalten Rückenwind."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq und Krypto",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "US-Dollar",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Aktien und Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Pausensignal"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "20:30",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "FOMC-Pressekonferenz mit Fed-Chef Warsh",
+            "consensus": "Kein Konsens. Beachtet wird vor allem, ob Warsh weitere Erhöhungen offenlässt oder eine Pause andeutet.",
+            "why": "Die Fragerunde löst oft die stärksten Marktbewegungen aus (Dollar, Renditen, Aktien). Unerwartete Aussagen können die Reaktion auf den Entscheid um 20:00 Uhr umkehren.",
+            "sources": [
+              {
+                "title": "Fed-Kalender Dezember 2026",
+                "site": "federalreserve.gov",
+                "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+              }
+            ],
+            "id": "fomc-pk",
+            "top": true,
+            "status": "bestätigt",
+            "odds": [
+              {
+                "label": "Fed erhöht um 25 bp",
+                "pct": 97.75,
+                "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              },
+              {
+                "label": "Fed erhöht um 50 bp oder mehr",
+                "pct": 0.75,
+                "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "scenarios": [
+              {
+                "label": "Heisser (falkisch)",
+                "text": "50 bp oder ein Dot Plot mit mehreren weiteren Erhöhungen: Renditen und US-Dollar steigen, Tech-Aktien und Krypto geraten kurzfristig unter Druck."
+              },
+              {
+                "label": "Kühler (taubenhaft)",
+                "text": "25 bp und das Signal einer baldigen Pause: Renditen geben nach, Aktien, Gold und Krypto erhalten Rückenwind."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq und Krypto",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "US-Dollar",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Aktien und Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Pausensignal"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "23:00",
+            "time_note": "Telefonkonferenz; die Zahlen erscheinen nach US-Börsenschluss",
+            "category": "Earnings",
+            "region": "ADBE",
+            "title": "Adobe: Zahlen zum 4. Quartal GJ26",
+            "consensus": "Gewinn je Aktie 6,33 USD, Umsatz 6,83 Mrd. USD (eigene Prognose 6,30–6,35 USD je Aktie).",
+            "why": "Zeigt, ob KI-Konkurrenz das Softwaregeschäft belastet; der Kurs liegt rund 38 % unter dem 52-Wochen-Hoch.",
+            "odds": [
+              {
+                "label": "Adobe schlägt EPS-Schwelle 6,46 USD",
+                "pct": 38.5,
+                "url": "https://polymarket.com/event/adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Adobe: Ankündigung der Zahlen",
+                "site": "Business Wire",
+                "url": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026"
+              }
+            ],
+            "id": "adbe",
+            "top": true,
+            "status": "bestätigt",
+            "scenarios": [
+              {
+                "label": "Übertrifft",
+                "text": "KI-Umsatz über den angekündigten 21,7 Mrd. USD und starker Ausblick auf 2027: Chip- und KI-Werte erholen sich, der Nasdaq erhält Rückenwind."
+              },
+              {
+                "label": "Enttäuscht",
+                "text": "KI-Umsatz knapp, Margen unter Druck oder Sorgen über Finanzierungsstrukturen: Die KI-Verkaufswelle der letzten Wochen kann sich fortsetzen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "KI-Chipwerte (AVGO, NVDA)",
+                "horizon": "kurzfristig",
+                "when": "bei starkem Ausblick"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei schwachem Ausblick"
+              }
+            ]
+          },
+          {
+            "time": "23:00",
+            "time_note": "Telefonkonferenz; die Zahlen erscheinen nach US-Börsenschluss",
+            "category": "Earnings",
+            "region": "AVGO",
+            "title": "Broadcom: Zahlen zum 4. Quartal GJ26",
+            "consensus": "Gewinn je Aktie 3,83 USD (non-GAAP), Umsatz 34,90 Mrd. USD; KI-Chip-Umsatz laut Firmenausblick rund 21,7 Mrd. USD.",
+            "why": "Wichtigster Gradmesser für die Nachfrage nach KI-Beschleunigern ausserhalb von Nvidia. Ausblick, Margen und Finanzierungsfragen entscheiden über die Richtung der KI-Werte.",
+            "odds": [
+              {
+                "label": "Broadcom schlägt EPS-Schwelle 3,89 USD",
+                "pct": 51,
+                "url": "https://polymarket.com/event/avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Broadcom: Ankündigung der Zahlen",
+                "site": "Broadcom IR",
+                "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+              }
+            ],
+            "id": "avgo",
+            "top": true,
+            "status": "bestätigt",
+            "scenarios": [
+              {
+                "label": "Übertrifft",
+                "text": "KI-Umsatz über den angekündigten 21,7 Mrd. USD und starker Ausblick auf 2027: Chip- und KI-Werte erholen sich, der Nasdaq erhält Rückenwind."
+              },
+              {
+                "label": "Enttäuscht",
+                "text": "KI-Umsatz knapp, Margen unter Druck oder Sorgen über Finanzierungsstrukturen: Die KI-Verkaufswelle der letzten Wochen kann sich fortsetzen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "KI-Chipwerte (AVGO, NVDA)",
+                "horizon": "kurzfristig",
+                "when": "bei starkem Ausblick"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei schwachem Ausblick"
+              }
+            ]
+          },
+          {
+            "id": "nvda-10q",
+            "time": "23:30",
+            "time_note": "laut @KobeissiLetter bis 17:30 Uhr ET fällig; Frist aus der SEC-Meldung nicht genannt",
+            "category": "Earnings",
+            "region": "NVDA",
+            "title": "Nvidia: verspäteter 10-Q-Bericht (Quartal bis 25. Okt.)",
+            "status": "zu bestätigen",
+            "consensus": "Nvidia hat am 4. Dez. per Formular 12b-25 Verspätung gemeldet und will den Bericht innerhalb der Nachfrist (fünf Kalendertage) einreichen. Laut Semafor (7. Dez.) rechnet das Finanzteam damit, den Bericht am Mittwoch fertigzustellen; einige Verwaltungsräte möchten sich laut Bericht mehr Zeit lassen, um Fragen zur Finanzberichterstattung und zu den Kontrollen zu klären.",
+            "why": "Der Bericht enthält Angaben zu den «wesentlichen Schwächen» der internen Kontrolle, zum Exportkontroll-Review in Taiwan und zu möglichen Konsequenzen der Ermittlungen.",
+            "sources": [
+              {
+                "title": "SEC: Nvidia Form 12b-25 vom 4. Dez. 2026",
+                "site": "SEC",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+              },
+              {
+                "title": "Post von @KobeissiLetter: Wichtige Termine der Woche",
+                "site": "X",
+                "url": "https://x.com/KobeissiLetter/status/2129585864682459393"
+              },
+              {
+                "title": "Semafor: Nvidia races to meet earnings report deadline as directors mull further delay",
+                "site": "Semafor",
+                "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"
+              }
+            ],
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "note": "",
+        "events": [
+          {
+            "time": "09:30",
+            "category": "Notenbank",
+            "region": "Schweiz",
+            "title": "SNB: Zinsentscheid (Medienkonferenz 10:00 Uhr)",
+            "consensus": "Beibehaltung des Leitzinses bei 0,0 %: Alle drei von FinChiefs ausgewerteten Research-Häuser erwarten Halten; Bloomberg Economics erwartet die erste Erhöhung im Juni 2027. Die Novemberinflation lag bei 1,4 % (Konsens 1,4 %), die Kerninflation bei 0,6 %.",
+            "why": "Nach dem Inflationssprung im Oktober (1,5 %) wurde eine Erhöhung früher eingepreist. SNB-Vize Martin sprach von besonderer Aufmerksamkeit für Zweitrundeneffekte. Wichtig sind die neue bedingte Inflationsprognose und die Wortwahl zum Franken. Für Schweizer Anleger zählt vor allem der Franken (EUR/CHF), für Exporteure im SMI die Währungsstärke.",
+            "odds": [
+              {
+                "label": "SNB: keine Änderung",
+                "pct": 88.25,
+                "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              },
+              {
+                "label": "SNB erhöht um 25 bp",
+                "pct": 11.8,
+                "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "SNB: Terminkalender (10.12.2026, 09:30 und 10:00)",
+                "site": "snb.ch",
+                "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
+              },
+              {
+                "title": "Bloomberg via swissinfo: Schweizer Inflation November",
+                "site": "swissinfo",
+                "url": "https://www.swissinfo.ch/eng/swiss-inflation-slows-for-the-first-time-in-four-months/92472579"
+              },
+              {
+                "title": "FinChiefs: SNB-Vorschau Dezember 2026",
+                "site": "FinChiefs",
+                "url": "https://finchiefs.com/central-banks/swiss-national-bank/meetings/2026-12-10"
+              }
+            ],
+            "id": "snb",
+            "top": true,
+            "status": "bestätigt",
+            "scenarios": [
+              {
+                "label": "Heisser (falkisch)",
+                "text": "Erhöhung oder offene Tür für 2027 und höhere Inflationsprognose: Der Franken legt zu, exportlastige SMI-Titel geraten unter Druck."
+              },
+              {
+                "label": "Kühler (taubenhaft)",
+                "text": "Halten mit unveränderter Sprache und Interventionsbereitschaft: Der Franken bleibt schwächer, kaum Reaktion am Aktienmarkt."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Schweizer Franken",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "exportlastige SMI-Titel",
+                "horizon": "kurzfristig",
+                "when": "bei falkischer Überraschung"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Verbraucherpreise (CPI) November",
+            "consensus": "Die Prognosen gehen auseinander. Continuum Economics (20. Nov.): Kernrate +0,3 % zum Vormonat (0,28 % vor Rundung), Gesamtindex unverändert, Jahresrate 3,9 %, Kernrate 3,0 %. Prognosemärkte (Kalshi-Median, 2. Dez.): Gesamtindex −0,1 % zum Vormonat, Jahresrate 3,7 %, Kernrate +0,2 % beziehungsweise 2,9 %. Ökonomen erwarten laut NBC News (6. Dez.) +0,3 % zum Vormonat und rund 3,7 % zum Vorjahr; im Oktober lag der Vormonatswert bei +0,4 %, im September bei +0,6 %.",
+            "why": "Der Oktober fiel mit +0,4 % (Kern +0,3 %) stärker aus als erwartet und führte zu Wallers Aussage, bei einem Kernwert um 0,3 % sei ein halber Punkt denkbar. Zu beachten: Die Behörde BLS hat für den Oktober keine Jahresrate ausgewiesen, weil im Oktober 2025 wegen des Shutdowns keine Daten erhoben wurden. Die Jahresraten im November sind daher der erste vollständige Vergleich seit September.",
+            "odds": [
+              {
+                "label": "Jahresinflation genau 3,7 %",
+                "pct": 42.5,
+                "url": "https://polymarket.com/event/november-inflation-us-annual",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              },
+              {
+                "label": "Kern-CPI zum Vormonat genau 0,2 %",
+                "pct": 39,
+                "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              },
+              {
+                "label": "Kern-CPI zum Vormonat genau 0,3 %",
+                "pct": 36.5,
+                "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+                "as_of": "2026-12-08T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BLS: Termin Verbraucherpreise Nov. 2026",
+                "site": "bls.gov",
+                "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+              },
+              {
+                "title": "Continuum Economics: Vorschau CPI November",
+                "site": "Continuum Economics",
+                "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+              },
+              {
+                "title": "Kalshi: CPI-Prognosen November 2026",
+                "site": "Kalshi",
+                "url": "https://kalshi.com/economics/cpi-predictions"
+              }
+            ],
+            "id": "us-cpi",
+            "top": true,
+            "status": "bestätigt",
+            "scenarios": [
+              {
+                "label": "Heisser",
+                "text": "Kernrate 0,3 % oder mehr beziehungsweise Jahresrate ab 3,9 %: Spekulationen auf weitere Erhöhungen im Januar nehmen zu, Renditen und Dollar steigen, Aktien fallen."
+              },
+              {
+                "label": "Kühler",
+                "text": "Kernrate 0,2 % oder tiefer, Gesamtindex negativ (Benzin): Die Fed-Pause rückt näher, Aktien und Anleihen erholen sich."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 und Anleihen",
+                "horizon": "kurzfristig",
+                "when": "bei heisser Kernrate"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "US-Anleihen",
+                "horizon": "kurzfristig",
+                "when": "bei kühlerer Kernrate"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "time": "19:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Auktion 30-jähriger US-Staatsanleihen",
+            "consensus": "Volumen laut Treasury: 22 (Wiederöffnung) Mrd. Dollar; alle drei Auktionen (3, 10, 30 Jahre; zusammen 119 Mrd.) werden am 15. Dez. abgerechnet.",
+            "why": "Letzte der drei Auktionen der Woche; zeigt, wie viel Nachfrage es für lange Laufzeiten bei der Renditeschwelle um 5 % gibt.",
+            "sources": [
+              {
+                "title": "Helious: US-Kalender Woche 7. Dez.",
+                "site": "helious.io",
+                "url": "https://helious.io/calendar/2026-w50"
+              },
+              {
+                "title": "Treasury lines up $119 billion of 3-, 10- and 30-year debt sales (Wochenvorschau)",
+                "site": "FedPolicy.org",
+                "url": "https://fedpolicy.org/releases/2026-12-03/3-10-30-year-auctions-announced-dec-3-2026/"
+              }
+            ],
+            "id": "us-30y",
+            "top": false,
+            "status": "bestätigt",
+            "odds": [],
+            "scenarios": [],
+            "impact": [],
+            "time_note": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Keine marktbewegenden Termine bestätigt. US-Detailhandelsumsätze folgen erst am 16. Dezember.",
+        "events": []
+      },
+      {
+        "date": "2026-12-12",
+        "note": "",
+        "events": []
+      },
+      {
+        "date": "2026-12-13",
+        "note": "",
+        "events": []
+      }
+    ],
+    "footnote": "Es gibt keine US-Börsenfeiertage in dieser Woche. Grosse Börsengänge konnten nicht bestätigt werden."
+  },
+  "unlisted": false
+}
