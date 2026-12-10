@@ -812,7 +812,14 @@
           "text": "JUST IN: Stripe expands crypto stablecoin payouts to local bank accounts from 9 to 51 currencies."
         }
       ],
-      "extra_images": []
+      "extra_images": [],
+      "image": {
+        "alt": "Stripe weitet Stablecoin-Auszahlungen auf Bankkonten von 9 auf 51 Währungen aus",
+        "caption": "Bild von docs.stripe.com",
+        "source": "link_card",
+        "ratio": "1200/630",
+        "src": "assets/2026-12-10-morgen/stripe-stablecoin-auszahlungen-51-0.png"
+      }
     }
   ],
   "week_ahead": {
