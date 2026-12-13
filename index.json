@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T07:19:21+01:00",
+  "updated": "2026-12-13T07:45:38+01:00",
   "editions": [
     {
       "id": "2026-12-13-morgen",
@@ -8,7 +8,7 @@
       "slot": "morgen",
       "label": "Morgenausgabe",
       "published": "2026-12-13T07:00:00+01:00",
-      "count": 10,
+      "count": 11,
       "lead": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
       "deep_dive": {
         "headline": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
