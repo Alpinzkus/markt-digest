@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T07:20:17+01:00",
+  "updated": "2026-12-13T07:19:21+01:00",
   "editions": [
+    {
+      "id": "2026-12-13-morgen",
+      "date": "2026-12-13",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-13T07:00:00+01:00",
+      "count": 10,
+      "lead": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
+      "deep_dive": {
+        "headline": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
+        "source_name": "Oaktree Capital Management (Memo an Kunden)",
+        "source_type": "pdf"
+      },
+      "week": "7. – 13. Dezember 2026",
+      "week_review": true
+    },
     {
       "id": "2026-12-12-morgen",
       "date": "2026-12-12",
@@ -66,22 +82,6 @@
       "count": 10,
       "lead": "Fed vor zweiter Zinserhöhung: Trump verlangt eine «riesige» Senkung, die Märkte sehen über 94 % für plus 25 Basispunkte",
       "week": "7.–13. Dezember 2026"
-    },
-    {
-      "id": "2026-12-06-morgen",
-      "date": "2026-12-06",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-06T07:00:00+01:00",
-      "count": 11,
-      "lead": "Der Goldzyklus dreht: Das Ende der grössten Kreditblase rückt näher",
-      "deep_dive": {
-        "headline": "Der Goldzyklus dreht: Das Ende der grössten Kreditblase rückt näher",
-        "source_name": "Myrmikan Research",
-        "source_type": "pdf"
-      },
-      "week": "30. November – 6. Dezember 2026",
-      "week_review": true
     }
   ]
 }
