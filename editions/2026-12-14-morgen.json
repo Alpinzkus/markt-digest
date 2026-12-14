@@ -393,19 +393,31 @@
           "url": "https://www.investing.com/news/economic-indicators/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china-5084244"
         },
         {
+          "title": "EU urges tangible results in China trade talks",
+          "site": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/eu-chiefs-urge-tangible-results-on-trade-in-xi-talks-ahead-of-g20"
+        },
+        {
           "title": "FT-Zitat von @michaelxpettis",
           "site": "X",
           "url": "https://x.com/michaelxpettis/status/2132342216257609747"
         }
       ],
-      "image_missing_reason": "Textpost ohne Medien; Bild über die Reuters-Seite (og_url), falls abrufbar",
+      "image_missing_reason": "Textpost ohne Medien; Bild über die Straits-Times-Seite (og_url)",
       "tweets": [
         {
           "cite": "@michaelxpettis",
           "text": "FT: \"Chinese President Xi Jinping has warned EU leaders that efforts to “de-risk” the bloc’s economy should not mean “de-Sinicising” its trade.\"\n\nChina's increasingly aggressive stance towards the EU shows just how dependent Chinese growth has become on expanding its trade"
         }
       ],
-      "extra_images": []
+      "extra_images": [],
+      "image": {
+        "alt": "Xi warnt die EU vor «Entchinesierung» des Handels",
+        "caption": "Bild von www.straitstimes.com",
+        "source": "link_card",
+        "ratio": "1200/630",
+        "src": "assets/2026-12-14-morgen/xi-warnt-eu-0.jpg"
+      }
     },
     {
       "id": "softbank-openai-kredit",
