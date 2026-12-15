@@ -1,0 +1,1360 @@
+{
+  "schema": 1,
+  "id": "2026-12-15-morgen",
+  "date": "2026-12-15",
+  "slot": "morgen",
+  "published": "2026-12-15T07:00:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Dienstag, 15. Dezember 2026, 07:00 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "oracle-q2",
+    "cover_headline": "Oracle übertrifft die Erwartungen, der Cashflow sackt auf minus 24 Milliarden",
+    "teaser": "Oracle steigerte den Umsatz um 38 % und die Cloud-Infrastruktur um 146 %; zugleich fiel der freie Cashflow auf minus 24,4 Mrd. USD und der Auftragsbestand unter die Erwartungen. Wie der KI-Ausbau finanziert wird, zeigt auch der Bericht über Nvidias Zahlungsziele für Amazon und Meta."
+  },
+  "cover_lines": [
+    {
+      "item": "nvidia-zahlungsziele",
+      "text": "Nvidia lässt Amazon ein Jahr lang warten"
+    },
+    {
+      "item": "china-novemberdaten",
+      "text": "China: Konsum und Investitionen enttäuschen"
+    },
+    {
+      "item": "rba-gold-verkauf",
+      "text": "Australien verkauft erstmals seit 1997 Gold"
+    },
+    {
+      "item": "nationalrat-bilaterale-iii",
+      "text": "Nationalrat: Freizügigkeit entschärft"
+    },
+    {
+      "item": "vietnam-us-abkommen-abgeschlossen",
+      "text": "Vietnam und USA: Abkommen steht"
+    }
+  ],
+  "items": [
+    {
+      "id": "rba-gold-verkauf",
+      "section": "makro",
+      "headline": "Australiens Notenbank verkauft 36 Tonnen Gold – erster Eingriff in ihre Goldreserve seit 1997",
+      "abstract": "Die RBA hat seit September 36 Tonnen Gold zu durchschnittlich 4140 USD je Unze verkauft (Erlös 7,2 Mrd. AUD, in Fremdwährung gehalten); ihre Bestände lagen seit 1997 unverändert bei 80 Tonnen, neu gilt ein Zielanteil von 10 % der ungesicherten Reserven. Das zählt, weil die RBA ihre Goldposition erstmals seit fast 30 Jahren ändert; sie begründet es mit dem gestiegenen Marktrisiko des teuer gewordenen Goldanteils und ausdrücklich nicht mit einer Preisansicht.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Gold",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "Reuters, über VnExpress International; Rede von RBA-Vizegouverneur Christopher Kent",
+      "sources": [
+        {
+          "title": "Australia's central bank sells 36 tons of gold reserves for foreign currency (Reuters via VnExpress)",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/economy/australia-s-central-bank-sells-36-tons-of-gold-reserves-for-foreign-currency-5156228.html"
+        },
+        {
+          "title": "RBA sells about 36 tonnes of Gold, nearly half of its reserves",
+          "site": "FXStreet",
+          "url": "https://www.fxstreet.com/NEWS/rba-sells-about-36-tonnes-of-gold-nearly-half-of-its-reserves-202612142333"
+        },
+        {
+          "title": "Australia's central bank sells nearly half its gold reserves in first sale since 1997",
+          "site": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Australiens Notenbank verkauft 36 Tonnen Gold – erster Eingriff in ihre Goldreserve seit 1997",
+        "caption": "Bild von e.vnexpress.net",
+        "source": "link_card",
+        "ratio": "680/408",
+        "src": "assets/2026-12-15-morgen/rba-gold-verkauf-0.webp"
+      }
+    },
+    {
+      "id": "oracle-q2",
+      "section": "aktien",
+      "headline": "Oracle schlägt die Erwartungen – doch der freie Cashflow sackt auf minus 24,4 Milliarden Dollar",
+      "abstract": "Der Umsatz stieg um 38 % auf 22,1 Mrd. USD (Konsens laut LSEG 21,3 Mrd.), der bereinigte Gewinn je Aktie lag bei 2,04 USD (erwartet 1,89 USD), die Cloud-Infrastruktur wuchs um 146 % auf 10,0 Mrd. USD; die Aktie legte nachbörslich um rund 3 bis 6 % zu. Das zählt als Gradmesser für den KI-Ausbau: Die Investitionen betrugen 30,8 Mrd. USD (erwartet 20,2 Mrd.), und der Auftragsbestand fiel gegenüber dem Vorquartal um 4 % auf 638 Mrd. USD (Konsens 692 Mrd.). Im bereinigten Gewinn steckt laut CNBC ein Vorsteuergewinn von 2,7 Mrd. USD aus dem Ampere-Verkauf.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "KI-Infrastrukturwerte",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Oracle-Kreditqualität und Anleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "TheStalwart",
+      "byline": "Joe Weisenthal (@TheStalwart), Zahlen auch von The Kobeissi Letter (@KobeissiLetter); Oracle-Mitteilung, CNBC, Yahoo Finance",
+      "sources": [
+        {
+          "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+          "site": "Oracle",
+          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+        },
+        {
+          "title": "Oracle (ORCL) Q2 earnings report 2027",
+          "site": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "title": "Oracle beats on earnings and revenue",
+          "site": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+        },
+        {
+          "title": "Zahlen von @TheStalwart",
+          "site": "X",
+          "url": "https://x.com/TheStalwart/status/2132583293170364827"
+        },
+        {
+          "title": "Post von @KobeissiLetter (via)",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2132583383171805584"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@TheStalwart",
+          "text": "$ORCL +4.4% after hours\n\n*ORACLE 2Q ADJ. REV. $22.09B, EST. $21.31B\n\n*ORACLE 2Q CLOUD INFRASTRUCTURE REV. (IAAS) $10.04B, EST. $9.06B\n\n*ORACLE REAFFIRMS THE MEDIUM-TERM OUTLOOK"
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings.\n\nThe company posted an +80% jump in cloud revenue."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Kursverlauf der Oracle-Aktie mit einer langen grünen Kerze nach den Zahlen",
+          "caption": "Chart aus dem Post von @KobeissiLetter",
+          "ratio": "1206/1734",
+          "src": "assets/2026-12-15-morgen/oracle-q2-1.jpg"
+        }
+      ],
+      "image": {
+        "alt": "Oracle schlägt die Erwartungen – doch der freie Cashflow sackt auf minus 24,4 Milliarden Dollar",
+        "caption": "Bild von finance.yahoo.com",
+        "source": "link_card",
+        "ratio": "1200/800",
+        "src": "assets/2026-12-15-morgen/oracle-q2-0.jpg"
+      }
+    },
+    {
+      "id": "nvidia-zahlungsziele",
+      "section": "tech",
+      "headline": "Nvidia gibt Amazon bis zu 364 Tage und Meta 90 Tage Zeit, KI-Chips zu bezahlen",
+      "abstract": "Laut Financial Times (von Reuters nicht unabhängig bestätigt) gewährte Nvidia Amazon für Chips im Wert von zig Milliarden Dollar 364 Tage Zahlungsziel, Meta 90 Tage; der Umsatz darf trotzdem 2026 gebucht werden. Zwischen Ende Januar und Ende Oktober haben sich Nvidias Forderungen mehr als verdoppelt (Zahlungsdauer 64 statt 51 Tage). Das zählt, weil es zeigt, wie stark der KI-Ausbau vorfinanziert wird: Laut Reuters-Analyse steigen die Investitionen der fünf Grosskonzerne 2025 bis 2027 um rund 534 Mrd. USD, der operative Cashflow nur um rund 340 Mrd.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia (Qualität der Umsätze)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "KI-Infrastrukturwerte",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter) nach Financial Times; Reuters",
+      "sources": [
+        {
+          "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports (Reuters)",
+          "site": "Global Banking & Finance",
+          "url": "https://www.globalbankingandfinance.com/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports/"
+        },
+        {
+          "title": "Techmeme: Financial Times – Nvidia gave Amazon 364 days to pay for chip deliveries",
+          "site": "Techmeme",
+          "url": "https://www.techmeme.com/261215/p2"
+        },
+        {
+          "title": "Post von @KobeissiLetter (via)",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2132706969311973501"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT.\n\nIn a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.\n\nBoth agreements allow Nvidia to recognize revenue in 2026"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "Nvidia gibt Amazon bis zu 364 Tage und Meta 90 Tage Zeit, KI-Chips zu bezahlen",
+        "caption": "Bild von www.globalbankingandfinance.com",
+        "source": "link_card",
+        "ratio": "1200/630",
+        "src": "assets/2026-12-15-morgen/nvidia-zahlungsziele-0.jpg"
+      }
+    },
+    {
+      "id": "deepseek-huawei-training",
+      "section": "tech",
+      "headline": "DeepSeek trainiert sein neues Flash-Modell gemeinsam auf Nvidia- und Huawei-Ascend-Chips",
+      "abstract": "Laut DeepSeek-Mitteilung wurde V4.1-Flash-1214 «jointly trained» auf Nvidia-GPUs und Huawei Ascend 950DT; offen bleibt, welche Nvidia-Chips, in welchem Anteil und in welcher Trainingsphase (The Register). Nach Caixin ist es das erste DeepSeek-Modell, bei dem inländische Rechenleistung ausdrücklich im Training mitläuft. Das zählt, weil Peking Chinas KI-Labore zum Abschied von westlichen GPUs drängt; ein reiner Huawei-Test von V5 bleibt vorerst ein Gerücht.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Huawei und Chinas inländische KI-Chip-Lieferkette",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nvidias China-Geschäft",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "Kyle Chan (@kyleichan); The Register, Caixin",
+      "sources": [
+        {
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "site": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510"
+        },
+        {
+          "title": "DeepSeek更新Flash模型 训练算力由英伟达和华为昇腾芯片联合提供",
+          "site": "Caixin",
+          "url": "https://www.caixin.com/2026-12-15/102515490.html"
+        },
+        {
+          "title": "Post von @kyleichan",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2132686814200914021"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "DeepSeek says their latest Flash model was “jointly trained” on both Nvidia and Huawei Ascend 950DT chips.\n\nThis would be a step towards the rumor that DeepSeek V5 will be pre-trained on Huawei chips."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Screenshot der DeepSeek-API-Dokumentation: «DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs»",
+        "caption": "Screenshot aus dem Post von @kyleichan",
+        "ratio": "1320/979",
+        "src": "assets/2026-12-15-morgen/deepseek-huawei-training-0.jpg"
+      }
+    },
+    {
+      "id": "ttf-unter-70",
+      "section": "europa",
+      "headline": "Europäisches Erdgas fällt erstmals seit Ende September unter 70 Euro je Megawattstunde",
+      "abstract": "Der Preis am niederländischen TTF-Hub liegt laut Javier Blas rund 33 % unter dem Hoch von Ende Oktober; als Gründe nennt Handelsblatt (dpa) Importe aus den USA, mildes Wetter und gedämpfte Nachfrage in Asien. Das zählt für Europas Industrie und die Inflation, ist aber laut Handelsblatt noch keine Entwarnung am Gasmarkt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Energieintensive europäische Industrie",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "TTF-Gaspreis",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "Javier Blas (@JavierBlas); Handelsblatt (dpa)",
+      "sources": [
+        {
+          "title": "Energie: Preis für europäisches Erdgas fällt erstmals seit September unter 70 Euro",
+          "site": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html"
+        },
+        {
+          "title": "Post von @JavierBlas",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2132538159355576369"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "European benchmark natural gas prices have fallen below €70 per MWh for the first time since the 2026-27 heating season started. The TTF benchmark is down about 33% from its peak in late October."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "Europäisches Erdgas fällt erstmals seit Ende September unter 70 Euro je Megawattstunde",
+        "caption": "Bild von www.handelsblatt.com",
+        "source": "link_card",
+        "ratio": "5568/3132",
+        "src": "assets/2026-12-15-morgen/ttf-unter-70-0.jpg"
+      }
+    },
+    {
+      "id": "china-novemberdaten",
+      "section": "asien",
+      "headline": "China: Industrie, Konsum und Investitionen verfehlen im November die Erwartungen",
+      "abstract": "Die Industrieproduktion wuchs um 4,6 % (Reuters-Konsens 5,0 %, Oktober 4,8 %), die Detailhandelsumsätze um 0,5 % (erwartet 0,7 %), die Anlageinvestitionen sanken von Januar bis November um 8,9 % (erwartet minus 8,3 %; laut CNBC der stärkste Rückgang seit April 2020). Das zählt, weil Chinas Wachstum zunehmend am Export hängt: Die Binnennachfrage bleibt schwach, die Privatinvestitionen fielen laut Reuters um 12,1 %, und ein Funktionär der Zentralen Kommission für Finanz- und Wirtschaftsfragen warnte laut Bloomberg am Montagabend vor einem «inertial decline» (anhaltender Abschwung).",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "China-Konsumwerte und Industriemetalle",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Chinesische Staatsanleihen (Stimulus-Erwartung)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin) und Michael Pettis (@michaelxpettis); Reuters, CNBC, China Daily",
+      "sources": [
+        {
+          "title": "China's factory output slows in November, retail sales pick up slightly (Reuters)",
+          "site": "Yahoo Finance Canada",
+          "url": "https://ca.finance.yahoo.com/news/chinas-factory-output-slows-november-021111122.html"
+        },
+        {
+          "title": "China's economy shows continued weakness in November",
+          "site": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        },
+        {
+          "title": "China Retail Sales Growth Edges Up but Misses Forecasts",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-15/china-retail-sales-growth-edges-up-but-misses-forecasts-102515557.html"
+        },
+        {
+          "title": "China's retail sales of goods, services up 2.5% in first 11 months",
+          "site": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b209fd1e4b03ebf851a24c2.html"
+        },
+        {
+          "title": "Post von @caixin",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2132706525848474010"
+        },
+        {
+          "title": "Post von @michaelxpettis (via)",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2132702111360250300"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China’s retail sales rose 0.5% in November, slightly faster than in October but below market expectations, National Bureau of Statistics data showed Tuesday."
+        },
+        {
+          "cite": "@michaelxpettis",
+          "text": "1/2\nNo one was expecting much, but today's data release nonetheless came in worse than expected. Even with surging debt and subsidies, industrial output in China was up a disappointing 4.6% in November, and up 5.2% for the first eleven months of 2026."
+        },
+        {
+          "cite": "@michaelxpettis",
+          "text": "Bloomberg: \"signs of growing unease about the cooling momentum in the economy are becoming apparent in Beijing. The state-run Xinhua News Agency on late Monday cited an official from the Central Financial and Economic Affairs Commission as warning against the economy’s “inertial decline” — or continued slowdown — and urged the government to keep growth at a reasonable rate.\""
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Liniengrafik: Wachstum der chinesischen Detailhandelsumsätze zum Vorjahr, November 2026 bei 0,5 %",
+        "caption": "Grafik aus dem Post von @caixin",
+        "ratio": "1170/778",
+        "src": "assets/2026-12-15-morgen/china-novemberdaten-0.jpg"
+      }
+    },
+    {
+      "id": "china-verbrauchsteuer-einzelhandel",
+      "section": "asien",
+      "headline": "China verlagert die Verbrauchsteuer auf Autos und weitere Waren ab 2027 auf die Einzelhandelsstufe",
+      "abstract": "Ab dem 1. Januar 2027 wird die Verbrauchsteuer auf Autos, Motorräder, Yachten sowie Schmuck und Edelsteine nicht mehr bei Produktion oder Import, sondern im Einzelhandel erhoben; die meisten Autosteuersätze bleiben unverändert, die Einnahmen verbleiben vorerst beim Zentralstaat. Das zählt, weil die Reform langfristig den Lokalregierungen mehr Einnahmen und Anreize zur Konsumförderung geben soll – die Verteilung ist laut Caixin aber noch nicht geregelt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Chinas Lokalregierungsfinanzen und Konsum",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin); Michael Pettis (@michaelxpettis) zitiert Caixin",
+      "sources": [
+        {
+          "title": "China to Shift Consumption Taxes on Cars and Other Goods to Retail",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-14/china-to-shift-consumption-taxes-on-cars-and-other-goods-to-retail-102515429.html"
+        },
+        {
+          "title": "Post von @caixin",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2132486901508825151"
+        },
+        {
+          "title": "Zitat von @michaelxpettis (via)",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2132694023265722487"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China will move consumption taxes on cars and several other goods to retail sales. Most car rates will stay unchanged, and revenue will remain with the central government until authorities settle arrangements for transfers to local governments"
+        },
+        {
+          "cite": "@michaelxpettis",
+          "text": "1/4\nCaixin: \"China will shift consumption taxes from production or import to retail sales. The overhaul advances a reform intended eventually to give local governments more revenue and stronger incentives to encourage consumption.\""
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "China verlagert die Verbrauchsteuer auf Autos und weitere Waren ab 2027 auf die Einzelhandelsstufe",
+        "caption": "Bild von www.caixinglobal.com",
+        "source": "link_card",
+        "ratio": "560/373",
+        "src": "assets/2026-12-15-morgen/china-verbrauchsteuer-einzelhandel-0.jpg"
+      }
+    },
+    {
+      "id": "usa-indien-handelsabkommen",
+      "section": "asien",
+      "headline": "USA und Indien schliessen Interims-Handelsabkommen: 500 Milliarden Dollar US-Käufe, 17 % Zoll",
+      "abstract": "Trump und Modi gaben am G20-Gipfel den «substantiellen Abschluss» eines Interimsabkommens bekannt; Indien will laut US-Handelsbeauftragtem Greer Zölle auf alle US-Industriegüter und viele Agrargüter abschaffen oder senken und über fünf Jahre für 500 Mrd. USD US-Energie, Flugzeuge, Technik und Kohle kaufen. Laut Indian Express gilt für berechtigte indische Waren ein US-Zoll von 17 %, rund 1850 Produktkategorien (Exporte von etwa 16 Mrd. USD) sind ausgenommen. Das zählt, weil es nach Vietnam das zweite asiatische Abkommen ist, das Washington am Montag am Gipfel abschloss.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Indische Exporteure (Textil, Schmuck, Pharma)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Energie- und Flugzeugexporteure",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "WatcherGuru (@WatcherGuru); US-Handelsbeauftragter (USTR), indische Regierung (PIB), Nikkei Asia, Indian Express",
+      "sources": [
+        {
+          "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+          "site": "USTR",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+        },
+        {
+          "title": "India–United States Interim Bilateral Trade Agreement",
+          "site": "Press Information Bureau (Indien)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&lang=1&reg=3"
+        },
+        {
+          "title": "India-US interim trade deal targets $500 billion by 2030: What does New Delhi gain?",
+          "site": "The Indian Express",
+          "url": "https://indianexpress.com/article/world/us-india-trade-deal-signed-modi-trump-17-percent-tariff-who-benefits-framers-workers-11005844/"
+        },
+        {
+          "title": "US signs trade deals with Vietnam and India at G20 in Miami",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami"
+        },
+        {
+          "title": "Post von @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2132588507516506322"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇺🇸🇮🇳 US and India officially sign trade deal."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Flagge der USA, Bild aus dem Post",
+          "caption": "Bild aus dem Post von @WatcherGuru",
+          "ratio": "1120/1388",
+          "src": "assets/2026-12-15-morgen/usa-indien-handelsabkommen-1.jpg"
+        },
+        {
+          "alt": "Zweites Bild aus dem Post von @WatcherGuru zum Handelsabkommen USA–Indien",
+          "caption": "Bild aus dem Post von @WatcherGuru",
+          "ratio": "545/667",
+          "src": "assets/2026-12-15-morgen/usa-indien-handelsabkommen-2.jpg"
+        }
+      ],
+      "image": {
+        "alt": "USA und Indien schliessen Interims-Handelsabkommen: 500 Milliarden Dollar US-Käufe, 17 % Zoll",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-15-morgen/usa-indien-handelsabkommen-0.jpg"
+      }
+    },
+    {
+      "id": "nationalrat-bilaterale-iii",
+      "section": "schweiz",
+      "headline": "Nationalrat entschärft bei den EU-Verträgen die Begrenzungen der Personenfreizügigkeit",
+      "abstract": "In der Nacht auf Dienstag (bis 1.23 Uhr) stimmte der Nationalrat mit 116 zu 76 Stimmen gegen die vom Ständerat beschlossene Pflicht zum Strafregisterauszug für zuziehende EU-Bürger und folgte beim neuen Daueraufenthaltsrecht weitgehend dem Bundesrat. Das zählt, weil die schärferen Ständeratsbeschlüsse laut Bundesrat und EU-Kommission dem Freizügigkeitsabkommen widersprachen; der Nationalrat will das Paket noch in der laufenden Wintersession abschliessen und berät heute den vierten Teil (Land- und Luftverkehr, Kohäsionszahlungen).",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Schweizer Exportindustrie (stabiler EU-Marktzugang)",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "NZZSchweiz",
+      "byline": "NZZ (Niklaus Nuspliger, @NZZSchweiz)",
+      "sources": [
+        {
+          "title": "Verträge Schweiz – EU im Parlament: das Wichtigste zu den Bilateralen III",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/schweiz/im-nationalrat-geht-die-mammutdebatte-ueber-die-eu-vertraege-in-die-entscheidende-phase-ld.10092003"
+        },
+        {
+          "title": "Nationalrat nimmt Marathondebatte über Bilaterale III auf",
+          "site": "Parlament.ch",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261207172708122194158159026_bsd138.aspx"
+        },
+        {
+          "title": "Post von @NZZSchweiz",
+          "site": "X",
+          "url": "https://x.com/NZZSchweiz/status/2132704013149757832"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NZZSchweiz",
+          "text": "Bis 1 Uhr 23 in der Nacht auf Dienstag hat die grosse Kammer die Abkommen mit Brüssel diskutiert. Ein Überblick über die wichtigsten Fragen und Entscheidungen."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "Nationalrat entschärft bei den EU-Verträgen die Begrenzungen der Personenfreizügigkeit",
+        "caption": "Bild von www.nzz.ch",
+        "source": "link_card",
+        "ratio": "1200/675",
+        "src": "assets/2026-12-15-morgen/nationalrat-bilaterale-iii-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-us-abkommen-abgeschlossen",
+      "section": "vietnam",
+      "headline": "Vietnam und die USA schliessen ihre Handelsverhandlungen nach 20 Monaten ab",
+      "abstract": "To Lam und Trump unterzeichneten am 14. Dezember in Doral eine gemeinsame Erklärung zum Abschluss der Verhandlungen über das «Reciprocal, Fair, and Balanced Trade Agreement»; Zollsätze und der Zeitplan für Unterzeichnung und Inkrafttreten sind laut Handelsministerium noch nicht veröffentlicht. Nikkei zufolge senken die USA die Zölle im Gegenzug für Flugzeugkäufe und Investitionszusagen. Das zählt, weil die USA Vietnams grösster Exportmarkt sind (Handel 200,4 Mrd. USD, plus 28,7 %) und das Abkommen die Basis für einen niedrigeren Satz als die bis zu 35 % aus der Section-301-Voruntersuchung bilden soll.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Vietnamesische Exportwerte (Elektronik, Textil)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Flugzeugbauer",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress International (Phuong Dung); Nikkei Asia",
+      "sources": [
+        {
+          "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
+        },
+        {
+          "title": "US President Donald Trump calls trade agreement with Vietnam 'gold standard'",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-calls-trade-agreement-with-vietnam-gold-standard-5156259.html"
+        },
+        {
+          "title": "US signs trade deals with Vietnam and India at G20 in Miami",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Vietnam und die USA schliessen ihre Handelsverhandlungen nach 20 Monaten ab",
+        "caption": "Bild von e.vnexpress.net",
+        "source": "link_card",
+        "ratio": "680/408",
+        "src": "assets/2026-12-15-morgen/vietnam-us-abkommen-abgeschlossen-0.jpg"
+      }
+    },
+    {
+      "id": "aeon-vietnam-vier-milliarden",
+      "section": "vietnam",
+      "headline": "Aeon will seine Investitionen in Vietnam bis 2030 auf 4 Milliarden Dollar verdoppeln",
+      "abstract": "Japans grösster Detailhändler, der bisher 2 Mrd. USD in Vietnam investiert hat, will laut seinem am Montag vorgestellten Fünfjahresplan rund 60 % seiner Regionalinvestitionen in das Land lenken und besonders in kleineren Städten Einkaufszentren sowie Lieferketten ausbauen. Das zählt als FDI-Signal für den Binnenmarkt: 90 % des Sortiments stammen aus Vietnam, und das Eigenmarkengeschäft mit vietnamesischen Produkten soll bis 2030 vervierfacht werden.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Vietnamesischer Einzelhandel und Gewerbeimmobilien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress International",
+      "sources": [
+        {
+          "title": "Japan's largest retailer Aeon set to double Vietnam investment to $4B",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Aeon will seine Investitionen in Vietnam bis 2030 auf 4 Milliarden Dollar verdoppeln",
+        "caption": "Bild von e.vnexpress.net",
+        "source": "link_card",
+        "ratio": "680/408",
+        "src": "assets/2026-12-15-morgen/aeon-vietnam-vier-milliarden-0.jpg"
+      }
+    },
+    {
+      "id": "cftc-roundtable-24-7",
+      "section": "krypto",
+      "headline": "CFTC berät heute Abend über 24/7-Handel und Tokenisierung von Derivaten",
+      "abstract": "Die US-Derivateaufsicht lädt von 19.00 bis 22.00 Uhr (Zürich) zu einem öffentlichen Roundtable über Nacht- und Wochenendhandel, Tokenisierung, Margin und operative Bereitschaft; Teilnehmer sind unter anderem Kalshi, Robinhood, Jump Trading, Tradeweb und Trafigura. Das zählt als Weichenstellung für Handelszeiten und Krypto-nahe Derivate; der Roundtable dient dem Anhören der Branche, Beschlüsse sind nicht angekündigt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Tokenisierungs- und Krypto-Börseninfrastruktur",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "WatcherGuru (@WatcherGuru); CFTC",
+      "sources": [
+        {
+          "title": "CFTC Announces Agenda for December Roundtable on 24/7 Trading",
+          "site": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9327-26"
+        },
+        {
+          "title": "CFTC Announces 24/7 Trading Roundtable Participants",
+          "site": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26"
+        },
+        {
+          "title": "Roundtable-Agenda 15. Dezember 2026 (PDF)",
+          "site": "CFTC",
+          "url": "https://www.cftc.gov/media/14941/RoundtablePublicFacing_Agenda121526/download"
+        },
+        {
+          "title": "Post von @WatcherGuru",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2132557299936108849"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇺🇸 CFTC to meet tomorrow to discuss tokenization and moving US derivatives markets to 24/7 trading."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "alt": "CFTC berät heute Abend über 24/7-Handel und Tokenisierung von Derivaten",
+        "caption": "Bild von www.cftc.gov",
+        "source": "link_card",
+        "ratio": "324/324",
+        "src": "assets/2026-12-15-morgen/cftc-roundtable-24-7-0.png"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "14.–20. Dezember 2026",
+    "as_of": "2026-12-15T07:00:00+01:00",
+    "intro": "Die Woche gehört den Notenbanken und dem G20-Gipfel: Am Montag hat Oracle die Erwartungen übertroffen, und in Miami wurden Handelsabkommen mit Indien und Vietnam abgeschlossen; Dienstagabend folgt das Trump–Xi-Abendessen. Die Bank of England und die EZB entscheiden am Donnerstag, die Bank of Japan am Freitagmorgen, Micron liefert am Donnerstag nach US-Börsenschluss. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-14",
+        "note": "G20-Gipfel in Miami (Abkommen mit Indien und Vietnam), Oracle nach US-Börsenschluss, OPEC-Monatsbericht.",
+        "events": [
+          {
+            "id": "g20-miami",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "USA",
+            "title": "G20-Gipfel in Doral bei Miami (14.–15. Dezember)",
+            "why": "Am Montag wurden am Gipfel die Abkommen mit Indien und Vietnam abgeschlossen (laut Nikkei im Gegenzug für Flugzeugkäufe und Investitionszusagen). Dienstag folgt das Abendessen mit Xi, bei dem laut Weissem Haus keine Ankündigungen erwartet werden. Die Zollwaffenruhe mit China läuft am 10. Januar 2027 aus, am selben Tag soll Peking breitere Exportbeschränkungen für Seltene Erden einführen.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "G20 summit, United States, 14–15 December 2026",
+                "site": "Europäischer Rat",
+                "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+              },
+              {
+                "title": "Trump expected to sign Vietnam trade deal, meet Xi at G20 summit",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+              },
+              {
+                "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+                "site": "Anadolu",
+                "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+              },
+              {
+                "title": "US signs trade deals with Vietnam and India at G20 in Miami",
+                "site": "Nikkei Asia",
+                "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami"
+              }
+            ],
+            "top": true,
+            "consensus": "Laut hochrangigen US-Vertretern (12. Dezember, via CNBC und Anadolu) gibt es «keinen Grund», die Waffenruhe nicht zu verlängern, solange China weiter Agrarprodukte kauft und Rohstoffe liefert; Peking hat eine Verlängerung noch nicht bestätigt.",
+            "scenarios": [
+              {
+                "label": "Stabilisierung",
+                "text": "Beide Seiten signalisieren eine Verlängerung der Waffenruhe oder Fortschritte bei Seltenen Erden: Risikoanlagen, Chip- und Autowerte gewinnen."
+              },
+              {
+                "label": "Keine Ankündigung",
+                "text": "Wie vom Weissen Haus erwartet bleibt es beim Austausch; der Termin 10. Januar bleibt ein Schwebezustand."
+              },
+              {
+                "label": "Eskalation",
+                "text": "Streit um Exportkontrollen oder Seltene Erden: Chip- und Autowerte sowie Yuan geraten unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Chip- und Autowerte",
+                "horizon": "kurzfristig",
+                "when": "bei Verlängerung der Waffenruhe"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Chip- und Autowerte",
+                "horizon": "kurzfristig",
+                "when": "bei Eskalation"
+              }
+            ],
+            "time_note": "Montag unterzeichnet bzw. abgeschlossen: Handelsabkommen USA–Indien (Interimsabkommen) und Abschluss der Verhandlungen USA–Vietnam; Gipfel endet Dienstag.",
+            "odds": []
+          },
+          {
+            "id": "opec-momr",
+            "time": "ganztägig",
+            "category": "Daten",
+            "region": "OPEC",
+            "title": "OPEC-Monatsbericht Dezember",
+            "why": "Der Bericht enthält die Nachfrage- und Angebotsprognosen der OPEC für den Ölmarkt.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "OPEC Calendar of Meetings and Reports",
+                "site": "Trading Economics",
+                "url": "https://tradingeconomics.com/opec/calendar"
+              },
+              {
+                "title": "Opec cuts 2026 demand forecast, sees big 2027 rebound",
+                "site": "Argus Media",
+                "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916653-opec-cuts-2026-demand-forecast-sees-big-2027-rebound"
+              }
+            ],
+            "time_note": "Veröffentlicht am 14. Dezember",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Nachfragewachstum 2026 auf rund 120 000 Barrel pro Tag gesenkt (Vormonat 180 000), 2027 unverändert rund 2,55–2,6 Mio. Barrel pro Tag; Angebotsprognose ausserhalb der OPEC+ unverändert.",
+              "vs": "zweite Senkung in Folge für 2026; IEA und US-Behörde EIA erwarten für 2026 einen Rückgang um 2,7 bzw. 2,3 Mio. Barrel pro Tag (laut Argus)",
+              "sources": [
+                {
+                  "title": "Opec cuts 2026 demand forecast, sees big 2027 rebound",
+                  "site": "Argus Media",
+                  "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916653-opec-cuts-2026-demand-forecast-sees-big-2027-rebound"
+                },
+                {
+                  "title": "OPEC MOMR (Dec): 2026 demand growth forecast trimmed",
+                  "site": "Newsquawk",
+                  "url": "https://www.newsquawk.com/headlines/opec-momr-dec-2026-demand-growth-forecast-trimmed-to-slightly-more-than-01mln-bpd-prev-02mln-bpd-2027-demand-growth-unchanged-at-26mln-bpd-non-doc-supply-growth-forecasts-unchanged"
+                }
+              ]
+            }
+          },
+          {
+            "id": "tankan",
+            "time": "00:50",
+            "category": "Daten",
+            "region": "Japan",
+            "title": "BoJ-Tankan-Umfrage Dezember",
+            "why": "Die Stimmung der Unternehmen steht vor dem BoJ-Entscheid vom Freitag im Fokus.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Tankan Outline (December 2026)",
+                "site": "Bank of Japan",
+                "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+              }
+            ],
+            "result": {
+              "actual": "Grosse Industrie 27 (September: 24), grosse Nichtindustrie 36 (35); Prognose für März: 23 bzw. 31.",
+              "vs": "über den Medienprognosen (laut AP)",
+              "sources": [
+                {
+                  "title": "Tankan Outline (December 2026)",
+                  "site": "Bank of Japan",
+                  "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+                },
+                {
+                  "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+                  "site": "AP News",
+                  "url": "https://apnews.com/article/japan-tankan-economy-rates-imports-growth-ddedf14ec7b6e43e12ea4d7ddd220b57"
+                }
+              ]
+            },
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "orcl",
+            "time": "22:00",
+            "category": "Earnings",
+            "region": "ORCL",
+            "title": "Oracle: Zahlen zum 2. Quartal GJ27",
+            "why": "Oracle gilt als Barometer für die KI-Infrastruktur-Ausgaben; die Optionen preisen eine Kursbewegung von rund 15 % (grösste seit 2011) ein. Neben Umsatz und Gewinn zählen Investitionen, Cashflow und Finanzierung.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+                "site": "Oracle Investor Relations",
+                "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+              },
+              {
+                "title": "Oracle (ORCL) Q2 2027 Preview: EPS Est. $1.89",
+                "site": "AlphaStreet",
+                "url": "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+              },
+              {
+                "title": "Oracle Stock Outlook Before Dec 14 Earnings (Optionen: rund 15 %)",
+                "site": "Tiger Brokers",
+                "url": "https://www.itiger.com/news/2690557581"
+              }
+            ],
+            "top": true,
+            "time_note": "Zahlen nach US-Börsenschluss, Telefonkonferenz 23:00 Uhr",
+            "consensus": "Konsens (33 Analysten laut AlphaStreet, 9. Dezember): Gewinn je Aktie 1,89 USD, Umsatz 21,33 Mrd. USD. Oracle selbst hatte 1,85–1,93 USD und 30–34 % Umsatzwachstum angepeilt.",
+            "scenarios": [
+              {
+                "label": "Deutlich besser",
+                "text": "Starke Cloud-Zahlen und tragbare Finanzierung: KI-Werte und Zulieferer rallyen."
+              },
+              {
+                "label": "Enttäuschung",
+                "text": "Schwächere Cloud-Zahlen oder höhere Investitionen und Verschuldung: KI-Infrastruktur, Chips und Kreditaufschläge von KI-Emittenten leiden."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "KI-Infrastrukturwerte",
+                "horizon": "kurzfristig",
+                "when": "bei starken Zahlen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "KI-Infrastrukturwerte und Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Enttäuschung"
+              }
+            ],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigter Gewinn je Aktie 2,04 USD, Umsatz 22,1 Mrd. USD (plus 38 %), Cloud-Infrastruktur 10,0 Mrd. USD (plus 146 %); freier Cashflow minus 24,4 Mrd. USD, Auftragsbestand (RPO) 638 Mrd. USD (Vorquartal 664 Mrd.). Ausblick: Umsatzwachstum Q3 36–40 % in USD, GJ27-Investitionen weiter 90–95 Mrd. USD.",
+              "vs": "über dem Konsens (Gewinn 1,89 USD, Umsatz 21,3 Mrd. USD laut LSEG); der Auftragsbestand lag unter dem Konsens von 691,8 Mrd. USD (StreetAccount)",
+              "taken_as": "Die Aktie stieg nachbörslich um rund 3 bis 6 % (Yahoo Finance, Seeking Alpha, @KobeissiLetter).",
+              "sources": [
+                {
+                  "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+                  "site": "Oracle",
+                  "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+                },
+                {
+                  "title": "Oracle (ORCL) Q2 earnings report 2027",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "US-Produzentenpreise am Nachmittag, Abendessen Trump–Xi (Ortszeit Dienstagabend).",
+        "events": [
+          {
+            "id": "xi-dinner",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "USA/China",
+            "title": "Trump–Xi-Abendessen am G20-Gipfel",
+            "why": "Vierte persönliche Begegnung der beiden Präsidenten in diesem Jahr; im Mittelpunkt stehen die Waffenruhe im Zollstreit und die Seltenen Erden.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "US plays down expectations for Trump and Xi's G20 dinner",
+                "site": "CNA",
+                "url": "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301"
+              },
+              {
+                "title": "Trump to host Xi for dinner at G20 summit",
+                "site": "Anadolu",
+                "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+              }
+            ],
+            "time_note": "Abendessen, genaue Uhrzeit nicht veröffentlicht",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "us-ppi",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Produzentenpreise (PPI) November",
+            "why": "Die Erzeugerpreise zeigen den Preisdruck vor den Fed-Entscheiden 2027 und ergänzen die Verbraucherpreise vom 10. Dezember.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Schedule of Selected Releases for December 2026",
+                "site": "BLS",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              },
+              {
+                "title": "Primer: November US PPI due Tuesday 15th December",
+                "site": "Newsquawk",
+                "url": "https://www.newsquawk.com/headlines/primer-november-us-ppi-due-tuesday-15th-december-at-1330gmt0830est"
+              }
+            ],
+            "consensus": "Erwartet (Newsquawk-Vorschau, 14. Dezember): Gesamtindex minus 0,2 % gegenüber dem Vormonat (zuvor plus 0,3 %), Jahresrate 5,9 % (zuvor 6,5 %); Kernrate plus 0,2 % (zuvor plus 0,3 %), Jahresrate 5,1 % (zuvor 5,0 %).",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "note": "Inflation in Grossbritannien und US-Detailhandel vor den Notenbanken.",
+        "events": [
+          {
+            "id": "uk-cpi",
+            "time": "08:00",
+            "category": "Daten",
+            "region": "Grossbritannien",
+            "title": "Britische Verbraucherpreise November",
+            "why": "Die Inflation (Oktober: 3,6 %) ist laut Vorschauen der wichtigste Datenpunkt vor dem BoE-Entscheid am Donnerstag.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              },
+              {
+                "title": "ECB, BoE and BoJ Rate Decisions Lead the Week Ahead",
+                "site": "FX Recap",
+                "url": "https://fxrecap.com/forex-news/top-stories/week-ahead-ecb-boe-boj-decisions-uk-cpi"
+              },
+              {
+                "title": "Consumer price inflation, UK: November 2026 (Release)",
+                "site": "Office for National Statistics",
+                "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026"
+              }
+            ],
+            "time_note": "Termin laut ONS: 16. Dezember 2026, 7:00 Uhr Ortszeit (08:00 Uhr Zürich)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "us-retail",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Detailhandelsumsätze November",
+            "why": "Der Oktober-Wert lag bei +0,2 % (September +0,8 %); die Zahlen zeigen die Konsumlage zum Weihnachtsgeschäft.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Advance Monthly Retail Trade Survey (nächste Veröffentlichung 16. Dezember, 8:30 ET)",
+                "site": "US Census Bureau",
+                "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "note": "Zwei Zinsentscheide in Europa, Micron nach US-Börsenschluss.",
+        "events": [
+          {
+            "id": "boe",
+            "time": "13:00",
+            "category": "Notenbank",
+            "region": "Grossbritannien",
+            "title": "Bank of England: Zinsentscheid",
+            "why": "Die BoE hob den Leitzins im November auf 4,00 % an; die Entscheidung hängt an der Inflation vom Vortag und am Abstimmungsverhältnis.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Monetary Policy Committee dates for 2026 and 2027",
+                "site": "Bank of England",
+                "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              }
+            ],
+            "top": true,
+            "consensus": "Reuters-Umfrage (8.–10. Dezember, via Through Economics): 30 von 56 Ökonomen erwarten keine Änderung, 26 eine Anhebung auf 4,25 %; die Märkte preisen eine Anhebung mit rund 90 % ein.",
+            "scenarios": [
+              {
+                "label": "Anhebung auf 4,25 %",
+                "text": "Im Marktkonsens: Pfund stabil bis fester, britische Zinsen und Banken profitieren, Immobilienwerte leiden."
+              },
+              {
+                "label": "Keine Änderung",
+                "text": "Überraschung gegenüber den Marktpreisen: Pfund und Renditen fallen, Aktien mit Inlandsbezug gewinnen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Pfund und britische Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei unveränderten Zinsen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "britische Immobilienwerte",
+                "horizon": "mittelfristig",
+                "when": "bei Anhebung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "BoE hebt um 25 Basispunkte an",
+                "pct": 80.5,
+                "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+                "as_of": "2026-12-15T07:00:00+01:00"
+              },
+              {
+                "label": "BoE lässt Zinsen unverändert",
+                "pct": 18.8,
+                "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+                "as_of": "2026-12-15T07:00:00+01:00"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "ecb",
+            "time": "14:15",
+            "category": "Notenbank",
+            "region": "Eurozone",
+            "title": "EZB: Zinsentscheid mit neuen Projektionen (Pressekonferenz 14:45)",
+            "why": "Die EZB könnte den Einlagesatz zum dritten Mal in diesem Jahr anheben; die neuen Inflationsprojektionen zeigen, ob Dezember der letzte Schritt ist. Die Eurozone-Inflation lag im November laut Eurostat-Schnellschätzung bei 3,7 %, die Kerninflation bei 2,4 %.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Meetings of the Governing Council",
+                "site": "EZB",
+                "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+              },
+              {
+                "title": "ECB and Bank of Japan expected to raise rates this week (Reuters-Umfrage)",
+                "site": "Esscher",
+                "url": "https://esscher.com/stories/2026-12-14-daily-ecb-and-bank-of-japan-expected-to-raise-rates-this-week/"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              }
+            ],
+            "top": true,
+            "time_note": "Uhrzeit laut Wochenvorschauen (13:15 UTC); die EZB-Seite nennt Datum und Pressekonferenz",
+            "consensus": "Reuters-Umfrage (7.–9. Dezember, 73 Ökonomen): alle erwarten +25 Basispunkte auf 2,75 % (Einlagesatz); 38 erwarten einen weiteren Schritt auf 3,00 % bis März, 34 halten Dezember für den letzten.",
+            "scenarios": [
+              {
+                "label": "+25 bp, Pause signalisiert",
+                "text": "Euro schwächer, Renditen etwas tiefer, Aktien und Banken gemischt."
+              },
+              {
+                "label": "+25 bp, weitere Schritte",
+                "text": "Falkisch: Euro und Bankwerte fester, Staatsanleihen und zinssensitive Aktien unter Druck."
+              },
+              {
+                "label": "Unverändert",
+                "text": "Sehr unwahrscheinlich laut Markt; würde Euro und Renditen stark bewegen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Euro",
+                "horizon": "kurzfristig",
+                "when": "bei Pausensignal"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Euro",
+                "horizon": "kurzfristig",
+                "when": "bei weiteren Erhöhungen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Eurozonen-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkischem Ton"
+              }
+            ],
+            "odds": [
+              {
+                "label": "EZB hebt um 25 Basispunkte an",
+                "pct": 99.85,
+                "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
+                "as_of": "2026-12-15T07:00:00+01:00"
+              }
+            ]
+          },
+          {
+            "id": "lutnick",
+            "time": "15:00",
+            "category": "Politik",
+            "region": "USA",
+            "title": "Senat: Anhörung von Handelsminister Lutnick zu Exportkontrollen",
+            "why": "Lutnick äussert sich unter Eid zu den Nvidia-Chips, die über Megaspeed nach China gelangt sein sollen; der Termin kann Exportkontrollen und Chipwerte bewegen.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Oversight of U.S. Export Controls (Hearing, 17. Dezember, 9:00 ET)",
+                "site": "US-Senat, Bankenausschuss",
+                "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+              },
+              {
+                "title": "Howard Lutnick to testify about Nvidia before Senate committee",
+                "site": "CBS News",
+                "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "mu",
+            "time": "22:30",
+            "category": "Earnings",
+            "region": "MU",
+            "title": "Micron: Zahlen zum 1. Quartal GJ27",
+            "why": "Micron liefert nach Oracle den zweiten grossen Test für die KI-Nachfrage nach Speicherchips.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026",
+                "site": "Micron Investor Relations",
+                "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+              },
+              {
+                "title": "Oracle, Micron, Lennar, Nike and Carnival Lead the Dec 14-18 Earnings Week",
+                "site": "EarningsQuant",
+                "url": "https://earningsquant.com/news/week-ahead-earnings-roadmap-oracle-micron-lennar-nike-carnival-december-14-18/"
+              }
+            ],
+            "top": true,
+            "time_note": "Zahlen nach US-Börsenschluss, Telefonkonferenz 22:30 Uhr (16:30 ET)",
+            "consensus": "Eigene Prognose von Micron (laut EarningsQuant): Umsatz 61,5 Mrd. USD ± 1,5 Mrd., bereinigter Gewinn je Aktie 38,15 USD ± 1,00; Analystenkonsens nicht belegt.",
+            "scenarios": [
+              {
+                "label": "Über der Prognose",
+                "text": "Speicher- und Chipwerte steigen, KI-Kapazitätsausbau bestätigt."
+              },
+              {
+                "label": "Unter der Prognose oder vorsichtiger Ausblick",
+                "text": "Chipwerte und Nasdaq geraten unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Speicher- und Chipwerte",
+                "horizon": "kurzfristig",
+                "when": "bei starken Zahlen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei vorsichtigem Ausblick"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Micron übertrifft den Gewinnkonsens (Marktschwelle 39,37 USD)",
+                "pct": 89.0,
+                "url": "https://polymarket.com/event/mu-quarterly-earnings-nongaap-eps-12-17-2026-39pt37",
+                "as_of": "2026-12-15T07:00:00+01:00"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "note": "BoJ am Morgen, Wintersession endet.",
+        "events": [
+          {
+            "id": "ch-schlussabstimmung",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "Schweiz",
+            "title": "Wintersession endet mit den Schlussabstimmungen",
+            "why": "Mit den Schlussabstimmungen werden Bundesgesetze verabschiedet, gegen die das Referendum ergriffen werden kann; die Session dauert vom 30. November bis 18. Dezember.",
+            "status": "zu bestätigen",
+            "sources": [
+              {
+                "title": "Wintersession 2026 (30. November – 18. Dezember)",
+                "site": "Parlament.ch",
+                "url": "https://www.parlament.ch/agenda/Pages/wintersession-2026.aspx"
+              },
+              {
+                "title": "Freitag, 18. Dezember 2026 – Wintersession 2026",
+                "site": "schwur.ch",
+                "url": "https://schwur.ch/parlament/sessionen/2026-iv/2026-12-18"
+              }
+            ],
+            "time_note": "Zeit der Schlussabstimmungen nicht geprüft",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "boj",
+            "time": "04:30",
+            "category": "Notenbank",
+            "region": "Japan",
+            "title": "Bank of Japan: Zinsentscheid (Sitzung 17.–18. Dezember)",
+            "why": "Eine Anhebung auf 1,50 % wäre der dritte Schritt des Jahres und der höchste Satz seit rund 31 Jahren; der Ton zu weiteren Schritten bewegt den Yen (rund 161 je Dollar).",
+            "status": "zu bestätigen",
+            "sources": [
+              {
+                "title": "Monetary Policy Meetings",
+                "site": "Bank of Japan",
+                "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              },
+              {
+                "title": "ECB and Bank of Japan expected to raise rates this week",
+                "site": "Esscher",
+                "url": "https://esscher.com/stories/2026-12-14-daily-ecb-and-bank-of-japan-expected-to-raise-rates-this-week/"
+              }
+            ],
+            "top": true,
+            "time_note": "Datum laut BoJ bestätigt; Uhrzeit laut BoJ-Kalender nicht festgelegt, Kalenderdienste nennen 03:30 UTC",
+            "consensus": "61 von 71 Ökonomen einer Reuters-Umfrage (November) erwarten +25 Basispunkte auf 1,50 %; die Tankan vom Montag lag über den Erwartungen.",
+            "scenarios": [
+              {
+                "label": "+25 bp mit falkischem Ton",
+                "text": "Yen steigt, japanische Anleihenrenditen und Banken legen zu, Exportwerte geben nach."
+              },
+              {
+                "label": "+25 bp, abwartend",
+                "text": "Yen schwächer, weil weitere Schritte unklar bleiben."
+              },
+              {
+                "label": "Keine Anhebung",
+                "text": "Starke Yen-Schwäche, Interventionsrisiko."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Yen",
+                "horizon": "kurzfristig",
+                "when": "bei falkischem Ton"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Yen",
+                "horizon": "kurzfristig",
+                "when": "bei vorsichtigem Ton oder ohne Anhebung"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "japanische Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei Anhebung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "BoJ hebt um 25 Basispunkte an",
+                "pct": 99.65,
+                "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
+                "as_of": "2026-12-15T07:00:00+01:00"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "note": "Wochenende: keine marktbewegenden Termine, die US-Börsen sind geschlossen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-20",
+        "note": "Sonntag: keine marktbewegenden Termine bestätigt.",
+        "events": []
+      }
+    ],
+    "footnote": "Keine US-Börsenfeiertage in dieser Woche. Grosse Börsengänge konnten nicht bestätigt werden. Quoten: Polymarket, abgerufen am 15. Dezember 2026, 07:00 Uhr (Zürich)."
+  },
+  "unlisted": false
+}
