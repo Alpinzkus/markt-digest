@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T07:19:45+01:00",
+  "updated": "2026-12-18T07:22:45+01:00",
   "editions": [
+    {
+      "id": "2026-12-18-morgen",
+      "date": "2026-12-18",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-18T07:00:00+01:00",
+      "count": 5,
+      "lead": "Notenbankrunde: BoJ und EZB erhöhen, die Bank of England pausiert überraschend",
+      "week": "14.–20. Dezember 2026"
+    },
     {
       "id": "2026-12-17-morgen",
       "date": "2026-12-17",
@@ -71,16 +81,6 @@
         "source_name": "China Financial Markets (Substack, Carnegie)",
         "source_type": "article"
       },
-      "week": "7.–13. Dezember 2026"
-    },
-    {
-      "id": "2026-12-11-morgen",
-      "date": "2026-12-11",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-11T07:00:00+01:00",
-      "count": 8,
-      "lead": "US-Inflation bleibt bei 3,7 %, Kern bei 2,9 % – doch 17 von 18 Fed-Mitgliedern sehen weitere Erhöhungen, S&P 500 verliert 2,9 %",
       "week": "7.–13. Dezember 2026"
     }
   ]
