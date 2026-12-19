@@ -197,7 +197,14 @@
           "text": "#DecisioneCF Alla luce del perdurare della difficile congiuntura, il Consiglio federale prolunga ancora la durata massima di riscossione delle indennità di lavoro ridotto di 6 mesi. Fino al 31.7.27 si potrà richiederle per un massimo di 18 mesi. https://t.co/y7qUVGmdYG @DefrWbf"
         }
       ],
-      "extra_images": []
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Gebäude der Schweizerischen Nationalbank",
+        "caption": "Schweizerische Nationalbank (Bild: finews zum Bericht über die Wiederwahl der SNB-Spitze)",
+        "ratio": "646/388",
+        "src": "assets/2026-12-19-morgen/ch-kurzarbeit-verlaengerung-0.png"
+      }
     },
     {
       "id": "hcmc-fdi-rekord",
