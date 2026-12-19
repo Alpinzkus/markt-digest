@@ -1,0 +1,1274 @@
+{
+  "schema": 1,
+  "id": "2026-12-19-morgen",
+  "date": "2026-12-19",
+  "slot": "morgen",
+  "published": "2026-12-19T07:00:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Samstag, 19. Dezember 2026, 07:00 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "us-wohnungsbau-november",
+    "cover_headline": "US-Wohnungsbau: Baugenehmigungen fallen auf 1,191 Millionen",
+    "teaser": "Baugenehmigungen und Baubeginne fielen im November auf je 1,191 Mio., die schwebenden Hausverkäufe liegen 18,8 % unter Vorjahr, und die Bauherrenstimmung ist so tief wie seit 2011 nicht mehr. Der Samstags-Deep-Dive von Michael Pettis erklärt, warum Chinas Schuldenproblem kein Krisenrisiko ist, sondern Wachstum kostet."
+  },
+  "cover_lines": [
+    {
+      "item": "us-wohnungsbau-november",
+      "text": "US-Wohnungsbau: Bauherren so pessimistisch wie seit 2011 nicht"
+    },
+    {
+      "item": "china-goldnachfrage-fiskus",
+      "text": "China: Goldnachfrage +71 %, Fiskaleinnahmen sinken"
+    },
+    {
+      "item": "hcmc-fdi-rekord",
+      "text": "Ho-Chi-Minh-Stadt: Rekord von 22 Mrd. $ FDI"
+    },
+    {
+      "item": "ch-kurzarbeit-verlaengerung",
+      "text": "Bundesrat verlängert Kurzarbeit bis Juli 2027"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-wohnungsbau-november",
+      "section": "makro",
+      "headline": "US-Wohnungsbau bricht ein: Baugenehmigungen fallen im November auf 1,191 Millionen, Bauherren so pessimistisch wie seit 2011 nicht mehr",
+      "abstract": "Laut Census Bureau sanken die Baugenehmigungen im November um 8,2 % auf eine annualisierte Rate von 1,191 Mio. Einheiten (15,8 % unter Vorjahr), die Baubeginne um 7,1 % auf ebenfalls 1,191 Mio. (−9,7 % zum Vorjahr). Der NAR-Index der schwebenden Hausverkäufe fiel um 0,6 % auf 62,7 und lag 18,8 % unter dem Vorjahreswert. Der NAHB/Wells-Fargo-Index der Bauherrenstimmung sank im Dezember um einen Punkt auf 24 und erreichte damit wieder den schwächsten Stand seit Dezember 2011. Warum wichtig: Der Wohnungsbau ist einer der zinsempfindlichsten Teile der US-Wirtschaft; die Schwäche über Genehmigungen, Verkäufe und Stimmung hinweg spricht gegen eine baldige Erholung.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Wohnungsbau und Bauzulieferer",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "census.gov",
+      "byline": "U.S. Census Bureau, NAR und NAHB, via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "U.S. Census Bureau/HUD: Monthly New Residential Construction, November 2026 (17. Dez. 2026)",
+          "site": "census.gov",
+          "url": "https://www.census.gov/construction/nrc/current/index.html"
+        },
+        {
+          "title": "NAR: Pending Home Sales Index, November 2026",
+          "site": "nar.realtor",
+          "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/pending-home-sales"
+        },
+        {
+          "title": "NAHB-Mitteilung (via Composite Panel Association): December U.S. Builder Confidence Near 15-Year Low (18. Dez. 2026)",
+          "site": "compositepanel.org",
+          "url": "https://www.compositepanel.org/december-u-s-builder-confidence-near-15-year-low/"
+        },
+        {
+          "title": "Kobeissi Letter: US-Baugenehmigungen, Baubeginne und schwebende Hausverkäufe",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2133936825379020867"
+        },
+        {
+          "title": "Kobeissi Letter: NAHB-Index Dezember bei 24",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2134093053988155542"
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Chart von The Kobeissi Letter zur US-Bauherrenstimmung (NAHB-Index), zuletzt 24",
+          "caption": "NAHB-Index der Bauherrenstimmung, Chart aus dem Post von @KobeissiLetter",
+          "ratio": "1563/1042",
+          "src": "assets/2026-12-19-morgen/us-wohnungsbau-november-1.png"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020.\n\nExcluding April 2020, this is the lowest level since April 2016.\n\nThis also brings the 2-month decline to -207,000 units, the largest 2-month drop since the 2020 pandemic.\n\nFurthermore, US new housing starts fell -91,000 units in November, to 1.19 million units, the 2nd-lowest since May 2020.\n\nUS new housing completions dropped -157,000 units, to 1.11 million units, the lowest since December 2018.\n\nMeanwhile, the US Pending Home Sales Index plunged -18.8% YoY in November, to 62.7, its lowest reading since records began in 2001.\n\nUS housing market conditions continue to weaken."
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "US homebuilder sentiment is approaching crisis levels:\n\nThe NAHB Housing Market Index fell -1 point in December, to 24, its lowest since December 2011.\n\nThis marks its 4th consecutive monthly decline, totaling -11 points, the largest 4-month decrease since May 2025.\n\nThe index is https://t.co/uY8xtRgZ6y"
+        }
+      ],
+      "image": {
+        "source": "photo",
+        "alt": "Chart von The Kobeissi Letter zu den US-Baugenehmigungen seit 2000, zuletzt 1,191 Millionen",
+        "caption": "US-Baugenehmigungen, Chart aus dem Post von @KobeissiLetter (Quelle: U.S. Census Bureau)",
+        "ratio": "1560/1041",
+        "src": "assets/2026-12-19-morgen/us-wohnungsbau-november-0.jpg"
+      }
+    },
+    {
+      "id": "china-goldnachfrage-fiskus",
+      "section": "asien",
+      "headline": "Chinas Goldnachfrage im Grosshandel steigt im November um 71 % auf 144 Tonnen, während die Fiskaleinnahmen sinken",
+      "abstract": "Die Goldnachfrage im chinesischen Grosshandel stieg im November laut Kobeissi Letter um 71 % zum Vorjahr auf 144 Tonnen, den höchsten Novemberwert seit 2021 und den dritten Monatsanstieg in Folge; seit Jahresbeginn sind es 1071 Tonnen (Chartquelle: Shanghai Gold Exchange, World Gold Council; Originaldaten nicht einzeln geprüft). Gleichzeitig sanken laut Caixin die Einnahmen des allgemeinen Staatshaushalts im November um 0,75 % auf 1,39 Bio. Yuan, die Ausgaben um 2 %; von Januar bis November erreichten die Ausgaben nur 83,4 % des Jahresbudgets, den tiefsten Anteil seit sechs Jahren, während die Einnahmen aus Landverkäufen weiter schrumpften. Warum wichtig: Goldkäufe und schwache Staatseinnahmen zeigen, wie stark die Immobilienkrise Konsum und Fiskus belastet.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Chinesische Lokalregierungen (Einnahmen aus Landverkäufen)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter); Caixin Global",
+      "sources": [
+        {
+          "title": "Kobeissi Letter: Chinas Goldnachfrage im Grosshandel November +71 % auf 144 t",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2134070641183654300"
+        },
+        {
+          "title": "Caixin Global: China’s Fiscal Revenue Falls as Budget Spending Remains Sluggish (18. Dez. 2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-18/chinas-fiscal-revenue-falls-as-budget-spending-remains-sluggish-102516918.html"
+        },
+        {
+          "title": "Caixin auf X: Fiskaleinnahmen November",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2133946705083355308"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021.\n\nThis also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average.\n\nYear-to-date, China’s gold demand is up to 1,071 tonnes. https://t.co/zre1P3q58U"
+        },
+        {
+          "cite": "@caixin",
+          "text": "China’s fiscal revenue fell 0.75% in November, while spending dropped 2%. Expenditure reached just 83.4% of the annual budget in January-November, a six-year low for the period, as land-sale revenue continued to shrink https://t.co/PgydKP0bJW"
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Balkendiagramm von The Kobeissi Letter zur chinesischen Goldnachfrage im Grosshandel 2026, November 144 Tonnen",
+        "caption": "Chinas Goldnachfrage im Grosshandel 2026, Chart aus dem Post von @KobeissiLetter (Quelle: Shanghai Gold Exchange, World Gold Council)",
+        "ratio": "1200/801",
+        "src": "assets/2026-12-19-morgen/china-goldnachfrage-fiskus-0.jpg"
+      }
+    },
+    {
+      "id": "ch-kurzarbeit-verlaengerung",
+      "section": "schweiz",
+      "headline": "Bundesrat verlängert Kurzarbeit: bis 31. Juli 2027 bis zu 18 Monate Bezug möglich",
+      "abstract": "Wegen der anhaltend schwierigen Konjunktur verlängert der Bundesrat die maximale Bezugsdauer für Kurzarbeitsentschädigung erneut um 6 Monate: Bis zum 31. Juli 2027 kann sie für höchstens 18 Monate beantragt werden. Ausserdem bestätigte der Bundesrat laut finews das gesamte Erweiterte Direktorium der SNB für weitere sechs Jahre (1. Juli 2027 bis 30. Juni 2033); im Bankrat folgt die jurassische Finanzdirektorin Rosalie Beuret Siess per 1. Mai 2027 auf Christian Vitta. Warum wichtig: Die Verlängerung ist ein offizielles Signal, dass Bern die Konjunktur weiter als belastet einschätzt; bei der SNB bleibt die Führung personell unverändert.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Schweizer Konjunktur (Industrie und Export)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "BR_Sprecher",
+      "byline": "Bundesrat (@BR_Sprecher); finews",
+      "sources": [
+        {
+          "title": "Bundesrat: Verlängerung der maximalen Bezugsdauer für Kurzarbeitsentschädigung (admin.ch)",
+          "site": "admin.ch",
+          "url": "https://www.admin.ch/it/newnsb/-qFnZ4Jezmuz"
+        },
+        {
+          "title": "Bundesrat auf X: Kurzarbeit",
+          "site": "X",
+          "url": "https://x.com/BR_Sprecher/status/2133883399106355606"
+        },
+        {
+          "title": "finews: Kontinuität bei SNB-Spitze, Wechsel im Bankrat (18. Dez. 2026)",
+          "site": "finews.ch",
+          "url": "https://www.finews.ch/news/banken/75126-snb-nationalbank-bundesrat-martin-schlegel-direktorium-wiederwahl-bankrat-rosalie-beuret-siess"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@BR_Sprecher",
+          "text": "#DecisioneCF Alla luce del perdurare della difficile congiuntura, il Consiglio federale prolunga ancora la durata massima di riscossione delle indennità di lavoro ridotto di 6 mesi. Fino al 31.7.27 si potrà richiederle per un massimo di 18 mesi. https://t.co/y7qUVGmdYG @DefrWbf"
+        }
+      ],
+      "extra_images": []
+    },
+    {
+      "id": "hcmc-fdi-rekord",
+      "section": "vietnam",
+      "headline": "Ho-Chi-Minh-Stadt zieht 2026 mit geschätzten 22 Milliarden Dollar Rekord-Direktinvestitionen an",
+      "abstract": "Ho-Chi-Minh-Stadt zog 2026 geschätzte 22 Mrd. USD an ausländischen Direktinvestitionen an, doppelt so viel wie das Ziel von 11 Mrd. USD und mehr als ein Drittel der Gesamtinvestitionen Vietnams, berichtet VnExpress. Das Kapital fliesst verstärkt in Infrastruktur und Technologie, darunter der internationale Umschlaghafen Can Gio mit knapp 4,93 Mrd. USD registriertem Kapital sowie mehrere Rechenzentren, etwa der SGI-HCM Campus mit knapp 2 Mrd. USD. Warum wichtig: Der Rekord unterstreicht Vietnams Rolle als Investitionsstandort, gerade bei Infrastruktur und digitaler Infrastruktur.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Vietnam (FDI und Infrastruktur)",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress International",
+      "sources": [
+        {
+          "title": "VnExpress: HCMC attracts record $22B in foreign investment (18. Dez. 2026)",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Luftaufnahme der Skyline von Ho-Chi-Minh-Stadt am Saigon-Fluss",
+        "caption": "Ho-Chi-Minh-Stadt (Bild: VnExpress)",
+        "ratio": "680/408",
+        "src": "assets/2026-12-19-morgen/hcmc-fdi-rekord-0.jpg"
+      }
+    }
+  ],
+  "deep_dive": {
+    "headline": "Pettis: Chinas Schuldenproblem ist kein Krisenrisiko, sondern verlorenes Wachstum",
+    "original_title": "The Real Problem with Debt Is Not a Financial Crisis",
+    "teaser": "Michael Pettis argumentiert: Dass Peking eine Bankenkrise verhindern kann, löst Chinas Schuldenproblem nicht. Schulden, die unproduktive Investitionen finanzieren, vernichten Kapital, und die Kosten trägt am Ende jemand.",
+    "summary": "Michael Pettis widerspricht der verbreiteten Ansicht, Chinas Schulden seien wenig gefährlich, weil der Staat die eigene Währung schaffen und Bankenkrisen verhindern kann. Das eigentliche Problem entstehe früher: wenn Kredite Investitionen finanzieren, deren wirtschaftlicher Wert unter den eingesetzten Ressourcen liegt. Verluste verschwinden nicht, sie werden nur verschoben, etwa über Finanzrepression wie bei der Bankenbereinigung der späten 1990er-Jahre, als tiefe Einlagenzinsen die Kosten auf die Haushalte verlagerten. Entscheidend sei nicht, ob China eine Bankenkrise vermeidet, sondern wie viel Wachstum es beim Absorbieren früherer Fehlinvestitionen opfert.",
+    "author": "Michael Pettis",
+    "source_name": "China Financial Markets (Carnegie Endowment)",
+    "source_type": "article",
+    "url": "https://carnegieendowment.org/china-financial-markets/2026/11/the-real-problem-with-debt-is-not-a-financial-crisis",
+    "source_date": "2026-11-25",
+    "length": {
+      "kind": "read",
+      "minutes": 13,
+      "detail": "ca. 3 000 Wörter"
+    },
+    "key_numbers": [
+      {
+        "value": "1,4 Bio. RMB",
+        "label": "faule Kredite, 1999–2000 an Abwicklungsgesellschaften übertragen"
+      },
+      {
+        "value": "61 %",
+        "label": "Einbruch der Getreideproduktion nach dem Grossen Sprung durch Fehlallokation"
+      },
+      {
+        "value": "3",
+        "label": "historische Beispiele für Kapitalfehlleitung: Japan, Bangladesch, Sowjetunion"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bearish",
+        "asset": "Chinesisches Wachstum",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "Chinesischer Konsum (Haushaltseinkommen)",
+        "horizon": "langfristig"
+      }
+    ],
+    "note": "Pettis lehrt an der Peking University und ist Carnegie-Fellow; seine These zu Ungleichgewichten vertritt er seit Jahren. Die Einordnung der Anlageeffekte ist Einordnung des Digest.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "There is a surprisingly widespread belief that China’s debt problem is not especially serious because China has the sovereign ability to create the currency in which most of its liabilities are denominated. Why, some argue, can’t Beijing simply write off its bad debts, and print enough money to ensure that its banks always have sufficient liquidity to pay depositors? If the government can prevent banks from failing, they reason, China should be able to avoid the consequences of excessive debt."
+        },
+        {
+          "t": "p",
+          "text": "While China is indeed unlikely to suffer from widespread banking failures or a conventional domestic financial crisis, this argument misses the more important point. Bad debt is not only a problem when it causes a banking crisis or forces a government into default. It is a problem long before that, when it finances economic activity in which the economic value of the goods and services produced is less than the value of the resources used to produce them. As English economist John Mills wrote more than 150 years ago, “As a rule, Panics do not destroy Capital; they merely reveal the extent to which it has been previously destroyed by its betrayal into hopelessly unproductive works.” 1 It is the extent to which capital was previously destroyed that matters."
+        },
+        {
+          "t": "p",
+          "text": "A financial or banking crisis is only one possible consequence of that problem, and often not the most important one. Consider some familiar examples. Japan’s investment boom in the 1980s financed roads, bridges, tunnels, property, and other projects, many of which generated returns far below the resources required to build them. Bangladesh’s state-owned banks during the 1980s and early 1990s were directed to lend to priority sectors, often without adequate regard for borrowers’ ability to repay. The Soviet Union invested heavily in industrial capacity in the 1960s and 1970s whose returns declined steadily, eventually approaching zero in important sectors."
+        },
+        {
+          "t": "p",
+          "text": "In each case, the misallocation of capital weakened economic performance and future growth. Japan eventually experienced a relatively small banking crisis, but this came many years after growth slowed sharply and the economic costs of its earlier investment boom had already become obvious. Bangladesh and the Soviet Union, meanwhile, illustrate how prolonged financial distress and declining investment returns can impose substantial economic costs without a conventional banking crisis."
+        },
+        {
+          "t": "p",
+          "text": "As in these earlier examples, China has in recent decades accumulated infrastructure, property, and manufacturing capacity that cannot always generate adequate returns on the capital invested. We can see this in the fact that even though most Chinese lending has been directed toward investment, with relatively little going directly to finance household consumption or transfers, China now has one of the world’s highest debt-to-GDP ratios and perhaps the fastest-growing debt burden in modern history. 2 This would be difficult to explain if investment consistently generated more economic value than it cost."
+        },
+        {
+          "t": "p",
+          "text": "There is nothing inherently wrong with borrowing to finance property development, infrastructure, or industrial investment. Nor should projects be judged solely by their direct financial returns. A railway, for example, may generate substantial economic benefits through reduced travel times, improved connectivity, and wider economic activity that do not appear in the railway operator’s accounts. These external benefits must be included when assessing its economic value. But the relevant question is whether the total economic and social benefits generated by an investment justify the full value of the land, labor, materials, energy, and capital used to produce it."
+        },
+        {
+          "t": "p",
+          "text": "When they do not, the economy has suffered a real loss. The fact that the project was financed with debt rather than with equity or retained earnings does not change that. Debt simply determines how claims on the project’s future income are distributed. It does not make an unproductive investment productive."
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Losses Don’t Disappear"
+        },
+        {
+          "t": "p",
+          "text": "If the assets financed by the debt do not generate sufficient returns, however, the gap between the value of resources absorbed and the value of goods and services created must ultimately be borne by some sector or other parts of the economy. The loss may be recognized immediately, in which case the financial consequences are reflected promptly in the balance sheets and income statements of the borrowers and their creditors, or its recognition may be postponed by capitalizing it on the relevant balance sheets."
+        },
+        {
+          "t": "p",
+          "text": "In the latter case, the financial losses remain concealed, often through repeated loan extensions and refinancing, until the associated debt can no longer be rolled over or otherwise postponed. When they are ultimately recognized, shareholders’ equity normally absorbs loan losses first. If it is insufficient, creditors may also have to take losses. Bankruptcy and financial crises are nothing more than explicit ways of allocating these losses, forcing adjustments among borrowers, shareholders, and creditors."
+        },
+        {
+          "t": "p",
+          "text": "But when banks are considered too important to fail, or when regulators are determined to protect the financial system, governments have other options, and these involve implicitly allocating the losses elsewhere. They can bail out banks and pass the cost to other sectors of the economy through higher taxes or other fiscal transfers. They can use inflation to reduce the real value of monetary claims, or financial repression to force depositors and other holders of monetary assets to accept returns below what they would otherwise require. They can restructure liabilities through maturity extensions, lower interest rates, or principal reductions. They can also transfer resources away from workers and households by suppressing wage growth, reducing social transfers, or raising taxes and fees."
+        },
+        {
+          "t": "p",
+          "text": "These mechanisms differ in their institutional details, but they have one thing in common: They allocate the losses to entities other than the original equity holders or borrowers. Printing money can help ensure that nominal obligations are paid, but it cannot restore the real resources that were wasted. Depending on how the additional money is absorbed, the cost may appear as inflation, currency depreciation, lower real returns on savings, or other distortions. Simply exchanging one public liability for another does not make the underlying assets more valuable. 3"
+        },
+        {
+          "t": "p",
+          "text": "The history of China’s own banking cleanup illustrates this. In the late 1990s, Beijing transferred large quantities of nonperforming loans to newly created asset-management companies. Between 1999 and 2000, these companies acquired roughly RMB 1.4 trillion of bad loans, many initially purchased at face value even though their recoverable value was substantially lower. The loans disappeared from bank balance sheets, but the losses did not disappear economically. The asset-management companies financed much of the purchase by issuing bonds to the banks themselves, with government support."
+        },
+        {
+          "t": "p",
+          "text": "China ultimately relied primarily on financial repression to allocate the costs. Deposit rates were kept extraordinarily low, well below inflation, transferring income from households, which were net savers, to businesses, state-owned enterprises, and local governments, which were net borrowers. The financial system was recapitalized and stabilized, but households absorbed a substantial part of the cost through years of suppressed returns on their savings. The result was not a painless cleanup. It was a transfer of losses that also contributed to the extraordinary decline in household consumption as a share of GDP in the 2000s. 4"
+        },
+        {
+          "t": "p",
+          "text": "The lesson is that monetary sovereignty gives Beijing considerable control over the form and timing of the adjustment, but it does not eliminate the cost of the adjustment itself. When debt is raised to invest in projects whose economic value is less than their economic cost, there is a real loss to the economy, even if recognition of that loss can—and in China often does—get postponed by capitalizing it on the relevant balance sheets."
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "How Debt Reduces Future Growth"
+        },
+        {
+          "t": "p",
+          "text": "While postponing recognition of losses can help sustain measured GDP growth in the short term, over the longer term the losses must still be absorbed. Moreover, depending on the speed and ways in which they are allocated, they may be magnified by what finance specialists refer to as “financial distress” costs. The eventual economic cost of excessive debt, in other words, emerges in two different ways. The first is through the recognition and allocation of losses that were previously concealed. The second, and potentially much larger, is through the behavioral changes associated with financial distress."
+        },
+        {
+          "t": "p",
+          "text": "The first requires a qualification about GDP accounting. When a government builds an unnecessary road or a company constructs an uneconomic factory, the expenditure is generally recorded as investment and contributes to GDP when the work is performed. If the road subsequently generates less value for the economy than the cost to build it, or if the factory proves unprofitable, national accountants do not simply go back and subtract the original construction expenditure from GDP. GDP measures current production, not the value of the assets that production leaves behind."
+        },
+        {
+          "t": "p",
+          "text": "But this does not mean that the initial investment adds permanently to GDP as implied by the expenditure. The output was produced and counted, but the resulting asset may be worth substantially less than the resources used to create it. In that sense, the apparent accumulation of wealth and the future growth expected from it, were overstated."
+        },
+        {
+          "t": "p",
+          "text": "The economic consequences become apparent as the losses are recognized and future income, profits, taxes, and productive capacity fall short of what the earlier investment implied. If the adjustment occurs through bankruptcy, the value of the assets is written down, imposing losses on the equity holders or creditors of the loss-making entity. The write-down does not retrospectively reverse the GDP recorded when the assets were built, but by reducing current GDP, the losses associated with a write-down effectively neutralize the impact of the investment."
+        },
+        {
+          "t": "p",
+          "text": "If the adjustment does not occur through bankruptcy but instead through implicit or explicit transfers to cover the gap between the value of the assets and the liabilities incurred to finance them, the distribution of those transfers also affects future GDP. If banks are protected by keeping deposit rates below economically sustainable levels, household interest income and purchasing power are reduced. If losses are transferred to businesses through higher taxes, fees, or financing costs, their profits decline. If local governments absorb the losses, they may cut public services, delay payments to suppliers, or increase debt and financing costs. These transfers do not necessarily destroy output immediately, but they reduce the income of those who bear the costs, and depending on how they respond, can weaken future demand and investment."
+        },
+        {
+          "t": "p",
+          "text": "The second way in which the costs associated with excessive debt emerge is through financial distress. This is often misunderstood because it is treated as though it refers only to bankruptcy or an actual interruption of debt payments. In finance, however, financial distress includes the economic costs that arise when the probability of debt restructuring or default rises. Even before a company or government formally defaults, uncertainty about who will absorb future losses can cause lenders, investors, workers, suppliers, customers, managers, and other stakeholders to change their behavior in ways that reduce the value of the underlying assets and weaken economic activity. 5"
+        },
+        {
+          "t": "p",
+          "text": "A heavily indebted business, for example, may be reluctant to invest in a new project even when the project is expected to be profitable. If much of the return from the new investment is likely to accrue to existing creditors rather than to the business’s shareholders, the owners may decide that the investment is not worthwhile. This is the classic debt-overhang problem. The project may be economically productive, but the existing debt discourages the investment needed to realize its value. A related problem is risk-shifting: investing in an extremely risky project with a highly uncertain outcome because any losses will mostly accrue to creditors while any profits, above some level, will mostly accrue to the shareholder."
+        },
+        {
+          "t": "p",
+          "text": "Lenders also change their behavior. They may shorten loan maturities, refuse to roll over existing credit, demand additional collateral, or ration credit altogether. Suppliers may insist on faster payment or refuse to extend trade credit. Employees may leave companies they believe are financially unstable, while customers may avoid relying on suppliers whose ability to deliver over the long term is uncertain. Managers, meanwhile, may abandon long-term investment and concentrate on preserving cash and meeting immediate obligations."
+        },
+        {
+          "t": "p",
+          "text": "The effects of financial distress extend beyond individual businesses to entire economies. When debt levels become high enough that the probability of a systemic financial restructuring or default rises, households uncertain about how the costs of a banking cleanup or fiscal adjustment will be distributed may increase precautionary saving, reduce consumption, and shift their wealth toward assets they believe will better preserve its value. Wealthier households may move capital abroad. Creditors may tighten lending terms and raise borrowing costs. Exporters may retain foreign-currency earnings offshore rather than repatriating them. Businesses may reduce their investment horizons, accelerate imports, or accumulate inventories to protect themselves against future restrictions, price changes, or currency depreciation. Local officials facing pressure to service debt and meet growth targets may favor projects that produce immediate, measurable activity rather than those with higher long-term returns. They may also postpone maintenance, reduce public services, or delay payments to private suppliers. 6"
+        },
+        {
+          "t": "p",
+          "text": "These are not necessarily irrational responses. Each participant is trying to protect itself from being forced to absorb losses generated elsewhere in the system. But collectively, they reduce investment, consumption, productivity, and the efficiency with which resources are allocated. They also make the eventual adjustment more costly because the behavior that protects individual balance sheets undermines the income and output needed to support the system as a whole."
+        },
+        {
+          "t": "p",
+          "text": "This is why the costs of bad lending—where losses have gone unrecognized for many years—can be so much greater than the original losses. The economy does not merely have to absorb the difference between the value of its debt and the value of the assets financed by that debt. It also loses the output that could have been generated had businesses, households, banks, and governments not spent years protecting themselves from the consequences of that difference."
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Growth Without Economic Value"
+        },
+        {
+          "t": "p",
+          "text": "China’s Great Leap Forward offers an extreme illustration of the distinction between measured production and the creation of real economic value. There was no banking crisis, mainly because there was no modern banking system whose insolvency triggered the catastrophe. But it demonstrates nonetheless that an economy can generate a burst of reported production while becoming poorer because the resources used to produce it are worth more than what is produced."
+        },
+        {
+          "t": "p",
+          "text": "During the Great Leap Forward, China diverted enormous quantities of labor, iron ore, fuel, timber, tools, and food toward a campaign to increase steel production. Millions of people were mobilized to operate backyard furnaces. In the late 1950s the Chinese economy initially produced spectacular reported growth, especially in industry. But in 1960–1962, the economy contracted sharply as the full consequences of the massive misallocation of investment resources into steel production were absorbed."
+        },
+        {
+          "t": "p",
+          "text": "The policy therefore did not simply fail to generate the expected industrial return. It destroyed resources that could have produced food and other valuable goods. Research by Wei Li and Dennis Yang estimates that resource diversion and excessive grain procurement accounted for 61 percent of the decline in grain output during the severe contraction that followed the Great Leap Forward. 7"
+        },
+        {
+          "t": "p",
+          "text": "The point is that the initial reported surge in industrial production could not prevent the economy from contracting sharply as the real costs became apparent. The losses were real because the economy had used valuable resources to produce something worth much less. The fact that there was no collapse in the banking system did not matter. The example is extreme, but the underlying principle is not. A country can borrow to build infrastructure, housing, factories, and other forms of productive capacity, and record the resulting expenditure as GDP. If the resulting assets generate more economic value than they cost, their original contribution to GDP is sustained and their subsequent use can generate additional output and income over time."
+        },
+        {
+          "t": "p",
+          "text": "But if the assets generate insufficient economic returns, the economy has not created the wealth implied by the expenditure. It has converted one set of resources into another of lower value. The debt that financed the investment remains, but the income needed to service it does not materialize. The apparent contribution to economic wealth and future growth therefore fails to materialize, even though the original expenditure remains part of recorded GDP."
+        },
+        {
+          "t": "p",
+          "text": "This is the problem China now faces. Its capacity to create renminbi and restructure bank liabilities gives the government enormous flexibility to prevent a financial crisis and to decide how the losses are distributed. But it does not allow Beijing to make uneconomic investments profitable, or to prevent the costs of those investments from affecting the future behavior of households, businesses, banks, and local governments."
+        },
+        {
+          "t": "p",
+          "text": "The important question, therefore, is not whether China can avoid a banking crisis. It almost certainly can, at least for a very long time. The question is how much real growth it sacrifices in the process of concealing, transferring, and gradually absorbing the losses created by earlier investment. The costs may appear as financial repression, lower household income, weaker business investment, reduced public services, capital flight, or the survival of unproductive firms. They may be spread over many years, making them less visible than a crisis. But they are no less real, and the risk is that the longer it takes to recognize and allocate, the greater the eventual financial distress costs."
+        },
+        {
+          "t": "p",
+          "text": "Debt is not ultimately dangerous because it might cause a financial crisis. It is dangerous when it finances economic activity that creates less value than the resources it consumes, and when the effort to avoid recognizing that loss imposes additional costs on the rest of the economy. Preventing a crisis can change who pays, when they pay, and how the costs appear. It cannot make the losses disappear."
+        }
+      ]
+    },
+    "image": {
+      "source": "link_card",
+      "alt": "Wohnblocks einer Siedlung des chinesischen Immobilienkonzerns Evergrande, davor eine Fussgängerin",
+      "caption": "Wohnsiedlung von Evergrande in China (Foto: The Guardian, zum Bericht über die Evergrande-Liquidation)",
+      "ratio": "5923/3554",
+      "src": "assets/2026-12-19-morgen/dd-0.jpg"
+    }
+  },
+  "week_ahead": {
+    "range_label": "14.–20. Dezember 2026",
+    "as_of": "2026-12-19T07:30:00+01:00",
+    "intro": "Alle Termine der Woche sind erledigt. Am Donnerstag beliess die Bank of England den Zins überraschend bei 4 % (5:4), die EZB erhöhte wie erwartet auf 2,75 %, und Micron meldete Rekordzahlen. Am Freitag hob die Bank of Japan den Zins auf 1,50 % an, und die Wintersession endete mit den Schlussabstimmungen: zehn Vorlagen wurden verabschiedet, die Mehrwertsteuererhöhung für den Sicherheits- und Verteidigungsfonds scheiterte im Nationalrat. Das Wochenende bringt keine marktbewegenden Termine. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-14",
+        "note": "G20-Gipfel in Miami (Abkommen mit Indien und Vietnam), Oracle nach US-Börsenschluss, OPEC-Monatsbericht.",
+        "events": [
+          {
+            "id": "g20-miami",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "USA",
+            "title": "G20-Gipfel in Doral bei Miami (14.–15. Dezember)",
+            "why": "Am Montag wurden am Gipfel die Abkommen mit Indien und Vietnam abgeschlossen (laut Nikkei im Gegenzug für Flugzeugkäufe und Investitionszusagen). Dienstag folgt das Abendessen mit Xi, bei dem laut Weissem Haus keine Ankündigungen erwartet werden. Die Zollwaffenruhe mit China läuft am 10. Januar 2027 aus, am selben Tag soll Peking breitere Exportbeschränkungen für Seltene Erden einführen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "G20 summit, United States, 14–15 December 2026",
+                "site": "Europäischer Rat",
+                "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+              },
+              {
+                "title": "Trump expected to sign Vietnam trade deal, meet Xi at G20 summit",
+                "site": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+              },
+              {
+                "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+                "site": "Anadolu",
+                "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+              },
+              {
+                "title": "US signs trade deals with Vietnam and India at G20 in Miami",
+                "site": "Nikkei Asia",
+                "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami"
+              }
+            ],
+            "top": true,
+            "consensus": "Laut hochrangigen US-Vertretern (12. Dezember, via CNBC und Anadolu) gibt es «keinen Grund», die Waffenruhe nicht zu verlängern, solange China weiter Agrarprodukte kauft und Rohstoffe liefert; Peking hat eine Verlängerung noch nicht bestätigt.",
+            "scenarios": [
+              {
+                "label": "Stabilisierung",
+                "text": "Beide Seiten signalisieren eine Verlängerung der Waffenruhe oder Fortschritte bei Seltenen Erden: Risikoanlagen, Chip- und Autowerte gewinnen."
+              },
+              {
+                "label": "Keine Ankündigung",
+                "text": "Wie vom Weissen Haus erwartet bleibt es beim Austausch; der Termin 10. Januar bleibt ein Schwebezustand."
+              },
+              {
+                "label": "Eskalation",
+                "text": "Streit um Exportkontrollen oder Seltene Erden: Chip- und Autowerte sowie Yuan geraten unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Chip- und Autowerte",
+                "horizon": "kurzfristig",
+                "when": "bei Verlängerung der Waffenruhe"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Chip- und Autowerte",
+                "horizon": "kurzfristig",
+                "when": "bei Eskalation"
+              }
+            ],
+            "time_note": "Montag unterzeichnet bzw. abgeschlossen: Handelsabkommen USA–Indien (Interimsabkommen) und Abschluss der Verhandlungen USA–Vietnam; Gipfel endet Dienstag.",
+            "odds": [],
+            "result": {
+              "actual": "Gipfel am 15. Dezember mit der «Doral Declaration» beendet; Handelsabkommen mit Indien und Vietnam abgeschlossen. Laut Weissem Haus vereinbarten Russland und die Ukraine Waffenruhen über die Feiertage. Eine Verlängerung der Zollwaffenruhe mit China wurde nicht verkündet.",
+              "vs": "Handelsabkommen wie erwartet abgeschlossen; zur Waffenruhe mit China blieb es ohne Ankündigung (siehe Trump–Xi-Abendessen).",
+              "sources": [
+                {
+                  "title": "President Trump's Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America (15. Dezember 2026)",
+                  "site": "The White House",
+                  "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
+                },
+                {
+                  "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
+                  "site": "Nikkei Asia",
+                  "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says"
+                }
+              ]
+            }
+          },
+          {
+            "id": "opec-momr",
+            "time": "ganztägig",
+            "category": "Daten",
+            "region": "OPEC",
+            "title": "OPEC-Monatsbericht Dezember",
+            "why": "Der Bericht enthält die Nachfrage- und Angebotsprognosen der OPEC für den Ölmarkt.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "OPEC Calendar of Meetings and Reports",
+                "site": "Trading Economics",
+                "url": "https://tradingeconomics.com/opec/calendar"
+              },
+              {
+                "title": "Opec cuts 2026 demand forecast, sees big 2027 rebound",
+                "site": "Argus Media",
+                "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916653-opec-cuts-2026-demand-forecast-sees-big-2027-rebound"
+              }
+            ],
+            "time_note": "Veröffentlicht am 14. Dezember",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Nachfragewachstum 2026 auf rund 120 000 Barrel pro Tag gesenkt (Vormonat 180 000), 2027 unverändert rund 2,55–2,6 Mio. Barrel pro Tag; Angebotsprognose ausserhalb der OPEC+ unverändert.",
+              "vs": "zweite Senkung in Folge für 2026; IEA und US-Behörde EIA erwarten für 2026 einen Rückgang um 2,7 bzw. 2,3 Mio. Barrel pro Tag (laut Argus)",
+              "sources": [
+                {
+                  "title": "Opec cuts 2026 demand forecast, sees big 2027 rebound",
+                  "site": "Argus Media",
+                  "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916653-opec-cuts-2026-demand-forecast-sees-big-2027-rebound"
+                },
+                {
+                  "title": "OPEC MOMR (Dec): 2026 demand growth forecast trimmed",
+                  "site": "Newsquawk",
+                  "url": "https://www.newsquawk.com/headlines/opec-momr-dec-2026-demand-growth-forecast-trimmed-to-slightly-more-than-01mln-bpd-prev-02mln-bpd-2027-demand-growth-unchanged-at-26mln-bpd-non-doc-supply-growth-forecasts-unchanged"
+                }
+              ]
+            }
+          },
+          {
+            "id": "tankan",
+            "time": "00:50",
+            "category": "Daten",
+            "region": "Japan",
+            "title": "BoJ-Tankan-Umfrage Dezember",
+            "why": "Die Stimmung der Unternehmen steht vor dem BoJ-Entscheid vom Freitag im Fokus.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Tankan Outline (December 2026)",
+                "site": "Bank of Japan",
+                "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+              }
+            ],
+            "result": {
+              "actual": "Grosse Industrie 27 (September: 24), grosse Nichtindustrie 36 (35); Prognose für März: 23 bzw. 31.",
+              "vs": "über den Medienprognosen (laut AP)",
+              "sources": [
+                {
+                  "title": "Tankan Outline (December 2026)",
+                  "site": "Bank of Japan",
+                  "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm"
+                },
+                {
+                  "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+                  "site": "AP News",
+                  "url": "https://apnews.com/article/japan-tankan-economy-rates-imports-growth-ddedf14ec7b6e43e12ea4d7ddd220b57"
+                }
+              ]
+            },
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "orcl",
+            "time": "22:00",
+            "category": "Earnings",
+            "region": "ORCL",
+            "title": "Oracle: Zahlen zum 2. Quartal GJ27",
+            "why": "Oracle gilt als Barometer für die KI-Infrastruktur-Ausgaben; die Optionen preisen eine Kursbewegung von rund 15 % (grösste seit 2011) ein. Neben Umsatz und Gewinn zählen Investitionen, Cashflow und Finanzierung.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+                "site": "Oracle Investor Relations",
+                "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+              },
+              {
+                "title": "Oracle (ORCL) Q2 2027 Preview: EPS Est. $1.89",
+                "site": "AlphaStreet",
+                "url": "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+              },
+              {
+                "title": "Oracle Stock Outlook Before Dec 14 Earnings (Optionen: rund 15 %)",
+                "site": "Tiger Brokers",
+                "url": "https://www.itiger.com/news/2690557581"
+              }
+            ],
+            "top": true,
+            "time_note": "Zahlen nach US-Börsenschluss, Telefonkonferenz 23:00 Uhr",
+            "consensus": "Konsens (33 Analysten laut AlphaStreet, 9. Dezember): Gewinn je Aktie 1,89 USD, Umsatz 21,33 Mrd. USD. Oracle selbst hatte 1,85–1,93 USD und 30–34 % Umsatzwachstum angepeilt.",
+            "scenarios": [
+              {
+                "label": "Deutlich besser",
+                "text": "Starke Cloud-Zahlen und tragbare Finanzierung: KI-Werte und Zulieferer rallyen."
+              },
+              {
+                "label": "Enttäuschung",
+                "text": "Schwächere Cloud-Zahlen oder höhere Investitionen und Verschuldung: KI-Infrastruktur, Chips und Kreditaufschläge von KI-Emittenten leiden."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "KI-Infrastrukturwerte",
+                "horizon": "kurzfristig",
+                "when": "bei starken Zahlen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "KI-Infrastrukturwerte und Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Enttäuschung"
+              }
+            ],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigter Gewinn je Aktie 2,04 USD, Umsatz 22,1 Mrd. USD (plus 38 %), Cloud-Infrastruktur 10,0 Mrd. USD (plus 146 %); freier Cashflow minus 24,4 Mrd. USD, Auftragsbestand (RPO) 638 Mrd. USD (Vorquartal 664 Mrd.). Ausblick: Umsatzwachstum Q3 36–40 % in USD, GJ27-Investitionen weiter 90–95 Mrd. USD.",
+              "vs": "über dem Konsens (Gewinn 1,89 USD, Umsatz 21,3 Mrd. USD laut LSEG); der Auftragsbestand lag unter dem Konsens von 691,8 Mrd. USD (StreetAccount)",
+              "taken_as": "Die Aktie stieg nachbörslich um rund 3 bis 6 % (Yahoo Finance, Seeking Alpha, @KobeissiLetter).",
+              "sources": [
+                {
+                  "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+                  "site": "Oracle",
+                  "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+                },
+                {
+                  "title": "Oracle (ORCL) Q2 earnings report 2027",
+                  "site": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "US-Produzentenpreise am Nachmittag, Abendessen Trump–Xi (Ortszeit Dienstagabend).",
+        "events": [
+          {
+            "id": "xi-dinner",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "USA/China",
+            "title": "Trump–Xi-Abendessen am G20-Gipfel",
+            "why": "Vierte persönliche Begegnung der beiden Präsidenten in diesem Jahr; im Mittelpunkt stehen die Waffenruhe im Zollstreit und die Seltenen Erden.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "US plays down expectations for Trump and Xi's G20 dinner",
+                "site": "CNA",
+                "url": "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301"
+              },
+              {
+                "title": "Trump to host Xi for dinner at G20 summit",
+                "site": "Anadolu",
+                "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+              }
+            ],
+            "time_note": "Abendessen, genaue Uhrzeit nicht veröffentlicht",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das Abendessen in Doral dauerte laut Nikkei rund zweieinhalb Stunden. Laut chinesischer Lesart (Xinhua) sagte Trump, die USA seien bereit, mehr Halbleiter nach China zu exportieren und im Chipbereich zu kooperieren; die Zollwaffenruhe, die am 10. Januar 2027 ausläuft, wird darin nicht erwähnt.",
+              "vs": "Keine Ankündigung zur Verlängerung der Waffenruhe bekannt; das Weisse Haus hatte vorab keine Ankündigungen erwartet.",
+              "sources": [
+                {
+                  "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
+                  "site": "Nikkei Asia",
+                  "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-ppi",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Produzentenpreise (PPI) November",
+            "why": "Die Erzeugerpreise zeigen den Preisdruck vor den Fed-Entscheiden 2027 und ergänzen die Verbraucherpreise vom 10. Dezember.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Schedule of Selected Releases for December 2026",
+                "site": "BLS",
+                "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              },
+              {
+                "title": "Primer: November US PPI due Tuesday 15th December",
+                "site": "Newsquawk",
+                "url": "https://www.newsquawk.com/headlines/primer-november-us-ppi-due-tuesday-15th-december-at-1330gmt0830est"
+              }
+            ],
+            "consensus": "Erwartet (Newsquawk-Vorschau, 14. Dezember): Gesamtindex minus 0,2 % gegenüber dem Vormonat (zuvor plus 0,3 %), Jahresrate 5,9 % (zuvor 6,5 %); Kernrate plus 0,2 % (zuvor plus 0,3 %), Jahresrate 5,1 % (zuvor 5,0 %).",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Produzentenpreise für die Endnachfrage minus 0,1 % zum Vormonat (Oktober: plus 0,1 %), plus 5,7 % zum Vorjahr; Kernrate (ohne Nahrungsmittel, Energie und Handelsmargen) plus 0,4 % zum Vormonat und plus 4,9 % zum Vorjahr. Güterpreise minus 1,4 % (Energie minus 6,8 %), Dienstleistungspreise plus 0,5 %.",
+              "vs": "Gesamtindex zum Vormonat leicht über dem Konsens (minus 0,2 %), Jahresrate darunter (5,9 %); Kernrate zum Vormonat über dem Konsens (plus 0,2 %), Jahresrate darunter (5,1 %).",
+              "sources": [
+                {
+                  "title": "Producer Price Index News Release – November 2026",
+                  "site": "BLS",
+                  "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "note": "Inflation in Grossbritannien und US-Detailhandel vor den Notenbanken.",
+        "events": [
+          {
+            "id": "uk-cpi",
+            "time": "08:00",
+            "category": "Daten",
+            "region": "Grossbritannien",
+            "title": "Britische Verbraucherpreise November",
+            "why": "Die Inflation (Oktober: 3,6 %) ist laut Vorschauen der wichtigste Datenpunkt vor dem BoE-Entscheid am Donnerstag.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              },
+              {
+                "title": "ECB, BoE and BoJ Rate Decisions Lead the Week Ahead",
+                "site": "FX Recap",
+                "url": "https://fxrecap.com/forex-news/top-stories/week-ahead-ecb-boe-boj-decisions-uk-cpi"
+              },
+              {
+                "title": "Consumer price inflation, UK: November 2026 (Release)",
+                "site": "Office for National Statistics",
+                "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026"
+              }
+            ],
+            "time_note": "Termin laut ONS: 16. Dezember 2026, 7:00 Uhr Ortszeit (08:00 Uhr Zürich)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Verbraucherpreise (CPI) plus 3,6 % zum Vorjahr, unverändert gegenüber Oktober; minus 0,3 % zum Vormonat. Kernrate (ohne Energie, Nahrungsmittel, Alkohol, Tabak) 2,8 %, ebenfalls unverändert. CPIH 3,6 % (Oktober 3,7 %).",
+              "vs": "Konsens nicht belegt",
+              "sources": [
+                {
+                  "title": "Consumer price inflation, UK: November 2026",
+                  "site": "ONS",
+                  "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-retail",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Detailhandelsumsätze November",
+            "why": "Der Oktober-Wert lag bei +0,2 % (September +0,8 %); die Zahlen zeigen die Konsumlage zum Weihnachtsgeschäft.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Advance Monthly Retail Trade Survey (nächste Veröffentlichung 16. Dezember, 8:30 ET)",
+                "site": "US Census Bureau",
+                "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Detailhandels- und Gastronomieumsätze 748,7 Mrd. USD, praktisch unverändert zum Vormonat (0,0 %), plus 6,2 % zum Vorjahr; Oktober auf plus 0,3 % revidiert (zuvor plus 0,2 %). Laut @LizAnnSonders: ohne Autos 0,0 %, Kontrollgruppe plus 0,7 %.",
+              "vs": "im Konsens (0,0 % erwartet, laut @LizAnnSonders)",
+              "sources": [
+                {
+                  "title": "Advance Monthly Sales for Retail and Food Services, November 2026",
+                  "site": "US Census Bureau",
+                  "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+                },
+                {
+                  "title": "Post von @LizAnnSonders zum Detailhandel",
+                  "site": "X",
+                  "url": "https://x.com/LizAnnSonders/status/2133204886728933677"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "note": "Zwei Zinsentscheide in Europa, Micron nach US-Börsenschluss.",
+        "events": [
+          {
+            "id": "boe",
+            "time": "13:00",
+            "category": "Notenbank",
+            "region": "Grossbritannien",
+            "title": "Bank of England: Zinsentscheid",
+            "why": "Die BoE hob den Leitzins im November auf 4,00 % an; die Entscheidung hängt an der Inflation vom Vortag und am Abstimmungsverhältnis.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Monetary Policy Committee dates for 2026 and 2027",
+                "site": "Bank of England",
+                "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              }
+            ],
+            "top": true,
+            "consensus": "Reuters-Umfrage (8.–10. Dezember, via Through Economics): 30 von 56 Ökonomen erwarten keine Änderung, 26 eine Anhebung auf 4,25 %; die Märkte preisen eine Anhebung mit rund 90 % ein.",
+            "scenarios": [
+              {
+                "label": "Anhebung auf 4,25 %",
+                "text": "Im Marktkonsens: Pfund stabil bis fester, britische Zinsen und Banken profitieren, Immobilienwerte leiden."
+              },
+              {
+                "label": "Keine Änderung",
+                "text": "Überraschung gegenüber den Marktpreisen: Pfund und Renditen fallen, Aktien mit Inlandsbezug gewinnen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Pfund und britische Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei unveränderten Zinsen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "britische Immobilienwerte",
+                "horizon": "mittelfristig",
+                "when": "bei Anhebung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "BoE hebt um 25 Basispunkte an",
+                "pct": 85.0,
+                "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+                "as_of": "2026-12-17T07:18:31+01:00"
+              },
+              {
+                "label": "BoE lässt Zinsen unverändert",
+                "pct": 14.4,
+                "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+                "as_of": "2026-12-17T07:18:31+01:00"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Die Bank of England beliess den Leitzins (Bank Rate) bei 4 %. Das Monetary Policy Committee stimmte mit 5:4; vier Mitglieder votierten für eine Anhebung um 0,25 Prozentpunkte auf 4,25 %. Die Inflation lag im November bei 3,6 % und soll laut BoE bis Mitte nächsten Jahres auf rund 4 % steigen.",
+              "vs": "Überraschung gegenüber den Marktpreisen: Die Märkte hatten eine Anhebung eingepreist (Polymarket am 17. Dezember: 85 % für eine Anhebung). In der Reuters-Umfrage erwarteten 30 von 56 Ökonomen keine Änderung.",
+              "sources": [
+                {
+                  "title": "Bank Rate maintained at 4% – December 2026 Monetary Policy Summary and Minutes",
+                  "site": "Bank of England",
+                  "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ecb",
+            "time": "14:15",
+            "category": "Notenbank",
+            "region": "Eurozone",
+            "title": "EZB: Zinsentscheid mit neuen Projektionen (Pressekonferenz 14:45)",
+            "why": "Die EZB könnte den Einlagesatz zum dritten Mal in diesem Jahr anheben; die neuen Inflationsprojektionen zeigen, ob Dezember der letzte Schritt ist. Die Eurozone-Inflation lag im November laut Eurostat-Schnellschätzung bei 3,7 %, die Kerninflation bei 2,4 %.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Meetings of the Governing Council",
+                "site": "EZB",
+                "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+              },
+              {
+                "title": "ECB and Bank of Japan expected to raise rates this week (Reuters-Umfrage)",
+                "site": "Esscher",
+                "url": "https://esscher.com/stories/2026-12-14-daily-ecb-and-bank-of-japan-expected-to-raise-rates-this-week/"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              }
+            ],
+            "top": true,
+            "time_note": "Uhrzeit laut Wochenvorschauen (13:15 UTC); die EZB-Seite nennt Datum und Pressekonferenz",
+            "consensus": "Reuters-Umfrage (7.–9. Dezember, 73 Ökonomen): alle erwarten +25 Basispunkte auf 2,75 % (Einlagesatz); 38 erwarten einen weiteren Schritt auf 3,00 % bis März, 34 halten Dezember für den letzten.",
+            "scenarios": [
+              {
+                "label": "+25 bp, Pause signalisiert",
+                "text": "Euro schwächer, Renditen etwas tiefer, Aktien und Banken gemischt."
+              },
+              {
+                "label": "+25 bp, weitere Schritte",
+                "text": "Falkisch: Euro und Bankwerte fester, Staatsanleihen und zinssensitive Aktien unter Druck."
+              },
+              {
+                "label": "Unverändert",
+                "text": "Sehr unwahrscheinlich laut Markt; würde Euro und Renditen stark bewegen."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "Euro",
+                "horizon": "kurzfristig",
+                "when": "bei Pausensignal"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "Euro",
+                "horizon": "kurzfristig",
+                "when": "bei weiteren Erhöhungen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Eurozonen-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkischem Ton"
+              }
+            ],
+            "odds": [
+              {
+                "label": "EZB hebt um 25 Basispunkte an",
+                "pct": 99.75,
+                "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
+                "as_of": "2026-12-17T07:18:31+01:00"
+              }
+            ],
+            "result": {
+              "actual": "Die EZB hob alle drei Leitzinsen um 25 Basispunkte an; der Einlagensatz steigt mit Wirkung ab 23. Dezember auf 2,75 %, der Hauptrefinanzierungssatz auf 2,90 %, der Spitzenrefinanzierungssatz auf 3,15 %. Dritte Erhöhung 2026. Neue Projektionen: Inflation im Schnitt 3,1 % in 2026 und 2027, 2,3 % in 2028 und 2,0 % in 2029; Kerninflation 2,8 % in 2027 und 2,3 % in 2029.",
+              "vs": "wie erwartet (Reuters-Umfrage: alle 73 Ökonomen erwarteten +25 Basispunkte auf 2,75 %)",
+              "sources": [
+                {
+                  "title": "Monetary policy decisions (17. Dezember 2026)",
+                  "site": "EZB",
+                  "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "lutnick",
+            "time": "15:00",
+            "category": "Politik",
+            "region": "USA",
+            "title": "Senat: Anhörung von Handelsminister Lutnick zu Exportkontrollen",
+            "why": "Lutnick äussert sich unter Eid zu den Nvidia-Chips, die über Megaspeed nach China gelangt sein sollen; der Termin kann Exportkontrollen und Chipwerte bewegen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Oversight of U.S. Export Controls (Hearing, 17. Dezember, 9:00 ET)",
+                "site": "US-Senat, Bankenausschuss",
+                "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+              },
+              {
+                "title": "Howard Lutnick to testify about Nvidia before Senate committee",
+                "site": "CBS News",
+                "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Lutnick sagte vor dem Senatsausschuss aus. Laut @KobeissiLetter nannte er es «unwahrscheinlich», dass Nvidia-Chips direkt von Nvidia zu Megaspeed gelangten; wahrscheinlich seien sie über Verpacker wie Dell oder Super Micro weiterverkauft worden. Laut Nikkei kündigte er neue Regeln zur Nachverfolgung von Chips «innerhalb von Wochen» an.",
+              "sources": [
+                {
+                  "title": "Post von @KobeissiLetter zur Aussage Lutnicks zu Megaspeed",
+                  "site": "X",
+                  "url": "https://x.com/KobeissiLetter/status/2133574707848831224"
+                },
+                {
+                  "title": "US eyes new chip-tracking rules within weeks, Lutnick says",
+                  "site": "Nikkei Asia",
+                  "url": "https://x.com/NikkeiAsia/status/2133660597858209955"
+                },
+                {
+                  "title": "Oversight of U.S. Export Controls (Hearing, 17. Dezember)",
+                  "site": "US-Senat, Bankenausschuss",
+                  "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mu",
+            "time": "22:30",
+            "category": "Earnings",
+            "region": "MU",
+            "title": "Micron: Zahlen zum 1. Quartal GJ27",
+            "why": "Micron liefert nach Oracle den zweiten grossen Test für die KI-Nachfrage nach Speicherchips.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026",
+                "site": "Micron Investor Relations",
+                "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+              },
+              {
+                "title": "Oracle, Micron, Lennar, Nike and Carnival Lead the Dec 14-18 Earnings Week",
+                "site": "EarningsQuant",
+                "url": "https://earningsquant.com/news/week-ahead-earnings-roadmap-oracle-micron-lennar-nike-carnival-december-14-18/"
+              }
+            ],
+            "top": true,
+            "time_note": "Zahlen nach US-Börsenschluss, Telefonkonferenz 22:30 Uhr (16:30 ET)",
+            "consensus": "Eigene Prognose von Micron (laut EarningsQuant): Umsatz 61,5 Mrd. USD ± 1,5 Mrd., bereinigter Gewinn je Aktie 38,15 USD ± 1,00; Analystenkonsens nicht belegt.",
+            "scenarios": [
+              {
+                "label": "Über der Prognose",
+                "text": "Speicher- und Chipwerte steigen, KI-Kapazitätsausbau bestätigt."
+              },
+              {
+                "label": "Unter der Prognose oder vorsichtiger Ausblick",
+                "text": "Chipwerte und Nasdaq geraten unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Speicher- und Chipwerte",
+                "horizon": "kurzfristig",
+                "when": "bei starken Zahlen"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei vorsichtigem Ausblick"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Micron übertrifft den Gewinnkonsens (Marktschwelle 39,37 USD)",
+                "pct": 98.3,
+                "url": "https://polymarket.com/event/mu-quarterly-earnings-nongaap-eps-12-17-2026-39pt37",
+                "as_of": "2026-12-17T07:18:31+01:00"
+              }
+            ],
+            "result": {
+              "actual": "Umsatz 63,61 Mrd. USD (Vorquartal 54,23 Mrd., Vorjahr 13,64 Mrd.); bereinigter Gewinn je Aktie 39,93 USD (GAAP 41,19 USD). Rückkaufrahmen um 36 Mrd. USD erhöht. Ausblick 2. Quartal GJ27: Umsatz 68,0 Mrd. USD ± 1,5 Mrd., bereinigter Gewinn je Aktie 43,50 USD ± 1,00.",
+              "vs": "über der eigenen Prognose von Micron (Umsatz 61,5 Mrd. USD ± 1,5 Mrd., bereinigter Gewinn je Aktie 38,15 USD ± 1,00) und über der Polymarket-Schwelle von 39,37 USD beim Gewinn je Aktie",
+              "sources": [
+                {
+                  "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+                  "site": "Micron Investor Relations",
+                  "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "note": "BoJ hob den Zins an; die Wintersession endete mit den Schlussabstimmungen (zehn Vorlagen verabschiedet).",
+        "events": [
+          {
+            "id": "ch-schlussabstimmung",
+            "time": "ganztägig",
+            "category": "Politik",
+            "region": "Schweiz",
+            "title": "Wintersession endet mit den Schlussabstimmungen",
+            "why": "Mit den Schlussabstimmungen werden Bundesgesetze verabschiedet, gegen die das Referendum ergriffen werden kann; die Session dauert vom 30. November bis 18. Dezember.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Wintersession 2026 (30. November – 18. Dezember)",
+                "site": "Parlament.ch",
+                "url": "https://www.parlament.ch/agenda/Pages/wintersession-2026.aspx"
+              },
+              {
+                "title": "Freitag, 18. Dezember 2026 – Wintersession 2026",
+                "site": "schwur.ch",
+                "url": "https://schwur.ch/parlament/sessionen/2026-iv/2026-12-18"
+              }
+            ],
+            "time_note": "Schlussabstimmungen im Sessionsprogramm vom 15. Dezember aufgeführt; Ständerat 08:15–08:45 Uhr",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Die Wintersession endete am Freitag, 18. Dezember, mit den Schlussabstimmungen. National- und Ständerat brachten zehn Vorlagen unter Dach und Fach, darunter das befristete Bundesgesetz über den Fonds für Sicherheit und Verteidigung (Nationalrat 127:59, Ständerat 38:4). Die Erhöhung der Mehrwertsteuer zugunsten dieses Fonds scheiterte im Nationalrat (151:44 bzw. 152:43 Nein).",
+              "vs": "Kein Konsens hinterlegt; die Schlussabstimmungen fanden wie im Sessionsprogramm vorgesehen statt.",
+              "taken_as": "Die Entscheide unterstehen dem fakultativen Referendum (ausser der Verordnungsänderung zum Lohnsystem). Das EU-Vertragspaket war nicht Teil der Schlussabstimmungen: Der Nationalrat stimmte ihm zu, es bestehen aber 21 Differenzen zum Ständerat (NZZ, 19. Dez.).",
+              "sources": [
+                {
+                  "title": "cash.ch/AWP: Parlament bringt zehn Vorlagen unter Dach und Fach (18. Dez. 2026)",
+                  "site": "cash.ch",
+                  "url": "https://www.cash.ch/news/parlament-bringt-zehn-vorlagen-unter-dach-und-fach-993898"
+                },
+                {
+                  "title": "NZZ: Nach dem Ja des Nationalrats zum EU-Vertragspaket (19. Dez. 2026)",
+                  "site": "nzz.ch",
+                  "url": "https://www.nzz.ch/schweiz/nach-der-grossen-eu-debatte-die-befuerworter-sind-zuversichtlich-die-svp-sieht-sich-bestaerkt-ld.10096715"
+                },
+                {
+                  "title": "Wintersession 2026 (30. November – 18. Dezember)",
+                  "site": "Parlament.ch",
+                  "url": "https://www.parlament.ch/agenda/Pages/wintersession-2026.aspx"
+                }
+              ]
+            }
+          },
+          {
+            "id": "boj",
+            "time": "04:30",
+            "category": "Notenbank",
+            "region": "Japan",
+            "title": "Bank of Japan: Zinsentscheid (Sitzung 17.–18. Dezember)",
+            "why": "Eine Anhebung auf 1,50 % wäre der dritte Schritt des Jahres und der höchste Satz seit rund 31 Jahren; der Ton zu weiteren Schritten bewegt den Yen (rund 161 je Dollar).",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Monetary Policy Meetings",
+                "site": "Bank of Japan",
+                "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+              },
+              {
+                "title": "The Week Ahead: The ECB and the BoJ Are Priced. The Bank of England Is Not.",
+                "site": "Through Economics",
+                "url": "https://througheconomics.substack.com/p/the-week-ahead-the-ecb-and-the-boj"
+              },
+              {
+                "title": "ECB and Bank of Japan expected to raise rates this week",
+                "site": "Esscher",
+                "url": "https://esscher.com/stories/2026-12-14-daily-ecb-and-bank-of-japan-expected-to-raise-rates-this-week/"
+              }
+            ],
+            "top": true,
+            "time_note": "Datum laut BoJ bestätigt; Uhrzeit laut BoJ-Kalender nicht festgelegt, Kalenderdienste nennen 03:30 UTC",
+            "consensus": "61 von 71 Ökonomen einer Reuters-Umfrage (November) erwarten +25 Basispunkte auf 1,50 %; die Tankan vom Montag lag über den Erwartungen.",
+            "scenarios": [
+              {
+                "label": "+25 bp mit falkischem Ton",
+                "text": "Yen steigt, japanische Anleihenrenditen und Banken legen zu, Exportwerte geben nach."
+              },
+              {
+                "label": "+25 bp, abwartend",
+                "text": "Yen schwächer, weil weitere Schritte unklar bleiben."
+              },
+              {
+                "label": "Keine Anhebung",
+                "text": "Starke Yen-Schwäche, Interventionsrisiko."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "Yen",
+                "horizon": "kurzfristig",
+                "when": "bei falkischem Ton"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "Yen",
+                "horizon": "kurzfristig",
+                "when": "bei vorsichtigem Ton oder ohne Anhebung"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "japanische Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei Anhebung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "BoJ hebt um 25 Basispunkte an",
+                "pct": 99.75,
+                "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
+                "as_of": "2026-12-17T07:18:31+01:00"
+              }
+            ],
+            "result": {
+              "actual": "Die Bank of Japan hob den Leitzins mit 7:2 Stimmen um 25 Basispunkte an; der unbesicherte Tagesgeldsatz soll bei rund 1,50 % liegen, der Zins der Einlagefazilität bei 1,5 %. Die BoJ will den Leitzins weiter anheben und den Grad der geldpolitischen Lockerung anpassen.",
+              "vs": "wie erwartet (61 von 71 Ökonomen einer Reuters-Umfrage erwarteten +25 Basispunkte auf 1,50 %)",
+              "sources": [
+                {
+                  "title": "Change in the Guideline for Money Market Operations (18. Dezember 2026)",
+                  "site": "Bank of Japan",
+                  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "note": "Wochenende: keine marktbewegenden Termine, die US-Börsen sind geschlossen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-20",
+        "note": "Sonntag: keine marktbewegenden Termine bestätigt.",
+        "events": []
+      }
+    ],
+    "footnote": "Keine US-Börsenfeiertage in dieser Woche. Grosse Börsengänge konnten nicht bestätigt werden. Quoten: Polymarket, abgerufen am 16. Dezember 2026, 07:19 Uhr (Zürich)."
+  },
+  "unlisted": false
+}
