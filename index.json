@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T07:19:29+01:00",
+  "updated": "2026-12-20T07:18:06+01:00",
   "editions": [
+    {
+      "id": "2026-12-20-morgen",
+      "date": "2026-12-20",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-20T07:00:00+01:00",
+      "count": 4,
+      "lead": "Daniel Oliver (Myrmikan): Aschenbrenners KI-Wette folgt dem LTCM-Muster – Fed-Liquidität bewegt Gold und KI-Aktien",
+      "deep_dive": {
+        "headline": "Daniel Oliver (Myrmikan): Aschenbrenners KI-Wette folgt dem LTCM-Muster – Fed-Liquidität bewegt Gold und KI-Aktien",
+        "source_name": "Myrmikan Research (Myrmikan Capital, LLC)",
+        "source_type": "pdf"
+      },
+      "week": "14. – 20. Dezember 2026",
+      "week_review": true
+    },
     {
       "id": "2026-12-19-morgen",
       "date": "2026-12-19",
@@ -66,22 +82,6 @@
       "count": 10,
       "lead": "Seltene Erden: Preise ausserhalb Chinas explodieren, am 10. Januar droht die nächste Stufe",
       "week": "14.–20. Dezember 2026"
-    },
-    {
-      "id": "2026-12-13-morgen",
-      "date": "2026-12-13",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-13T07:00:00+01:00",
-      "count": 11,
-      "lead": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
-      "deep_dive": {
-        "headline": "Howard Marks zu KI: Elf Fragen statt Antworten – und die Warnung vor dem grossen Klumpenrisiko",
-        "source_name": "Oaktree Capital Management (Memo an Kunden)",
-        "source_type": "pdf"
-      },
-      "week": "7. – 13. Dezember 2026",
-      "week_review": true
     }
   ]
 }

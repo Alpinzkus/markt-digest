@@ -1,0 +1,530 @@
+{
+  "schema": 1,
+  "id": "2026-12-20-morgen",
+  "date": "2026-12-20",
+  "slot": "morgen",
+  "published": "2026-12-20T07:00:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Sonntag, 20. Dezember 2026, 07:00 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "einordnung-hormus-eskalation",
+    "cover_headline": "Strasse von Hormus: Rekordzahl an Tankerangriffen und unbestätigte Minenmeldungen",
+    "teaser": "Seit Mitte Woche haben sich die Angriffe auf Tanker rund um die Strasse von Hormus verschärft und über den Persischen Golf hinaus ausgeweitet; iranische Meldungen über Minentreffer sind bisher nicht unabhängig bestätigt. Der Sonntags-Deep-Dive von Daniel Oliver (Myrmikan) zeigt am Fall des gehebelten KI-Fonds von Leopold Aschenbrenner, warum Wetten auf «gerade Linien» dem LTCM-Muster folgen und wie die Liquidität der Fed Gold und KI-Aktien gemeinsam bewegt."
+  },
+  "cover_lines": [
+    {
+      "item": "einordnung-us-bankenregulierung-2008",
+      "text": "USA senken die Kapitalregeln für Banken"
+    },
+    {
+      "item": "russland-leitzins-14-prozent",
+      "text": "Russland hält den Leitzins bei 14 %"
+    },
+    {
+      "item": "long-thanh-verschiebung-oktober-2027",
+      "text": "Long Thanh soll erst im Oktober 2027 eröffnen"
+    }
+  ],
+  "deep_dive": {
+    "headline": "Daniel Oliver (Myrmikan): Aschenbrenners KI-Wette folgt dem LTCM-Muster – Fed-Liquidität bewegt Gold und KI-Aktien",
+    "original_title": "Aschenbrenner and his A.I.",
+    "teaser": "Am Fall des KI-Fonds Situational Awareness von Leopold Aschenbrenner, dessen verwaltetes Vermögen von 45 Mrd. $ im Juni auf 10 Mrd. $ Ende September fiel, zeigt Daniel Oliver, warum gehebelte Wetten auf «gerade Linien» scheitern – und warum Gold gerade mit dem KI-Handel schwankt.",
+    "summary": "Am Beispiel des gehebelten KI-Fonds Situational Awareness von Leopold Aschenbrenner, dessen verwaltetes Vermögen laut Text von 45 Mrd. $ im Juni auf 10 Mrd. $ Ende September fiel und der im Juli nach Margin Calls fast sein ganzes Aktienbuch an Citadel verkaufen musste, argumentiert Oliver, dass gehebelte Wetten auf «gerade Linien» dem Muster von Long Term Capital Management folgen und dass die Liquidität der Fed (Reserve-Management Purchases) Gold und KI-Aktien gemeinsam bewegt. Seine eigene Gold-These mit Zielwerten von 8 500, 13 000 und 26 000 $/oz setzt er deshalb ohne finanziellen Hebel über Aktien von Goldminen um.",
+    "author": "Daniel Oliver",
+    "source_name": "Myrmikan Research (Myrmikan Capital, LLC)",
+    "source_type": "pdf",
+    "url": "https://www.myrmikan.com/pub/Myrmikan_Research_2026_12_11.pdf",
+    "source_date": "2026-12-11",
+    "length": {
+      "kind": "read",
+      "minutes": 17,
+      "detail": "7 Seiten, ca. 3 700 Wörter"
+    },
+    "key_numbers": [
+      {
+        "value": "45 → 10 Mrd. $",
+        "label": "Verwaltetes Vermögen von Situational Awareness, Juni bis Ende September"
+      },
+      {
+        "value": "400 %",
+        "label": "Hebel des Fonds im Juni, bei einem Buch von 45 Mrd. $"
+      },
+      {
+        "value": "16 Mrd. $",
+        "label": "Aktienbuch, das Ende Juli zu 10 % Abschlag an Citadel verkauft wurde"
+      },
+      {
+        "value": "−88 %",
+        "label": "S&P 500 in Gold gemessen, 2000–2011; Gold-Zielwerte 8 500 / 13 000 / 26 000 $/oz"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bearish",
+        "asset": "Gehebelte KI- und Halbleiteraktien (Einschätzung des Digest)",
+        "horizon": "mittelfristig"
+      },
+      {
+        "stance": "Bullish",
+        "asset": "Gold und Goldminenaktien (These des Autors, Einschätzung des Digest)",
+        "horizon": "langfristig"
+      }
+    ],
+    "note": "Interessenkonflikt: Myrmikan Capital verwaltet einen Goldfonds bzw. investiert in Goldminenaktien; polemische Wertungen des Autors über Aschenbrenner und andere Marktteilnehmer sind seine Meinung. Die Anlageeinschätzung ist Einordnung des Digest, keine Empfehlung.",
+    "original": {
+      "type": "pdf",
+      "lang": "en",
+      "src": "assets/2026-12-20-morgen/original.pdf",
+      "pages": [
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-1.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-2.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-3.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-4.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-5.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-6.jpg",
+          "ratio": "1500/1942"
+        },
+        {
+          "src": "assets/2026-12-20-morgen/dd-page-7.jpg",
+          "ratio": "1500/1942"
+        }
+      ]
+    },
+    "image": {
+      "source": "article_cover",
+      "treatment": "backdrop",
+      "alt": "Erste Seite des Reports «Aschenbrenner and his A.I.» von Myrmikan Research mit Chart des S&P 500 seit 1871",
+      "caption": "Erste Seite: Myrmikan Research, 11. Dezember 2026",
+      "ratio": "1500/1942",
+      "src": "assets/2026-12-20-morgen/dd-0.jpg"
+    }
+  },
+  "items": [
+    {
+      "id": "einordnung-us-bankenregulierung-2008",
+      "section": "makro",
+      "handle": "Einordnung",
+      "headline": "USA lockern die Bankenregeln nach 2008: Basel-III-Kapitalregeln final gesenkt, GSIB-Zuschlag gekürzt – trotz 4:3-Abstimmung in der Fed",
+      "abstract": "Am 10. Dezember 2026 haben die US-Bankenaufseher Fed, FDIC und OCC die neuen Kapitalregeln für Banken aller Grössen endgültig beschlossen und damit die letzten Teile der Basel-III-Reformen umgesetzt. Grundlage waren die Vorschläge vom März 2026; der Entwurf von 2023 hätte die Anforderungen für die grössten Banken noch erhöht. Laut gemeinsamer Mitteilung sinken die Kapitalanforderungen bei grossen Banken leicht und bei kleineren Banken moderat; die Regeln gelten ab 1. Januar 2028, mit Übergangsfristen für einzelne Bestimmungen. Fed-Aufseherin Michelle Bowman nennt Schätzungen des Fed-Stabs: minus weniger als 5 % für die grössten Banken (Kategorie I und II), gut 5 % für Kategorie III und IV und rund 8 % für kleinere Banken. Laut Banking Dive, das ein Fed-Factsheet zitiert, sinken die Anforderungen der grössten Banken um 4,1 %, vor allem wegen des um 3,9 % tieferen Zuschlags für global systemrelevante Banken (GSIB-Zuschlag), den die Fed in einer separaten Regel neu bemessen hat. Die OCC schätzt für die von ihr beaufsichtigten Banken ein Minus von rund 62 Milliarden Dollar bzw. knapp 6 %. Eine Verschärfung bleibt: Banken ab 100 Milliarden Dollar Bilanzsumme müssen unrealisierte Gewinne und Verluste auf bestimmten Wertpapieren im Kapital berücksichtigen – genau diese Lücke spielte 2023 beim Zusammenbruch der Silicon Valley Bank eine Rolle. Der Fed-Rat stimmte mit 4 zu 3 ab; Barr, Jefferson und Cook waren dagegen. Barr rechnet vor: Zusammen mit den Stresstest-Änderungen sinken die CET1-Anforderungen der GSIBs um 4,1 %, zusammen mit der Lockerung der erweiterten Verschuldungsquote (eSLR) die Tier-1-Anforderungen um knapp 6 % bzw. knapp 60 Milliarden Dollar; die GSIB-Zuschläge sinken um 33 Milliarden und die Verlustabsorptionsfähigkeit (TLAC) um 56 Milliarden Dollar. Bereits früher beschlossen wurden die eSLR-Lockerung für die grössten Banken (final am 25. November 2025, in Kraft seit 1. April 2026; bei den betroffenen Tochterbanken sinkt die Quote von 6 % auf 3 % plus höchstens 1 %), die Senkung der Community Bank Leverage Ratio von 9 % auf 8 % (final am 23. April 2026, in Kraft seit 1. Juli 2026) und die Stresstest-Änderungen der Fed (final am 30. September 2026: jährliche öffentliche Konsultation zu Szenarien und Modellen, ab 2028 Durchschnitt der zwei letzten Tests für den Stresskapitalpuffer; laut Fed sinken die Schwankungen von Jahr zu Jahr um etwa 50 %, die Anforderungen insgesamt ändern sich kaum). Noch nur vorgeschlagen ist die Anhebung von mehr als 20 festen Dollar-Schwellen in den Fed-Bankenregeln (17. Dezember 2026), die künftig alle fünf Jahre automatisch angepasst werden sollen; die Frist für Stellungnahmen läuft 60 Tage nach Veröffentlichung im Federal Register. Eine Rücknahme der Volcker-Regel ist in den geprüften Quellen nicht belegt. Warum wichtig: Weniger vorgeschriebenes Kapital gibt US-Banken mehr Spielraum für Kredite, Dividenden und Aktienrückkäufe, besonders im Hypothekengeschäft, das die Aufseher zurück in die Bankbilanzen holen wollen. Die eSLR-Lockerung sollte es den Grossbanken erleichtern, im Markt für US-Staatsanleihen als Händler aufzutreten. Gleichzeitig schrumpfen die Puffer gegen Verluste, und Kritiker wie Barr warnen vor mehr Systemrisiko, gerade weil die Lockerung in einer starken Wirtschaft kommt (Einschätzung). Da die neuen Kapitalregeln erst 2028 gelten, zeigt sich die Wirkung auf Ausschüttungen und Kreditvergabe erst mittelfristig; ein erster Hinweis könnten die Aussagen der Banken zu den Quartalszahlen im Januar sein.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "US-Bankaktien (mehr Spielraum für Kredite und Ausschüttungen, Einschätzung)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Liquidität am Markt für US-Staatsanleihen (Ziel der eSLR-Lockerung, Einschätzung)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Stabilität des US-Bankensystems (geringere Kapitalpuffer, Einschätzung)",
+          "horizon": "langfristig"
+        }
+      ],
+      "byline": "Einordnung auf Wunsch von Lorenz; Federal Reserve, OCC, FDIC, Banking Dive, American Banker, Nick Timiraos",
+      "sources": [
+        {
+          "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework (gemeinsame Mitteilung, 10. Dezember 2026)",
+          "site": "OCC",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html"
+        },
+        {
+          "title": "Statement on Bank Capital Requirement Final Rules by Vice Chair for Supervision Michelle W. Bowman",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bowman-statement-20261210.htm"
+        },
+        {
+          "title": "Statement on Bank Capital Requirement Final Rules by Governor Michael S. Barr (Gegenstimme)",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/barr-statement-20261210.htm"
+        },
+        {
+          "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+          "site": "OCC",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html"
+        },
+        {
+          "title": "Statement by Chairman Travis Hill on Risk-Based Capital Final Rule",
+          "site": "FDIC",
+          "url": "https://www.fdic.gov/news/speeches/2026/statement-chairman-travis-hill-risk-based-capital-final-rule"
+        },
+        {
+          "title": "Statement on Bank Capital Requirement Final Rules by Chairman Kevin Warsh",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/warsh-statement-20261210.htm"
+        },
+        {
+          "title": "Banking Dive: Fed finalizes Basel, G-SIB surcharge rules",
+          "site": "Banking Dive",
+          "url": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/"
+        },
+        {
+          "title": "OCC Bulletin 2025-41: Final Rule zur eSLR (25. November 2025)",
+          "site": "OCC",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2025/bulletin-2025-41.html"
+        },
+        {
+          "title": "Agencies Finalize Changes to Community Bank Leverage Ratio (23. April 2026)",
+          "site": "OCC",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-30.html"
+        },
+        {
+          "title": "Federal Reserve finalizes changes to enhance the transparency of its stress test (30. September 2026)",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm"
+        },
+        {
+          "title": "Federal Reserve invites comment on proposal to update more than 20 fixed-dollar thresholds (17. Dezember 2026)",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+        },
+        {
+          "title": "American Banker: Fed proposes raising 20 dollar-denominated regulatory thresholds",
+          "site": "American Banker",
+          "url": "https://www.americanbanker.com/news/fed-proposes-reducing-20-dollar-denominated-regulatory-thresholds"
+        },
+        {
+          "title": "Nick Timiraos auf X: Fed-Abstimmung zu den Basel-3-Kapitalregeln mit 4 zu 3",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2131061050833309802"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "USA lockern die Bankenregeln nach 2008: Basel-III-Kapitalregeln final gesenkt, GSIB-Zuschlag gekürzt – trotz 4:3-Abstimmung in der Fed",
+        "caption": "Bild von www.americanbanker.com",
+        "source": "link_card",
+        "ratio": "1200/630",
+        "src": "assets/2026-12-20-morgen/einordnung-us-bankenregulierung-2008-0.jpg"
+      }
+    },
+    {
+      "id": "einordnung-hormus-eskalation",
+      "section": "geopolitik",
+      "handle": "Einordnung",
+      "headline": "Eskalation in der Strasse von Hormus: Rekordzahl an Tankerangriffen, Ausweitung bis vor Oman und unbestätigte Minenmeldungen",
+      "abstract": "Die Angriffe auf Handelsschiffe rund um die Strasse von Hormus haben sich seit Mitte Woche deutlich verschärft. Am Mittwoch und Donnerstag (16./17. Dezember) wurden laut maritimen Quellen und Al Jazeera mindestens acht Öltanker innert 24 Stunden getroffen, sechs davon mit Rohöl beladen – die höchste Zahl an einem Tag seit Kriegsbeginn am 28. Februar 2026. Laut CNN weitet der Iran die Angriffe inzwischen über den Persischen Golf hinaus auf Gebiete vor Oman und Fudschaira (VAE) sowie vor Basra (Irak) und Saudi-Arabien aus; zwischen dem 2. und 17. Dezember wurden mindestens 21 Angriffe Iran zugeschrieben. Laut Wochenbericht der britischen Seeschifffahrtsbehörde UKMTO liegt der Schiffsverkehr durch die Strasse rund 80 % unter dem Vorkriegsniveau (174 Durchfahrten und 12 Vorfälle in den sieben Tagen bis 16. Dezember), während die Rohölflüsse laut CNN von fast 85 % im Oktober auf etwa 60 % in der ersten Dezemberwoche fielen. Zudem meldete die iranische Revolutionsgarde zwischen Donnerstag und Samstag früh wiederholt Tanker, die auf Seeminen gelaufen und in Brand geraten seien – darunter zwei weitere Schiffe am Samstagmorgen (Press TV, Al Jazeera Liveblog). Unabhängige maritime Stellen wie UKMTO und JMIC haben diese Minentreffer bisher nicht bestätigt; das US-Militär (CENTCOM) hatte frühere iranische Minenmeldungen zurückgewiesen, ohne Treffer an sich zu bestreiten (Euronews). Einen direkten Kampf zwischen US- und iranischen Kriegsschiffen gibt es bisher nicht. Warum wichtig: Es handelt sich um einen klaren Eskalationssprung im laufenden Krieg – sowohl beim Tempo der Angriffe als auch geografisch über den Golf hinaus. Brent stieg diese Woche um rund 6 % auf knapp 90 Dollar (Price of Oil). Solange die Angriffsfläche wächst und die Durchfahrt massiv eingeschränkt bleibt, steigt das Risiko für globale Ölströme, Frachtkosten und neue Inflationsimpulse.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Öl (Brent/WTI)",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Globale Aktien (Energiekosten- und Inflationsrisiko, Einschätzung)",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "byline": "Einordnung auf Wunsch von Lorenz; UKMTO, Al Jazeera, CNN, The Maritime Executive, Euronews, Press TV, Gulf News, Price of Oil",
+      "sources": [
+        {
+          "title": "Al Jazeera: Iran attacks most tankers in single day since start of war",
+          "site": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+          "title": "CNN: Iran widens attacks, threatening oil supplies and prices",
+          "site": "CNN",
+          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+        },
+        {
+          "title": "The Maritime Executive: Tankers struck off Iraq and near Hormuz as Iran accelerates attacks",
+          "site": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+        },
+        {
+          "title": "Euronews: Revolutionsgarde meldet Kontrollphase und Minen in der Strasse von Hormus",
+          "site": "Euronews",
+          "url": "https://de.euronews.com/2026/12/19/ircg-kontrollphase-tanker-strasse-von-hormus-minen"
+        },
+        {
+          "title": "Press TV: IRGC Navy says two more trespassing oil tankers hit naval mines in Strait of Hormuz",
+          "site": "Press TV",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
+        },
+        {
+          "title": "Al Jazeera Liveblog: Iran war live (19. Dezember 2026)",
+          "site": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+        },
+        {
+          "title": "Gulf News: Middle East war update and UKMTO weekly transit figures",
+          "site": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+        },
+        {
+          "title": "Price of Oil: Brent nears $90 after the most tanker attacks in a day since the war began",
+          "site": "Price of Oil",
+          "url": "https://priceofoil.com/articles/brent-nears-90-after-the-most-tanker-attacks-in-a-day-since-the-war-began-december-2026"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "alt": "Eskalation in der Strasse von Hormus: Rekordzahl an Tankerangriffen, Ausweitung bis vor Oman und unbestätigte Minenmeldungen",
+        "caption": "Bild von www.aljazeera.com",
+        "source": "link_card",
+        "ratio": "1920/1440",
+        "src": "assets/2026-12-20-morgen/einordnung-hormus-eskalation-0.jpg"
+      }
+    },
+    {
+      "id": "russland-leitzins-14-prozent",
+      "section": "europa",
+      "headline": "Russlands Zentralbank belässt den Leitzins bei 14 % und stellt für 2027 eine Erhöhung in Aussicht",
+      "abstract": "Die Bank of Russia hielt am 18. Dezember den Leitzins zum dritten Mal in Folge bei 14 % und schrieb, sie werde bei den kommenden Sitzungen «die Notwendigkeit einer Leitzinserhöhung prüfen». Die Kerninflation lag saisonbereinigt und annualisiert im Oktober und November bei 8,8 % nach 6,3 % im dritten Quartal, die Jahresinflation bei 7,8 % (Stand 14. Dezember); zehnjährige Staatsanleihen rentieren laut IntelliNews mit fast 17,5 % auf Rekordniveau. Warum wichtig: Während andere grosse Notenbanken diese Woche erhöhten, bleibt Russland bei zweistelligen Zinsen mit Aufwärtsrisiko, was Investitionen bremst. Einordnung: The Bell führt den Preisdruck vor allem auf ukrainische Angriffe auf Raffinerien und die Treibstoffkrise zurück; die Zentralbank nennt daneben Einmaleffekte wie höhere Wohnnebenkosten und Tarife sowie eine länger als erwartet anhaltende «vorübergehende Verringerung der Produktionskapazität».",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Russische Wirtschaft und Investitionen (anhaltend hohe Zinsen, Einschätzung)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "thebell_io",
+      "byline": "Bank of Russia (Entscheid vom 18. Dezember), via The Bell (@thebell_io) und IntelliNews",
+      "sources": [
+        {
+          "title": "Bank of Russia: Statement by Governor Elvira Nabiullina after the Board meeting on 18 December 2026",
+          "site": "Bank of Russia",
+          "url": "https://www.cbr.ru/eng/press/event/?id=33084"
+        },
+        {
+          "title": "IntelliNews: Russia's central bank holds rate at 14%, opens door to a hike in 2027",
+          "site": "IntelliNews",
+          "url": "https://www.intellinews.com/russias-central-bank-holds-rate-at-14-opens-door-to-a-hike-in-2027/"
+        },
+        {
+          "title": "The Bell auf X: Bank of Russia says it will not lower interest rates while inflation accelerates",
+          "site": "X",
+          "url": "https://x.com/thebell_io/status/2134260709014089840"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@thebell_io",
+          "text": "Bank of Russia says it will not lower interest rates while inflation accelerates.\n\nAt its final meeting of 2026, Russia’s central bank said that it will keep its key interest rate unchanged at 14%, and warned that if inflation continues to accelerate, it may be forced to resume rate hikes in 2027.\n\nThe central bank said that “price pressures have intensified” and “inflation remains high,” noting that the seasonally adjusted annualized rate (SAAR) for core inflation reached 8.8% in October–November, compared to 6.3% in the third quarter.\n\nThe Bank of Russia, as is its custom, attributes accelerating inflation to “one-off factors,” a euphemism in the world of Russian economics for Ukrainian drone strikes on infrastructure. A November campaign of attacks on refineries ushered in the third wave of this year’s fuel crisis in Russia. Against this backdrop, the central bank says it will “assess the advisability of raising the key interest rate at upcoming meetings.”\n\nIf inflation trends do not change, 2027 in Russia will be another year of double-digit interest rates, and, if 2026 is any indication, another year of postponed investment and economic stagnation."
+        }
+      ],
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Chart: Leitzins der Bank of Russia und Verbraucherpreise im Jahresvergleich, Januar 2025 bis November 2026",
+        "caption": "Leitzins und Inflation in Russland (Chart: IntelliNews)",
+        "ratio": "1610/906",
+        "src": "assets/2026-12-20-morgen/russland-leitzins-14-prozent-0.webp"
+      }
+    },
+    {
+      "id": "long-thanh-verschiebung-oktober-2027",
+      "section": "vietnam",
+      "headline": "Flughafen Long Thanh: Bauministerium schlägt Verschiebung der Eröffnung um zehn Monate auf Oktober 2027 vor",
+      "abstract": "Das vietnamesische Bauministerium schlägt in einem Bericht an die Regierung vor, den kommerziellen Start des Flughafens Long Thanh bei Dong Nai um zehn Monate auf Oktober 2027 zu verschieben; der Betreiber ACV hatte zuvor den 24. Dezember 2026 vorgesehen. Gründe sind unfertige Baulose, fehlende Anbindung und zu wenig Testbetrieb: Statt der international üblichen sechs bis zwölf Monate Live-Tests blieben bei einem Start im Dezember nur rund drei Monate. Warum wichtig: Long Thanh ist in der ersten Phase für 25 Millionen Passagiere pro Jahr ausgelegt; die Verschiebung verzögert auch den Start der Sonderwirtschaftszone um den Flughafen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Luftfahrt- und Logistikstandort Südvietnam (spätere Inbetriebnahme, Einschätzung)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "TheInvestor",
+      "byline": "Hai Yen (The Investor)",
+      "sources": [
+        {
+          "title": "The Investor: Vietnam construction ministry proposes delaying Long Thanh airport opening until October 2027 (19. Dezember 2026)",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/vietnam-construction-ministry-proposes-delaying-long-thanh-airport-opening-until-october-2027-d20732.html"
+        },
+        {
+          "title": "VnExpress: Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/news/traffic/days-before-its-scheduled-opening-vietnam-s-long-thanh-airport-may-be-pushed-back-to-october-2027-5157758.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Luftaufnahme des neuen Terminals des Flughafens Long Thanh bei Nacht",
+        "caption": "Flughafen Long Thanh (Bild: The Investor)",
+        "ratio": "808/539",
+        "src": "assets/2026-12-20-morgen/long-thanh-verschiebung-oktober-2027-0.jpg"
+      }
+    }
+  ],
+  "week_review": {
+    "title": "Notenbanken straffen weiter, Auslandsnachfrage nach US-Anleihen lässt nach: Die Woche im Rückblick",
+    "period": {
+      "from": "2026-12-14",
+      "to": "2026-12-19",
+      "label": "14. – 20. Dezember 2026"
+    },
+    "lead": "Die Woche bestätigte die Richtung der Vorwoche: Geld wird teurer, und die Straffung ist nicht mehr nur eine Sache der Fed. New Yorker Fed-Chef Williams stellte für 2027 weitere Zinserhöhungen in Aussicht, am Freitag hoben die Bank of Japan auf 1,50 % und die EZB auf 2,75 % an, während die Bank of England überraschend bei 4 % pausierte.[^r2] Zugleich hielten ausländische Notenbanken so wenige US-Staatsanleihen bei der Fed wie seit 2010 nicht mehr, und der US-Wohnungsbau fiel mit Baugenehmigungen von 1,191 Millionen und einer Bauherrenstimmung auf dem tiefsten Stand seit 2011 deutlich zurück.[^r3][^r4] Im KI-Sektor standen Microns Rekordumsatz von 63,61 Milliarden Dollar neben Oracles freiem Cashflow von minus 24,4 Milliarden Dollar und langen Zahlungszielen von Nvidia.[^r5][^r6] China blieb schwach in der Binnennachfrage, während die Goldnachfrage im Grosshandel um 71 % stieg; die Schweiz verlängerte die Kurzarbeit, und Vietnam schloss die Handelsverhandlungen mit den USA ab und meldete Rekord-Direktinvestitionen in Ho-Chi-Minh-Stadt.[^r8][^r9][^r10][^r12][^r13] Einschätzung: Die Welt bewegt sich in eine Phase, in der höhere Zinsen und eine schwächere Auslandsnachfrage nach US-Schulden die Finanzierungskosten für Staat, Wohnungsbau und KI-Ausbau gleichzeitig erhöhen; ob der KI-Boom das trägt, zeigt sich an Cashflow und Zahlungszielen der grossen Anbieter.",
+    "body": [],
+    "trends": [
+      {
+        "id": "us-arbeitsmarkt-fed",
+        "title": "Geldpolitik: Die Straffung wird global, die Auslandsnachfrage nach US-Anleihen lässt nach",
+        "status": "verstärkt",
+        "note": "Williams nannte die Inflation von 3¾ % «much too high» und hält weitere Straffungen 2027 für wahrscheinlich; die BoJ hob auf 1,50 % und die EZB den Einlagensatz auf 2,75 % an.[^r2] Die bei der Fed für ausländische offizielle Stellen verwahrten US-Staatsanleihen lagen am 9. Dezember bei 2516 Mrd. Dollar, dem tiefsten Stand seit Oktober 2010; Baugenehmigungen und Baubeginne fielen im November auf je 1,191 Mio.[^r3] Einschätzung: Die Straffung wird breiter, und der Rückzug ausländischer Notenbanken macht die Finanzierung der US-Defizite teurer.",
+        "refs": [
+          "r2",
+          "r3"
+        ]
+      },
+      {
+        "id": "ki-kapitalzyklus-risse",
+        "title": "KI-Boom: Rekordnachfrage bei Speicher, aber Cashflow und Zahlungsziele zeigen die Finanzierungslücke",
+        "status": "anhaltend",
+        "note": "Micron erzielte einen Rekordumsatz von 63,61 Mrd. Dollar und stellt für das laufende Quartal rund 68 Mrd. Dollar in Aussicht.[^r5] Oracle übertraf die Erwartungen, doch der freie Cashflow lag bei minus 24,4 Mrd. Dollar, und Nvidia gewährte Amazon laut Financial Times bis zu 364 Tage Zahlungsziel.[^r6] Einschätzung: Die Nachfrage hält, aber der Ausbau wird zunehmend vorfinanziert; die Spannung zwischen Wachstum und Finanzierung aus den Vorwochen bleibt bestehen.",
+        "refs": [
+          "r5",
+          "r6"
+        ]
+      },
+      {
+        "id": "china-schulden-ki",
+        "title": "China: Schwache Binnennachfrage, knappe Staatseinnahmen und steigende Goldnachfrage",
+        "status": "anhaltend",
+        "note": "Im November wuchs die Industrieproduktion um 4,6 %, der Detailhandel um 0,5 %, und die Anlageinvestitionen sanken von Januar bis November um 8,9 %.[^r8] Die Goldnachfrage im chinesischen Grosshandel stieg im November um 71 % auf 144 Tonnen, während die Einnahmen des allgemeinen Staatshaushalts sanken.[^r9] Einschätzung: Der Rahmen aus schwacher Binnenwirtschaft und Flucht in Gold hält; die Stützung bleibt abzuwarten.",
+        "refs": [
+          "r8",
+          "r9"
+        ]
+      },
+      {
+        "id": "schweiz-konjunktur-eu",
+        "title": "Schweiz: Konjunktur bleibt belastet, die Frage des Ständemehrs zu den EU-Verträgen ist offen",
+        "status": "neu",
+        "note": "Der Bundesrat verlängerte die maximale Bezugsdauer für Kurzarbeit bis zum 31. Juli 2027 auf höchstens 18 Monate.[^r10] Beim Vertragspaket mit der EU will der Nationalrat nur das fakultative Referendum, während der Ständerat das Ständemehr beschlossen hatte; die Differenz wird im Frühjahr bereinigt.[^r11] Einschätzung: Bern rechnet weiter mit einer belasteten Konjunktur, und die Hürde für die Bilateralen III entscheidet mit über den Marktzugang zur EU.",
+        "refs": [
+          "r10",
+          "r11"
+        ]
+      },
+      {
+        "id": "vietnam-handel-fdi",
+        "title": "Vietnam: Handelsabschluss mit den USA und Rekordzufluss an Direktinvestitionen",
+        "status": "neu",
+        "note": "Vietnam und die USA unterzeichneten am 14. Dezember eine gemeinsame Erklärung zum Abschluss der Verhandlungen über das Handelsabkommen; Zollsätze und Zeitplan sind noch nicht veröffentlicht.[^r12] Ho-Chi-Minh-Stadt zog 2026 geschätzte 22 Mrd. Dollar an ausländischen Direktinvestitionen an, doppelt so viel wie das Ziel.[^r13] Einschätzung: Vietnam festigt seine Rolle als Produktions- und Investitionsstandort, auch wenn die Details des Abkommens noch fehlen.",
+        "refs": [
+          "r12",
+          "r13"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "id": "r2",
+        "edition": "2026-12-18-morgen",
+        "item": "notenbankrunde-boj-ezb-boe",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      },
+      {
+        "id": "r3",
+        "edition": "2026-12-17-morgen",
+        "item": "fed-verwahrung-treasuries-tief",
+        "url": "https://www.federalreserve.gov/releases/h41/20261210/"
+      },
+      {
+        "id": "r4",
+        "edition": "2026-12-19-morgen",
+        "item": "us-wohnungsbau-november",
+        "url": "https://www.census.gov/construction/nrc/current/index.html"
+      },
+      {
+        "id": "r5",
+        "edition": "2026-12-18-morgen",
+        "item": "micron-rekordquartal",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "id": "r6",
+        "edition": "2026-12-15-morgen",
+        "item": "oracle-q2",
+        "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+      },
+      {
+        "id": "r8",
+        "edition": "2026-12-15-morgen",
+        "item": "china-novemberdaten",
+        "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+      },
+      {
+        "id": "r9",
+        "edition": "2026-12-19-morgen",
+        "item": "china-goldnachfrage-fiskus",
+        "url": "https://www.caixinglobal.com/2026-12-18/chinas-fiscal-revenue-falls-as-budget-spending-remains-sluggish-102516918.html"
+      },
+      {
+        "id": "r10",
+        "edition": "2026-12-19-morgen",
+        "item": "ch-kurzarbeit-verlaengerung",
+        "url": "https://www.admin.ch/it/newnsb/-qFnZ4Jezmuz"
+      },
+      {
+        "id": "r11",
+        "edition": "2026-12-17-morgen",
+        "item": "nationalrat-eu-vertraege-kein-staendemehr",
+        "url": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu"
+      },
+      {
+        "id": "r12",
+        "edition": "2026-12-15-morgen",
+        "item": "vietnam-us-abkommen-abgeschlossen",
+        "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
+      },
+      {
+        "id": "r13",
+        "edition": "2026-12-19-morgen",
+        "item": "hcmc-fdi-rekord",
+        "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bearish",
+        "asset": "US-Staatsanleihen",
+        "horizon": "mittelfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "US-Wohnungsbau",
+        "horizon": "mittelfristig"
+      },
+      {
+        "stance": "Bullish",
+        "asset": "Gold",
+        "horizon": "mittelfristig"
+      }
+    ],
+    "prior_reviews": [
+      "2026-12-13",
+      "2026-12-06"
+    ],
+    "footnote": "Grundlage: die Morgenausgaben vom 14. bis 19. Dezember 2026 (Meldungen und Wochenkalender). Die Themen «Post-Quanten-Umstieg» und «Cyberangriffe» der früheren Rückblicke kamen in dieser Woche in den Ausgaben nicht mehr vor und werden deshalb nicht fortgeführt. Einschätzungen sind eigene Einordnung des Digest."
+  },
+  "unlisted": false
+}
