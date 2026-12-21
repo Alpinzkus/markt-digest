@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T07:18:06+01:00",
+  "updated": "2026-12-21T07:22:40+01:00",
   "editions": [
+    {
+      "id": "2026-12-21-morgen",
+      "date": "2026-12-21",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-21T07:25:00+01:00",
+      "count": 11,
+      "lead": "Historische Wende bei US-Tech-Aktien: Grösste Jahresumkehr seit 1990",
+      "week": "21.–27. Dezember 2026"
+    },
     {
       "id": "2026-12-20-morgen",
       "date": "2026-12-20",
@@ -71,16 +81,6 @@
       "published": "2026-12-15T07:00:00+01:00",
       "count": 12,
       "lead": "Oracle schlägt die Erwartungen – doch der freie Cashflow sackt auf minus 24,4 Milliarden Dollar",
-      "week": "14.–20. Dezember 2026"
-    },
-    {
-      "id": "2026-12-14-morgen",
-      "date": "2026-12-14",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-14T07:00:00+01:00",
-      "count": 10,
-      "lead": "Seltene Erden: Preise ausserhalb Chinas explodieren, am 10. Januar droht die nächste Stufe",
       "week": "14.–20. Dezember 2026"
     }
   ]
