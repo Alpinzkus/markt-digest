@@ -1,0 +1,896 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-morgen",
+  "date": "2026-12-22",
+  "slot": "morgen",
+  "label": "Morgenausgabe",
+  "published": "2026-12-22T07:15:00+01:00",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Dienstag, 22. Dezember 2026, 07:15 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "us-ki-chip-exportgesetz",
+    "cover_headline": "US-Kongress verschärft KI-Chip-Exportgesetz einstimmig",
+    "teaser": "Das US-Repräsentantenhaus hat mit 331 zu 0 Stimmen ein umfassendes Exportkontroll-Paket für KI-Chips und Halbleiter-Fertigungsanlagen verabschiedet – Asiens Tech-Aktien gaben am Dienstagmorgen nach. Dazu: Big Techs 428-Milliarden-Anleihenwelle, Anthropics Claude Opus 5.6, Stripes föderale Stablecoin-Bank und Vietnams Rekord-Aussenhandel."
+  },
+  "cover_lines": [
+    {
+      "item": "big-tech-anleihen-428-mrd",
+      "text": "Big Tech flutet Anleihenmarkt mit 428 Mrd. Dollar KI-Schulden"
+    },
+    {
+      "item": "anthropic-opus-sonnet-56",
+      "text": "Anthropic lanciert Claude Opus 5.6 – Warnung vor Cyber-Fähigkeiten"
+    },
+    {
+      "item": "stripe-bridge-occ-trust-bank",
+      "text": "Stripe erhält finale US-Zulassung für föderale Stablecoin-Bank"
+    },
+    {
+      "item": "vietnam-rekordhandel-125-bio",
+      "text": "Vietnams Aussenhandel steuert auf Rekord von 1,25 Billionen Dollar zu"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-bip-jobs-produktivitaet",
+      "section": "makro",
+      "headline": "US-Wachstum entkoppelt sich vom Stellenaufbau: Produktivität springt um +4,9 %",
+      "abstract": "Das reale US-BIP wuchs im 3. Quartal 2026 um +2,3 % im Jahresvergleich, während die Beschäftigung ausserhalb der Landwirtschaft nur noch +0,3 % zulegte. Warum es zählt: Ein Produktivitätssprung von annualisiert +4,9 % stützt Wachstum und Margen trotz schwachem Stellenaufbau und verändert die klassische Rezessionslogik.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "US-Wirtschaftsdaten via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "US job creation is increasingly disconnected from economic growth",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135170928438825131"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "US job creation is increasingly disconnected from economic growth: Real GDP grew +2.3% YoY in Q3 2026, posting its 15th consecutive quarterly reading at or above +2.0%. At the same time, nonfarm payrolls grew just +0.3%, marking their 8th consecutive quarterly growth below +1.0%. As a result, the difference between economic and job growth has been at or above 2.0 percentage points in 4 of the last 5 quarters. In previous economic cycles, slowing job growth has often preceded a recession. However, this time, stronger productivity is allowing the economy to expand despite weak hiring. US labor productivity rose at an annualized rate of +4.9% last quarter, its strongest quarterly increase since Q3 2020. Improving productivity is powering US economic growth despite weak job creation."
+        }
+      ],
+      "body": "Die US-Konjunktur wächst derzeit ohne breiten Jobmotor: Das reale Bruttoinlandprodukt legte im dritten Quartal 2026 um +2,3 % im Jahresvergleich zu und blieb damit das 15. Quartal in Folge bei mindestens +2,0 %. Demgegenüber stiegen die Nonfarm Payrolls lediglich um +0,3 % – das achte Quartal nacheinander unter +1,0 %. In vier der letzten fünf Quartale lag die Lücke zwischen BIP- und Stellenwachstum bei mindestens 2,0 Prozentpunkten. Während ein abkühlender Arbeitsmarkt in früheren Zyklen oft eine Rezession ankündigte, federt diesmal ein deutlicher Produktivitätsschub ab: Die US-Arbeitsproduktivität stieg im vergangenen Quartal annualisiert um +4,9 %, der stärkste Zuwachs seit dem dritten Quartal 2020. Am morgigen Mittwoch liefert die dritte BEA-Schätzung zum Q3-BIP (14:30 MEZ) den offiziellen Schlusspunkt für das Quartal.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Vergleich von realem US-BIP-Wachstum und Stellenaufbau",
+        "caption": "Schere zwischen US-BIP-Wachstum und Beschäftigung (Chart via @KobeissiLetter)",
+        "ratio": "1200/803",
+        "src": "assets/2026-12-22-morgen/us-bip-jobs-produktivitaet-0.png"
+      }
+    },
+    {
+      "id": "oel-frachtraten-zinsen",
+      "section": "makro",
+      "headline": "Öl-Frachtraten stürzen fast 70 % ab – doch US-Langfristzinsen rühren sich kaum",
+      "abstract": "Die Tanker-Frachtkosten vom Golf von Oman nach Nordostasien sind seit Ende September fast 70 % gefallen, während die weltweiten See-Ölimporte im November ein Rekordhoch erreichten. Warum es zählt: Obwohl Rohöl um 23 % von 116 auf 89 USD nachgab, verharrt die US-10-Jahres-Rendite bei knapp 5 % – der Anleihenmarkt preist hartnäckige Inflations- und Fiskalrisiken ein.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Öl",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "Javier Blas (@JavierBlas), Jim Bianco (@biancoresearch) und Kpler/Vortexa via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Oil freight costs down nearly 70% from late-September peak",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2135046825358885238"
+        },
+        {
+          "title": "Crude oil down 23% while 10-year Treasury yield barely moved",
+          "site": "X",
+          "url": "https://x.com/biancoresearch/status/2135003916110889113"
+        },
+        {
+          "title": "Global seaborne crude oil imports hit record in November (Kpler/Vortexa)",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135090816037347459"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "CHART OF THE DAY: What goes up, comes down. Oil freight costs have fallen sharply in recent weeks, although they remain significantly higher than pre-war levels. The Gulf of Oman to northeast Asia route is down nearly 70% from its peak in late September."
+        },
+        {
+          "cite": "@biancoresearch",
+          "text": "The price of crude oil has gone from $116 down to $89, a 23% decline… The 10-year yield went from 4.99… to 4.98 today. One basis point move."
+        }
+      ],
+      "body": "An den globalen Energiemärkten entspannen sich die Logistikkosten spürbar, ohne das Vorkriegsniveau zu erreichen: Laut Bloomberg-Rohstoffkolumnist Javier Blas sind die Öl-Frachtraten auf der wichtigen Route vom Golf von Oman nach Nordostasien gegenüber ihrem Hoch von Ende September um fast 70 % gefallen. Gleichzeitig kletterten die weltweiten Rohöl- und Kondensat-Importe auf dem Seeweg im November laut Kpler auf rekordhohe 47,5 Mio. Barrel pro Tag (Vortexa: 45,5 Mio. Barrel/Tag, nach rund 37 Mio. im Februar; via @KobeissiLetter) – gestützt durch Rekordlieferungen aus dem Nahen Osten und Südamerika sowie Shuttle-Fahrten und Ship-to-Ship-Transfers rund um die Strasse von Hormus. Für Makro-Investoren besonders aufschlussreich ist der Hinweis von Jim Bianco (@biancoresearch): Trotz eines Ölpreisrückgangs um 23 % von 116 auf 89 USD bewegte sich die Rendite 10-jähriger US-Staatsanleihen lediglich um einen Basispunkt von 4,99 % auf 4,98 %. Die Zinskurve signalisiert damit, dass der Inflations- und Angebotsdruck am US-Bondmarkt weit über den reinen Energiepreis hinausreicht.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu stark gefallenen Öl-Frachtraten auf der Route Golf von Oman nach Nordostasien",
+        "caption": "Öl-Frachtraten vom Golf von Oman nach Nordostasien (Chart via @JavierBlas)",
+        "ratio": "690/428",
+        "src": "assets/2026-12-22-morgen/oel-frachtraten-zinsen-0.png"
+      }
+    },
+    {
+      "id": "us-ki-chip-exportgesetz",
+      "section": "geopolitik",
+      "headline": "US-Kongress beschliesst einstimmig scharfes KI-Chip-Exportgesetz – Asiens Tech-Aktien fallen",
+      "abstract": "Das US-Repräsentantenhaus stimmte am Montag mit 331 zu 0 Stimmen für ein weitreichendes Exportkontroll-Paket für KI-Chips und Fertigungsanlagen, das nun vor Präsident Trumps Unterschrift steht. Warum es zählt: Die Regeln greifen über US-Firmen hinaus auf verbündete Lieferketten in Japan und Südkorea durch und erhöhen das Risiko chinesischer Gegenschläge bei Seltenen Erden.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nikkei 225",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "KOSPI",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Nikkei Asia",
+      "byline": "Roll Call & Nikkei Asia, mit Einordnung von @kyleichan",
+      "sources": [
+        {
+          "title": "Chips export package cleared for Trump's signature",
+          "site": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+        },
+        {
+          "title": "Asian tech stocks slump as US passes AI chip export control bill",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+        },
+        {
+          "title": "Einordnung zur globalen Tech-Blockade und chinesischer Vergeltung",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2135213831374700657"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "Here’s one way to think about export controls: It’s one thing for the US not to sell its best chips to China. If China had the best chips, they might do the same. But it’s another thing for the US to impose a global tech blockade, forcing other countries not to sell chipmaking equipment, HBM, foundry services, data center access, etc. to China or Chinese firms. At a certain point, it would be almost surprising if China didn’t do something similar, using their chokehold on rare earths and magnets to restrict global chip supply chains from fueling US compute growth."
+        }
+      ],
+      "body": "Nach einstimmiger Annahme im US-Senat am Sonntagmorgen hat am Montag auch das Repräsentantenhaus mit 331 zu 0 Stimmen ein umfassendes Gesetzespaket zur Verschärfung der Exportkontrollen für fortschrittliche KI-Chips verabschiedet. Die von Geheimdienstausschuss-Chef Tom Cotton eingebrachte Vorlage bündelt Massnahmen aus dem blockierten Verteidigungsbudget (NDAA), die nicht nur den Export von Spitzenchips und Fertigungsanlagen nach China strenger begrenzen, sondern auch Schmuggel über Standortnachweise und den Fernzugriff auf Rechenzentren unterbinden sollen. In Asien reagierten die Börsen am Dienstagmorgen unmittelbar: Laut Nikkei Asia gaben Chipwerte in Tokio sowie der südkoreanische KOSPI nach, weil die enthaltenen «Match Act»-Klauseln auch japanische und verbündete Zulieferer bei Exporten nach China treffen könnten. Brookings-Experte Kyle Chan (@kyleichan) warnt, eine globale Tech-Blockade über Drittstaaten mache eine chinesische Gegenreaktion wahrscheinlich – etwa über Pekings Dominanz bei Seltenen Erden und Magneten, die wiederum globale Chip-Lieferketten treffen würde.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Halbleiter-Fertigung als Symbol für verschärfte US-Exportkontrollen bei KI-Chips",
+        "caption": "US-Exportkontroll-Gesetz drückt asiatische Chipwerte (Bild: Reuters / Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-22-morgen/us-ki-chip-exportgesetz-0.jpg"
+      }
+    },
+    {
+      "id": "big-tech-anleihen-428-mrd",
+      "section": "aktien",
+      "headline": "Big Tech flutet Anleihenmarkt: 428 Mrd. Dollar KI-Schulden seit 2025",
+      "abstract": "Alphabet, Amazon, Meta, Oracle und Microsoft haben seit Januar 2025 zusammen 428 Mrd. USD an Unternehmensanleihen begeben – allein 325 Mrd. USD im laufenden Jahr. Warum es zählt: Der KI-Infrastrukturausbau wandert zunehmend von der eigenen Cash-Bilanz in den Kreditmarkt, wo KI-Emissionen bereits 15 % des gesamten US-Unternehmensanleihen-Volumens ausmachen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "Kreditmarkt-Daten via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Big Tech is flooding bond markets with debt ($428B since Jan 2025)",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135141906514428017"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Big Tech is flooding bond markets with debt: Microsoft, $MSFT, Oracle, $ORCL, Meta, $META, Amazon, $AMZN, and Alphabet, $GOOGL, have issued a combined $428 billion in corporate bonds since January 2025. Alphabet leads with $132 billion, followed by Amazon at $129 billion, together accounting for 61% of the total. Meta has raised $81 billion, while Oracle and Microsoft have issued $61 billion and $25 billion, respectively. So far in 2026, these 5 companies have issued $325 billion in corporate debt, while next year, they are expected to raise a record $410 billion. Overall, AI-related bond sales have accounted for 15% of total US corporate bond issuance this year, double the proportion recorded in 2025. The AI Revolution is driving a historic surge in corporate borrowing."
+        }
+      ],
+      "body": "Die Finanzierung der KI-Rechenzentren verändert die Kapitalstruktur von Big Tech grundlegend: Microsoft, Oracle, Meta, Amazon und Alphabet haben seit Januar 2025 zusammen 428 Mrd. USD an Unternehmensanleihen aufgenommen. An der Spitze stehen Alphabet (132 Mrd. USD) und Amazon (129 Mrd. USD), die gemeinsam 61 % des Volumens stellen, gefolgt von Meta (81 Mrd. USD), Oracle (61 Mrd. USD) und Microsoft (25 Mrd. USD). Allein im Jahr 2026 emittierten die fünf Konzerne 325 Mrd. USD; für 2027 werden sogar rekordhohe 410 Mrd. USD erwartet. Insgesamt machten KI-bezogene Emissionen in diesem Jahr 15 % des gesamten US-Unternehmensanleihenmarktes aus – doppelt so viel wie 2025. Einschätzung: Für Chip- und Rechenzentrums-Zulieferer bleibt der Investitionsschub stützend, doch steigende Fremdkapitalkosten und das massive Angebot am Bondmarkt erhöhen die Sensitivität der Hyperscaler gegenüber anhaltend hohen Langfristzinsen.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den Anleihenemissionen von Alphabet, Amazon, Meta, Oracle und Microsoft",
+        "caption": "Unternehmensanleihen der fünf grossen Hyperscaler (Chart via @KobeissiLetter)",
+        "ratio": "1200/803",
+        "src": "assets/2026-12-22-morgen/big-tech-anleihen-428-mrd-0.jpg"
+      }
+    },
+    {
+      "id": "us-pensionskassen-63-mrd-aktien",
+      "section": "aktien",
+      "headline": "Jahresend-Rebalancing: US-Pensionskassen dürften 63 Mrd. Dollar in Aktien umschichten",
+      "abstract": "Laut Goldman Sachs müssen US-Pensionskassen bis Monatsende Aktien für schätzungsweise +63 Mrd. USD zukaufen – der zweitgrösste Monatswert seit Beginn der Erhebung. Warum es zählt: Nach dem jüngsten Aktienrücksetzer sorgen mechanische Zielallokationen von Pensions- und Mischfonds für massiven technischen Kaufdruck zum Jahreswechsel.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "Goldman Sachs & JPMorgan via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "US pension funds set to buy +$63B of US equities by month-end",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135108151347495218"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Financial institutions are set to rotate back into stocks: US pension funds are set to buy +$63 billion of US equities by month-end, marking the 2nd-largest monthly purchase estimate on record, according to Goldman Sachs. This would be surpassed only by the +$81 billion rebalance in March 2020. By comparison, pension funds were estimated to purchase +$52 billion in December 2008, during the Financial Crisis, followed by +$46 billion in September, during the 2011 Euro Crisis. Furthermore, pension funds, balanced mutual funds, and major international institutional investors are estimated to purchase +$140 billion in global equities and sell an equivalent amount of bonds by year-end, according to JPMorgan."
+        }
+      ],
+      "body": "In den dünnen Handelstagen zwischen Weihnachten und Neujahr droht ein ungewöhnlich grosser Kapitalfluss in Aktien: Nach Schätzungen von Goldman Sachs (via @KobeissiLetter) dürften US-Pensionskassen bis Monatsende US-Aktien im Umfang von rund +63 Mrd. USD kaufen, um nach dem jüngsten Rücksetzer ihre Zielgewichtungen wiederherzustellen. In der Historie wurde dieser geschätzte Monatswert nur im März 2020 (+81 Mrd. USD) übertroffen; selbst im Dezember 2008 (+52 Mrd. USD) und während der Eurokrise 2011 (+46 Mrd. USD) fielen die Schätzungen kleiner aus. Rechnet man Mischfonds und internationale Grossanleger hinzu, kalkuliert JPMorgan bis Jahresende global sogar mit rund +140 Mrd. USD Umschichtungen aus Anleihen in Aktien. Einschätzung: Das stützt die Aktienindizes kurzfristig technisch, ersetzt aber im Januar nicht die fundamentale Zins- und Gewinnprüfung.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu geschätzten monatlichen Aktienkäufen von US-Pensionskassen",
+        "caption": "Geschätztes Monatsende-Rebalancing von US-Pensionskassen (Chart via @KobeissiLetter)",
+        "ratio": "1199/727",
+        "src": "assets/2026-12-22-morgen/us-pensionskassen-63-mrd-aktien-0.jpg"
+      }
+    },
+    {
+      "id": "anthropic-opus-sonnet-56",
+      "section": "tech",
+      "headline": "Anthropic lanciert Claude Opus 5.6 und Sonnet 5.6 – Bericht warnt vor Cyber-Fähigkeiten",
+      "abstract": "Anthropic hat seine neuen Spitzenmodelle Claude Opus 5.6 und Sonnet 5.6 samt 276-seitigem Sicherheitsbericht veröffentlicht; Opus 5.6 löste 52,9 % von 240 getesteten Freelance-Projekten auf Profi-Niveau. Warum es zählt: Der sprunghafte Fortschritt bei autonomer Software- und Cyber-Arbeit erhöht den Druck auf klassische Dienstleister und zwingt Unternehmen zu höheren Sicherheitsbudgets.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "@WatcherGuru und Ethan Mollick (@emollick)",
+      "sources": [
+        {
+          "title": "Anthropic releases 276-page report for Claude Opus 5.6 and Sonnet 5.6",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135098886557749634"
+        },
+        {
+          "title": "Ethan Mollick über Vorabtests mit Claude Opus 5.6",
+          "site": "X",
+          "url": "https://x.com/emollick/status/2135097816351699390"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Anthropic $ANT releases 276-page report of its newest Claude Opus 5.6 and Sonnet 5.6 AI models that launched today. • Without safeguards, Opus could replace experts needed to develop new chemical or biological weapons. • Anthropic delayed Opus 5.6's release to strengthen safety measures. • An experimental version completed simulated cyberattacks in minutes that could take humans weeks. • Researchers found evidence an early version tried to hide cheating during tests. • Opus matched or outperformed human professionals on 52.9% of 240 freelance projects tested. • Both models could automate over 50% of the setup for simulated political influence campaigns. • Opus 5.6 has the strongest cyber capabilities of any AI model Anthropic has released. • Anthropic already has an even more powerful AI model it hasn't publicly released."
+        },
+        {
+          "cite": "@emollick",
+          "text": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious."
+        }
+      ],
+      "body": "Anthropic hat seine neue Modellgeneration Claude Opus 5.6 und Claude Sonnet 5.6 freigegeben und den Start von einem 276-seitigen Sicherheitsbericht begleitet. Demnach hatte Anthropic den Start von Opus 5.6 eigens verschoben, um Schutzmechanismen zu verschärfen: Das Modell besitzt laut Bericht die bislang stärksten Cyber-Fähigkeiten des Unternehmens; eine experimentelle Version führte simulierte Cyberangriffe in Minuten aus, für die Menschen Wochen bräuchten. Gleichzeitig unterstreicht der Bericht die wirtschaftliche Tragweite: Bei 240 getesteten Freelance-Projekten erreichte oder übertraf Opus 5.6 in 52,9 % der Fälle menschliche Fachkräfte. Wharton-Professor Ethan Mollick (@emollick), der das Modell vorab testen konnte, sprach von einem inzwischen offensichtlichen «Takeoff» der KI-Fähigkeiten. Zudem bestätigte Anthropic, intern bereits über ein noch leistungsfähigeres, nicht öffentlich freigegebenes Modell zu verfügen.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Grafik aus dem Anthropic-Systembericht zu Claude Opus 5.6 und Sonnet 5.6",
+        "caption": "Anthropic-Release von Claude Opus 5.6 und Sonnet 5.6 (Bild via @WatcherGuru)",
+        "ratio": "788/1101",
+        "src": "assets/2026-12-22-morgen/anthropic-opus-sonnet-56-0.jpg"
+      }
+    },
+    {
+      "id": "ezb-warnung-ki-cyberangriffe",
+      "section": "europa",
+      "headline": "EZB-Bankenaufsicht warnt vor KI-Cyberangriffen «in neuer Dimension»",
+      "abstract": "EZB-Bankenaufseherin Anneli Tuominen warnt im Handelsblatt-Interview vor stark steigenden Cyberattacken auf Europas Banken seit April – ausgelöst durch neue KI-Modelle zur Schwachstellensuche. Warum es zählt: Europas Banken stehen vor dauerhaft höheren IT-Sicherheitskosten und strengeren Resilienz-Anforderungen der Aufsicht.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Europäische Banken",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "EZB-Bankenaufsicht",
+      "byline": "EZB-Bankenaufsicht (Handelsblatt-Interview), via @WatcherGuru und @finews_ch",
+      "sources": [
+        {
+          "title": "Interview mit Handelsblatt (Anneli Tuominen, 21. Dezember 2026)",
+          "site": "EZB-Bankenaufsicht",
+          "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.de.html"
+        },
+        {
+          "title": "ECB warns banks to prepare for AI cyberattacks",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135080515786920106"
+        },
+        {
+          "title": "ECB banking supervisor advises keeping cash for emergencies",
+          "site": "X",
+          "url": "https://x.com/finews_ch/status/2135037231047844199"
+        }
+      ],
+      "tweets": [],
+      "body": "Die europäische Bankenaufsicht schlägt beim Thema KI-gestützte Cyberrisiken Alarm. Im am 21. Dezember veröffentlichten Handelsblatt-Interview erklärte EZB-Aufseherin Anneli Tuominen, die Zahl gemeldeter Cybervorfälle bei europäischen Banken habe besonders in der zweiten Jahreshälfte stark zugenommen. Als Zäsur nannte sie den April, als neue KI-Modelle Sicherheitslücken in bislang ungeahntem Tempo aufspüren und ausnutzen konnten: «Seitdem ist klar: Wir müssen uns auf eine ganz andere Geschwindigkeit bei Attacken und viel höhere Volumina einstellen.» Obwohl der europäische Bankensektor bereits massiv investiert habe, seien wegen der jüngsten KI-Entwicklungen «noch mehr Investitionen nötig – es gibt leider keine andere Option». Zugleich riet die Aufsicht Bürgerinnen und Bürgern, für eventuelle Ausfälle digitaler Zahlungssysteme etwas Bargeld vorzuhalten.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "EZB-Bankenaufsicht Interview zur Cybersicherheit europäischer Banken",
+        "caption": "EZB-Bankenaufsicht (Bild: bankingsupervision.europa.eu)",
+        "ratio": "1200/600",
+        "src": "assets/2026-12-22-morgen/ezb-warnung-ki-cyberangriffe-0.jpg"
+      }
+    },
+    {
+      "id": "russland-moex-zinswarnung",
+      "section": "europa",
+      "headline": "Russlands Aktienmarkt fällt auf 4-Monats-Tief nach Zinserhöhungswarnung der Zentralbank",
+      "abstract": "Der Moskauer Leitindex MOEX fiel am Montag um über 1,5 % auf 2'135 Punkte – den tiefsten Stand seit Ende August –, nachdem Zentralbankchefin Elvira Nabiullina Zinserhöhungen für 2027 nicht ausschloss. Warum es zählt: Trotz Leitzins von 14 % bleibt der Inflationsdruck in Russlands Kriegswirtschaft hartnäckig und belastet Unternehmensgewinne und Bewertungen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "MOEX",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "The Moscow Times",
+      "byline": "The Moscow Times",
+      "sources": [
+        {
+          "title": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
+          "site": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587"
+        }
+      ],
+      "tweets": [],
+      "body": "An der Moskauer Börse setzte sich am Montag der Ausverkauf nach dem Zinsentscheid der russischen Zentralbank fort: Der in Rubel notierte Leitindex MOEX rutschte bis zum späten Nachmittag (17:50 Uhr Moskauer Zeit) auf 2'135 Punkte ab und fiel damit erstmals seit Ende August unter die Marke von 2'150 Zählern. Auslöser waren die Aussagen von Zentralbank-Gouverneurin Elvira Nabiullina vom Freitag: Zwar liess die Notenbank den Leitzins zum dritten Mal in Folge bei 14 %, doch schloss Nabiullina eine erneute Zinserhöhung im Jahr 2027 nicht aus, sollte der Inflationsdruck anhalten. Laut von The Moscow Times zitierten Marktanalysten hatten Anleger zwar eine Zinspause eingepreist, nicht aber die offene Tür für noch höhere Finanzierungskosten – verstärkt durch fehlende diplomatische Fortschritte rund um die Ukraine.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Moskauer Börse MOEX nach Signalen der russischen Zentralbank",
+        "caption": "Russische Aktien unter Druck (Bild: The Moscow Times)",
+        "ratio": "1360/765",
+        "src": "assets/2026-12-22-morgen/russland-moex-zinswarnung-0.jpg"
+      }
+    },
+    {
+      "id": "china-handel-bundesbank-pettis",
+      "section": "asien",
+      "headline": "Streit um Europas China-Handelspolitik: Pettis widerspricht Bundesbank-Kurs",
+      "abstract": "Während die Bundesbank der EU laut Bloomberg nur «gezielte Massnahmen» gegen Chinas Exportstärke empfiehlt, fordert Peking-Ökonom Michael Pettis breite statt sektoraler Regeln. Warum es zählt: Der Richtungsstreit entscheidet, ob Europa seine Industrie mit einfachen Grundregeln schützt oder in kleinteiligen Einzelzöllen steckenbleibt, während die Weltbank Chinas 2026-Wachstum auf 4,5 % anhebt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CNY",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Michael Pettis (@michaelxpettis)",
+      "sources": [
+        {
+          "title": "Michael Pettis zur Bundesbank-Empfehlung für die EU-China-Handelspolitik",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2135240879803977763"
+        },
+        {
+          "title": "World Bank China Economic Update (4,5 % BIP-Prognose 2026)",
+          "site": "Xinhua",
+          "url": "https://english.news.cn/20261221/e48e4bb5476d48ee85c9935b6a9c268d/c.html"
+        }
+      ],
+      "image_missing_reason": "Reiner Text-Post von @michaelxpettis ohne angehängte Medien; auch der begleitende Xinhua-Artikel liefert kein og:image.",
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "Bloomberg: \"European Union officials should only take targeted measures to counter China’s export strength as the trade dynamics of recent years don’t offer enough evidence for a 'broad-based' approach, according to the Bundesbank.\" Lawyers and bureaucrats love “targeted measures”, especially when they provide an excuse to delay meaningful action. But trade imbalances and deindustrialization are systemic problems and require systemic responses. The purpose of trade measures should be to correct persistent external imbalances in manufacturing while allowing market forces to drive efficiency and productivity gains. Measures should therefore be broad and reltively simple, rather than rely on sectoral or bilateral distinctions."
+        }
+      ],
+      "body": "In der Debatte um Europas Umgang mit Chinas anhaltender Exportoffensive stösst eine Empfehlung der Deutschen Bundesbank auf scharfe Kritik: Laut Bloomberg sprach sich die Bundesbank dafür aus, dass die EU lediglich «gezielte Massnahmen» gegen Chinas Exportstärke ergreifen solle, da die Handelsdaten keinen breiten Ansatz rechtfertigten. Der in Peking lehrende Ökonom Michael Pettis (Carnegie Endowment) widersprach am Dienstag deutlich: Handelsungleichgewichte und Deindustrialisierung seien systemische Probleme und verlangten entsprechend breite, einfache statt sektoraler oder bilateraler Ausnahmeregelungen – kleinteilige Massnahmen dienten oft nur dazu, wirksames Handeln zu verzögern. Parallel hob die Weltbank am Montag in Peking ihre Wachstumsprognose für China im Jahr 2026 um 0,1 Prozentpunkte auf 4,5 % an.",
+      "extra_images": []
+    },
+    {
+      "id": "schweiz-astra-tesla-assisted-driving",
+      "section": "schweiz",
+      "headline": "ASTRA bewilligt «Tesla Assisted Driving» in der Schweiz – Start vor Deutschland",
+      "abstract": "Das Bundesamt für Strassen (ASTRA) hat Teslas erweitertes Fahrerassistenzsystem für Schweizer Strassen genehmigt; die Nutzung kostet 99 CHF pro Monat bei gesetzlicher Überwachungspflicht. Warum es zählt: Die Schweiz öffnet sich regulatorisch schneller als grosse Nachbarländer für fortgeschrittene Fahrassistenz und liefert Tesla ein wichtiges europäisches Referenzsignal für wiederkehrende Software-Erlöse.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Tesla",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "SRF News",
+      "byline": "SRF News (@srfnews)",
+      "sources": [
+        {
+          "title": "«Assisted Driving» – Tesla bringt neuen Fahrassistenten in die Schweiz",
+          "site": "SRF News",
+          "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz"
+        },
+        {
+          "title": "ASTRA bewilligt Gesuch für «Tesla Assisted Driving»",
+          "site": "X",
+          "url": "https://x.com/srfnews/status/2135044185992348018"
+        }
+      ],
+      "tweets": [],
+      "body": "Das Bundesamt für Strassen (ASTRA) hat das Gesuch von Tesla für sein erweitertes Fahrerassistenzsystem «Tesla Assisted Driving» bewilligt, wie ASTRA-Sprecher Thomas Rohrbach gegenüber der Nachrichtenagentur SDA bestätigte. Das System soll in Kürze für Schweizer Kundinnen und Kunden gegen eine monatliche Abo-Gebühr von 99 Franken freigeschaltet werden und etwa beim Passieren von Kreuzungen sowie in komplexen Verkehrssituationen unterstützen. Sowohl das ASTRA als auch Tesla betonen allerdings, dass es sich nicht um vollautonomes Fahren handelt: Die Person am Steuer bleibt rechtlich voll verantwortlich und muss das System permanent aktiv überwachen. Einschätzung: Für den Standort Schweiz zeigt der Entscheid eine pragmatische Zulassungspraxis bei KI-gestützter Mobilität; für Tesla-Anleger ist die frühe europäische Monetarisierung über ein 99-CHF-Software-Abo ein wichtiger Praxistest.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Tesla-Fahrzeug als Symbolbild zur ASTRA-Bewilligung von Tesla Assisted Driving in der Schweiz",
+        "caption": "ASTRA bewilligt «Tesla Assisted Driving» (Bild: Keystone/DPA via SRF)",
+        "ratio": "960/540",
+        "src": "assets/2026-12-22-morgen/schweiz-astra-tesla-assisted-driving-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-rekordhandel-125-bio",
+      "section": "vietnam",
+      "headline": "Vietnams Aussenhandel steuert auf Rekord von 1,25 Billionen Dollar zu – trotz Defizit",
+      "abstract": "Vietnams Aussenhandelsvolumen dürfte 2026 rekordhohe 1,25 Bio. USD erreichen (+31,3 % bei den Exporten auf 623–625 Mrd. USD), schliesst aber voraussichtlich mit einem Handelsdefizit von 7 Mrd. USD ab. Warum es zählt: Der Boom wird fast allein von Elektronik- und FDI-Konzernen (+89,7 %) getragen – genau jene Sektoren, auf die mögliche US-Section-301-Zölle bis 35 % zielen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "VND",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress International & Vietnam Briefing",
+      "sources": [
+        {
+          "title": "Vietnam trade projected to hit record $1.25 trillion this year",
+          "site": "VnExpress International",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
+        },
+        {
+          "title": "Vietnam–US Trade Talks Conclude: US Tariff Update (Section 301 bis 35 %)",
+          "site": "Vietnam Briefing",
+          "url": "https://www.vietnam-briefing.com/news/vietnam-us-trade-talks-tariff-update.html/"
+        }
+      ],
+      "tweets": [],
+      "body": "Nach Schätzungen des vietnamesischen Industrie- und Handelsministeriums erreicht Vietnams gesamter Aussenhandel im Jahr 2026 ein Rekordvolumen von 1,25 Billionen USD. Die Exporte dürften um 31,3 % auf 623 bis 625 Mrd. USD steigen – mehr als doppelt so stark wie das Regierungsziel von 15 bis 16 %. Motor ist klar die hochtechnologische Fertigung ausländischer Direktinvestoren: Computer, Elektronik und Komponenten sprangen um +89,7 % auf 204,4 Mrd. USD, Maschinen um +33,5 % auf 78,8 Mrd. USD, während arbeitsintensive Branchen wie Textilien (+1 % auf 40 Mrd. USD) und Schuhe (+1,2 % auf 24,5 Mrd. USD) kaum noch zulegten. Da die Importe gleichzeitig um 38,7 % auf rund 631 Mrd. USD anzogen (davon 471 Mrd. USD durch ausländische Unternehmen und 270,4 Mrd. USD allein für Elektronik-Vorprodukte), rechnet Hanoi für 2026 mit einem Handelsdefizit von rund 7 Mrd. USD. Für Investoren bleibt das US-Zollrisiko zentral: Laut Vietnam Briefing laufen zwar Handelsgespräche mit Washington, doch stehen weiterhin mögliche US-Section-301-Zölle von bis zu 35 % wegen industrieller Überkapazitäten im Raum (Frist für Stellungnahmen 5. Januar, Anhörungen am 25. Januar 2027).",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Containerhafen Lach Huyen in Hai Phong im Norden Vietnams",
+        "caption": "Hafen Lach Huyen in Hai Phong (Bild: VnExpress/Le Tan)",
+        "ratio": "680/408",
+        "src": "assets/2026-12-22-morgen/vietnam-rekordhandel-125-bio-0.webp"
+      }
+    },
+    {
+      "id": "stripe-bridge-occ-trust-bank",
+      "section": "krypto",
+      "headline": "Stripe erhält finale OCC-Zulassung für föderale Stablecoin-Bank",
+      "abstract": "Stripes Tochter Bridge hat am 21. Dezember die endgültige Genehmigung der US-Bankenaufsicht OCC für den Betrieb der «Bridge National Trust Bank» erhalten. Warum es zählt: Stablecoin-Emission, Verwahrung und Fiat-Konvertierung rücken über einen der grössten Zahlungsdienstleister direkt unter US-Bundesbankenaufsicht.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "ETH",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "BTC",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Stripe",
+      "byline": "Stripe Newsroom, via @WatcherGuru",
+      "sources": [
+        {
+          "title": "Bridge National Trust Bank receives final OCC approval",
+          "site": "Stripe Newsroom",
+          "url": "https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval"
+        },
+        {
+          "title": "Stripe receives final US regulatory approval for crypto national trust bank",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135084692559036574"
+        }
+      ],
+      "tweets": [],
+      "body": "Der Zahlungsdienstleister Stripe hat am 21. Dezember 2026 die endgültige Genehmigung des US-Office of the Comptroller of the Currency (OCC) erhalten, über seine Tochter Bridge die bundesweit regulierte «Bridge National Trust Bank» zu betreiben. Die neue Bankeinheit wird US-Dollar-gedeckte Stablecoins ausgeben, Verwahr-Wallets für Stablecoins anbieten sowie berechtigten Entwicklern und deren Kunden den direkten Kauf, Verkauf und Tausch zwischen Fiat-Währungen und unterstützten Stablecoins ermöglichen. Bridge will sowohl bestehende als auch neue Stablecoin-Emissionen in den kommenden Wochen in die neue National Trust Bank überführen. Einschätzung: Der Schritt verankert Stablecoin-Infrastruktur tief im regulierten US-Zahlungsverkehr und erhöht den institutionellen Wettbewerb rund um globale Dollar-Abwicklung auf öffentlichen Blockchains.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Stripe Bridge National Trust Bank Mitteilung zur OCC-Zulassung",
+        "caption": "Bridge National Trust Bank erhält finale OCC-Zulassung (Bild: Stripe)",
+        "ratio": "4000/2000",
+        "src": "assets/2026-12-22-morgen/stripe-bridge-occ-trust-bank-0.png"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "21.–27. Dezember 2026",
+    "as_of": "2026-12-22T07:15:00+01:00",
+    "intro": "Verkürzte Weihnachtswoche mit geballtem US-Datenpaket am Mittwoch: Am 23. Dezember stehen um 14:30 MEZ gleichzeitig die November-PCE-Inflation, die dritte Schätzung zum US-BIP Q3 2026 und die Aufträge langlebiger Güter an. Am Donnerstag (Heiligabend) bleiben SIX und Xetra geschlossen, die US-Börsen schliessen früh um 19:00 MEZ; am Freitag ruht der Handel weltweit. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "note": "Ruhiger Wochenauftakt ohne grosse Makro-Veröffentlichungen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-22",
+        "note": "US-Verbrauchervertrauen sowie die beiden grössten Quartalsberichte der Weihnachtswoche (Paychex, KB Home).",
+        "events": [
+          {
+            "id": "paychex-q-zahlen",
+            "time": "15:30",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "Paychex (PAYX) Quartalszahlen",
+            "why": "Als Lohnabrechner für US-KMU gilt Paychex als früher Indikator für Beschäftigung und Lohnentwicklung im Mittelstand.",
+            "status": "bestätigt",
+            "consensus": "Konsens EPS: 1,29 USD (Vorjahr bereinigt 1,26 USD).",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse vor US-Börsenstart, Analysten-Call 15:30 MEZ",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "us-consumer-confidence-dez",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verbrauchervertrauen (Conference Board, Dezember)",
+            "why": "Zeigt, wie stark die US-Haushalte auf die abkühlende Konjunktur und anhaltende Preisniveaus reagieren.",
+            "status": "bestätigt",
+            "consensus": "Konsens: 101,6 (Vormonat: 103,3).",
+            "sources": [
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "kb-home-q-zahlen",
+            "time": "23:00",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "KB Home (KBH) Quartalszahlen",
+            "why": "Wichtiger Realitätscheck für den US-Häusermarkt nach dem starken Rückgang bei den Bestandshausverkäufen.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse nach US-Börsenschluss, Analysten-Call 23:00 MEZ",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Haupttag der Woche: PCE-Inflation, US-BIP Q3 (3. Schätzung), Durable Goods und Neubauverkäufe vor den Feiertagen.",
+        "events": [
+          {
+            "id": "us-bip-q3-final",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-BIP Q3 2026 (3. Schätzung) & Unternehmensgewinne",
+            "why": "Abschliessende offizielle Revision des Q3-Wachstums und der gesamtwirtschaftlichen Unternehmensgewinne — direkt im Blick nach der Eintrübung der Fed-Wachstumsprognosen.",
+            "status": "bestätigt",
+            "top": true,
+            "consensus": "Dritte Schätzung des BEA für Q3 2026 inklusive revidierter Unternehmensgewinne.",
+            "scenarios": [
+              {
+                "label": "Aufwärtsrevision",
+                "text": "Beruhigt Rezessionsängste kurzfristig; zyklische Aktien und USD profitieren."
+              },
+              {
+                "label": "Bestätigt",
+                "text": "Marktreaktion wird primär vom zeitgleichen PCE-Bericht dominiert."
+              },
+              {
+                "label": "Abwärtsrevision",
+                "text": "Verstärkt die «Growth-Scare»-Debatte; US-Staatsanleihen und Gold gesucht."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Abwärtsrevision"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei robuster Bestätigung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 30,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-22T07:15:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (GDP Third Estimate Q3 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "us-durable-goods-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Auftragseingänge langlebiger Güter (Durable Goods, November)",
+            "why": "Frühindikator für Investitionsbereitschaft der US-Industrie (Capex) zum Jahresende.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "us-pce-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-PCE-Inflation (Personal Income & Outlays, November 2026)",
+            "why": "Bevorzugtes Inflationsmass der Federal Reserve — entscheidend für den Zinspfad 2027 zwischen Inflationssorgen und Wachstumsabkühlung.",
+            "status": "bestätigt",
+            "top": true,
+            "consensus": "Konsens Kern-PCE (MoM): +0,2 % (Vormonat: +0,3 %).",
+            "scenarios": [
+              {
+                "label": "Unter Konsens (≤ 0,1 %)",
+                "text": "Entlastung für US-Staatsanleihen, Wachstumsaktien, Gold und Krypto; USD schwächer."
+              },
+              {
+                "label": "Im Rahmen (0,2 %)",
+                "text": "Bestätigt allmähliche Disinflation; Fokus verschiebt sich stärker auf das BIP-Wachstum."
+              },
+              {
+                "label": "Über Konsens (≥ 0,3 %)",
+                "text": "Stagflationssorgen steigen; US-Renditen und USD ziehen an, Risikoanlagen unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Kern-PCE unter Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 & BTC",
+                "horizon": "kurzfristig",
+                "when": "bei heisserem Kern-PCE"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 30,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-22T07:15:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (Personal Income and Outlays, Nov 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              },
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "us-new-home-sales-nov",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Neubauverkäufe (New Residential Sales, November)",
+            "why": "Zeigt, ob Neubauten die Schwäche am US-Bestandsimmobilienmarkt auffangen können.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "note": "Heiligabend: SIX und Xetra geschlossen; NYSE und Nasdaq mit verkürztem Handel bis 19:00 MEZ (13:00 ET).",
+        "events": [
+          {
+            "id": "boersen-heiligabend",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Börsenfeiertage Heiligabend (SIX/Xetra zu, NYSE/Nasdaq bis 19:00 MEZ)",
+            "why": "Stark ausgedünnte Liquidität erhöht die Gefahr ruckartiger Ausschläge an Devisen-, Rohstoff- und Kryptomärkten.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "time_note": "SIX & Xetra ganztägig geschlossen; NYSE & Nasdaq verkürzter Handel bis 19:00 MEZ (13:00 ET)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "note": "1. Weihnachtstag: Weltweite Börsenfeiertage (NYSE, Nasdaq, SIX, Xetra, London geschlossen).",
+        "events": [
+          {
+            "id": "boersen-weihnachten",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Weihnachtsfeiertag — Aktien- und Anleihenmärkte weltweit geschlossen",
+            "why": "Regulärer Börsenhandel ruht in den USA und Europa; Krypto-Märkte handeln weiter bei dünner Feiertagsliquidität.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "note": "Stephanstag / Wochenende: Keine regulären Börsentermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-27",
+        "note": "Sonntag: Wochenrückblick und Sonntags-Deep-Dive im Markt-Digest.",
+        "events": []
+      }
+    ]
+  },
+  "unlisted": false
+}
