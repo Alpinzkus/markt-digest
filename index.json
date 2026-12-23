@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T07:14:51+01:00",
+  "updated": "2026-12-23T07:19:27+01:00",
   "editions": [
+    {
+      "id": "2026-12-23-morgen",
+      "date": "2026-12-23",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-23T07:20:00+01:00",
+      "count": 16,
+      "lead": "S&P Global stuft Nvidia auf AA- mit negativem Ausblick herab",
+      "week": "21.–27. Dezember 2026"
+    },
     {
       "id": "2026-12-22-morgen",
       "date": "2026-12-22",
@@ -71,16 +81,6 @@
       "published": "2026-12-17T07:00:00+01:00",
       "count": 7,
       "lead": "Ausländische Notenbanken halten so wenige US-Staatsanleihen bei der Fed wie seit 2010 nicht mehr",
-      "week": "14.–20. Dezember 2026"
-    },
-    {
-      "id": "2026-12-16-morgen",
-      "date": "2026-12-16",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-16T07:00:00+01:00",
-      "count": 8,
-      "lead": "New Yorker Fed-Chef Williams rechnet 2027 mit weiteren Zinserhöhungen",
       "week": "14.–20. Dezember 2026"
     }
   ]

@@ -1,0 +1,1192 @@
+{
+  "schema": 1,
+  "id": "2026-12-23-morgen",
+  "date": "2026-12-23",
+  "slot": "morgen",
+  "label": "Morgenausgabe",
+  "published": "2026-12-23T07:20:00+01:00",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Mittwoch, 23. Dezember 2026, 07:20 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "nvidia-sp-herabstufung",
+    "cover_headline": "S&P stuft Nvidia auf AA- mit negativem Ausblick herab",
+    "teaser": "S&P Global Ratings senkt Nvidias Bonität wegen Mängeln in den internen Kontrollen und laufender Ermittlungen zu Exportkontrollen – während neue US-Chipgesetze bis zu 44 Mrd. Dollar Rechenzentrumsumsatz bedrohen. Dazu: Einbruch beim US-Verbrauchervertrauen, Rekord bei US-Halbleiter-Importpreisen, der Rückzug des Commerzbank-Vorstands und die neue Post-Quantum-Allianz für Ethereum."
+  },
+  "cover_lines": [
+    {
+      "item": "us-verbrauchervertrauen-einbruch",
+      "text": "US-Verbrauchervertrauen stürzt auf 92,2 ab"
+    },
+    {
+      "item": "us-importpreise-halbleiter-rekord",
+      "text": "US-Chip-Importpreise springen um +31,1 % auf Rekord"
+    },
+    {
+      "item": "commerzbank-vorstand-rueckzug-unicredit",
+      "text": "Commerzbank-Vorstand geht – Weg frei für UniCredit"
+    },
+    {
+      "item": "taiwan-exportauftraege-rekord-november",
+      "text": "Taiwans Exportaufträge explodieren um +79,4 %"
+    },
+    {
+      "item": "ethereum-post-quantum-allianz",
+      "text": "Coinbase, BNY und Kraken wappnen Ethereum gegen Quanten"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-verbrauchervertrauen-einbruch",
+      "section": "makro",
+      "headline": "US-Verbrauchervertrauen bricht im Dezember um 10,2 Punkte auf 92,2 ein",
+      "abstract": "Der Conference-Board-Index sackte im Dezember deutlich unter den Konsens (101,6) ab und machte den November-Sprung nahezu komplett rückgängig. Warum es zählt: Der Erwartungsindex fiel auf 73,8 und damit wieder klar unter die historische Rezessionsschwelle von 80.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "LizAnnSonders",
+      "byline": "The Conference Board, via Liz Ann Sonders (@LizAnnSonders)",
+      "sources": [
+        {
+          "title": "US Consumer Confidence Retreated in December (Pressemitteilung, 22.12.2026)",
+          "site": "The Conference Board",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+        },
+        {
+          "title": "Big reversal in December Consumer Confidence Index",
+          "site": "X",
+          "url": "https://x.com/LizAnnSonders/status/2135406450575102196"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@LizAnnSonders",
+          "text": "Big reversal in December Consumer Confidence Index from @Conferenceboard … down to 92.2 vs 101.8 est. & 102.4 prior; present situation 119.9 vs 131.3 prior; expectations 73.8 vs. 83.0 prior"
+        }
+      ],
+      "body": "Die Stimmung der US-Haushalte hat sich zum Jahresende abrupt eingetrübt: Laut The Conference Board fiel der Consumer Confidence Index im Dezember um 10,2 Punkte auf 92,2 (Vormonat revidiert: 102,4; Konsens: 101,6). Der Lageindex gab um 11,4 Punkte auf 119,9 nach, während der für die Konjunkturerwartung zentrale Erwartungsindex um 9,2 Punkte auf 73,8 abrutschte – deutlich unter die Marke von 80, die historisch häufig eine Rezession signalisiert. Als Haupttreiber nennt das Conference Board Kursverluste an den Aktienmärkten, restriktivere Zinssignale der US-Notenbank, anhaltende Inflation sowie Sorgen vor einer Abkühlung am Arbeitsmarkt. Heute um 14:30 MEZ folgen mit PCE-Inflation, BIP Q3 (3. Schätzung) und Durable Goods die nächsten harten US-Makrodaten.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Rückgang des US-Verbrauchervertrauens im Dezember 2026",
+        "caption": "Conference-Board-Verbrauchervertrauen Dezember 2026 (Chart via @LizAnnSonders)",
+        "ratio": "1077/556",
+        "src": "assets/2026-12-23-morgen/us-verbrauchervertrauen-einbruch-0.jpg"
+      }
+    },
+    {
+      "id": "us-importpreise-halbleiter-rekord",
+      "section": "makro",
+      "headline": "US-Importpreise für Computer und Halbleiter springen um +31,1 % auf Rekordhoch",
+      "abstract": "Im November stiegen die US-Importpreise für Computer, Peripherie und Halbleiter um +31,1 % im Jahresvergleich – der stärkste Zuwachs seit Beginn der Datenreihe in den 1990er-Jahren. Warum es zählt: Der KI-Hardware-Boom schlägt direkt auf die US-Importinflation durch und erschwert der Fed eine rasche Lockerung.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "USD",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Halbleiter-Zulieferer",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "U.S. Bureau of Labor Statistics (BLS), via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "U.S. Import and Export Price Indexes – November 2026 (USDL-26-1861)",
+          "site": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
+        },
+        {
+          "title": "US import prices for computers, peripherals, and semiconductors surged +31.1% YoY",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135555043671540001"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%. MoM, the US Import Price Index for computers, peripherals, and semiconductors jumped +4.1%, to 63.3 points, its highest since June 2008. These import prices have risen for 13 consecutive months, their longest rising streak on record. Meanwhile, the US Import Price Index for semiconductors alone surged +20.8% YoY in November, to 74.4 points, its highest since February 2010. The AI boom is driving a historic increase in electronics prices."
+        }
+      ],
+      "body": "Die US-Importpreise zeigen im Technologiesektor ungewöhnlichen Preisdruck: Laut den November-Daten des Bureau of Labor Statistics (BLS) kletterten die Importpreise ohne Brennstoffe im Jahresvergleich um +6,8 % – der höchste Wert seit April 2022 – massgeblich getrieben von Kapitalgütern sowie Computern, Peripheriegeräten und Halbleitern. Der Teilindex für Computer, Peripherie und Halbleiter sprang um +31,1 % im Jahresvergleich und +4,1 % zum Vormonat auf 63,3 Punkte (höchster Stand seit Juni 2008) – der 13. monatliche Anstieg in Folge. Für Halbleiter allein verzeichnete die Statistik ein Plus von +20,8 % im Jahresvergleich auf 74,4 Punkte. Für die Inflationsdebatte ist das brisant: Hardware-Knappheit und Zölle verteuern die Basis des KI-Ausbaus spürbar.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart der US-Importpreise für Computer, Peripherie und Halbleiter",
+        "caption": "US-Importpreisindex für Computer und Halbleiter im Jahresvergleich (Chart via @KobeissiLetter)",
+        "ratio": "1200/803",
+        "src": "assets/2026-12-23-morgen/us-importpreise-halbleiter-rekord-0.jpg"
+      }
+    },
+    {
+      "id": "us-geldmenge-m2-wachstum",
+      "section": "makro",
+      "headline": "US-Geldmenge M2 wächst um +6,2 % – stärkster Anstieg seit April 2022",
+      "abstract": "Das jährliche Wachstum der US-Geldmenge beschleunigte sich auf +6,2 % und liegt damit wieder auf dem höchsten Stand seit über vier Jahren. Warum es zählt: Steigende Liquidität stützt langfristig knappe Sachwerte wie Aktien, Gold und Bitcoin, hält aber den strukturellen Inflationsdruck hoch.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "BTC",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "USD",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "charliebilello",
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "The US Money Supply grew 6.2% over the last year",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2135439912044536164"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The US Money Supply grew 6.2% over the last year, the biggest YoY increase since April 2022. After a brief hiatus, money printing is back."
+        }
+      ],
+      "body": "Nach der kurzen Kontraktionsphase in den Jahren 2023 und 2024 expandiert die US-Geldmenge wieder spürbar: Über die vergangenen zwölf Monate wuchs M2 laut Datenanalyse von Charlie Bilello um +6,2 % – der kräftigste Jahreszuwachs seit April 2022. Für Langfristanleger ist das ein wichtiges Gegengewicht zu kurzfristigen Konjunktursorgen: Eine wieder schneller wachsende Geldmenge federt nominale Asset-Preise tendenziell ab, erschwert aber zugleich eine nachhaltige Rückkehr der Inflation unter die 2-%-Marke.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum jährlichen Wachstum der US-Geldmenge M2",
+        "caption": "US-Geldmengenwachstum im Jahresvergleich (Chart via @charliebilello)",
+        "ratio": "1115/716",
+        "src": "assets/2026-12-23-morgen/us-geldmenge-m2-wachstum-0.jpg"
+      }
+    },
+    {
+      "id": "nvidia-sp-herabstufung",
+      "section": "aktien",
+      "headline": "S&P Global stuft Nvidia auf AA- mit negativem Ausblick herab",
+      "abstract": "S&P Global Ratings senkte Nvidias langfristiges Kreditrating um eine Stufe auf AA- und verwies auf materielle Schwächen bei internen Kontrollen, Führungsmängel und laufende Exportkontroll-Ermittlungen. Warum es zählt: Parallel dazu könnten neue US-Exportregeln laut Jefferies bis zu 44 Mrd. Dollar Rechenzentrumsumsatz gefährden.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Halbleiter-Aktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "S&P Global Ratings via @KobeissiLetter, @dnystedt und @lisaabramowicz1",
+      "sources": [
+        {
+          "title": "S&P Cuts Nvidia (NVDA) Credit Rating From AA to AA-",
+          "site": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/nvidia-credit-rating-cut-sp-aa-minus-december-2026"
+        },
+        {
+          "title": "S&P Global has downgraded Nvidia from AA to AA- with a negative outlook",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135424453416726780"
+        },
+        {
+          "title": "S&P Global Ratings cut Nvidia's long-term issuer credit rating",
+          "site": "X",
+          "url": "https://x.com/dnystedt/status/2135563914972889195"
+        },
+        {
+          "title": "US chip-export restriction bills could put $44 billion of Nvidia revenue at risk",
+          "site": "X",
+          "url": "https://x.com/lisaabramowicz1/status/2135314146111480265"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: S&P Global has downgraded Nvidia, $NVDA, from AA to AA- with a negative outlook, citing \"potential export-control violations\" and \"executive oversight.\" S&P cites \"material weaknesses\" in internal controls, deficiencies in executive oversight, and ongoing investigations. While S&P maintains that Nvidia's business and financial fundamentals remain strong, it warns of another potential downgrade if export control violations are established or previous disclosures regarding Nvidia's exposure to China prove misleading. Nvidia's management and governance assessment has also been revised from \"neutral\" to \"moderately negative.\""
+        },
+        {
+          "cite": "@lisaabramowicz1",
+          "text": "The new US chip-export restriction bills - plus November rules closing loopholes that allowed China to access Nvidia chips in overseas data centers - could put as much as $44 billion of Nvidia data center revenue at risk next year: Jefferies."
+        }
+      ],
+      "body": "Für Nvidia kommt der regulatorische Druck nun auch auf der Kreditseite an: S&P Global Ratings stufte das langfristige Emittentenrating am 22. Dezember von AA auf AA- herab und versah es mit einem negativen Ausblick. Zwar bescheinigt die Agentur dem Konzern weiterhin starke operative und finanzielle Fundamentaldaten, senkte jedoch die Bewertung von Management und Governance auf «moderately negative». Ausschlaggebend sind materielle Schwächen in den internen Kontrollen, Defizite bei der Führungskontrolle sowie laufende Untersuchungen zu möglichen Exportkontrollverstössen – wobei S&P betont, dass bislang keine Verstösse nachgewiesen wurden. Nvidia selbst hat laut Berichten eingeräumt, bestimmte Lieferungen kontrollierter Produkte nach Taiwan zu überprüfen. Zeitgleich beziffert Jefferies das Umsatzrisiko durch die neuen US-Exportkontrollgesetze und die im November geschlossenen Schlupflöcher für chinesischen Cloud-Zugriff auf bis zu 44 Mrd. Dollar im kommenden Jahr. Sollten Verstösse festgestellt werden oder frühere Angaben zur China-Exponierung irreführend gewesen sein, droht laut S&P eine weitere Herabstufung.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Grafik zur S&P-Ratingherabstufung von Nvidia auf AA-",
+        "caption": "S&P Global Ratings senkt Nvidia auf AA- mit negativem Ausblick (Bild: StockTitan)",
+        "ratio": "1400/788",
+        "src": "assets/2026-12-23-morgen/nvidia-sp-herabstufung-0.webp"
+      }
+    },
+    {
+      "id": "elektroautos-25-prozent-weltmarkt",
+      "section": "aktien",
+      "headline": "Reine Elektroautos überschreiten erstmals 25 % aller weltweiten Neuwagenverkäufe",
+      "abstract": "Im November 2026 lag der globale Marktanteil batterieelektrischer Fahrzeuge (BEV) laut Ember-Daten erstmals über der 25-%-Marke. Warum es zählt: Zusammen mit Plug-in-Hybriden verdrängen Elektrofahrzeuge bereits rund 1,5 Mio. Barrel Ölnachfrage pro Tag – ein struktureller Wendepunkt für Öl- und Autokonzerne.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Öl",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "EV- & Batteriehersteller",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Traditionelle Autohersteller",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "Ember Energy, via Javier Blas (@JavierBlas)",
+      "sources": [
+        {
+          "title": "Pure EV global sales surpass 25% of total vehicle sales (Nov 2026)",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2135369752998556098"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "CHART OF THE DAY: For the first time, the share of pure EV global sales has surpassed the 25% of total vehicles sales, per @ember_energy data (for Nov 2026). Add plug-in hybrids, and they probably displace about 1.5 million barrels a day in oil consumption. Note the 25% refers to current sales, rather than share of global stock of cars. At current pace, the global stock of cars won't reach 25% for another 10 years or so."
+        }
+      ],
+      "body": "Die Elektrifizierung des globalen Strassenverkehrs hat im November 2026 eine symbolische Schwelle genommen: Erstmals entfielen laut Auswertung von Ember Energy mehr als 25 % aller weltweit verkauften Neuwagen auf rein batterieelektrische Fahrzeuge (BEV). Rechnet man Plug-in-Hybride hinzu, verdrängt die Elektroflotte laut Bloomberg-Rohstoffkolumnist Javier Blas inzwischen schätzungsweise rund 1,5 Millionen Barrel Ölnachfrage pro Tag. Blas ordnet die Zahl allerdings nüchtern für den Rohstoffmarkt ein: Die 25-%-Marke gilt für Neuzulassungen, nicht für den weltweiten Fahrzeugbestand – bei heutigem Tempo dürfte es rund weitere zehn Jahre dauern, bis auch ein Viertel der globalen Bestandsflotte elektrisch fährt.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum globalen Marktanteil reiner Elektroautos an den Neuwagenverkäufen",
+        "caption": "Weltweiter BEV-Anteil an den Neuwagenverkäufen über 25 % (Ember-Daten via @JavierBlas)",
+        "ratio": "865/492",
+        "src": "assets/2026-12-23-morgen/elektroautos-25-prozent-weltmarkt-0.png"
+      }
+    },
+    {
+      "id": "ki-roi-realitaetscheck-3-billionen",
+      "section": "tech",
+      "headline": "KI-ROI-Rechnung: Selbst 30 $/Monat pro US-Haushalt bringen nur 50 Mrd. $ Umsatz",
+      "abstract": "Makro-Stratege Bob Elliott rechnet vor: Selbst bei 100 % Haushaltsabdeckung in den USA bliebe das Konsumentengeschäft weit unter den rund 3 Billionen Dollar Umsatz, die bis 2030 für eine solide Rendite auf die KI-Investitionen nötig wären. Warum es zählt: Der Investitionszyklus hängt entscheidend an echter Unternehmens-Monetarisierung, nicht an Abo-Umsätzen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "KI-Hyperscaler",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "BobEUnlimited",
+      "byline": "Bob Elliott (@BobEUnlimited)",
+      "sources": [
+        {
+          "title": "AI ROI math: $50B household subscription ceiling vs $3T needed by 2030",
+          "site": "X",
+          "url": "https://x.com/BobEUnlimited/status/2135423873076416547"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@BobEUnlimited",
+          "text": "Even if every household in America had a $30/mo paid subscription, it be a mere 50bln in revenue. A far cry from the 3tln needed to generate a decent ROI on AI investment spend by 2030."
+        }
+      ],
+      "body": "Die Debatte über die Wirtschaftlichkeit der gigantischen KI-Infrastrukturausgaben gewinnt zum Jahresende an Schärfe. Bob Elliott (Unlimited, ehemals Bridgewater) veranschaulicht die Grössenordnung mit einer einfachen Überschlagsrechnung: Selbst wenn jeder einzelne US-Haushalt ein kostenpflichtiges KI-Abo über 30 Dollar pro Monat abschliessen würde, entspräche das lediglich rund 50 Mrd. Dollar Jahresumsatz. Das steht in krassem Missverhältnis zu den geschätzt rund 3 Billionen Dollar Umsatz, die laut Elliott bis 2030 erforderlich wären, um auf die geplanten KI-Investitionen eine vernünftige Kapitalrendite (ROI) zu erzielen. Für Investoren folgt daraus: Ohne breite, hochmargige Durchdringung in Unternehmensprozessen und Industrie droht den Hyperscalern eine schmerzhafte Bewertungs- und Capex-Korrektur.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Verhältnis von KI-Investitionsausgaben und benötigten Umsätzen",
+        "caption": "KI-Investitionsvolumen vs. Umsatzbasis (Chart via @BobEUnlimited)",
+        "ratio": "727/555",
+        "src": "assets/2026-12-23-morgen/ki-roi-realitaetscheck-3-billionen-0.png"
+      }
+    },
+    {
+      "id": "metr-bericht-anthropic-sicherheit",
+      "section": "tech",
+      "headline": "METR-Prüfbericht zu Anthropic: Sicherheitskontrollen stossen bei stärkeren Agenten an Grenzen",
+      "abstract": "Eine unabhängige Prüfung von Anthropic durch die Organisation METR fand zwar keine neuen grossen Sicherheitsvorfälle, warnt aber davor, dass Fehlausrichtung bei immer fähigeren KI-Agenten schwerer erkennbar wird. Warum es zählt: Wachsende Governance- und Sicherheitsbedenken erhöhen den Regulierungsdruck auf führende KI-Labore.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "KI-Plattformen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Cybersecurity-Aktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "emollick",
+      "byline": "Ethan Mollick (@emollick), Joe Weisenthal (@TheStalwart) und @WatcherGuru",
+      "sources": [
+        {
+          "title": "The METR report on AI safety at Anthropic has a central tension",
+          "site": "X",
+          "url": "https://x.com/emollick/status/2135579522304991563"
+        },
+        {
+          "title": "METR look inside Anthropic operations",
+          "site": "X",
+          "url": "https://x.com/TheStalwart/status/2135586969115832718"
+        },
+        {
+          "title": "Anthropic's safeguards found insufficient to detect rogue AI agents",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135451616186667108"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@emollick",
+          "text": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better."
+        }
+      ],
+      "body": "Ein unabhängiger Einblick der Evaluierungsorganisation METR in die Sicherheitsprozesse von Anthropic sorgt in der KI-Branche für Aufsehen. Wie Wharton-Professor Ethan Mollick herausarbeitet, prägt ein zentrales Spannungsfeld den Bericht: Einerseits dokumentiert METR keine neuen schweren Sicherheitsvorfälle, und offensichtliches Fehlverhalten der Modelle ist sogar zurückgegangen. Andererseits zeigt der Bericht wachsende Sorge darüber, dass bestehende Schutzmechanismen kaum ausreichen, um subtil fehlausgerichtete oder eigenmächtig handelnde KI-Agenten zuverlässig zu erkennen – gerade weil die Modelle immer leistungsfähiger werden. Für Unternehmen, die autonome Agenten produktiv einsetzen, rücken damit externe Prüf- und Kontrollschichten sowie Cybersecurity-Lösungen noch stärker in den Fokus.",
+      "extra_images": [
+        {
+          "alt": "Zweiter Auszug aus dem METR-Sicherheitsbericht zu Anthropic",
+          "caption": "Weitere Passage aus dem METR-Bericht (via @emollick)",
+          "ratio": "1025/1200",
+          "src": "assets/2026-12-23-morgen/metr-bericht-anthropic-sicherheit-1.png"
+        }
+      ],
+      "image": {
+        "source": "photo",
+        "alt": "Auszug aus dem METR-Sicherheitsbericht zu Anthropic",
+        "caption": "Zentrale Befunde aus dem METR-Bericht zu Anthropic (Bild via @emollick)",
+        "ratio": "1117/1200",
+        "src": "assets/2026-12-23-morgen/metr-bericht-anthropic-sicherheit-0.png"
+      }
+    },
+    {
+      "id": "eu-handelsueberschuss-verschwunden",
+      "section": "europa",
+      "headline": "EU verliert globalen Handelsüberschuss – ohne Irlands Pharma-Effekt längst im Defizit",
+      "abstract": "Ökonom Brad Setser zeigt anhand aktueller Zolldaten: Die Europäische Union weist global keinen Handelsüberschuss mehr aus. Warum es zählt: Der schwindende Aussenhandelsüberschuss spiegelt Europas schrumpfende Industriewettbewerbsfähigkeit gegenüber China wider und belastet Euro und Exportwerte.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "EUR",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Europäische Industrieaktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Brad_Setser",
+      "byline": "Brad Setser (@Brad_Setser)",
+      "sources": [
+        {
+          "title": "Actually, the EU no longer has a (global) customs surplus",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2135490632546148852"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Brad_Setser",
+          "text": "Actually, the EU no longer has a (global) customs surplus -- and if Ireland's surplus with the US in pharma (pure tax avoidance) is removed from the data, this has been true for a while now 1/2"
+        }
+      ],
+      "body": "Ein altes Makro-Narrativ bröckelt: Laut aktuellen Handelsdaten, die CFR-Ökonom Brad Setser auswertet, erzielt die Europäische Union global keinen Zoll-Handelsüberschuss mehr. Bereinigt man die Statistik zusätzlich um Irlands steuergetriebenen Pharma-Überschuss gegenüber den USA, steckt der europäische Kern-Warenverkehr bereits seit einiger Zeit im Defizit. Dahinter stehen steigende Importe aus China bei gleichzeitig schwächelnden europäischen Industrieexporten. Für europäische Aktien und den Euro bedeutet der strukturelle Verlust des Aussenhandels-Puffers zusätzlichen Gegenwind.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zur Entwicklung der EU-Handelsbilanz inklusive und exklusive Irland",
+        "caption": "EU-Zollhandelsbilanz mit und ohne Irlands US-Pharma-Überschuss (Chart via @Brad_Setser)",
+        "ratio": "1200/870",
+        "src": "assets/2026-12-23-morgen/eu-handelsueberschuss-verschwunden-0.png"
+      }
+    },
+    {
+      "id": "commerzbank-vorstand-rueckzug-unicredit",
+      "section": "europa",
+      "headline": "Commerzbank-Chefin Orlopp und drei Vorstände gehen – Weg frei für UniCredit",
+      "abstract": "Kurz vor Weihnachten kündigen Commerzbank-CEO Bettina Orlopp und drei weitere Topmanager ihren Rückzug an. Warum es zählt: Der Führungswechsel ebnet UniCredit-Chef Andrea Orcel den Weg zur vollständigen Übernahme und signalisiert neuen Schwung für grenzüberschreitende Bankenfusionen in Europa.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Europäische Banken",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "UniCredit",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "nzzwirtschaft",
+      "byline": "NZZ Wirtschaft (@nzzwirtschaft) und finews (@finews_ch)",
+      "sources": [
+        {
+          "title": "Der Rückzug des Vorstands markiert die endgültige Kapitulation der Commerzbank",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/wirtschaft/der-rueckzug-des-vorstands-markiert-die-endgueltige-kapitulation-der-commerzbank-ld.10099446"
+        },
+        {
+          "title": "NZZ Wirtschaft zu Commerzbank und UniCredit",
+          "site": "X",
+          "url": "https://x.com/nzzwirtschaft/status/2135400980392927331"
+        },
+        {
+          "title": "Commerzbank: Orcel gelingt der nächste Schritt",
+          "site": "X",
+          "url": "https://x.com/finews_ch/status/2135313556593647877"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@nzzwirtschaft",
+          "text": "Die Chefin Bettina Orlopp und drei weitere Topmanager kündigen ihren Abschied an. Damit machen sie den Weg frei für den Durchmarsch vom Unicredit-CEO Andrea Orcel – und für seine radikalen Pläne."
+        }
+      ],
+      "body": "Im langwierigen Übernahmekampf um die Commerzbank fällt kurz vor Weihnachten die Vorentscheidung: Vorstandschefin Bettina Orlopp und drei weitere Vorstandsmitglieder kündigten ihren Abschied an. Die NZZ spricht von der «endgültigen Kapitulation» der Frankfurter Bank gegenüber dem italienischen Grossaktionär UniCredit. Für UniCredit-Chef Andrea Orcel fällt damit der zentrale Widerstand im Management gegen eine tiefgreifende Integration. An den Kapitalmärkten dürfte der Vorgang als Präzedenzfall gewertet werden, dass grenzüberschreitende Bankenkonsolidierung in der Eurozone trotz politischer Bedenken durchsetzbar ist.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Commerzbank-Chefin Bettina Orlopp",
+        "caption": "Commerzbank-Vorstandschefin Bettina Orlopp zieht sich zurück (Bild: NZZ / DPA)",
+        "ratio": "1198/674",
+        "src": "assets/2026-12-23-morgen/commerzbank-vorstand-rueckzug-unicredit-0.jpg"
+      }
+    },
+    {
+      "id": "russland-gasfeld-inland-statt-china",
+      "section": "europa",
+      "headline": "Putin startet Förderung im arktischen Gasfeld Charassaweiskoje – für Inland statt China",
+      "abstract": "Präsident Wladimir Putin hat den Förderstart am riesigen Gazprom-Gasfeld auf der Jamal-Halbinsel genehmigt; das Gas fliesst nun ins russische Inland statt wie einst geplant nach China. Warum es zählt: Der ausbleibende Durchbruch bei der Pipeline Power of Siberia 2 zwingt Gazprom weiter zum Umbau seiner Absatzwege.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Russische Energieexporte",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Europäisches LNG / Gas-Alternativen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "The Moscow Times",
+      "byline": "The Moscow Times",
+      "sources": [
+        {
+          "title": "Putin Approves Gasfield Once Slated for China Exports",
+          "site": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592"
+        }
+      ],
+      "tweets": [],
+      "body": "Russland passt seine Gasstrategie mangels neuer Exportpipelines weiter an die Realität an: Am Montag gab Präsident Wladimir Putin grünes Licht für den Produktionsstart des riesigen arktischen Gaskondensatfelds Charassaweiskoje von Gazprom auf der Jamal-Halbinsel. Ursprünglich war das Feld als Lieferquelle für Exporte nach China vorgesehen – nun soll es laut The Moscow Times den russischen Inlandsbedarf decken. Hintergrund ist, dass Moskau und Peking zwar seit Jahren über die 2.600 Kilometer lange Pipeline Power of Siberia 2 verhandeln, aber bislang kein verbindliches Abkommen zu Preisen und Konditionen abgeschlossen haben. Für Russlands Staatsfinanzen bleibt damit der Verlust hochmargiger europäischer Pipeline-Exporterlöse weiterhin nur teilweise kompensierbar.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Start der Gasförderung am arktischen Gasfeld Charassaweiskoje",
+        "caption": "Förderstart am Gazprom-Feld Charassaweiskoje auf der Jamal-Halbinsel (Bild: The Moscow Times / Reuters)",
+        "ratio": "1360/765",
+        "src": "assets/2026-12-23-morgen/russland-gasfeld-inland-statt-china-0.jpg"
+      }
+    },
+    {
+      "id": "taiwan-exportauftraege-rekord-november",
+      "section": "asien",
+      "headline": "Taiwans Exportaufträge explodieren im November um +79,4 % auf Rekordhoch von 130,98 Mrd. $",
+      "abstract": "Angetrieben von der globalen KI-Nachfrage schossen Taiwans Exportbestellungen auf einen neuen Monatsrekord; Elektronikaufträge verdoppelten sich um +104,9 % auf 57,84 Mrd. Dollar. Warum es zählt: Die harten Auftragsbücher in Taipeh zeigen, dass die physische KI-Halbleiternachfrage trotz Bewertungsdebatten ungebremst hochläuft.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "TAIEX",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "TWD",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "TSMC & Halbleiter-Lieferkette",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "dnystedt",
+      "byline": "Wirtschaftsministerium Taiwan (MOEA) / Focus Taiwan, via Dan Nystedt (@dnystedt)",
+      "sources": [
+        {
+          "title": "November export orders hit record, soaring nearly 80% year-on-year",
+          "site": "Focus Taiwan (CNA)",
+          "url": "https://focustaiwan.tw/business/202612220020"
+        },
+        {
+          "title": "Taiwan's export orders hit a fresh record high in November",
+          "site": "X",
+          "url": "https://x.com/dnystedt/status/2135568776645210291"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@dnystedt",
+          "text": "Taiwan's export orders hit a fresh record high in November, up 79.4% year-on-year to US$130.98 billion, led by orders for electronics products, up 104.9% to US$57.84B, media report, adding officials largely credited semiconductors: chip design, foundry, memory and chip distribution. Jan–Nov orders hit US$1.07 trillion, up 60.9%, and officials see full year orders nearing US$1.2T."
+        }
+      ],
+      "body": "Die realwirtschaftliche Nachfrage nach KI-Hardware bleibt enorm: Laut dem taiwanischen Wirtschaftsministerium (MOEA) kletterten die Exportaufträge im November 2026 um +79,4 % gegenüber dem Vorjahr auf den neuen Rekordwert von 130,98 Mrd. US-Dollar – nach bereits rekordhohen 123,82 Mrd. Dollar im Oktober. Treiber war erneut die Elektroniksparte mit einem Plus von +104,9 % auf 57,84 Mrd. Dollar, gestützt durch Chipdesign, Auftragsfertigung (Foundry), Speicherchips und Distribution. In den ersten elf Monaten summierten sich die Bestellungen auf 1,074 Billionen Dollar (+60,9 % YoY); für das Gesamtjahr rechnet Taipeh mit fast 1,2 Billionen Dollar. Das liefert einen starken Gegenpunkt zur Skepsis über ein baldiges Abflauen der KI-Hardware-Welle.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Containerhafen und Exportlogistik in Taiwan",
+        "caption": "Taiwans Exportaufträge erreichen im November 2026 einen neuen Rekord (Bild: Focus Taiwan / CNA)",
+        "ratio": "1024/651",
+        "src": "assets/2026-12-23-morgen/taiwan-exportauftraege-rekord-november-0.jpg"
+      }
+    },
+    {
+      "id": "china-warnung-us-exportkontrollen",
+      "section": "asien",
+      "headline": "Peking warnt Washington zum dritten Mal in zwölf Tagen vor neuen Chip-Exportkontrollen",
+      "abstract": "China fordert die USA auf, «vom Abgrund zurückzutreten», verweist auf die gegenseitige Abhängigkeit globaler Lieferketten und kündigt entschlossene Gegenmassnahmen an. Warum es zählt: Der verschärfte Ton erhöht das Risiko chinesischer Retorsionen bei kritischen Vorprodukten wie Seltenen Erden.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Seltene-Erden-Produzenten (ex-China)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "Kyle Chan (@kyleichan)",
+      "sources": [
+        {
+          "title": "China issues its third warning in 12 days about new US export controls",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2135601116251378058"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "China issues its third warning in 12 days about new US export controls. - \"pull back from the brink\" 悬崖勒马 - \"high degree of interdependence of global industrial and supply chains\" (i.e. China has leverage over US supply chains) - \"egregious in nature\" 性质恶劣 \"resolutely take countermeasures\" 坚决采取措施予以反制"
+        }
+      ],
+      "body": "Nach der Verschärfung der US-Chip-Exportgesetze im Kongress erhöht Peking den diplomatischen Druck: Binnen zwölf Tagen veröffentlichte China bereits die dritte offizielle Warnung an Washington. Wie Brookings-Experte Kyle Chan hervorhebt, nutzt die Erklärung ungewöhnlich scharfe Formulierungen («vom Abgrund zurücktreten») und verweist gezielt auf die hohe gegenseitige Abhängigkeit globaler Industrie- und Lieferketten – ein deutlicher Hinweis auf Chinas eigene Hebel bei Rohstoffen und Vorprodukten. Sollten die USA ihren Kurs fortsetzen, kündigt Peking «entschlossene Gegenmassnahmen» an. Für global vernetzte Tech- und Industriekonzerne steigt damit das Risiko einer neuen Eskalationsspirale im Handelskonflikt Anfang 2027.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Offizielle chinesische Stellungnahme zu den neuen US-Exportkontrollen",
+        "caption": "Chinesische Warnung vor neuen US-Exportkontrollen (Dokument via @kyleichan)",
+        "ratio": "1200/809",
+        "src": "assets/2026-12-23-morgen/china-warnung-us-exportkontrollen-0.jpg"
+      }
+    },
+    {
+      "id": "schweiz-cyberattacke-vaudoise",
+      "section": "schweiz",
+      "headline": "Cyberattacken-Serie auf den Schweizer Finanzplatz: Jetzt trifft es die Vaudoise",
+      "abstract": "Nach der Privatbank Maerki Baumann sowie den Softwareanbietern Avaloq und Abacus meldet nun auch die Westschweizer Versicherung Vaudoise einen grossen Datendiebstahl. Warum es zählt: Der Einsatz künstlicher Intelligenz durch Angreifer trifft den Schweizer Finanz- und Versicherungsplatz in Serie und treibt IT-Sicherheitskosten nach oben.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Schweizer Finanz- & Versicherungswerte",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Cybersecurity-Anbieter",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "finews_ch",
+      "byline": "finews (@finews_ch)",
+      "sources": [
+        {
+          "title": "Cyberattacken: Jetzt trifft es die Vaudoise",
+          "site": "finews.ch",
+          "url": "https://buff.ly/HUTNngz"
+        },
+        {
+          "title": "finews zu den Cyberattacken auf den Schweizer Finanzplatz",
+          "site": "X",
+          "url": "https://x.com/finews_ch/status/2135390582574907673"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@finews_ch",
+          "text": "Cyberattacken: Jetzt trifft es die Vaudoise: Die Serie von Cyberangriffen auf den Schweizer Finanzplatz reisst nicht ab. Nach der Privatbank Maerki Baumann und den Softwareanbietern Avaloq und Abacus meldet nun auch die Vaudoise einen grossen Datendiebstahl."
+        }
+      ],
+      "body": "Die Welle an Cyberangriffen auf Schweizer Finanzinstitute und ihre IT-Zulieferer setzt sich fort: Wie finews berichtet, hat nach der Privatbank Maerki Baumann sowie den Branchen-Softwareanbietern Avaloq und Abacus nun auch der Versicherer Vaudoise einen umfangreichen Datendiebstahl gemeldet. Der Vorfall ereignete sich bereits am 10. Dezember; laut dem Bericht setzten die Angreifer bei den jüngsten Attacken offenbar durchgehend künstliche Intelligenz ein. Erst wenige Tage zuvor hatte das Bundesamt für Cybersicherheit (BACS) vor einer entsprechenden Angriffswelle gewarnt. Zusammen mit den jüngsten Warnungen der EZB-Bankenaufsicht zeigt sich, dass KI-gestützte Cyberrisiken für den Standort Schweiz zu einem akuten Kosten- und Reputationsfaktor geworden sind.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Hauptsitz der Schweizer Versicherung Vaudoise",
+        "caption": "Die Vaudoise meldet einen grossen Datendiebstahl (Bild: finews.ch)",
+        "ratio": "646/388",
+        "src": "assets/2026-12-23-morgen/schweiz-cyberattacke-vaudoise-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-hcmc-infrastruktur-265-mio",
+      "section": "vietnam",
+      "headline": "HCMC baut Süd-Korridor für 265 Mio. $ aus – zudem neue Lohn- und Investitionsregeln 2027",
+      "abstract": "Ho-Chi-Minh-Stadt erweitert die 7,8 km lange Nguyen-Huu-Tho-Achse von vier auf zehn Spuren inklusive Hochstrasse; ab 1. Januar steigen zudem die Mindestlöhne und ab 1. März 2027 greift das reformierte Investitions- und Zollrecht. Warum es zählt: Vietnam investiert weiter massiv in Logistik-Engpässe, erhöht aber gleichzeitig die regulatorische Taktung für ausländische Unternehmen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index (Bau & Logistik)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "VND",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress und Vietnam Briefing (@VietnamBriefing)",
+      "sources": [
+        {
+          "title": "HCMC plans $265M upgrade to southern gateway with elevated lanes",
+          "site": "VnExpress International",
+          "url": "https://e.vnexpress.net/news/news/traffic/hcmc-plans-265m-upgrade-to-southern-gateway-with-elevated-lanes-5158907.html"
+        },
+        {
+          "title": "Vietnam InvestmentLaw & CustomsLaw updates effective March 1, 2027",
+          "site": "X",
+          "url": "https://x.com/VietnamBriefing/status/2135586246332223736"
+        },
+        {
+          "title": "Vietnam Payroll changes early 2027 (minimum wages & UI ceilings)",
+          "site": "X",
+          "url": "https://x.com/VietnamBriefing/status/2135359806458266021"
+        }
+      ],
+      "tweets": [],
+      "body": "Ho-Chi-Minh-Stadt treibt den Abbau seiner chronischen Verkehrsengpässe voran: Laut VnExpress plant die Wirtschaftsmetropole ein 265-Millionen-Dollar-Projekt, um einen 7,8 Kilometer langen Abschnitt der Nguyen-Huu-Tho-Strasse am südlichen Stadteingang (Tan Hung, Nha Be, Hiep Phuoc) von vier auf zehn Spuren – davon vier als Hochstrasse – auszubauen. Das Vorhaben ist Teil des Nord-Süd-Korridors und verbessert die Anbindung an die südlichen Industrie- und Hafenzonen. Parallel dazu stehen für ausländische Investoren zum Jahreswechsel wichtige Regeländerungen an: Wie Vietnam Briefing zusammenfasst, steigen am 1. Januar 2027 die regionalen Mindestlöhne (Region I auf 5,7 Mio. VND) sowie die Bemessungsgrenzen der Arbeitslosenversicherung, während ab 1. Februar die Arbeitgeberabgabe zur Unfallversicherung vorübergehend von 0,5 % auf 0,3 % sinkt. Ab 1. März 2027 treten zudem das novellierte Investitionsgesetz (neue Liste bedingter Geschäftsfelder) und angepasste Zollregeln für den grenzüberschreitenden E-Commerce in Kraft.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Ausbauprojekt am südlichen Verkehrsknoten von Ho-Chi-Minh-Stadt",
+        "caption": "Geplanter Ausbau der Nguyen-Huu-Tho-Achse in Ho-Chi-Minh-Stadt (Bild: VnExpress)",
+        "ratio": "680/408",
+        "src": "assets/2026-12-23-morgen/vietnam-hcmc-infrastruktur-265-mio-0.jpg"
+      }
+    },
+    {
+      "id": "ethereum-post-quantum-allianz",
+      "section": "krypto",
+      "headline": "Bitmine, Coinbase, Kraken und BNY gründen Allianz zum Quanten-Schutz von Ethereum",
+      "abstract": "Neun institutionelle Akteure – darunter BNY, Coinbase, Kraken, BitGo und Fireblocks – bereiten Ethereum-Validatoren und Verwahrer auf quantensichere Schlüssel vor; zeitgleich veröffentlicht Anthropic KI-Forschung zu Krypto-Upgrades. Warum es zählt: Quantenresistenz wandert von der Theorie in die institutionelle Infrastruktur-Umsetzung.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "ETH",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "BTC",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "Unchained, @WatcherGuru und Nic Carter (@nic_carter)",
+      "sources": [
+        {
+          "title": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys",
+          "site": "Unchained",
+          "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/"
+        },
+        {
+          "title": "Bitmine, Coinbase, Kraken and BNY form alliance to protect Ethereum from quantum attacks",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135375130998313296"
+        },
+        {
+          "title": "Anthropic publishes AI research on cryptography upgrades for Bitcoin and crypto",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135474699631309188"
+        },
+        {
+          "title": "Nic Carter: AI substantially increases pace of safe cryptographic development",
+          "site": "X",
+          "url": "https://x.com/nic_carter/status/2135486701946778086"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: Bitmine, Coinbase, Kraken and BNY form alliance to protect Ethereum from quantum attacks."
+        },
+        {
+          "cite": "@nic_carter",
+          "text": "Bitcoin pumping on realization that AI substantially increases pace of safe cryptographic development AI is not purely destructive"
+        }
+      ],
+      "body": "Die institutionelle Krypto-Branche geht das langfristige Quantencomputer-Risiko erstmals koordiniert an: Bitmine hat gemeinsam mit acht Partnern – darunter Grossbank BNY, Coinbase, Kraken, BitGo und Fireblocks – eine Allianz gegründet, um Verwahrplattformen und Ethereum-Validatoren rechtzeitig auf quantensichere Schlüsselverfahren vorzubereiten, noch bevor Ethereum seine zugrundeliegende Kryptografie umstellt. Rückenwind kam am selben Tag aus der KI-Forschung: Anthropic veröffentlichte eine Studie zu kryptografischen Upgrades für Bitcoin und andere Netzwerke zum Schutz vor Quantenangriffen. Wie Krypto-Investor Nic Carter anmerkt, wirkt KI dabei nicht nur als Angriffsrisiko, sondern beschleunigt auch die Entwicklung und Verifikation sicherer Post-Quantum-Protokolle.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Institutionelle Post-Quantum-Allianz für Ethereum",
+        "caption": "Neun Partner bereiten Ethereum-Verwahrer auf Post-Quantum-Schlüssel vor (Bild: Unchained)",
+        "ratio": "1672/941",
+        "src": "assets/2026-12-23-morgen/ethereum-post-quantum-allianz-0.webp"
+      }
+    },
+    {
+      "id": "vaneck-tokenisierter-geldmarktfonds",
+      "section": "krypto",
+      "headline": "VanEck lanciert tokenisierten Geldmarktfonds auf Ethereum für Stablecoin-Emittenten",
+      "abstract": "Der 244-Mrd.-Dollar-Vermögensverwalter bringt über Superstate einen tokenisierten Geldmarktfonds auf Ethereum an den Start, mit dem Fintechs und Stablecoin-Emittenten tägliche Rendite auf Reserven erzielen können. Warum es zählt: Nach BlackRock und Stripe drängt der nächste grosse TradFi-Akteur direkt in die On-Chain-Reserveverwaltung.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "ETH",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "RWA / Tokenisierte Staatsanleihen",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "CoinDesk, via @WatcherGuru",
+      "sources": [
+        {
+          "title": "VanEck, $244 billion asset manager, unveils tokenized money market fund on Ethereum",
+          "site": "CoinDesk",
+          "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+        },
+        {
+          "title": "VanEck launches tokenized money market fund for stablecoin issuers",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135362272348504515"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: VanEck launches tokenized money market fund allowing stablecoin issuers to earn daily yield on idle cash."
+        }
+      ],
+      "body": "Die Verschmelzung von traditionellem Asset Management und On-Chain-Finanzinfrastruktur schreitet weiter voran: Der US-Vermögensverwalter VanEck (244 Mrd. Dollar verwaltetes Vermögen) hat laut CoinDesk einen neuen tokenisierten Geldmarktfonds vorgestellt, der Anteile über die Plattform Superstate auf der Ethereum-Blockchain ausgibt. Zielgruppe sind insbesondere Fintechs und Stablecoin-Emittenten, die ihre Barreserven effizient und mit täglicher Verzinsung On-Chain verwalten wollen. Nur einen Tag nach der finalen OCC-Zulassung für Stripes Stablecoin-Bank unterstreicht der Schritt, wie rasch regulierte Geldmarkt-Bausteine auf öffentlichen Blockchains zum Standard werden.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "VanEck CEO Jan van Eck",
+        "caption": "VanEck lanciert tokenisierten Geldmarktfonds auf Ethereum (Bild: CoinDesk)",
+        "ratio": "1200/675",
+        "src": "assets/2026-12-23-morgen/vaneck-tokenisierter-geldmarktfonds-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "21.–27. Dezember 2026",
+    "as_of": "2026-12-23T07:20:00+01:00",
+    "intro": "Verkürzte Weihnachtswoche mit geballtem US-Datenpaket am Mittwoch: Am 23. Dezember stehen um 14:30 MEZ gleichzeitig die November-PCE-Inflation, die dritte Schätzung zum US-BIP Q3 2026 und die Aufträge langlebiger Güter an. Am Donnerstag (Heiligabend) bleiben SIX und Xetra geschlossen, die US-Börsen schliessen früh um 19:00 MEZ; am Freitag ruht der Handel weltweit. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "note": "Ruhiger Wochenauftakt ohne grosse Makro-Veröffentlichungen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-22",
+        "note": "US-Verbrauchervertrauen sowie die beiden grössten Quartalsberichte der Weihnachtswoche (Paychex, KB Home).",
+        "events": [
+          {
+            "id": "paychex-q-zahlen",
+            "time": "15:30",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "Paychex (PAYX) Quartalszahlen",
+            "why": "Als Lohnabrechner für US-KMU gilt Paychex als früher Indikator für Beschäftigung und Lohnentwicklung im Mittelstand.",
+            "status": "erledigt",
+            "consensus": "Konsens EPS: 1,29 USD (Vorjahr bereinigt 1,26 USD).",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse vor US-Börsenstart, Analysten-Call 15:30 MEZ",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigtes EPS: 1,30 USD (GAAP 1,13 USD); Umsatz: 1,626 Mrd. USD (+4 % YoY).",
+              "vs": "Leicht über Konsens (EPS 1,30 vs. 1,29 USD); PEO-Ausblick für GJ 2027 angehoben.",
+              "taken_as": "Stabiler Mittelstands-Arbeitsmarkt bei robustem PEO-Geschäft, allerdings gedämpftes Wachstum im klassischen Payroll-Segment.",
+              "sources": [
+                {
+                  "title": "Paychex Reports Second Quarter Fiscal 2027 Results",
+                  "site": "Paychex IR",
+                  "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-consumer-confidence-dez",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verbrauchervertrauen (Conference Board, Dezember)",
+            "why": "Zeigt, wie stark die US-Haushalte auf die abkühlende Konjunktur und anhaltende Preisniveaus reagieren.",
+            "status": "erledigt",
+            "consensus": "Konsens: 101,6 (Vormonat: 103,3).",
+            "sources": [
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "92,2 (Vormonat revidiert: 102,4; -10,2 Punkte). Lageindex 119,9 (-11,4), Erwartungsindex 73,8 (-9,2).",
+              "vs": "Deutlich unter Konsens (92,2 vs. 101,6); Erwartungsindex wieder unter der Rezessionsschwelle von 80.",
+              "taken_as": "Belastet US-Konjunkturfantasie; Conference Board verweist auf Aktienverluste, höhere Fed-Zinssignale und anhaltende Inflation.",
+              "sources": [
+                {
+                  "title": "US Consumer Confidence Retreated in December",
+                  "site": "The Conference Board / PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "kb-home-q-zahlen",
+            "time": "23:00",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "KB Home (KBH) Quartalszahlen",
+            "why": "Wichtiger Realitätscheck für den US-Häusermarkt nach dem starken Rückgang bei den Bestandshausverkäufen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse nach US-Börsenschluss, Analysten-Call 23:00 MEZ",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Umsatz: 1,54 Mrd. USD (-9 % YoY); verwässertes EPS: 1,07 USD; 3.240 Auslieferungen (-10 % YoY).",
+              "vs": "Auslieferungsziel erreicht, aber spürbarer Nachfragerückgang und vorsichtige Q1-2027-Prognose («Tiefpunkt des Jahres»).",
+              "taken_as": "Bestätigt Gegenwind am US-Häusermarkt durch hohe Hypothekenzinsen und steigendes Bestandsangebot.",
+              "sources": [
+                {
+                  "title": "KB Home Q4 2026 Earnings Release (Exhibit 99.1)",
+                  "site": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Haupttag der Woche: PCE-Inflation, US-BIP Q3 (3. Schätzung), Durable Goods und Neubauverkäufe vor den Feiertagen.",
+        "events": [
+          {
+            "id": "us-bip-q3-final",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-BIP Q3 2026 (3. Schätzung) & Unternehmensgewinne",
+            "why": "Abschliessende offizielle Revision des Q3-Wachstums und der gesamtwirtschaftlichen Unternehmensgewinne — direkt im Blick nach der Eintrübung der Fed-Wachstumsprognosen.",
+            "status": "bestätigt",
+            "top": true,
+            "consensus": "Dritte Schätzung des BEA für Q3 2026 inklusive revidierter Unternehmensgewinne.",
+            "scenarios": [
+              {
+                "label": "Aufwärtsrevision",
+                "text": "Beruhigt Rezessionsängste kurzfristig; zyklische Aktien und USD profitieren."
+              },
+              {
+                "label": "Bestätigt",
+                "text": "Marktreaktion wird primär vom zeitgleichen PCE-Bericht dominiert."
+              },
+              {
+                "label": "Abwärtsrevision",
+                "text": "Verstärkt die «Growth-Scare»-Debatte; US-Staatsanleihen und Gold gesucht."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Abwärtsrevision"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei robuster Bestätigung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (GDP Third Estimate Q3 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "us-durable-goods-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Auftragseingänge langlebiger Güter (Durable Goods, November)",
+            "why": "Frühindikator für Investitionsbereitschaft der US-Industrie (Capex) zum Jahresende.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          },
+          {
+            "id": "us-pce-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-PCE-Inflation (Personal Income & Outlays, November 2026)",
+            "why": "Bevorzugtes Inflationsmass der Federal Reserve — entscheidend für den Zinspfad 2027 zwischen Inflationssorgen und Wachstumsabkühlung.",
+            "status": "bestätigt",
+            "top": true,
+            "consensus": "Konsens Kern-PCE (MoM): +0,2 % (Vormonat: +0,3 %).",
+            "scenarios": [
+              {
+                "label": "Unter Konsens (≤ 0,1 %)",
+                "text": "Entlastung für US-Staatsanleihen, Wachstumsaktien, Gold und Krypto; USD schwächer."
+              },
+              {
+                "label": "Im Rahmen (0,2 %)",
+                "text": "Bestätigt allmähliche Disinflation; Fokus verschiebt sich stärker auf das BIP-Wachstum."
+              },
+              {
+                "label": "Über Konsens (≥ 0,3 %)",
+                "text": "Stagflationssorgen steigen; US-Renditen und USD ziehen an, Risikoanlagen unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Kern-PCE unter Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 & BTC",
+                "horizon": "kurzfristig",
+                "when": "bei heisserem Kern-PCE"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (Personal Income and Outlays, Nov 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              },
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": ""
+          },
+          {
+            "id": "us-new-home-sales-nov",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Neubauverkäufe (New Residential Sales, November)",
+            "why": "Zeigt, ob Neubauten die Schwäche am US-Bestandsimmobilienmarkt auffangen können.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "note": "Heiligabend: SIX und Xetra geschlossen; NYSE und Nasdaq mit verkürztem Handel bis 19:00 MEZ (13:00 ET).",
+        "events": [
+          {
+            "id": "boersen-heiligabend",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Börsenfeiertage Heiligabend (SIX/Xetra zu, NYSE/Nasdaq bis 19:00 MEZ)",
+            "why": "Stark ausgedünnte Liquidität erhöht die Gefahr ruckartiger Ausschläge an Devisen-, Rohstoff- und Kryptomärkten.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "time_note": "SIX & Xetra ganztägig geschlossen; NYSE & Nasdaq verkürzter Handel bis 19:00 MEZ (13:00 ET)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "note": "1. Weihnachtstag: Weltweite Börsenfeiertage (NYSE, Nasdaq, SIX, Xetra, London geschlossen).",
+        "events": [
+          {
+            "id": "boersen-weihnachten",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Weihnachtsfeiertag — Aktien- und Anleihenmärkte weltweit geschlossen",
+            "why": "Regulärer Börsenhandel ruht in den USA und Europa; Krypto-Märkte handeln weiter bei dünner Feiertagsliquidität.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "note": "Stephanstag / Wochenende: Keine regulären Börsentermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-27",
+        "note": "Sonntag: Wochenrückblick und Sonntags-Deep-Dive im Markt-Digest.",
+        "events": []
+      }
+    ]
+  },
+  "unlisted": false
+}
