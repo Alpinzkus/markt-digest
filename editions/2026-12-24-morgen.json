@@ -165,7 +165,14 @@
         }
       ],
       "body": "Der US-Markt für neue Eigenheime hat im November deutlich nachgegeben: Laut Census Bureau und HUD lag die saisonbereinigte, annualisierte Verkaufsrate neuer Einfamilienhäuser bei 562'000. Das sind 11,1 % weniger als im Oktober (632'000, zuvor mit 701'000 angegeben) und 25,8 % weniger als im November 2025 (757'000). Bloomberg-Journalist Joe Weisenthal (@TheStalwart) hält fest, dass der Wert unter sämtlichen Analystenschätzungen lag; die Econoday-Umfrage hatte 650'000 erwartet.\n\nDer Bestand an neuen Häusern zum Verkauf lag Ende November bei 471'000. Beim aktuellen Verkaufstempo entspricht das einem Angebot von 10,1 Monaten – nach 8,9 Monaten im Oktober und 7,7 Monaten im November 2025. Der Medianpreis stieg gegenüber Oktober um 5,9 % auf 411'800 Dollar.\n\nWarum es zählt: Ein steigendes Angebot bei sinkenden Verkäufen erhöht den Druck auf Hausbauer, Preise zu senken oder Anreize zu bieten. Zusammen mit dem schwachen Verbrauchervertrauen deutet das auf eine Abkühlung der Binnennachfrage hin. Einschätzung: Für Anleihen wäre eine schwächere Konjunktur eher stützend, für zyklische Werte wie Hausbauer belastend.",
-      "extra_images": []
+      "extra_images": [],
+      "image": {
+        "source": "other",
+        "alt": "Chart der verkauften neuen Einfamilienhäuser in den USA bis November 2026",
+        "caption": "Verkaufte neue Einfamilienhäuser in den USA, November 2026: 562'000 (Chart: U.S. Census Bureau/HUD)",
+        "ratio": "715/360",
+        "src": "assets/2026-12-24-morgen/us-neubauverkaufe-einbruch-november-0.png"
+      }
     },
     {
       "id": "speicher-langfristvertraege-sieben-jahre",
