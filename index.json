@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:27+01:00",
+  "updated": "2026-12-24T07:12:35+01:00",
   "editions": [
+    {
+      "id": "2026-12-24-morgen",
+      "date": "2026-12-24",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-24T07:12:00+01:00",
+      "count": 11,
+      "lead": "Kern-PCE steigt im November auf 3,4 % – höchster Stand seit drei Jahren",
+      "week": "21.–27. Dezember 2026"
+    },
     {
       "id": "2026-12-23-morgen",
       "date": "2026-12-23",
@@ -71,16 +81,6 @@
       "published": "2026-12-18T07:00:00+01:00",
       "count": 5,
       "lead": "Notenbankrunde: BoJ und EZB erhöhen, die Bank of England pausiert überraschend",
-      "week": "14.–20. Dezember 2026"
-    },
-    {
-      "id": "2026-12-17-morgen",
-      "date": "2026-12-17",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-17T07:00:00+01:00",
-      "count": 7,
-      "lead": "Ausländische Notenbanken halten so wenige US-Staatsanleihen bei der Fed wie seit 2010 nicht mehr",
       "week": "14.–20. Dezember 2026"
     }
   ]

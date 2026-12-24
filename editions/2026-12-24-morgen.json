@@ -1,0 +1,997 @@
+{
+  "schema": 1,
+  "id": "2026-12-24-morgen",
+  "date": "2026-12-24",
+  "slot": "morgen",
+  "label": "Morgenausgabe",
+  "published": "2026-12-24T07:12:00+01:00",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Donnerstag, 24. Dezember 2026, 07:12 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "us-pce-november-drei-jahres-hoch",
+    "cover_headline": "Kern-PCE steigt auf 3,4 % – höchster Stand seit drei Jahren",
+    "teaser": "Die bevorzugte Inflationsrate der Fed lag im November über den Erwartungen, während die US-Neubauverkäufe einbrachen. Dazu: USA und China verlängern ihre Handelswaffenruhe bis Juli 2027, Speicherhersteller verlängern Langfristverträge auf sieben Jahre und das US-Finanzministerium finalisiert Stablecoin-Regeln."
+  },
+  "cover_lines": [
+    {
+      "item": "us-neubauverkaufe-einbruch-november",
+      "text": "US-Neubauverkäufe brechen um 11,1 % auf 562'000 ein"
+    },
+    {
+      "item": "us-china-handelswaffenruhe-juli-2027",
+      "text": "USA und China verlängern Handelswaffenruhe bis Juli 2027"
+    },
+    {
+      "item": "speicher-langfristvertraege-sieben-jahre",
+      "text": "Speicher-Langfristverträge laufen neu bis zu sieben Jahre"
+    },
+    {
+      "item": "schweiz-luftlagedaten-nato-neutralitaet",
+      "text": "Schweiz plant Luftlage-Datenaustausch mit der Nato"
+    },
+    {
+      "item": "treasury-genius-act-stablecoin-regeln",
+      "text": "US-Treasury finalisiert Regeln für Stablecoin-Emittenten"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-pce-november-drei-jahres-hoch",
+      "section": "makro",
+      "headline": "Kern-PCE steigt im November auf 3,4 % – höchster Stand seit drei Jahren",
+      "abstract": "Die von der Fed bevorzugte Kernrate der PCE-Inflation kletterte im November auf 3,4 % im Jahresvergleich (Konsens: 3,3 %), die Gesamtrate auf 3,8 %. Warum es zählt: Der Preisdruck ist breit – laut Dallas Fed stiegen 56 % der 177 PCE-Kategorien um mindestens 3 %, der höchste Anteil seit Mitte 2023.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "USD",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NickTimiraos",
+      "byline": "U.S. Bureau of Economic Analysis (BEA), via Nick Timiraos (@NickTimiraos) und Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "Personal Income and Outlays, November 2026",
+          "site": "U.S. Bureau of Economic Analysis",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "title": "The core PCE price index rose 0.25% in November",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2135732062552560042"
+        },
+        {
+          "title": "56% of PCE categories with price increases of at least 3%",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2135733307019264306"
+        },
+        {
+          "title": "Core PCE moved up to 3.4% in November",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2135743998417379615"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NickTimiraos",
+          "text": "The core PCE price index rose 0.25% in November (3% annualized rate), pushing the 12-month reading to 3.4%, a three year high.\n\nAnother firm month for core services ex-housing\nCore goods: -0.03% (2.4% y/y)\nHousing: +0.25% (3.4% y/y)\nCore services ex-housing: +0.36% (3.8% y/y)"
+        },
+        {
+          "cite": "@NickTimiraos",
+          "text": "56% of the 177 PCE price categories in the Dallas Fed's trimmed mean measure had price increases of at least 3% on a year-over-year basis in November, the most so far this year and the highest such share since mid-2023."
+        },
+        {
+          "cite": "@charliebilello",
+          "text": "The Fed's preferred measure of inflation (Core PCE) moved up to 3.4% in November, its highest level in three years. This was the 69th consecutive month above the Fed's 2% target. Another 25 bps rate hike is likely coming in January, moving the Fed Funds Rate up to 4.25-4.50%."
+        }
+      ],
+      "body": "Die Inflation in den USA bleibt hartnäckig: Laut Bureau of Economic Analysis (BEA) stieg der PCE-Preisindex im November um 3,8 % gegenüber dem Vorjahr, ohne Energie und Lebensmittel (Kern-PCE) um 3,4 %. Gegenüber dem Vormonat legte der PCE-Index um 0,1 % zu, der Kernindex um 0,2 %. Das persönliche Einkommen stieg um 0,3 %, die realen Konsumausgaben um 0,3 %; die Sparquote lag bei 4,2 %.\n\nDer Fed-Korrespondent des Wall Street Journal, Nick Timiraos, beziffert den monatlichen Anstieg der Kernrate auf 0,25 % (rund 3 % annualisiert) und nennt den Jahreswert von 3,4 % den höchsten seit drei Jahren. Treiber war erneut der Bereich Dienstleistungen ohne Wohnen: +0,36 % im Monat und 3,8 % im Jahresvergleich. Kerngüter gaben dagegen um 0,03 % nach (2,4 % im Jahresvergleich), die Wohnkosten stiegen um 0,25 % (3,4 %). Zudem hatten 56 % der 177 Preiskategorien im getrimmten Mittelwert der Dallas Fed einen Jahresanstieg von mindestens 3 % – der höchste Anteil seit Mitte 2023.\n\nCharlie Bilello weist darauf hin, dass die Kern-PCE damit den 69. Monat in Folge über dem 2-%-Ziel der Fed liegt. Er hält eine weitere Zinserhöhung um 25 Basispunkte im Januar für wahrscheinlich, womit der Leitzins auf 4,25–4,50 % steigen würde (Einschätzung von Bilello). Einen Tag zuvor war bereits das US-Verbrauchervertrauen deutlich eingebrochen – die Kombination aus schwächerer Stimmung und höherer Inflation erschwert der Fed die Abwägung.\n\nWarum es zählt: Steigt die Kerninflation weiter, sinkt der Spielraum für Zinssenkungen 2027, und eine erneute Zinserhöhung würde Finanzierungskosten für Aktien, Immobilien und Krypto erhöhen.",
+      "extra_images": [
+        {
+          "source": "photo",
+          "alt": "Zweiter Chart zur PCE-Inflation und ihren Komponenten",
+          "caption": "Komponenten der PCE-Inflation (Chart via @NickTimiraos)",
+          "ratio": "620/500",
+          "src": "assets/2026-12-24-morgen/us-pce-november-drei-jahres-hoch-1.png"
+        },
+        {
+          "source": "photo",
+          "alt": "Chart zum Anteil der PCE-Kategorien mit Preissteigerungen von mindestens 3 %",
+          "caption": "Anteil der PCE-Kategorien mit Jahresanstieg von mindestens 3 % (Chart via @NickTimiraos)",
+          "ratio": "620/500",
+          "src": "assets/2026-12-24-morgen/us-pce-november-drei-jahres-hoch-2.png"
+        }
+      ],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zur Kern-PCE-Inflation im November 2026",
+        "caption": "Kern-PCE-Inflation November 2026 (Chart via @NickTimiraos)",
+        "ratio": "620/500",
+        "src": "assets/2026-12-24-morgen/us-pce-november-drei-jahres-hoch-0.png"
+      }
+    },
+    {
+      "id": "us-neubauverkaufe-einbruch-november",
+      "section": "makro",
+      "headline": "US-Neubauverkäufe brechen im November um 11,1 % auf 562'000 ein",
+      "abstract": "Die Verkäufe neuer Einfamilienhäuser fielen im November auf eine annualisierte Rate von 562'000 – deutlich unter den 650'000 der Econoday-Umfrage. Warum es zählt: Das Angebot entspricht 10,1 Monaten Verkäufen, und der Einbruch trifft einen Markt, der unter hohen Hypothekarzinsen leidet.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Hausbauer-Aktien",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "TheStalwart",
+      "byline": "U.S. Census Bureau, via Joe Weisenthal (@TheStalwart)",
+      "sources": [
+        {
+          "title": "Monthly New Residential Sales, November 2026",
+          "site": "U.S. Census Bureau",
+          "url": "https://www.census.gov/construction/nrs/current/index.html"
+        },
+        {
+          "title": "US: New Home Sales (Econoday-Konsens)",
+          "site": "CME Group / Econoday",
+          "url": "https://www.cmegroup.com/education/events/econoday/667153"
+        },
+        {
+          "title": "Sales of new home sales came in below every single analyst's expectations",
+          "site": "X",
+          "url": "https://x.com/TheStalwart/status/2135760635916857853"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@TheStalwart",
+          "text": "Sales of new home sales came in below every single analyst's expectations."
+        }
+      ],
+      "body": "Der US-Markt für neue Eigenheime hat im November deutlich nachgegeben: Laut Census Bureau und HUD lag die saisonbereinigte, annualisierte Verkaufsrate neuer Einfamilienhäuser bei 562'000. Das sind 11,1 % weniger als im Oktober (632'000, zuvor mit 701'000 angegeben) und 25,8 % weniger als im November 2025 (757'000). Bloomberg-Journalist Joe Weisenthal (@TheStalwart) hält fest, dass der Wert unter sämtlichen Analystenschätzungen lag; die Econoday-Umfrage hatte 650'000 erwartet.\n\nDer Bestand an neuen Häusern zum Verkauf lag Ende November bei 471'000. Beim aktuellen Verkaufstempo entspricht das einem Angebot von 10,1 Monaten – nach 8,9 Monaten im Oktober und 7,7 Monaten im November 2025. Der Medianpreis stieg gegenüber Oktober um 5,9 % auf 411'800 Dollar.\n\nWarum es zählt: Ein steigendes Angebot bei sinkenden Verkäufen erhöht den Druck auf Hausbauer, Preise zu senken oder Anreize zu bieten. Zusammen mit dem schwachen Verbrauchervertrauen deutet das auf eine Abkühlung der Binnennachfrage hin. Einschätzung: Für Anleihen wäre eine schwächere Konjunktur eher stützend, für zyklische Werte wie Hausbauer belastend.",
+      "extra_images": []
+    },
+    {
+      "id": "speicher-langfristvertraege-sieben-jahre",
+      "section": "aktien",
+      "headline": "Samsung, SK Hynix und Micron verlängern Speicher-Langfristverträge von fünf auf sieben Jahre",
+      "abstract": "Auf Wunsch der Big-Tech-Kunden laufen langfristige Lieferverträge für Speicherchips nun bis zu sieben statt fünf Jahre; die Käufer wollen sich Mengen bis 2033 sichern. Warum es zählt: Die Kunden rechnen offenbar nicht damit, dass die Speicherknappheit 2028 endet, was die Investitionsplanung der Hersteller stützt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Samsung Electronics & SK Hynix",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Micron",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "KOSPI",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "dnystedt",
+      "byline": "Seoul Economic Daily, via Dan Nystedt (@dnystedt)",
+      "sources": [
+        {
+          "title": "[단독] «5년도 부족»…삼성·SK, 메모리 LTA 7년으로 (23.12.2026)",
+          "site": "Seoul Economic Daily",
+          "url": "https://www.sedaily.com/article/20130367"
+        },
+        {
+          "title": "Samsung and SK Hynix long term memory chip supply agreements now extend to 7 years",
+          "site": "X",
+          "url": "https://x.com/dnystedt/status/2135901292056981931"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@dnystedt",
+          "text": "Samsung and SK Hynix long term memory chip supply agreements (LTAs) now extend to 7-years from a maximum of 5-years previously at the request of customers, media report, adding Micron is also extending LTAs to 7-years as buyers want to secure supply through 2033."
+        }
+      ],
+      "body": "Die grossen Speicherchiphersteller binden ihre Kunden länger: Laut Seoul Economic Daily haben Samsung Electronics und SK Hynix die Laufzeit ihrer langfristigen Lieferverträge (Long-Term Agreements, LTA) mit globalen Big-Tech-Kunden auf Wunsch der Kunden von bisher höchstens fünf auf sieben Jahre verlängert. Entgegen Prognosen, wonach die Speicherknappheit 2028 enden könnte, versuchen die Tech-Konzerne demnach, sich Mengen bis 2033 zu sichern. Einige Kunden stellen bestehende Verträge bereits auf sieben Jahre um.\n\nAuch Micron verlängert seine LTA auf sieben Jahre. In seinem Quartalsbericht an die US-Börsenaufsicht SEC vom 18. Dezember verlängerte Micron den erwarteten Zeitraum für die Umsatzrealisierung aus vertraglich zugesicherten Restmengen von fünf auf bis zu sieben Jahre. Der Auftragsbestand (RPO) stieg von 134 Mrd. Dollar im Vorquartal auf 172 Mrd. Dollar; der Zeitraum für die Rückzahlung von Kundendepots wurde auf 2028–2033 ausgeweitet (zuvor 2029–2031).\n\nSamsung hatte im Oktober mitgeteilt, mit zehn Grosskunden LTA abgeschlossen zu haben und mit zehn weiteren zu verhandeln; die bis 2030 gesicherten Mengen entsprechen bis zu 70 % der Produktionskapazität. SK Hynix hat mit 14 Kunden LTA abgeschlossen, die mehr als 50 % der Kapazität 2027–2028 abdecken. Laut einem Branchenvertreter bestimmen die Vorauszahlungen der Kunden inzwischen massgeblich das Tempo der Investitionen in Produktionsanlagen.\n\nWarum es zählt: Längere Verträge mit Vorauszahlungen geben den Speicherherstellern mehr Planungssicherheit und deuten auf anhaltend hohe Nachfrage aus dem KI-Ausbau hin. Einschätzung: Das stützt mittelfristig die Gewinne der Speicherhersteller, bindet aber auch Kapital der Hyperscaler.",
+      "extra_images": [],
+      "image": {
+        "alt": "Samsung, SK Hynix und Micron verlängern Speicher-Langfristverträge von fünf auf sieben Jahre",
+        "caption": "Bild von www.sedaily.com",
+        "source": "link_card",
+        "ratio": "300/169",
+        "src": "assets/2026-12-24-morgen/speicher-langfristvertraege-sieben-jahre-0.jpg"
+      }
+    },
+    {
+      "id": "china-ki-chips-hbm-engpass",
+      "section": "tech",
+      "headline": "Chinas KI-Chipfirmen horten HBM-Speicher – Vorräte reichen laut Unternehmen bis 2027",
+      "abstract": "Weil US-Beschränkungen die Chipfertigung nach China verlagern, legen chinesische KI-Chipfirmen Vorräte an Hochleistungsspeicher (HBM) an, die laut mehreren Firmen bis 2027 reichen. Warum es zählt: Die Lagerhaltung bindet Kapital und zeigt, wie stark Chinas KI-Industrie weiter von importiertem Speicher abhängt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "SK Hynix & Samsung Electronics",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300 (chinesische KI-Chipfirmen)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (Yang Zirui, Qu Yunxu, Gu Zhaowei)",
+      "sources": [
+        {
+          "title": "In Depth: China's AI Chip Push Faces a Looming Memory Bottleneck (23.12.2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-23/in-depth-chinas-ai-chip-push-faces-a-looming-memory-bottleneck-102518394.html"
+        },
+        {
+          "title": "China's AI chipmakers are stockpiling high-bandwidth memory",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2135752477031215463"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China's AI chipmakers are stockpiling high-bandwidth memory as more processor manufacturing moves home. Inventories may support 2027 shipments, but sustained expansion depends on imports and a domestic production breakthrough"
+        }
+      ],
+      "body": "Chinas Hersteller von KI-Chips legen Vorräte an Hochleistungsspeicher (High-Bandwidth Memory, HBM) an, während US-Beschränkungen mehr Prozessorfertigung ins Inland verlagern. Mehrere Unternehmen sagen laut Caixin, ihre Lagerbestände könnten die Auslieferungen bis 2027 tragen; darüber hinaus sei die Versorgung unsicher.\n\nDie Lagerhaltung bindet Geld und legt eine Abhängigkeit offen: Chinesische Prozessoren sind weiterhin stark auf importiertes HBM angewiesen, das Daten mit der für KI-Training nötigen Geschwindigkeit liefert. Die Firmen setzen auf weitere Importe und auf Fortschritte bei ChangXin Memory Technologies (CXMT). CXMT hat laut Bank of America kleine HBM-Muster geliefert, eine Produktion im kommerziellen Massstab ist aber nicht bestätigt; die Ausbeute liegt mit 20–30 % unter jener von Samsung und SK Hynix, 2028 gilt als entscheidendes Jahr.\n\nIm November in Kraft getretene US-Regeln beschränkten den Zugang chinesischer Firmen zu Rechenkapazität in ausländischen Rechenzentren und schlossen Ausnahmen für die Chipfertigung im Ausland. Weltweit dominieren Samsung, SK Hynix und Micron die HBM-Produktion. Laut TrendForce dürften die Wafer-Starts der grossen DRAM-Hersteller 2027 um 15 % steigen, ein substanzieller Zuwachs der Speicherproduktion sei aber erst 2028 zu erwarten – HBM, Serverspeicher und Low-Power-Speicher blieben 2027 knapp.\n\nUm den Engpass zu mildern, setzen Firmen wie Huawei und Hygon auf Alternativen wie LPDDR für Inferenz; MiniMax senkt mit MFlashKV und SSDs die Speicherkosten pro Gigabyte um rund 99,4 %.\n\nWarum es zählt: Speicher ist neben den Prozessoren der zweite Engpass im KI-Ausbau. Bleibt HBM 2027 knapp, stützt das die Preise der grossen Speicherhersteller, während Chinas KI-Chipfirmen auf einen heimischen Durchbruch warten müssen.",
+      "extra_images": [],
+      "image": {
+        "alt": "Chinas KI-Chipfirmen horten HBM-Speicher – Vorräte reichen laut Unternehmen bis 2027",
+        "caption": "Bild von www.caixinglobal.com",
+        "source": "link_card",
+        "ratio": "560/373",
+        "src": "assets/2026-12-24-morgen/china-ki-chips-hbm-engpass-0.jpg"
+      }
+    },
+    {
+      "id": "deutschland-importpreise-schwacher-euro",
+      "section": "europa",
+      "headline": "Deutschlands Importpreise steigen im November um 11,3 % – Energie um 68,1 %",
+      "abstract": "Die deutschen Importpreise legten im November um 11,3 % gegenüber dem Vorjahr zu, die Energie-Importpreise um 68,1 %. Warum es zählt: Der schwache Euro verteuert Einfuhren – binnen zwölf Monaten gewann der Dollar 10,5 %, der Yuan 15,8 % und der Won 22,1 % gegenüber dem Euro.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "EUR",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Deutsche Anleihen (Bunds)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "Holger Zschäpitz (@Schuldensuehner)",
+      "sources": [
+        {
+          "title": "Weak euro fueling imported inflation: German import prices +11.3% YoY",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2135649121922850996"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, where a weak euro is fueling imported inflation. Import prices jumped 11.3% YoY in Nov, w/energy prices soaring 68.1%. Over the past 12 months, the dollar has gained 10.5% against the euro, the Chinese yuan 15.8% & the Korean won 22.1%."
+        }
+      ],
+      "body": "Deutschland importiert Inflation: Laut den von Holger Zschäpitz aufbereiteten Daten stiegen die deutschen Importpreise im November um 11,3 % gegenüber dem Vorjahr, die Energie-Importpreise sogar um 68,1 %. Als Treiber nennt er den schwachen Euro: In den vergangenen zwölf Monaten hat der US-Dollar 10,5 % gegenüber dem Euro zugelegt, der chinesische Yuan 15,8 % und der koreanische Won 22,1 %.\n\nWarum es zählt: Höhere Importpreise schlagen mit Verzögerung auf Produzenten- und Konsumentenpreise durch und belasten die Kaufkraft in Europas grösster Volkswirtschaft. Für die EZB erschwert importierte Inflation eine lockerere Geldpolitik. Einschätzung: Anhaltender Preisdruck über Importe wäre für Anleihen der Eurozone eher belastend.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den deutschen Importpreisen im November 2026",
+        "caption": "Deutsche Importpreise im November 2026 (Chart via @Schuldensuehner)",
+        "ratio": "1200/608",
+        "src": "assets/2026-12-24-morgen/deutschland-importpreise-schwacher-euro-0.png"
+      }
+    },
+    {
+      "id": "us-china-handelswaffenruhe-juli-2027",
+      "section": "asien",
+      "headline": "USA und China verlängern Handelswaffenruhe um sechs Monate bis 10. Juli 2027",
+      "abstract": "Washington und Peking verlängern das Busan-Abkommen um sechs Monate bis zum 10. Juli 2027, um «unnötige Störungen der Wirtschaft» zu vermeiden. Warum es zählt: Die Verlängerung folgt auf das neue US-Gesetz zu Chip-Exportkontrollen; Kyle Chan hält die Waffenruhe für bedingt – entscheidend sei, ob Peking die neuen Kontrollen als Bruch der Abmachung wertet.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Hang Seng",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "CNY",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "US-Finanzminister Scott Bessent und Handelsbeauftragter Jamieson Greer, via Kyle Chan (@kyleichan) und Nikkei Asia",
+      "sources": [
+        {
+          "title": "Joint statement with USTR Greer: six-month extension of the Busan Agreement to July 10, 2027",
+          "site": "X",
+          "url": "https://x.com/SecScottBessent/status/2135840599979045340"
+        },
+        {
+          "title": "US and China agree to 6-month extension of trade truce until July 10, 2027",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2135853193917804598"
+        },
+        {
+          "title": "How do we make sense of the US-China trade truce getting extended…",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2135935509402718305"
+        },
+        {
+          "title": "US and China extend trade truce by 6 months to July 10 (24.12.2026)",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "US-Finanzminister @SecScottBessent (gemeinsame Erklärung mit @USTradeRep)",
+          "text": "Building on this progress, today, the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027. This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries."
+        },
+        {
+          "cite": "@kyleichan",
+          "text": "How do we make sense of the US-China trade truce getting extended while Beijing loudly threatens to retaliate against new US export control measures?\n\nMy take is that the truce has always been conditional.\n\nEach country must uphold their side of the deal for the other country to do the same.\n\nIt's possible that Beijing agreed to continue the trade truce AS LONG AS the U.S. doesn't break its side of the deal.\n\nWhether the new export control measures would do this in Beijing's view is the big question.\n\nWe're not out of the woods yet by any means."
+        }
+      ],
+      "body": "Die USA und China haben sich auf eine Verlängerung ihrer Handelswaffenruhe geeinigt: US-Finanzminister Scott Bessent und Handelsbeauftragter Jamieson Greer teilten am Mittwoch in einer gemeinsamen Erklärung mit, das Busan-Abkommen werde um sechs Monate bis zum 10. Juli 2027 verlängert. Damit würden «unnötige Störungen der Wirtschaft» vermieden, während die USA ihre Bemühungen verstärkten, kritische Industrien zurückzuholen. Priorität bleibe die Sicherheit der USA, die Widerstandsfähigkeit der Lieferketten und der Wohlstand der Bürger.\n\nDie Verlängerung folgt auf die Verabschiedung eines weitreichenden US-Gesetzes zur Verschärfung der Chip-Exportkontrollen. Gleichzeitig droht Peking laut Berichten mit Gegenmassnahmen; im Raum steht unter anderem ein mögliches Verbot von Exporten Seltener Erden in die USA. Diese Überlegung ist bislang nicht als beschlossene Massnahme bestätigt.\n\nBrookings-Experte Kyle Chan ordnet den Widerspruch so ein: Die Waffenruhe sei immer bedingt gewesen – jede Seite müsse ihren Teil einhalten, damit die andere es auch tue. Möglicherweise habe Peking der Verlängerung nur unter der Bedingung zugestimmt, dass die USA ihren Teil nicht brächen. Ob die neuen Exportkontrollen aus Pekings Sicht einen solchen Bruch darstellen, sei die grosse Frage. «Wir sind noch längst nicht über den Berg», schreibt Chan.\n\nWarum es zählt: Eine Verlängerung bis Mitte 2027 verschafft Unternehmen auf beiden Seiten Planungssicherheit bei Zöllen und Lieferketten. Einschätzung: Kurzfristig stützt das Risikoanlagen in Asien und den USA; das Risiko liegt in einer Eskalation bei Exportkontrollen und Seltenen Erden.",
+      "extra_images": [],
+      "image": {
+        "alt": "USA und China verlängern Handelswaffenruhe um sechs Monate bis 10. Juli 2027",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-24-morgen/us-china-handelswaffenruhe-juli-2027-0.jpg"
+      }
+    },
+    {
+      "id": "china-ipo-antraege-einbruch",
+      "section": "asien",
+      "headline": "Chinas IPO-Anträge brechen im zweiten Halbjahr um 94 % auf 15 ein",
+      "abstract": "Die Zahl der Börsengang-Anträge in China fiel in der zweiten Jahreshälfte 2026 um 94 % auf 15, den tiefsten Halbjahreswert seit mindestens 2022; 96 Firmen gaben ihre IPO-Pläne auf. Warum es zählt: Die Regulierer bremsen Neukotierungen, um den angeschlagenen Aktienmarkt zu stützen – ein Zeichen für anhaltenden Druck auf Chinas Börsen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "@KobeissiLetter (mit Daten der Financial Times)",
+      "sources": [
+        {
+          "title": "China's IPO activity is collapsing",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2135862780469055810"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "China's IPO activity is collapsing:\n\nChinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.\n\nBy comparison, Chinese stock exchanges accepted 590 IPO applications in H1 2023.\n\nSeparately, 96 Chinese companies abandoned their IPO plans in 2026, including 59 in H2 alone, per FT.\n\nThis comes as domestic regulators restrict new listings to support struggling equity markets by prioritizing stronger companies.\n\nThe CSI 300 Index is down -20% from its June peak, while the tech-heavy STAR 50 is down -45% from its July high.\n\nChina's equity market remains under severe pressure."
+        }
+      ],
+      "body": "Der Markt für Börsengänge in China ist stark geschrumpft: Laut Kobeissi Letter sank die Zahl der IPO-Anträge im zweiten Halbjahr 2026 um 94 % auf 15 – der tiefste Halbjahreswert seit mindestens 2022 und 92 % unter dem Durchschnitt seit Anfang 2023. Zum Vergleich: Im ersten Halbjahr 2023 hatten die chinesischen Börsen 590 IPO-Anträge angenommen.\n\nZudem gaben 2026 laut Financial Times 96 chinesische Unternehmen ihre Börsengangspläne auf, davon 59 allein im zweiten Halbjahr. Hintergrund ist, dass die Regulierer neue Kotierungen einschränken und stärkere Unternehmen bevorzugen, um den schwächelnden Aktienmarkt zu stützen. Der CSI 300 liegt 20 % unter seinem Hoch vom Juni, der technologielastige STAR 50 45 % unter seinem Hoch vom Juli.\n\nWarum es zählt: Weniger Börsengänge bedeuten weniger frisches Eigenkapital für Unternehmen und zeigen, dass Peking den Markt weiter stützen muss. Einschätzung: Für Anleger bleibt Chinas Aktienmarkt damit anfällig, auch wenn die Zurückhaltung das Angebot neuer Aktien verknappt.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den chinesischen IPO-Anträgen",
+        "caption": "Chinesische IPO-Anträge (Chart via @KobeissiLetter)",
+        "ratio": "1200/808",
+        "src": "assets/2026-12-24-morgen/china-ipo-antraege-einbruch-0.jpg"
+      }
+    },
+    {
+      "id": "china-bussen-japanische-gallium-firmen",
+      "section": "asien",
+      "headline": "China büsst zwei japanische Firmen mit über 518 Mio. Yuan wegen Gallium-Exportverstössen",
+      "abstract": "Das chinesische Handelsministerium verhängte Bussen von insgesamt 518,55 Mio. Yuan (rund 77 Mio. Dollar) gegen Tochterfirmen von Shin-Etsu Chemical und Santoku wegen nicht genehmigter Gallium-Exporte. Warum es zählt: Gallium ist ein Schlüsselrohstoff für Halbleiter, und China kontrolliert rund 90 % der weltweiten Primärproduktion.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nikkei 225",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Gallium-Produzenten (ex-China)",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global und Kyodo News, via @caixin",
+      "sources": [
+        {
+          "title": "China Fines Two Japanese Firms for Breaching Gallium Export Controls (24.12.2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-24/china-fines-two-japanese-firms-for-breaching-gallium-export-controls-102518486.html"
+        },
+        {
+          "title": "China fines 2 Japan-linked firms over unauthorized gallium exports",
+          "site": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/95417"
+        },
+        {
+          "title": "China has fined two Japanese companies more than $77 million",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2135965583107817878"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China has fined two Japanese companies more than $77 million in total for violating its export controls on #gallium, a critical raw material used in chipmaking and advanced defense technologies."
+        }
+      ],
+      "body": "China geht gegen Umgehungen seiner Exportkontrollen vor: Das Handelsministerium büsste zwei Firmen mit japanischen Eigentümern in China mit insgesamt 518,55 Mio. Yuan (rund 77 Mio. Dollar), weil sie grosse Mengen des seltenen Metalls Gallium ohne Genehmigung exportiert hatten. Auf Shin-Etsu (Changting) Technology, eine Tochter des Tokioter Konzerns Shin-Etsu Chemical, entfallen rund 445 Mio. Yuan, auf Ganzhou Santoku Rare Earth Industries, eine Tochter von Santoku aus Kobe, rund 73,6 Mio. Yuan.\n\nGallium wird in der Halbleiterfertigung und in Verteidigungstechnik eingesetzt; China führte im August 2023 ein Lizenzsystem für Gallium-Exporte ein. Die Ermittlungen liefen im Juni und Juli, anschliessend gab es eine Anhörung. Das Ministerium betonte laut Kyodo, die Entscheidung betreffe nur bestimmte Firmen und beeinträchtige den normalen Handel zwischen beiden Ländern nicht. Beide Unternehmen wollten sich nicht äussern. China produziert rund 90 % des weltweiten Primärgalliums.\n\nIm Januar 2026 hatte Peking die Exportkontrollen für Güter mit doppeltem Verwendungszweck nach Japan verschärft, vor dem Hintergrund eines bilateralen Streits nach Äusserungen von Premierministerin Sanae Takaichi zu Taiwan. Ob diese Verschärfung mit den Bussen zusammenhängt, ist laut Kyodo unklar.\n\nWarum es zählt: Die hohen Bussen zeigen, dass Peking seine Kontrolle über kritische Rohstoffe durchsetzt. Einschätzung: Das erhöht das Risiko für Lieferketten japanischer und westlicher Chip- und Rüstungsfirmen, auch wenn Peking die Massnahme als Einzelfall darstellt.",
+      "extra_images": [],
+      "image": {
+        "alt": "China büsst zwei japanische Firmen mit über 518 Mio. Yuan wegen Gallium-Exportverstössen",
+        "caption": "Bild von www.caixinglobal.com",
+        "source": "link_card",
+        "ratio": "560/373",
+        "src": "assets/2026-12-24-morgen/china-bussen-japanische-gallium-firmen-0.jpg"
+      }
+    },
+    {
+      "id": "schweiz-luftlagedaten-nato-neutralitaet",
+      "section": "schweiz",
+      "headline": "Bundesrat plant Austausch von Luftlagedaten mit der Nato – Neutralität setzt Grenzen",
+      "abstract": "Der Bundesrat will im kommenden Jahr mit der Nato, den USA und den Nachbarstaaten Abkommen über den Austausch militärischer Luftlagedaten abschliessen, damit die Bevölkerung früher vor Bedrohungen aus der Luft gewarnt werden kann. Warum es zählt: Die Schweiz rückt sicherheitspolitisch näher an die Nato, hält aber an der eigenständigen Abwehr fest – eine gemeinsame Luftverteidigung sei mit der Neutralität nicht vereinbar.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Schweizer Rüstungs- und Sicherheitstechnik",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "srfnews",
+      "byline": "SRF News (Andy Müller)",
+      "sources": [
+        {
+          "title": "Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können (23.12.2026)",
+          "site": "SRF",
+          "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen"
+        },
+        {
+          "title": "Die Schweiz will sich besser gegen Luftangriffe schützen",
+          "site": "X",
+          "url": "https://x.com/srfnews/status/2135800645504680069"
+        }
+      ],
+      "tweets": [],
+      "body": "Die Schweiz will Bedrohungen aus der Luft früher erkennen: Der Bundesrat plant, im kommenden Jahr mit der Nato, den USA sowie den Nachbarstaaten Abkommen über den Austausch militärischer Luftlagedaten abzuschliessen. Derzeit verfügt die Schweizer Armee nicht über die militärischen Luftlagedaten der Nachbarstaaten, weshalb eine frühzeitige Warnung der Bevölkerung kaum möglich wäre.\n\n«Wir könnten im Fall eines anfliegenden Objektes, das gefährlich ist, die Bevölkerung schneller warnen», sagt Markus Mäder, Staatssekretär für Sicherheitspolitik. Zudem könnte die Schweiz rascher Abwehrkräfte einsetzen. Je nach Herkunft und Waffensystem blieben nur wenige Minuten: Theoretisch könnten Raketen aus dem Ostseeraum aus rund 750 Kilometern Entfernung abgefeuert werden, aus dem Mittelmeerraum beträgt die Luftdistanz teilweise nur rund 200 Kilometer.\n\nDer Datenaustausch wirft neutralitätsrechtliche Fragen auf. Für den Fall, dass sich die Nato in einem Krieg befindet, soll das Abkommen eine Suspendierungsklausel enthalten, mit der die Schweiz den Austausch unterbrechen kann. Die Zürcher SP-Nationalrätin Priska Seiler Graf fordert, weiterzugehen und eine gemeinsame Luftverteidigung mit den Nachbarstaaten aufzubauen. Mäder sieht dafür derzeit keine Möglichkeit: Eine gemeinsame Luftverteidigung mit anderen Staaten sei mit der Schweizer Neutralität nicht vereinbar. Die zuständigen parlamentarischen Kommissionen haben dem geplanten Austausch bereits zugestimmt; ob sich auch das Parlament damit befassen wird, ist offen.\n\nWarum es zählt: Die Pläne zeigen, wie die Schweiz ihre Sicherheitspolitik schrittweise an die europäische Zusammenarbeit annähert, ohne die Neutralität formal aufzugeben. Für die Bevölkerung geht es im Ernstfall um wertvolle Vorwarnzeit.",
+      "extra_images": [],
+      "image": {
+        "alt": "Bundesrat plant Austausch von Luftlagedaten mit der Nato – Neutralität setzt Grenzen",
+        "caption": "Bild von www.srf.ch",
+        "source": "link_card",
+        "ratio": "960/540",
+        "src": "assets/2026-12-24-morgen/schweiz-luftlagedaten-nato-neutralitaet-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-efta-freihandel-schweiz-18-monate",
+      "section": "vietnam",
+      "headline": "Vietnam-EFTA-Freihandelsabkommen braucht für die Schweiz mindestens 18 Monate",
+      "abstract": "Das im Oktober unterzeichnete Freihandelsabkommen zwischen Vietnam und der EFTA dürfte in der Schweiz wegen des Genehmigungsverfahrens mit möglichem Referendum mindestens 18 Monate bis zum Inkrafttreten brauchen. Warum es zählt: Die Schweiz ist die grösste Volkswirtschaft der EFTA; Vietnam hofft zwar auf ein Inkrafttreten Anfang 2027, doch für Schweizer Exporteure und Investoren verzögert sich der erleichterte Marktzugang.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "Vietnam Investment Review",
+      "byline": "Vietnam Investment Review (VIR)",
+      "sources": [
+        {
+          "title": "VEFTA needs at least 18 months to enter into force with Switzerland (23.12.2026)",
+          "site": "Vietnam Investment Review",
+          "url": "https://vir.com.vn/vefta-needs-at-least-18-months-to-enter-into-force-with-switzerland-167739.html"
+        }
+      ],
+      "tweets": [],
+      "body": "Das Freihandelsabkommen zwischen Vietnam und der Europäischen Freihandelsassoziation (EFTA) braucht noch Geduld: Markus Schlagenhof, stellvertretender Generalsekretär der EFTA, sagte an der Konferenz «Vietnam Business Outlook 2027», das Abkommen stehe noch vor einem langwierigen Genehmigungsprozess. Für die Schweiz mit ihrer direkten Demokratie, in der jedes Freihandelsabkommen ein Referendum durchlaufen kann, rechnet er mit mindestens 18 Monaten. «Ich kann kein Schweizer Datum versprechen», sagte er.\n\nUnterzeichnet wurde das Abkommen im Oktober in Hanoi, 14 Jahre nach Beginn der Verhandlungen im Juli 2012. Die Gespräche stockten 2018 nach 16 Runden und kamen erst im September 2025 wieder in Gang. Um den Abschluss zu ermöglichen, wurden strittige Punkte «pragmatisch» zurückgestellt: Beim öffentlichen Beschaffungswesen ist Transparenz vereinbart, Marktzugangsgespräche sollen innert drei Jahren beginnen. Eine gemeinsame Überprüfung der Liste geografischer Herkunftsangaben ist spätestens drei Jahre nach Inkrafttreten vorgesehen.\n\nDas Abkommen tritt am ersten Tag des dritten Monats nach dem Monat in Kraft, in dem Vietnam und mindestens ein EFTA-Staat die Ratifikationsurkunden hinterlegt haben; die übrigen Staaten treten bei, wenn sie bereit sind. Vietnam strebt ein Inkrafttreten Anfang 2027 an. Die Schweiz als grösste EFTA-Volkswirtschaft dürfte das Abkommen als Letzte genehmigen, Liechtenstein parallel dazu, da beide eine gemeinsame Zoll- und Handelsgesetzgebung haben.\n\nWarum es zählt: Das Abkommen soll Zölle senken und Investitionen zwischen Vietnam und den EFTA-Staaten erleichtern. Für Schweizer Firmen, die Vietnam als Produktions- und Absatzstandort nutzen, bleibt der Zeitplan bis zur Umsetzung in der Schweiz offen.",
+      "extra_images": [],
+      "image": {
+        "alt": "Vietnam-EFTA-Freihandelsabkommen braucht für die Schweiz mindestens 18 Monate",
+        "caption": "Bild von vir.com.vn",
+        "source": "link_card",
+        "ratio": "1200/799",
+        "src": "assets/2026-12-24-morgen/vietnam-efta-freihandel-schweiz-18-monate-0.jpg"
+      }
+    },
+    {
+      "id": "treasury-genius-act-stablecoin-regeln",
+      "section": "krypto",
+      "headline": "US-Finanzministerium finalisiert Regeln für bundesstaatliche Aufsicht von Stablecoin-Emittenten",
+      "abstract": "Das Treasury hat die endgültige Regel zum GENIUS Act veröffentlicht: Sie legt fest, wann die Aufsicht eines Bundesstaates als «im Wesentlichen gleichwertig» zum Bundesrahmen gilt, und gibt bestehenden staatlich lizenzierten Emittenten bis zu zwölf Monate Übergangszeit. Warum es zählt: Stablecoin-Emittenten mit bis zu 10 Mrd. Dollar Umlauf erhalten damit Klarheit über den Weg über eine staatliche Lizenz.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Stablecoin-Emittenten (USDC, USDT)",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "ETH",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "WatcherGuru",
+      "byline": "U.S. Department of the Treasury, via @WatcherGuru",
+      "sources": [
+        {
+          "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor (23.12.2026)",
+          "site": "U.S. Department of the Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721"
+        },
+        {
+          "title": "US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2135831318579818620"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇺🇸 US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act."
+        }
+      ],
+      "body": "Die Regulierung von Stablecoins in den USA nimmt weiter Form an: Das US-Finanzministerium hat am 23. Dezember eine endgültige Regel veröffentlicht, die es Stablecoin-Emittenten ermöglicht, einen bundesstaatlichen oder einen Bundes-Regulierungsweg zu wählen, und bestehenden Unternehmen einen reibungslosen Übergang sichern soll.\n\nNach dem GENIUS Act können Emittenten von Zahlungs-Stablecoins mit einem konsolidierten Umlauf von bis zu 10 Mrd. Dollar die Aufsicht eines Bundesstaates wählen, sofern dessen Regime dem Bundesrahmen «im Wesentlichen ähnlich» ist. Die neue Regel legt die Grundsätze fest, nach denen dies beurteilt wird. Ein Bundesstaat prüft sein Regime anhand dieser Grundsätze und reicht dann beim Stablecoin Certification Review Committee eine entsprechende Bestätigung ein. Bestehende staatlich lizenzierte Emittenten dürfen bis zu zwölf Monate ohne Unterbruch weiterarbeiten, während dieses Zertifizierungsverfahren läuft.\n\nDas Ministerium wird bekanntgeben, wann das Komitee mit der Annahme von Bestätigungen beginnt. Bis dahin sind die Bundesstaaten aufgefordert, ihre Bestätigungen anhand der nun finalisierten Grundsätze vorzubereiten.\n\nWarum es zählt: Klare Regeln senken die Rechtsunsicherheit für Stablecoin-Emittenten und erleichtern Banken, Zahlungsdienstleistern und Unternehmen die Nutzung von Stablecoins. Einschätzung: Das ist mittelfristig positiv für das Stablecoin-Geschäft und die Blockchains, auf denen diese Token laufen.",
+      "extra_images": [],
+      "image": {
+        "alt": "US-Finanzministerium finalisiert Regeln für bundesstaatliche Aufsicht von Stablecoin-Emittenten",
+        "caption": "Bild von home.treasury.gov",
+        "source": "link_card",
+        "ratio": "1900/950",
+        "src": "assets/2026-12-24-morgen/treasury-genius-act-stablecoin-regeln-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "21.–27. Dezember 2026",
+    "as_of": "2026-12-24T07:12:00+01:00",
+    "intro": "Verkürzte Weihnachtswoche: Das US-Datenpaket vom Mittwoch ist ausgewertet – die Kern-PCE-Inflation stieg im November auf 3,4 %, das Q3-BIP wurde bei 4,3 % bestätigt, die Auftragseingänge langlebiger Güter fielen um 1,6 % und die Neubauverkäufe um 11,1 %. An Heiligabend bleiben SIX und Xetra geschlossen, die US-Börsen schliessen früh; am Freitag ruht der Handel weltweit. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "note": "Ruhiger Wochenauftakt ohne grosse Makro-Veröffentlichungen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-22",
+        "note": "US-Verbrauchervertrauen sowie die beiden grössten Quartalsberichte der Weihnachtswoche (Paychex, KB Home).",
+        "events": [
+          {
+            "id": "paychex-q-zahlen",
+            "time": "15:30",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "Paychex (PAYX) Quartalszahlen",
+            "why": "Als Lohnabrechner für US-KMU gilt Paychex als früher Indikator für Beschäftigung und Lohnentwicklung im Mittelstand.",
+            "status": "erledigt",
+            "consensus": "Konsens EPS: 1,29 USD (Vorjahr bereinigt 1,26 USD).",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse vor US-Börsenstart, Analysten-Call 15:30 MEZ",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigtes EPS: 1,30 USD (GAAP 1,13 USD); Umsatz: 1,626 Mrd. USD (+4 % YoY).",
+              "vs": "Leicht über Konsens (EPS 1,30 vs. 1,29 USD); PEO-Ausblick für GJ 2027 angehoben.",
+              "taken_as": "Stabiler Mittelstands-Arbeitsmarkt bei robustem PEO-Geschäft, allerdings gedämpftes Wachstum im klassischen Payroll-Segment.",
+              "sources": [
+                {
+                  "title": "Paychex Reports Second Quarter Fiscal 2027 Results",
+                  "site": "Paychex IR",
+                  "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-consumer-confidence-dez",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verbrauchervertrauen (Conference Board, Dezember)",
+            "why": "Zeigt, wie stark die US-Haushalte auf die abkühlende Konjunktur und anhaltende Preisniveaus reagieren.",
+            "status": "erledigt",
+            "consensus": "Konsens: 101,6 (Vormonat: 103,3).",
+            "sources": [
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "92,2 (Vormonat revidiert: 102,4; -10,2 Punkte). Lageindex 119,9 (-11,4), Erwartungsindex 73,8 (-9,2).",
+              "vs": "Deutlich unter Konsens (92,2 vs. 101,6); Erwartungsindex wieder unter der Rezessionsschwelle von 80.",
+              "taken_as": "Belastet US-Konjunkturfantasie; Conference Board verweist auf Aktienverluste, höhere Fed-Zinssignale und anhaltende Inflation.",
+              "sources": [
+                {
+                  "title": "US Consumer Confidence Retreated in December",
+                  "site": "The Conference Board / PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "kb-home-q-zahlen",
+            "time": "23:00",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "KB Home (KBH) Quartalszahlen",
+            "why": "Wichtiger Realitätscheck für den US-Häusermarkt nach dem starken Rückgang bei den Bestandshausverkäufen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse nach US-Börsenschluss, Analysten-Call 23:00 MEZ",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Umsatz: 1,54 Mrd. USD (-9 % YoY); verwässertes EPS: 1,07 USD; 3.240 Auslieferungen (-10 % YoY).",
+              "vs": "Auslieferungsziel erreicht, aber spürbarer Nachfragerückgang und vorsichtige Q1-2027-Prognose («Tiefpunkt des Jahres»).",
+              "taken_as": "Bestätigt Gegenwind am US-Häusermarkt durch hohe Hypothekenzinsen und steigendes Bestandsangebot.",
+              "sources": [
+                {
+                  "title": "KB Home Q4 2026 Earnings Release (Exhibit 99.1)",
+                  "site": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Haupttag der Woche: PCE-Inflation, US-BIP Q3 (3. Schätzung), Durable Goods und Neubauverkäufe vor den Feiertagen.",
+        "events": [
+          {
+            "id": "us-bip-q3-final",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-BIP Q3 2026 (3. Schätzung) & Unternehmensgewinne",
+            "why": "Abschliessende offizielle Revision des Q3-Wachstums und der gesamtwirtschaftlichen Unternehmensgewinne — direkt im Blick nach der Eintrübung der Fed-Wachstumsprognosen.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Dritte Schätzung des BEA für Q3 2026 inklusive revidierter Unternehmensgewinne.",
+            "scenarios": [
+              {
+                "label": "Aufwärtsrevision",
+                "text": "Beruhigt Rezessionsängste kurzfristig; zyklische Aktien und USD profitieren."
+              },
+              {
+                "label": "Bestätigt",
+                "text": "Marktreaktion wird primär vom zeitgleichen PCE-Bericht dominiert."
+              },
+              {
+                "label": "Abwärtsrevision",
+                "text": "Verstärkt die «Growth-Scare»-Debatte; US-Staatsanleihen und Gold gesucht."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Abwärtsrevision"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei robuster Bestätigung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (GDP Third Estimate Q3 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Reales BIP Q3 2026: +4,3 % annualisiert, unverändert gegenüber der zweiten Schätzung (Q2: +2,2 %). Unternehmensgewinne: +200,9 Mrd. USD, um 5,2 Mrd. USD nach unten revidiert.",
+              "vs": "Bestätigt: Aufwärtsrevisionen bei Investitionen und Exporten wurden durch eine Abwärtsrevision des Konsums ausgeglichen.",
+              "sources": [
+                {
+                  "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-durable-goods-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Auftragseingänge langlebiger Güter (Durable Goods, November)",
+            "why": "Frühindikator für Investitionsbereitschaft der US-Industrie (Capex) zum Jahresende.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Neue Auftragseingänge langlebiger Güter: -1,6 % auf 340,6 Mrd. USD (Oktober revidiert: +0,1 %); ohne Transport -0,2 %, ohne Verteidigung -2,1 %.",
+              "vs": "Erster Rückgang nach fünf monatlichen Anstiegen in Folge, getrieben von Transportausrüstung (-4,3 %).",
+              "sources": [
+                {
+                  "title": "Advance Report on Durable Goods Manufacturers' Shipments, Inventories and Orders, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-pce-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-PCE-Inflation (Personal Income & Outlays, November 2026)",
+            "why": "Bevorzugtes Inflationsmass der Federal Reserve — entscheidend für den Zinspfad 2027 zwischen Inflationssorgen und Wachstumsabkühlung.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Konsens Kern-PCE (MoM): +0,2 % (Vormonat: +0,3 %).",
+            "scenarios": [
+              {
+                "label": "Unter Konsens (≤ 0,1 %)",
+                "text": "Entlastung für US-Staatsanleihen, Wachstumsaktien, Gold und Krypto; USD schwächer."
+              },
+              {
+                "label": "Im Rahmen (0,2 %)",
+                "text": "Bestätigt allmähliche Disinflation; Fokus verschiebt sich stärker auf das BIP-Wachstum."
+              },
+              {
+                "label": "Über Konsens (≥ 0,3 %)",
+                "text": "Stagflationssorgen steigen; US-Renditen und USD ziehen an, Risikoanlagen unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Kern-PCE unter Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 & BTC",
+                "horizon": "kurzfristig",
+                "when": "bei heisserem Kern-PCE"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (Personal Income and Outlays, Nov 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              },
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Kern-PCE +0,2 % zum Vormonat (Timiraos: +0,25 %), +3,4 % zum Vorjahr; PCE gesamt +0,1 % zum Vormonat, +3,8 % zum Vorjahr.",
+              "vs": "Monatswert der Kernrate im Rahmen des Konsenses (+0,2 %); Jahresrate der Kern-PCE über den Erwartungen von 3,3 % und höchster Stand seit drei Jahren.",
+              "taken_as": "Charlie Bilello hält eine weitere Zinserhöhung um 25 Basispunkte im Januar für wahrscheinlich (Einschätzung).",
+              "sources": [
+                {
+                  "title": "Personal Income and Outlays, November 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+                },
+                {
+                  "title": "Core PCE November: 3.4% y/y",
+                  "site": "X (@NickTimiraos)",
+                  "url": "https://x.com/NickTimiraos/status/2135732062552560042"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-new-home-sales-nov",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Neubauverkäufe (New Residential Sales, November)",
+            "why": "Zeigt, ob Neubauten die Schwäche am US-Bestandsimmobilienmarkt auffangen können.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "562'000 annualisiert (-11,1 % gegenüber Oktober mit 632'000; -25,8 % gegenüber November 2025). Angebot: 10,1 Monate; Medianpreis 411'800 USD.",
+              "vs": "Unter dem Konsens der Econoday-Umfrage (650'000); laut Bloomberg unter sämtlichen Analystenschätzungen.",
+              "sources": [
+                {
+                  "title": "Monthly New Residential Sales, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/construction/nrs/current/index.html"
+                },
+                {
+                  "title": "US: New Home Sales (Econoday-Konsens 650K)",
+                  "site": "CME Group / Econoday",
+                  "url": "https://www.cmegroup.com/education/events/econoday/667153"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "note": "Heiligabend: SIX und Xetra geschlossen; NYSE und Nasdaq mit verkürztem Handel bis 19:00 MEZ (13:00 ET).",
+        "events": [
+          {
+            "id": "boersen-heiligabend",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Börsenfeiertage Heiligabend (SIX/Xetra zu, NYSE/Nasdaq bis 19:00 MEZ)",
+            "why": "Stark ausgedünnte Liquidität erhöht die Gefahr ruckartiger Ausschläge an Devisen-, Rohstoff- und Kryptomärkten.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "time_note": "SIX & Xetra ganztägig geschlossen; NYSE & Nasdaq verkürzter Handel bis 19:00 MEZ (13:00 ET)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "note": "1. Weihnachtstag: Weltweite Börsenfeiertage (NYSE, Nasdaq, SIX, Xetra, London geschlossen).",
+        "events": [
+          {
+            "id": "boersen-weihnachten",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Weihnachtsfeiertag — Aktien- und Anleihenmärkte weltweit geschlossen",
+            "why": "Regulärer Börsenhandel ruht in den USA und Europa; Krypto-Märkte handeln weiter bei dünner Feiertagsliquidität.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "note": "Stephanstag / Wochenende: Keine regulären Börsentermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-27",
+        "note": "Sonntag: Wochenrückblick und Sonntags-Deep-Dive im Markt-Digest.",
+        "events": []
+      }
+    ]
+  },
+  "unlisted": false
+}
