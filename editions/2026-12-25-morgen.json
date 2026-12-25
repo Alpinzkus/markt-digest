@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "id": "2026-12-25-morgen",
+  "date": "2026-12-25",
+  "slot": "morgen",
+  "published": "2026-12-25T07:10:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Freitag, 25. Dezember 2026, 07:10 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "china-grossbanken-kernkapital-260-mrd",
+    "cover_headline": "China stärkt ICBC und ABC mit 260 Mrd. Yuan Kernkapital",
+    "teaser": "Die zwei grossen Staatsbanken haben Privatplatzierungen an das Finanzministerium und die Nationale Tabakgesellschaft abgeschlossen, um ihr hartes Kernkapital aufzufüllen. Dazu: Peking legt 30 Massnahmen für Privatunternehmen vor, KI-Investitionen prägen die Börsen in Taiwan und Korea, der VIX fällt so stark wie nie, und Vietnam legt den Aktienhandel in Ho-Chi-Minh-Stadt zusammen."
+  },
+  "cover_lines": [
+    {
+      "item": "china-30-massnahmen-privatwirtschaft",
+      "text": "Peking legt 30 Massnahmen für Privatfirmen vor"
+    },
+    {
+      "item": "ki-capex-anteil-taiwan-boerse",
+      "text": "KI-Investitionsaktien: 85 % von Taiwans Börse"
+    },
+    {
+      "item": "vix-rueckgang-groesster-einbruch",
+      "text": "VIX fällt in fünf Wochen um 59 %"
+    },
+    {
+      "item": "vietnam-hnx-aktien-nach-hose",
+      "text": "Vietnam bündelt den Aktienhandel in Ho-Chi-Minh-Stadt"
+    }
+  ],
+  "items": [
+    {
+      "id": "china-grossbanken-kernkapital-260-mrd",
+      "section": "asien",
+      "headline": "ICBC und Agricultural Bank of China nehmen 260 Mrd. Yuan neues Kernkapital auf",
+      "abstract": "Die ICBC nahm 100 Mrd. Yuan und die Agricultural Bank of China 160 Mrd. Yuan über Privatplatzierungen auf, gezeichnet vom Finanzministerium und der China National Tobacco Corporation. Warum es zählt: Der Staat stärkt das harte Kernkapital der beiden Grossbanken, damit sie Kredite an die Realwirtschaft tragen und Risiken abfedern können.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "CNY",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Xinhua, via Michael Pettis (@michaelxpettis)",
+      "sources": [
+        {
+          "title": "Two major Chinese state-owned banks complete A-share private placements to replenish core capital",
+          "site": "Xinhua",
+          "url": "https://english.news.cn/20261225/947df662bb8d459e87960fcf2eba28fa/c.html"
+        },
+        {
+          "title": "ICBC and ABC private placements, via Michael Pettis",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2136323546066653670"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "According to Xinhua, ICBC and ABC have recently raised RMB 100 billion and RMB 160 billion, respectively, in equity with private placements sold to the Ministry of Finance and the National Tobacco Company."
+        }
+      ],
+      "body": "Zwei der grössten Staatsbanken Chinas haben ihr hartes Kernkapital aufgestockt. Laut Xinhua schlossen die Industrial and Commercial Bank of China (ICBC) und die Agricultural Bank of China (ABC) am Donnerstag Privatplatzierungen von A-Aktien bei bestimmten Investoren ab.\n\nDie ICBC nahm 100 Mrd. Yuan auf, umgerechnet rund 15 Mrd. Dollar, vom Finanzministerium sowie von der China National Tobacco Corporation und ihren Tochtergesellschaften. Die Bank erklärte, die Emission stärke ihre Kapitalbasis und gebe Rückhalt, um die Realwirtschaft zu bedienen, die Widerstandskraft gegen Risiken zu erhöhen und hochwertiges Wachstum zu erreichen.\n\nDie ABC nahm 160 Mrd. Yuan vom Finanzministerium sowie von der China National Tobacco Corporation und deren Tochtergesellschaften auf. Sie sieht darin eine Stärkung ihrer Kapitalkraft und ihrer vorsichtigen Geschäftsfähigkeit, damit sie ihre Rolle als Hauptstütze der Realwirtschaft und als Stabilisator der Finanzstabilität besser erfüllen kann. Zusammen sind das 260 Mrd. Yuan neues Eigenkapital.\n\nMichael Pettis verwies auf den Xinhua-Bericht und nannte dieselben Beträge: 100 Mrd. Yuan bei der ICBC und 160 Mrd. Yuan bei der ABC, platziert beim Finanzministerium und der National Tobacco Company.\n\nWarum es zählt: Wenn der Staat das Kernkapital der Grossbanken auffüllt, steigt deren Spielraum, Kredite zu vergeben und Verluste zu tragen. Das zeigt, wie Peking das Bankensystem in einer Phase schwacher privater Investitionen stützt. Einschätzung: Für chinesische Bankaktien und den CSI 300 ist das mittelfristig eher stützend, weil die Kapitalpuffer steigen; ein direkter Effekt auf den Yuan ist nicht belegt.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Bild zum Xinhua-Bericht über die Privatplatzierungen von ICBC und Agricultural Bank of China",
+        "caption": "Bild zum Xinhua-Bericht vom 25. Dezember 2026",
+        "ratio": "300/300",
+        "src": "assets/2026-12-25-morgen/china-grossbanken-kernkapital-260-mrd-0.jpg"
+      }
+    },
+    {
+      "id": "china-30-massnahmen-privatwirtschaft",
+      "section": "asien",
+      "headline": "China legt 30 Massnahmen vor, um Privatunternehmen den Marktzugang zu erleichtern",
+      "abstract": "Sieben Regierungsstellen wollen den Marktzugang verbessern, unzulässige Eingriffe der Behörden eindämmen und die Finanzierung von Privatfirmen ausweiten, während die privaten Investitionen weiter sinken. Warum es zählt: Peking reagiert auf versteckte Markthürden, willkürliche Durchsetzung und hohe Kreditkosten, die private Investitionen belasten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Hang Seng",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Yu Hairong, Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "China Unveils 30 Measures to Support Private Businesses",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-24/china-unveils-30-measures-to-support-private-businesses-102518740.html"
+        },
+        {
+          "title": "China Opens More Projects to Private Firms as Investment Slumps",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-24/china-opens-more-projects-to-private-firms-as-investment-slumps-102518626.html"
+        },
+        {
+          "title": "China unveiled 30 measures to support private businesses",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2136087750826979700"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China unveiled 30 measures to support private businesses as investment declines, pledging fairer access to public contracts, tighter oversight of regulators and lower borrowing costs"
+        },
+        {
+          "cite": "@caixin",
+          "text": "China has expanded the range of major national projects open to private companies as it seeks to reverse a prolonged slump in private investment."
+        }
+      ],
+      "body": "Sieben chinesische Regierungsstellen haben 30 Massnahmen vorgelegt, um den Marktzugang zu verbessern, unzulässige behördliche Eingriffe einzudämmen und die Finanzierung von Privatunternehmen auszuweiten. Laut Caixin vertieft sich der Rückgang der privaten Investitionen. Das Paket stammt von der Nationalen Entwicklungs- und Reformkommission (NDRC) und sechs weiteren Stellen und dient der Umsetzung des Gesetzes zur Förderung des Privatsektors.\n\nEs folgt auf frühere Schritte, privaten Firmen den Zugang zu grossen Projekten zu öffnen. Angesprochen werden langjährige Beschwerden über versteckte Zutrittshürden, willkürliche Durchsetzung und hohe Kreditkosten. Caixin nennt als Ziele faireren Zugang zu öffentlichen Aufträgen, strengere Aufsicht über die Regulierer und niedrigere Kreditkosten.\n\nZuvor hatte China bereits den Kreis grosser nationaler Projekte erweitert, die privaten Unternehmen offenstehen. Ein Plan der NDRC und sieben weiterer Stellen ermutigt private Beteiligung an Infrastrukturprojekten und unterstützt Firmen, die Vorhaben in Spitzentechnologie und Forschung führen.\n\nWarum es zählt: Private Investitionen sind ein schwacher Punkt der chinesischen Konjunktur. Ob die Massnahmen Investitionen tatsächlich umkehren, hängt davon ab, ob sich Marktzugang und Kreditkosten spürbar ändern. Einschätzung: Für den CSI 300 und den Hang Seng ist das mittelfristig leicht stützend, solange die Umsetzung folgt; ein unmittelbarer Markteffekt ist nicht belegt.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Produktionslinie eines privaten Elektronikunternehmens in Tancheng, Provinz Shandong",
+        "caption": "Privates Elektronikunternehmen in Tancheng, Shandong, 12. November 2026 (Foto: VCG, via Caixin)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-25-morgen/china-30-massnahmen-privatwirtschaft-0.jpg"
+      }
+    },
+    {
+      "id": "ki-capex-anteil-taiwan-boerse",
+      "section": "aktien",
+      "headline": "KI-Investitionsaktien machen 85 % von Taiwans Börsenwert aus",
+      "abstract": "Firmen, deren Geschäft direkt an Investitionen in KI-Infrastruktur hängt, stellen 85 % des taiwanischen Aktienmarkts, 65 % in Südkorea und 53 % in den Niederlanden. Warum es zählt: In mehreren grossen Märkten hängt die Börsenbewertung inzwischen stark an einem einzigen Investitionszyklus.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "TAIEX",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "KOSPI",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter)",
+      "sources": [
+        {
+          "title": "AI CapEx-related stocks now account for 85% of Taiwan's equity market",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2136185542198890970"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "The AI revolution is reshaping global equity markets:\n\nAI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region.\n\nThis includes companies whose businesses are directly exposed to investment in AI infrastructure.\n\nThis is followed by South Korea, at 65%, and the Netherlands at 53%.\n\nBy comparison, such firms account for 35% of Asia Pacific ex Japan markets and 34% of the US equity market.\n\nOverall, AI CapEx-related stocks represent ~30% of the MSCI All-Country World Index (ACWI), which captures ~85% of stocks across Developed and Emerging Markets.\n\nAI spending is transforming world markets."
+        }
+      ],
+      "body": "Die KI-Investitionen prägen die Gewichte an den Weltbörsen. Laut Kobeissi Letter machen Aktien, deren Geschäft direkt an Investitionen in KI-Infrastruktur hängt, 85 % des taiwanischen Aktienmarkts aus – der höchste Anteil unter den grossen Märkten und Regionen.\n\nDanach folgen Südkorea mit 65 % und die Niederlande mit 53 %. In Asien-Pazifik ohne Japan liegt der Anteil bei 35 %, in den USA bei 34 %. Weltweit stellen diese Firmen rund 30 % des MSCI All-Country World Index (ACWI), der etwa 85 % der Aktien aus Industrie- und Schwellenländern abdeckt.\n\nWarum es zählt: Wo ein Markt so stark an einem Investitionszyklus hängt, treffen Änderungen bei den KI-Ausgaben die Börse breiter als nur einzelne Chipwerte. Einschätzung: Für den TAIEX und den KOSPI ist die hohe Konzentration mittelfristig ein Risiko, falls die KI-Investitionen nachlassen. Die Quelle selbst bewertet die Konzentration nicht als Verkaufssignal.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Anteil von KI-Investitionsaktien an grossen Aktienmärkten",
+        "caption": "Anteil der KI-Investitionsaktien an grossen Aktienmärkten (Chart via @KobeissiLetter)",
+        "ratio": "1200/803",
+        "src": "assets/2026-12-25-morgen/ki-capex-anteil-taiwan-boerse-0.jpg"
+      }
+    },
+    {
+      "id": "vix-rueckgang-groesster-einbruch",
+      "section": "makro",
+      "headline": "Der VIX ist in fünf Wochen um 59 % gefallen – laut Bilello der stärkste Rückgang der Geschichte",
+      "abstract": "Charlie Bilello nennt den Rückgang des Volatilitätsindex VIX um 59 % in fünf Wochen den grössten Volatilitätseinbruch der Geschichte. Warum es zählt: In 23 vergleichbaren Fällen lag der S&P 500 im folgenden Jahr jedes Mal höher, im Schnitt um 23 % – ein historischer Befund, keine Prognose.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "charliebilello",
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "The 59% decline in the VIX over the last 5 weeks is the biggest volatility crash in history",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2136194240736637220"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The 59% decline in the $VIX over the last 5 weeks is the biggest volatility crash in history.\n\nThe historical precedent for stocks is bullish: 23 positive returns in 23 comparable instances over the following year, with an average S&P 500 return of +23%.\n\nMerry Christmas!"
+        }
+      ],
+      "body": "Die erwartete Schwankung am US-Aktienmarkt ist stark zurückgegangen. Charlie Bilello schreibt, der Rückgang des VIX um 59 % in den letzten fünf Wochen sei der grösste Volatilitätseinbruch der Geschichte.\n\nEr vergleicht die Lage mit früheren ähnlichen Phasen: In 23 vergleichbaren Fällen lag die Rendite des S&P 500 im folgenden Jahr jedes Mal im Plus, im Durchschnitt bei +23 %. Das ist Bilellos historische Auswertung, keine Garantie für die kommenden Monate.\n\nWarum es zählt: Ein so schneller Rückgang der erwarteten Schwankung zeigt, dass die Nervosität nach der Korrektur im Dezember nachgelassen hat. Für Langfristanleger ist der Befund ein Stimmungs- und Risikomass, kein Signal für den nächsten Handelstag. Einschätzung: Bilello liest die Historie als bullisch für den S&P 500 über die folgenden zwölf Monate.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Rückgang des VIX um 59 % in fünf Wochen",
+        "caption": "Rückgang des VIX in fünf Wochen (Chart via @charliebilello)",
+        "ratio": "793/692",
+        "src": "assets/2026-12-25-morgen/vix-rueckgang-groesster-einbruch-0.png"
+      }
+    },
+    {
+      "id": "vietnam-hnx-aktien-nach-hose",
+      "section": "vietnam",
+      "headline": "Vietnam verlegt fast 300 Hanoi-Aktien ab 28. Dezember an die Börse Ho-Chi-Minh-Stadt",
+      "abstract": "Knapp 300 Aktien der Hanoi Stock Exchange sollen ab dem 28. Dezember an der Ho Chi Minh Stock Exchange gehandelt werden. Damit endet nach 21 Jahren der Handel mit kotierten Aktien in Hanoi. Warum es zählt: Vietnam bündelt den fragmentierten Aktienmarkt, um Handel und Zugang für Investoren zu vereinheitlichen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "Nikkei Asia",
+      "byline": "Mai Nguyen und Yuji Nitta, Nikkei Asia",
+      "sources": [
+        {
+          "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
+        },
+        {
+          "title": "299 HNX-listed stocks shift to HoSE: What opportunities for investment flows?",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/299-hnx-listed-stocks-shift-to-hose-what-opportunities-for-investment-flows-d20751.html"
+        },
+        {
+          "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2136299838438359243"
+        }
+      ],
+      "tweets": [],
+      "body": "Vietnam legt den Handel mit kotierten Aktien an einem Ort zusammen. Laut Nikkei Asia sollen knapp 300 Aktien, die bisher an der Hanoi Stock Exchange (HNX) kotiert waren, ab dem 28. Dezember an der Ho Chi Minh Stock Exchange (HoSE) gehandelt werden. Das beendet 21 Jahre Handel mit kotierten Aktien in Hanoi und ist ein Meilenstein bei der Zusammenführung des fragmentierten Aktienmarkts. Ziel der Überholung ist, mehr ausländische Investitionen anzuziehen.\n\nThe Investor beziffert die Zahl auf 299 Titel. Der 23. Dezember 2026 war demnach der letzte Handelstag dieser Aktien an der HNX. Bis zum 27. Dezember bleiben die Meldepflichten bei der HNX, ab dem 28. Dezember liegen sie bei der HoSE. Danach ist die HoSE der einzige Handelsplatz für kotierte Aktien, mit rund 703 Titeln. Die HNX konzentriert sich auf Anleihen, Derivate und Aktien im Markt für nicht kotierte Publikumsgesellschaften (UPCoM).\n\nDie Wertpapierfirma SHS erwartet laut The Investor kurzfristig nur begrenzte Auswirkungen auf die Kurse und den VN-Index. Die übertragenen Aktien machen etwa 5 % der bisherigen Marktkapitalisierung der HoSE aus. Die Liquidität kann in den ersten Sitzungen schwanken, weil sich Handelsregeln angleichen, darunter die tägliche Kursschwankungsgrenze von ±7 %. Mittelfristig nennt SHS die Indexüberprüfungen im Januar 2027: Übertragene Titel könnten in Indizes wie VN30, VN100, VNMidcap und VNX50 aufgenommen werden und damit passive Zuflüsse erreichen.\n\nWarum es zählt: Ein einheitlicher Handelsplatz kann Regeln standardisieren und den Zugang für institutionelle und ausländische Anleger erleichtern. Einschätzung: Für den VN-Index ist der Schritt langfristig eher positiv, kurzfristig aber vor allem eine technische Umstellung.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Hanoi Stock Exchange, von der knapp 300 Aktien nach Ho-Chi-Minh-Stadt wechseln",
+        "caption": "Hanoi Stock Exchange (Foto: Reuters, via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-25-morgen/vietnam-hnx-aktien-nach-hose-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "21.–27. Dezember 2026",
+    "as_of": "2026-12-25T07:10:00+01:00",
+    "intro": "Verkürzte Weihnachtswoche: Die US-Daten vom Mittwoch sind ausgewertet – Kern-PCE im November 3,4 %, Q3-BIP bei 4,3 % bestätigt, Durable Goods -1,6 %, Neubauverkäufe -11,1 %. Am 1. Weihnachtstag sind die grossen Aktien- und Anleihenmärkte geschlossen; am Stephanstag und am Wochenende folgen keine regulären Börsentermine. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "note": "Ruhiger Wochenauftakt ohne grosse Makro-Veröffentlichungen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-22",
+        "note": "US-Verbrauchervertrauen sowie die beiden grössten Quartalsberichte der Weihnachtswoche (Paychex, KB Home).",
+        "events": [
+          {
+            "id": "paychex-q-zahlen",
+            "time": "15:30",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "Paychex (PAYX) Quartalszahlen",
+            "why": "Als Lohnabrechner für US-KMU gilt Paychex als früher Indikator für Beschäftigung und Lohnentwicklung im Mittelstand.",
+            "status": "erledigt",
+            "consensus": "Konsens EPS: 1,29 USD (Vorjahr bereinigt 1,26 USD).",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse vor US-Börsenstart, Analysten-Call 15:30 MEZ",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigtes EPS: 1,30 USD (GAAP 1,13 USD); Umsatz: 1,626 Mrd. USD (+4 % YoY).",
+              "vs": "Leicht über Konsens (EPS 1,30 vs. 1,29 USD); PEO-Ausblick für GJ 2027 angehoben.",
+              "taken_as": "Stabiler Mittelstands-Arbeitsmarkt bei robustem PEO-Geschäft, allerdings gedämpftes Wachstum im klassischen Payroll-Segment.",
+              "sources": [
+                {
+                  "title": "Paychex Reports Second Quarter Fiscal 2027 Results",
+                  "site": "Paychex IR",
+                  "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-consumer-confidence-dez",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verbrauchervertrauen (Conference Board, Dezember)",
+            "why": "Zeigt, wie stark die US-Haushalte auf die abkühlende Konjunktur und anhaltende Preisniveaus reagieren.",
+            "status": "erledigt",
+            "consensus": "Konsens: 101,6 (Vormonat: 103,3).",
+            "sources": [
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "92,2 (Vormonat revidiert: 102,4; -10,2 Punkte). Lageindex 119,9 (-11,4), Erwartungsindex 73,8 (-9,2).",
+              "vs": "Deutlich unter Konsens (92,2 vs. 101,6); Erwartungsindex wieder unter der Rezessionsschwelle von 80.",
+              "taken_as": "Belastet US-Konjunkturfantasie; Conference Board verweist auf Aktienverluste, höhere Fed-Zinssignale und anhaltende Inflation.",
+              "sources": [
+                {
+                  "title": "US Consumer Confidence Retreated in December",
+                  "site": "The Conference Board / PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "kb-home-q-zahlen",
+            "time": "23:00",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "KB Home (KBH) Quartalszahlen",
+            "why": "Wichtiger Realitätscheck für den US-Häusermarkt nach dem starken Rückgang bei den Bestandshausverkäufen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse nach US-Börsenschluss, Analysten-Call 23:00 MEZ",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Umsatz: 1,54 Mrd. USD (-9 % YoY); verwässertes EPS: 1,07 USD; 3.240 Auslieferungen (-10 % YoY).",
+              "vs": "Auslieferungsziel erreicht, aber spürbarer Nachfragerückgang und vorsichtige Q1-2027-Prognose («Tiefpunkt des Jahres»).",
+              "taken_as": "Bestätigt Gegenwind am US-Häusermarkt durch hohe Hypothekenzinsen und steigendes Bestandsangebot.",
+              "sources": [
+                {
+                  "title": "KB Home Q4 2026 Earnings Release (Exhibit 99.1)",
+                  "site": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Haupttag der Woche: PCE-Inflation, US-BIP Q3 (3. Schätzung), Durable Goods und Neubauverkäufe vor den Feiertagen.",
+        "events": [
+          {
+            "id": "us-bip-q3-final",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-BIP Q3 2026 (3. Schätzung) & Unternehmensgewinne",
+            "why": "Abschliessende offizielle Revision des Q3-Wachstums und der gesamtwirtschaftlichen Unternehmensgewinne — direkt im Blick nach der Eintrübung der Fed-Wachstumsprognosen.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Dritte Schätzung des BEA für Q3 2026 inklusive revidierter Unternehmensgewinne.",
+            "scenarios": [
+              {
+                "label": "Aufwärtsrevision",
+                "text": "Beruhigt Rezessionsängste kurzfristig; zyklische Aktien und USD profitieren."
+              },
+              {
+                "label": "Bestätigt",
+                "text": "Marktreaktion wird primär vom zeitgleichen PCE-Bericht dominiert."
+              },
+              {
+                "label": "Abwärtsrevision",
+                "text": "Verstärkt die «Growth-Scare»-Debatte; US-Staatsanleihen und Gold gesucht."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Abwärtsrevision"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei robuster Bestätigung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (GDP Third Estimate Q3 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Reales BIP Q3 2026: +4,3 % annualisiert, unverändert gegenüber der zweiten Schätzung (Q2: +2,2 %). Unternehmensgewinne: +200,9 Mrd. USD, um 5,2 Mrd. USD nach unten revidiert.",
+              "vs": "Bestätigt: Aufwärtsrevisionen bei Investitionen und Exporten wurden durch eine Abwärtsrevision des Konsums ausgeglichen.",
+              "sources": [
+                {
+                  "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-durable-goods-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Auftragseingänge langlebiger Güter (Durable Goods, November)",
+            "why": "Frühindikator für Investitionsbereitschaft der US-Industrie (Capex) zum Jahresende.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Neue Auftragseingänge langlebiger Güter: -1,6 % auf 340,6 Mrd. USD (Oktober revidiert: +0,1 %); ohne Transport -0,2 %, ohne Verteidigung -2,1 %.",
+              "vs": "Erster Rückgang nach fünf monatlichen Anstiegen in Folge, getrieben von Transportausrüstung (-4,3 %).",
+              "sources": [
+                {
+                  "title": "Advance Report on Durable Goods Manufacturers' Shipments, Inventories and Orders, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-pce-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-PCE-Inflation (Personal Income & Outlays, November 2026)",
+            "why": "Bevorzugtes Inflationsmass der Federal Reserve — entscheidend für den Zinspfad 2027 zwischen Inflationssorgen und Wachstumsabkühlung.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Konsens Kern-PCE (MoM): +0,2 % (Vormonat: +0,3 %).",
+            "scenarios": [
+              {
+                "label": "Unter Konsens (≤ 0,1 %)",
+                "text": "Entlastung für US-Staatsanleihen, Wachstumsaktien, Gold und Krypto; USD schwächer."
+              },
+              {
+                "label": "Im Rahmen (0,2 %)",
+                "text": "Bestätigt allmähliche Disinflation; Fokus verschiebt sich stärker auf das BIP-Wachstum."
+              },
+              {
+                "label": "Über Konsens (≥ 0,3 %)",
+                "text": "Stagflationssorgen steigen; US-Renditen und USD ziehen an, Risikoanlagen unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Kern-PCE unter Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 & BTC",
+                "horizon": "kurzfristig",
+                "when": "bei heisserem Kern-PCE"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (Personal Income and Outlays, Nov 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              },
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Kern-PCE +0,2 % zum Vormonat (Timiraos: +0,25 %), +3,4 % zum Vorjahr; PCE gesamt +0,1 % zum Vormonat, +3,8 % zum Vorjahr.",
+              "vs": "Monatswert der Kernrate im Rahmen des Konsenses (+0,2 %); Jahresrate der Kern-PCE über den Erwartungen von 3,3 % und höchster Stand seit drei Jahren.",
+              "taken_as": "Charlie Bilello hält eine weitere Zinserhöhung um 25 Basispunkte im Januar für wahrscheinlich (Einschätzung).",
+              "sources": [
+                {
+                  "title": "Personal Income and Outlays, November 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+                },
+                {
+                  "title": "Core PCE November: 3.4% y/y",
+                  "site": "X (@NickTimiraos)",
+                  "url": "https://x.com/NickTimiraos/status/2135732062552560042"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-new-home-sales-nov",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Neubauverkäufe (New Residential Sales, November)",
+            "why": "Zeigt, ob Neubauten die Schwäche am US-Bestandsimmobilienmarkt auffangen können.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "562'000 annualisiert (-11,1 % gegenüber Oktober mit 632'000; -25,8 % gegenüber November 2025). Angebot: 10,1 Monate; Medianpreis 411'800 USD.",
+              "vs": "Unter dem Konsens der Econoday-Umfrage (650'000); laut Bloomberg unter sämtlichen Analystenschätzungen.",
+              "sources": [
+                {
+                  "title": "Monthly New Residential Sales, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/construction/nrs/current/index.html"
+                },
+                {
+                  "title": "US: New Home Sales (Econoday-Konsens 650K)",
+                  "site": "CME Group / Econoday",
+                  "url": "https://www.cmegroup.com/education/events/econoday/667153"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "note": "Heiligabend: SIX und Xetra geschlossen; NYSE und Nasdaq mit verkürztem Handel bis 19:00 MEZ (13:00 ET).",
+        "events": [
+          {
+            "id": "boersen-heiligabend",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Börsenfeiertage Heiligabend (SIX/Xetra zu, NYSE/Nasdaq bis 19:00 MEZ)",
+            "why": "Stark ausgedünnte Liquidität erhöht die Gefahr ruckartiger Ausschläge an Devisen-, Rohstoff- und Kryptomärkten.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "time_note": "SIX & Xetra ganztägig geschlossen; NYSE & Nasdaq verkürzter Handel bis 19:00 MEZ (13:00 ET)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "note": "1. Weihnachtstag: Weltweite Börsenfeiertage (NYSE, Nasdaq, SIX, Xetra, London geschlossen).",
+        "events": [
+          {
+            "id": "boersen-weihnachten",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Weihnachtsfeiertag — Aktien- und Anleihenmärkte weltweit geschlossen",
+            "why": "Regulärer Börsenhandel ruht in den USA und Europa; Krypto-Märkte handeln weiter bei dünner Feiertagsliquidität.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "note": "Stephanstag / Wochenende: Keine regulären Börsentermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-27",
+        "note": "Sonntag: Wochenrückblick und Sonntags-Deep-Dive im Markt-Digest.",
+        "events": []
+      }
+    ]
+  },
+  "unlisted": false
+}

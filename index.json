@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T07:13:18+01:00",
+  "updated": "2026-12-25T07:11:12+01:00",
   "editions": [
+    {
+      "id": "2026-12-25-morgen",
+      "date": "2026-12-25",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-25T07:10:00+01:00",
+      "count": 5,
+      "lead": "ICBC und Agricultural Bank of China nehmen 260 Mrd. Yuan neues Kernkapital auf",
+      "week": "21.–27. Dezember 2026"
+    },
     {
       "id": "2026-12-24-morgen",
       "date": "2026-12-24",
@@ -71,16 +81,6 @@
         "source_name": "China Financial Markets (Carnegie Endowment)",
         "source_type": "article"
       },
-      "week": "14.–20. Dezember 2026"
-    },
-    {
-      "id": "2026-12-18-morgen",
-      "date": "2026-12-18",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-18T07:00:00+01:00",
-      "count": 5,
-      "lead": "Notenbankrunde: BoJ und EZB erhöhen, die Bank of England pausiert überraschend",
       "week": "14.–20. Dezember 2026"
     }
   ]
