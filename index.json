@@ -1,7 +1,22 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T07:11:40+01:00",
+  "updated": "2026-12-26T07:15:07+01:00",
   "editions": [
+    {
+      "id": "2026-12-26-morgen",
+      "date": "2026-12-26",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-26T07:15:00+01:00",
+      "count": 8,
+      "lead": "Pettis: Chinas Handelsungleichgewichte sind nicht neu – neu ist, wie Ökonomen sie verstehen",
+      "deep_dive": {
+        "headline": "Pettis: Chinas Handelsungleichgewichte sind nicht neu – neu ist, wie Ökonomen sie verstehen",
+        "source_name": "Michael Pettis (China Financial Markets)",
+        "source_type": "article"
+      },
+      "week": "21.–27. Dezember 2026"
+    },
     {
       "id": "2026-12-25-morgen",
       "date": "2026-12-25",
@@ -67,21 +82,6 @@
       },
       "week": "14. – 20. Dezember 2026",
       "week_review": true
-    },
-    {
-      "id": "2026-12-19-morgen",
-      "date": "2026-12-19",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-19T07:00:00+01:00",
-      "count": 4,
-      "lead": "Pettis: Chinas Schuldenproblem ist kein Krisenrisiko, sondern verlorenes Wachstum",
-      "deep_dive": {
-        "headline": "Pettis: Chinas Schuldenproblem ist kein Krisenrisiko, sondern verlorenes Wachstum",
-        "source_name": "China Financial Markets (Carnegie Endowment)",
-        "source_type": "article"
-      },
-      "week": "14.–20. Dezember 2026"
     }
   ]
 }

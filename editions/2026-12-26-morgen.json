@@ -1,0 +1,947 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-morgen",
+  "date": "2026-12-26",
+  "slot": "morgen",
+  "published": "2026-12-26T07:15:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Samstag, 26. Dezember 2026, 07:15 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "china-dorfbanken-konsolidierung",
+    "cover_headline": "Pettis: Chinas Handelsungleichgewichte verdrängen Wachstum anderswo",
+    "teaser": "Der Samstags-Deep-Dive von Michael Pettis erklärt, warum Goldman Sachs chinesische Exporte nicht mehr als Wachstumsmotor für den Rest der Welt sieht. Dazu: die Konsolidierung kleiner chinesischer Banken, schwache Haushaltseinkommen in China, Japans Rekord-Haushaltsentwurf und das Auslaufen des russischen Kriegswachstums."
+  },
+  "cover_lines": [
+    {
+      "item": "china-dorfbanken-konsolidierung",
+      "text": "Pettis: Kleine chinesische Banken werden geschluckt, nicht bereinigt"
+    },
+    {
+      "item": "china-haushalte-einkommen-nachfrage",
+      "text": "China: Haushaltseinkommen nur 43,5 % des BIP"
+    },
+    {
+      "item": "japan-haushaltsentwurf-rekord",
+      "text": "Japan: Kabinett billigt Rekord-Haushaltsentwurf"
+    },
+    {
+      "item": "russland-kriegswirtschaft-stagnation",
+      "text": "Russland: Kriegswachstum läuft 2026 aus"
+    },
+    {
+      "item": "vietnam-lach-huyen-containerterminals",
+      "text": "Saigon Newport baut zwei Containerterminals in Hai Phong"
+    }
+  ],
+  "deep_dive": {
+    "headline": "Pettis: Chinas Handelsungleichgewichte sind nicht neu – neu ist, wie Ökonomen sie verstehen",
+    "original_title": "China’s trade imbalances haven’t changed, but our understanding of the imbalances has",
+    "teaser": "Michael Pettis argumentiert, Goldman Sachs habe nicht Chinas Wachstumsmodell neu vermessen, sondern eine ältere Einsicht wiederentdeckt: Exportüberschüsse, die aus schwacher Inlandsnachfrage entstehen, können das Wachstum anderswo verdrängen.",
+    "summary": "Michael Pettis greift eine Notiz des Wall Street Journal auf: Goldman Sachs ging früher davon aus, dass 1 % mehr chinesisches Wachstum die Produktion anderswo im Schnitt um 0,2 % hebt. Neu erwartet Goldman, dass chinesische Exporte das Wachstum in vielen Ländern dämpfen. Pettis sieht darin weniger eine Veränderung von Chinas Wachstum als eine Veränderung im Verständnis von Handel. Für Langfristanleger zählt das, weil Exportüberschüsse aus schwacher Binnennachfrage die Kosten auf Handelspartner verlagern können.",
+    "author": "Michael Pettis",
+    "source_name": "Michael Pettis (China Financial Markets)",
+    "source_type": "article",
+    "url": "https://michaelpettis858496.substack.com/p/chinas-trade-imbalances-havent-changed",
+    "source_date": "2026-12-20",
+    "length": {
+      "kind": "read",
+      "minutes": 10,
+      "detail": "ca. 2 000 Wörter"
+    },
+    "key_numbers": [
+      {
+        "value": "1 %",
+        "label": "früherer Goldman-Richtwert: so viel mehr chinesisches Wachstum"
+      },
+      {
+        "value": "0,2 %",
+        "label": "früher erwarteter Anstieg der Produktion im Rest der Welt"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bearish",
+        "asset": "Industrie in Ländern mit Handelsdefizit gegenüber China",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "Chinesischer Konsum (Haushaltseinkommen)",
+        "horizon": "langfristig"
+      }
+    ],
+    "note": "Pettis lehrt an der Peking University und ist Senior Fellow der Carnegie Endowment. Die Einordnung der Anlageeffekte ist Einordnung des Digest. Als Titelbild dient ein themenverwandtes Foto, weil der Essay kein eigenes Bild hat und die Substack-Vorschau nur eine Abo-Karte ist.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A recent Wall Street Journal article notes that “Economists at Goldman Sachs previously applied a rule of thumb that a 1% uptick in China’s economy would lift output elsewhere by 0.2%, on average. But because of the crowding-out effect of China’s dominance of global production, Goldman now says Chinese exports will suppress growth in many countries over the next few years.”"
+        },
+        {
+          "t": "p",
+          "text": "I found this change very interesting because I suspect it has more to do with a change in how economists are beginning to understand trade than with any fundamental change in the conditions of Chinese growth or the impact of its imbalances on the rest of the world. As has often been the case, Goldman economists may be leading the way. For years, they used a relatively straightforward rule of thumb to describe the international benefits of Chinese growth: a 1 percent increase in China’s GDP would raise output in the rest of the world by roughly 0.2 percent."
+        },
+        {
+          "t": "p",
+          "text": "The logic seemed obvious. As China grew, its demand for imports would increase, creating additional markets for foreign producers. Chinese growth was therefore assumed to be an important source of growth for the global economy."
+        },
+        {
+          "t": "p",
+          "text": "Goldman has now revised that assessment. Its economists increasingly expect China’s expanding exports to reduce growth in other economies, largely because of the competitive pressure Chinese producers are exerting on manufacturing industries elsewhere. This is not simply a question of China producing more goods at lower prices. It is also a question of how China’s domestic economic policies generate an imbalance between what it produces and what its households consume, and how the resulting excess production is transmitted to the rest of the world."
+        },
+        {
+          "t": "p",
+          "text": "It is tempting to interpret this as a consequence of how much China has changed. But I think something more important is happening. What has changed is not so much the nature of Chinese growth as economists’ understanding of how trade actually affects the global economy."
+        },
+        {
+          "t": "p",
+          "text": "The conventional view of trade"
+        },
+        {
+          "t": "p",
+          "text": "For a long time, the conventional way of thinking about trade made it difficult to recognize that a country’s export expansion could reduce growth elsewhere. Trade was generally understood as a mutually beneficial process in which countries specialized according to their comparative advantages, exporting goods they could produce relatively efficiently in order to maximize the value of the goods they imported. Trade was therefore presumed to increase the size of the economic pie through efficiency gains, even if some industries and workers benefited more than others."
+        },
+        {
+          "t": "p",
+          "text": "There was, of course, considerable truth in this framework. When countries specialize according to their comparative advantages, trade can raise productivity, lower prices, expand markets and exploit economies of scale. A country that imports goods it can obtain more cheaply abroad can release resources for other, more productive uses. Under appropriate conditions, both trading partners can benefit."
+        },
+        {
+          "t": "p",
+          "text": "But this was never the only way trade could work. The problem was not that conventional trade theory was necessarily wrong about the benefits of specialization and exchange. It was that the models economists used to measure those benefits generally assumed that trade would be balanced, or only temporarily unbalanced, and largely assumed away the possibility that countries might pursue growth in ways that systematically transfer the costs of insufficient domestic demand to their trading partners."
+        },
+        {
+          "t": "p",
+          "text": "A country can increase its production and exports partly by generating insufficient domestic demand to absorb what it produces. It can do this, in particular, by allowing workers’ compensation to lag behind productivity growth. This suppresses unit labor costs and can make manufacturers more competitive internationally, but not necessarily because they have become more productive or efficient. Rather, their competitiveness increasingly reflects domestic policies that transfer income away from households and toward businesses or the state, allowing production to expand more rapidly than household consumption. These transfers can take many forms: suppressed wages, subsidized credit, artificially cheap land and energy, tax advantages, an undervalued exchange rate, or public investment that supports manufacturing capacity without ensuring that the resulting output can be absorbed by domestic consumers."
+        },
+        {
+          "t": "p",
+          "text": "Trade can also externalize the costs of domestic policies"
+        },
+        {
+          "t": "p",
+          "text": "The consequences are important. When households receive a declining share of national income, consumption tends to grow more slowly than production. If investment does not absorb the resulting excess saving, the country must export the difference. Its current-account surplus is the external counterpart of the shortfall in domestic demand. The goods and services that cannot be absorbed at home must be sold abroad."
+        },
+        {
+          "t": "p",
+          "text": "The accounting identity is straightforward: one country’s current-account surplus must be matched by deficits elsewhere, because global current-account balances sum to zero. But the economic consequences are not necessarily symmetrical. A country can sustain its own production and employment through investment and exports while its trading partners face growing competitive pressure, declining manufacturing output and weaker employment."
+        },
+        {
+          "t": "p",
+          "text": "This does not mean that a trade surplus automatically destroys output elsewhere, or that every increase in exports represents production displaced from another country. Much depends on how the excess domestic saving is used. If it finances productive investment in capital-poor economies, weaker demand at home can be offset by higher demand abroad, as investment generates additional spending and productive capacity. But if it finances a reduction in saving in capital-rich economies, weaker demand at home may simply be absorbed abroad through higher unemployment or higher debt."
+        },
+        {
+          "t": "p",
+          "text": "The effect therefore depends on how the surplus is generated, how the corresponding capital flows are absorbed, and whether the additional supply is matched by additional global demand. The benefits of trade cannot be inferred simply from the fact that more goods are being exchanged."
+        },
+        {
+          "t": "p",
+          "text": "Older models of trade"
+        },
+        {
+          "t": "p",
+          "text": "This distinction may have been largely forgotten in recent decades, but it was well understood in the older, more realistic and often darker analyses of international trade developed by John Maynard Keynes, Joan Robinson, Ragnar Nurkse and others of their generation. They recognized that trade could be mutually beneficial, but also that it could become a mechanism through which countries exported the consequences of their own domestic economic imbalances."
+        },
+        {
+          "t": "p",
+          "text": "Joan Robinson’s analysis of beggar-thy-neighbor policies was particularly important. A country could improve its own employment and output by pursuing policies that diverted demand away from foreign producers and toward domestic producers. This could happen through competitive devaluations, wage suppression or other policies designed to improve its external position. The country might benefit individually, but if others responded in kind, the result could be a contraction in global demand and a deterioration in employment across the trading system. What was rational for one country could become self-defeating when pursued by everyone."
+        },
+        {
+          "t": "p",
+          "text": "Michał Kalecki’s analysis helps explain why. Policies that suppress wages may increase the profits and competitiveness of individual businesses, or even entire industries, by reducing their costs. But wages are also an important source of demand. If all countries attempt to improve their competitiveness by restraining household incomes, they collectively undermine the demand on which their own production and profits ultimately depend. What looks like a competitive advantage from the perspective of an individual producer can become a source of economic weakness when the same strategy is pursued across the global economy."
+        },
+        {
+          "t": "p",
+          "text": "Keynes made a related point in arguing that the burden of international adjustment should not fall disproportionately on deficit countries. His proposed International Clearing Union was designed in part to prevent persistent surplus countries from accumulating claims on the rest of the world indefinitely while deficit countries were forced to contract domestic demand to restore external balance. The problem, as Keynes understood it, was not simply that some countries imported more than they exported, but that the international monetary system allowed surplus countries to avoid making the corresponding adjustment in their own economies, namely an expansion of domestic demand, including through the redistribution of income toward households."
+        },
+        {
+          "t": "p",
+          "text": "This is the distinction that matters for understanding China’s growth, and that of other countries with large, persistent manufacturing surpluses. The underlying relationship between production, consumption, saving and investment has not suddenly changed. What has changed is economists’ willingness to recognize that the effects of trade cannot be understood simply by assuming the benefits of specialization and exchange described in canonical models that generally assume balanced trade."
+        },
+        {
+          "t": "p",
+          "text": "Some economists and policymakers most closely associated with the conventional defense of open trade, including Pascal Lamy and Paul Krugman, have increasingly engaged with the problems posed by persistent imbalances and their effects on demand and employment elsewhere. They have not necessarily adopted the same analysis or reached the same conclusions. But their engagement reflects a broader reconsideration of the assumption that expanding trade necessarily adds to growth in all countries."
+        },
+        {
+          "t": "p",
+          "text": "Goldman’s revised assessment is important in precisely this respect. It suggests that economists are beginning to recognize that the relationship between trade and growth cannot be adequately understood through models that focus on the gains from comparative advantage while treating persistent external imbalances as incidental. Those models explain why expanding trade can benefit participating economies under certain conditions, but they are much less useful in explaining what happens when countries sustain large surpluses by suppressing domestic demand and expanding production beyond what their own households can absorb. A country can become more competitive while simultaneously creating conditions that make its trading partners worse off."
+        },
+        {
+          "t": "p",
+          "text": "None of this means that every trade surplus is harmful, or that every increase in exports comes at the expense of foreign producers. Countries can legitimately run surpluses when they save more than they invest at home and export capital to economies that can use it productively, particularly developing economies with strong investment opportunities but insufficient domestic saving. A surplus generated by financing productive investment abroad is quite different from one generated by policies that systematically suppress domestic consumption and leave foreign markets to absorb the resulting excess production."
+        },
+        {
+          "t": "p",
+          "text": "Revising our understanding of trade"
+        },
+        {
+          "t": "p",
+          "text": "The important questions, therefore, are why a surplus exists, how it is sustained, and, most importantly, what happens to the saving that is not invested at home. Does it finance productive investment abroad, increasing the future output and income of recipient economies? Or does it finance consumption and other forms of spending that allow surplus countries to sustain production while their trading partners accumulate debt or suffer weaker output and employment? The distinction matters far more than whether a country simply exports more than it imports."
+        },
+        {
+          "t": "p",
+          "text": "China’s current situation makes these questions especially urgent. Its enormous manufacturing capacity, weak household consumption and continued reliance on exports mean that its trading partners increasingly face the consequences of China’s domestic economic choices. Countries confronted with this pressure may respond with industrial policies of their own, subsidies or trade restrictions designed to protect domestic production. But these responses, however understandable, do not address the underlying source of the imbalance. Unless China increases the share of national income received by households and allows domestic consumption to absorb more of what it produces, the pressure to export will remain. Protecting foreign producers may redistribute the costs of adjustment, but it cannot eliminate the imbalance that generates them."
+        },
+        {
+          "t": "p",
+          "text": "Goldman’s change of view should therefore be understood as more than a revision to an economic forecast. It reflects a change in how an influential institution understands the relationship between trade and growth. The facts have not necessarily changed nearly as much as their interpretation. Economists are beginning to rediscover an older insight: when countries sustain growth by suppressing domestic demand and exporting the resulting excess production, their success can become everyone else’s problem."
+        },
+        {
+          "t": "p",
+          "text": "In that sense, it is almost as if economists are rediscovering Joan Robinson and Michał Kalecki. The central insight of both was that what appears to be a rational way for an individual country to improve its economic performance can have quite different consequences when pursued at the expense of demand elsewhere, or when adopted by many countries simultaneously. Trade can expand the global economy, but it can also transmit and amplify the consequences of domestic economic imbalances. The difference depends not simply on how much countries trade, but on the economic policies that determine what they produce, what their households can afford to consume, and what they must sell abroad."
+        }
+      ]
+    },
+    "image": {
+      "source": "link_card",
+      "alt": "Kundinnen und Kunden an der Kasse eines Supermarkts in Huai'an, Provinz Jiangsu",
+      "caption": "Supermarkt in Huai'an, China (Foto: VCG, via Caixin). Themenverwandtes Bild zum Konsum der Haushalte, nicht aus dem Essay selbst.",
+      "ratio": "560/373",
+      "src": "assets/2026-12-26-morgen/dd-0.jpg"
+    }
+  },
+  "items": [
+    {
+      "id": "pboc-marktstuetzung-deutlicher",
+      "section": "makro",
+      "headline": "Chinas Notenbank sagt die Stützung der Kapitalmärkte deutlicher zu",
+      "abstract": "Nach der Sitzung ihres geldpolitischen Ausschusses im vierten Quartal erklärte die People's Bank of China, sie werde den Mechanismus zur Stabilisierung der Kapitalmärkte verbessern und für reichlich Liquidität sorgen. Laut Caixin ist das eine deutlichere Zusage als im dritten Quartal, als nur allgemein von stabilen Finanzmärkten die Rede war. Warum es zählt: Peking signalisiert, dass es die Märkte aktiv stützen will, während es an einer moderat lockeren Geldpolitik festhält.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "CSI 300",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Hang Seng",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "Caixin: China’s Central Bank Makes Market Support Pledge More Explicit (25. Dez. 2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-25/chinas-central-bank-makes-market-support-pledge-more-explicit-102519115.html"
+        },
+        {
+          "title": "Caixin auf X: PBOC und Kapitalmärkte",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2136448417601904797"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China’s central bank called for stronger measures to stabilize capital markets and keep liquidity ample, as officials look to make greater use of share-buyback loans, a swap facility and state-backed investors"
+        }
+      ],
+      "body": "Die chinesische Notenbank hat nach der vierten Sitzung ihres geldpolitischen Ausschusses 2026 angekündigt, den Mechanismus zur Stabilisierung der Kapitalmärkte zu verbessern und die Liquidität reichlich zu halten. Caixin schreibt, die Formulierung sei expliziter als im dritten Quartal, als die Notenbank allgemeiner die Stabilität der Finanzmärkte forderte.\n\nDie Sitzung sprach sich dafür aus, eine moderat lockere Geldpolitik beizubehalten, die Abstimmung der makroökonomischen Politik zu stärken und die Wirksamkeit der Politik zu verbessern. Laut dem Post von Caixin wollen die Behörden stärker auf Kredite für Aktienrückkäufe, eine Swap-Fazilität und staatlich gestützte Investoren setzen.\n\nWarum es zählt: Eine klarere Zusage der Notenbank kann die Erwartung stützen, dass Peking Kursrückgänge nicht einfach laufen lässt. Die Einschätzung zu den Aktienmärkten ist eine Einordnung des Digest, nicht eine Aussage der Quelle über Kurse.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Münzstapel, Taschenrechner und Unterlagen mit Zahlen",
+        "caption": "Symbolbild zu Geldpolitik und Finanzmärkten (Bild: Caixin)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-26-morgen/pboc-marktstuetzung-deutlicher-0.jpg"
+      }
+    },
+    {
+      "id": "spy-gewinne-ausserhalb-handelszeit",
+      "section": "aktien",
+      "headline": "Der Grossteil der S&P-500-Gewinne 2026 entstand ausserhalb der regulären Handelszeit",
+      "abstract": "Wer den S&P-500-ETF SPY 2026 jeweils zum Handelsschluss kaufte und zur nächsten Eröffnung verkaufte, hätte laut Kobeissi Letter 14,2 % erzielt. Der umgekehrte Weg, Kauf zur Eröffnung und Verkauf zum Schluss, hätte 6,1 % Verlust gebracht. Halten über denselben Zeitraum ergab 7,3 %. Warum es zählt: Der Chart zeigt, dass der Verkaufsdruck dieses Jahr vor allem während der regulären Sitzung kam, während die Gewinne über Nacht anfielen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500 während der regulären Handelszeit",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "The Kobeissi Letter (@KobeissiLetter); Chartdaten: Bespoke Investment Group",
+      "sources": [
+        {
+          "title": "Kobeissi Letter: Gewinne des S&P 500 ausserhalb der Handelszeit",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2136616685658673461"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Most of the market's gains are coming outside regular trading hours:\n\nA strategy of buying the S&P 500 ETF, $SPY, at market close and selling at the next trading day's open would have generated a +14.2% return in 2026.\n\nOn the other hand, buying at market open and selling at market close would have resulted in a -6.1% loss.\n\nThe divergence between those two strategies has significantly widened since October.\n\nBy comparison, holding $SPY over the same period would have generated a +7.3% gain.\n\nIn other words, most of the market’s selling pressure this year has occurred during regular trading hours.\n\nThe market's biggest gains are happening overnight."
+        }
+      ],
+      "body": "The Kobeissi Letter vergleicht zwei hypothetische Strategien für den S&P-500-ETF SPY im Jahr 2026. Wer jeweils zum Schluss kaufte und zur nächsten Eröffnung verkaufte, hätte 14,2 % erzielt. Wer zur Eröffnung kaufte und zum Schluss verkaufte, hätte 6,1 % verloren. Wer den ETF über denselben Zeitraum hielt, hätte 7,3 % gewonnen.\n\nDie Kluft zwischen den beiden Strategien hat sich seit Oktober deutlich vergrössert. Daraus folgert der Account, dass der Grossteil des Verkaufsdrucks während der regulären Handelszeit stattfand und die grössten Gewinne über Nacht entstanden. Der Chart nennt als Quelle die Bespoke Investment Group und weist darauf hin, dass die Vergangenheit keine Garantie für künftige Ergebnisse ist und keine Empfehlung darstellt.\n\nWarum es zählt: Die Aufteilung zeigt, wann im Jahr 2026 die Rendite anfiel. Sie ist keine Aussage darüber, dass sich das Muster fortsetzt. Die Impact-Zeile beschreibt das Muster von 2026, keine Prognose für die kommenden Tage.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart: SPY nur nach Handelsschluss versus nur während der Sitzung, 2026",
+        "caption": "Nur über Nacht versus nur während der Sitzung: SPY 2026 (Chart via @KobeissiLetter, Quelle: Bespoke Investment Group)",
+        "ratio": "1199/760",
+        "src": "assets/2026-12-26-morgen/spy-gewinne-ausserhalb-handelszeit-0.jpg"
+      }
+    },
+    {
+      "id": "russland-kriegswirtschaft-stagnation",
+      "section": "europa",
+      "headline": "Russlands Kriegswirtschaft läuft 2026 aus: Wachstum nahe der Stagnation, Inflation wieder höher",
+      "abstract": "The Moscow Times schreibt, Russlands Wirtschaft sei 2026 nahe an die Stagnation geraten. Die Zentralbank erwartet 0,5 bis 1 % Wachstum, das Wirtschaftsministerium rund 0,6 %. Die Inflation soll 7,4 % erreichen. Warum es zählt: Hohe Militärausgaben tragen die Wirtschaft weniger, während Steuern, Zinsen und Angriffe auf die Infrastruktur die zivile Wirtschaft belasten.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Russische Zivilwirtschaft",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "The Moscow Times",
+      "byline": "The Moscow Times",
+      "sources": [
+        {
+          "title": "The Moscow Times: How Russia’s Wartime Economic Boom Ran Out of Steam in 2026 (25. Dez. 2026)",
+          "site": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/25/how-russias-wartime-economic-boom-ran-out-of-steam-in-2026-a812615"
+        }
+      ],
+      "tweets": [],
+      "body": "Russlands Wirtschaft kam 2026 laut The Moscow Times nahe an die Stagnation, weil der Ausgabenboom der ersten Kriegsjahre nachliess und Unternehmen mit höheren Kosten und einer höheren Steuerlast zu kämpfen hatten. Das Wachstum dürfte unter 1 % fallen, die schwächste Entwicklung seit dem Schock nach der Invasion 2022. Die Inflation soll 7,4 % erreichen, nachdem sie 2025 eingedämmt worden war. Als Gründe nennt der Bericht Steuererhöhungen und ukrainische Angriffe auf russische Infrastruktur.\n\nDie Zentralbank erwartet 0,5 bis 1 % Wachstum, das Wirtschaftsministerium rund 0,6 %. Bloomberg schätzte die Kriegsausgaben auf einen Rekord von 17 Bio. Rubel (204 Mrd. Dollar), etwa 7 % des BIP; andere Analysten nennen bis zu 20 Bio. Rubel (240 Mrd. Dollar).\n\nFast ein Drittel der russischen Firmen arbeitete von Januar bis Juli mit Verlust, die сумmierten Verluste stiegen um 25 % auf 6,57 Bio. Rubel. Überfällige Zahlungen zwischen Unternehmen erreichten Ende August 9,1 Bio. Rubel, fast 22 % mehr als ein Jahr zuvor. Die Anlageinvestitionen sanken in den ersten neun Monaten um 8,5 %.\n\nDie Öl- und Gaseinnahmen fielen von Januar bis November um 10 % auf 7,2 Bio. Rubel. Die übrigen Einnahmen stiegen um 20 % auf 29,8 Bio. Rubel, nachdem die Mehrwertsteuer von 20 auf 22 % erhöht worden war. In den ersten neun Monaten schlossen fast doppelt so viele Firmen, wie neu eröffneten. Die Bargeldbestände stiegen um 17 % auf 21,3 Bio. Rubel.\n\nBenzin verteuerte sich vom Jahresbeginn bis Anfang Dezember um 17,5 %, Diesel um 16,5 %. Für 2027 sind weitere Steuererhöhungen geplant.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Werbetafel für den Vertragsdienst in der russischen Armee in Moskau",
+        "caption": "Werbetafel für den Vertragsdienst in Moskau (Foto: Reuters / Ramil Sitdikov, via The Moscow Times)",
+        "ratio": "1360/765",
+        "src": "assets/2026-12-26-morgen/russland-kriegswirtschaft-stagnation-0.jpg"
+      }
+    },
+    {
+      "id": "china-dorfbanken-konsolidierung",
+      "section": "asien",
+      "headline": "Pettis: Chinas kleine Dorf- und Gemeindebanken werden eher geschluckt als bereinigt",
+      "abstract": "Laut Yicai, zitiert von Michael Pettis, haben dieses Jahr fast so viele chinesische Dorf- und Gemeindebanken geschlossen wie in den vier Jahren zuvor zusammen. Pettis sieht darin eher eine Konsolidierung als eine Bereinigung: Kleinere Banken werden oft von grösseren übernommen, die Kreditprobleme verschwinden damit nicht. Warum es zählt: Werden faule Kredite nur verschoben, kann das System leichter kontrollierbar, aber nicht gesünder werden.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Chinesische Regionalbanken",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Chinesisches Wachstum",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Michael Pettis (@michaelxpettis), mit Bezug auf Yicai",
+      "sources": [
+        {
+          "title": "Michael Pettis: Konsolidierung chinesischer Dorf- und Gemeindebanken",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2136704024917475634"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "Yicai: \"The number of Chinese village and township banks that shut down this year has almost reached the combined total of the past four years.\"\n\nAs far as I can tell what is happening is less a conventional cleanup of the banking system than a consolidation of it. In many cases, the smaller banks have not been wound down after their bad assets were recognized, written off and resolved. Instead, their assets, liabilities, operations and employees have simply been absorbed by larger banks, often through conversion into branches of the acquiring institution. The underlying credit problems do not necessarily disappear with the bank's separate legal identity.\n\nThis reverses a process that began decades ago, as credit allocation and financial intermediation gradually became more decentralized, moving away from the dominance of the large state banks in Beijing towards smaller, locally controlled institutions.\n\nThat decentralization accelerated in the 2000s and early 2010s. Since roughly 2015, however, Beijing has increasingly sought to reassert control, with consolidation accelerating sharply over the past two years.\n\nIf this continues, China's banking system will become increasingly concentrated in a relatively small number of very large institutions, with less independent local credit allocation.\n\nThe danger is that consolidation will make the system easier to control without necessarily making it healthier. If bad loans are transferred rather than recognized and written down, the result could resemble Japan's experience in the 1990s. Japan had a banking system dominated by a few, huge banks in which weak assets remained on balance sheets, credit continued to support unproductive borrowers, and the resolution of underlying economic problems was much delayed."
+        }
+      ],
+      "body": "Michael Pettis zitiert Yicai: Die Zahl der chinesischen Dorf- und Gemeindebanken, die dieses Jahr geschlossen wurden, habe fast die Summe der vier vorangegangenen Jahre erreicht.\n\nEr wertet das weniger als klassische Bereinigung denn als Konsolidierung. In vielen Fällen seien die kleineren Banken nicht abgewickelt worden, nachdem faule Aktiven erkannt, abgeschrieben und bereinigt wurden. Stattdessen hätten grössere Banken Aktiven, Verbindlichkeiten, Betrieb und Beschäftigte übernommen, oft indem die kleineren Institute zu Filialen wurden. Die Kreditprobleme verschwänden nicht zwingend mit der eigenen Rechtspersönlichkeit.\n\nDas kehre eine jahrzehntelange Dezentralisierung um, in der die Kreditvergabe von den grossen Staatsbanken in Peking zu kleineren, lokal kontrollierten Instituten wanderte. Diese Dezentralisierung habe sich in den 2000er- und frühen 2010er-Jahren beschleunigt. Seit etwa 2015 suche Peking wieder mehr Kontrolle, und die Konsolidierung habe sich in den letzten zwei Jahren stark beschleunigt.\n\nWenn das so weitergehe, werde das Bankensystem auf wenige sehr grosse Institute konzentriert, mit weniger unabhängiger lokaler Kreditvergabe. Die Gefahr sei, dass das System leichter steuerbar, aber nicht gesünder werde. Würden faule Kredite übertragen statt erkannt und abgeschrieben, könne das an Japan in den 1990er-Jahren erinnern: wenige grosse Banken, schwache Aktiven in den Bilanzen, Kredite an unproduktive Schuldner und eine verzögerte Bereinigung.\n\nDie Zahl der Schliessungen stammt von Yicai, wie Pettis sie wiedergibt; die Originalmeldung wurde hier nicht separat geöffnet.",
+      "image_missing_reason": "Geprüft: Der Post von Michael Pettis enthält keine Medien, kein Zitat mit Bild und keinen externen Link mit Titelbild.",
+      "extra_images": []
+    },
+    {
+      "id": "china-haushalte-einkommen-nachfrage",
+      "section": "asien",
+      "headline": "Zhou Tianyong: Chinas Haushalte erhielten 2025 nur 43,5 % des BIP als verfügbares Einkommen",
+      "abstract": "Der Ökonom Zhou Tianyong schätzt das verfügbare Einkommen der chinesischen Haushalte 2025 auf 60,94 Bio. Yuan, nur 43,47 % des BIP. In vergleichbaren Ländern mit gehobenem mittlerem Einkommen seien es 61,05 %. Warum es zählt: Ohne höheren Anteil der Haushalte bleibt die Konsumnachfrage schwach, auch wenn die Produktion weiter wächst.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Chinesischer Konsum",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Zhou Tianyong, via Caixin Global (@caixin); Hinweis von Michael Pettis (@michaelxpettis)",
+      "sources": [
+        {
+          "title": "Caixin Commentary: To Revive Demand, China Must Stop Shortchanging Its Households (25. Dez. 2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-25/commentary-to-revive-demand-china-must-stop-shortchanging-its-households-102519019.html"
+        },
+        {
+          "title": "Caixin auf X: Kommentar zu Haushaltseinkommen",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2136407607153946892"
+        },
+        {
+          "title": "Michael Pettis zitiert Zhou Tianyong",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2136675269440389318"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "Commentary: China’s economy cannot grow without households sharing proportionately in the gains. That is the core problem policymakers must confront if they want stronger consumer demand."
+        },
+        {
+          "cite": "@michaelxpettis",
+          "text": "Zhou Tianyong, economics professor and former deputy director of the Institute for International Strategic Studies at the Central Party School: \"More production alone won’t fix a distribution system tilted toward capital investment and state coffers over family incomes and spending power. The goal is to stop mistaking heavy investment and corporate scale for broad-based prosperity.\""
+        }
+      ],
+      "body": "Zhou Tianyong, Wirtschaftsprofessor und früherer stellvertretender Direktor eines Instituts der Zentralen Parteischule, schreibt in einem Caixin-Kommentar: Chinas Wirtschaft könne wachsen, ohne dass die Haushalte proportional am Zuwachs teilhaben. Genau das sei das Kernproblem, wenn die Politik die Konsumnachfrage stärken wolle. Mehr Produktion allein behebe kein Verteilungssystem, das Investitionen und Staatseinnahmen gegenüber Familieneinkommen und Kaufkraft bevorzuge.\n\nNach seiner Schätzung erreichte das verfügbare Einkommen der Haushalte 2025 60,94 Bio. Yuan (9,12 Bio. Dollar), nur 43,47 % des BIP. In einer Stichprobe vergleichbarer Länder mit gehobenem mittlerem Einkommen lag der Anteil bei 61,05 %. Die Lücke von 17,58 Prozentpunkten lasse sich nicht allein mit Löhnen erklären.\n\nEr nennt mehrere Kanäle: Der Anteil der Arbeitseinkommen am BIP sank von durchschnittlich 53,13 % in den Jahren 1986 bis 2004 auf 45,08 % in den Jahren 2005 bis 2025. Beschränkungen der Nutzung ländlichen Landes drückten das Haushaltseinkommen um etwa 2,5 % des BIP, die Bevorzugung kapitalintensiver Firmen gegenüber kleinen Betrieben um weitere 1,5 %. Zwischen 1992 und 2025 nahmen Lokalregierungen rund 88,34 Bio. Yuan aus dem Verkauf von Nutzungsrechten an früher kollektivem Land ein. Sozialtransfers an Haushalte lagen 1990 bis 2025 im Schnitt bei 6,97 % des BIP, gegenüber 12,58 % in Vergleichsländern. Das Verhältnis von Wohnungspreis zu Einkommen lag 2000 bis 2025 im Schnitt bei 13,76, mehr als doppelt so hoch wie die Leistbarkeitsmarke von sechs.\n\nAls Gegenmittel nennt er freiere Nutzung ländlicher Landrechte, gleiche Bedingungen für kleine Firmen, einen Anteil der Bauern am Entwicklungswert, mehr Ausgaben für soziale Sicherung und weniger Abhängigkeit der lokalen Finanzen von teurem Wohnraum.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Kundinnen und Kunden an der Kasse eines Supermarkts in Huai'an, Provinz Jiangsu",
+        "caption": "Supermarkt in Huai'an, Provinz Jiangsu, 5. November 2026 (Foto: VCG, via Caixin)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-26-morgen/china-haushalte-einkommen-nachfrage-0.jpg"
+      }
+    },
+    {
+      "id": "japan-haushaltsentwurf-rekord",
+      "section": "asien",
+      "headline": "Japans Kabinett billigt einen Haushaltsentwurf von 151,66 Billionen Yen für 2027",
+      "abstract": "Das japanische Kabinett hat am Freitag einen Haushaltsentwurf für das Fiskaljahr 2027 über 151,66 Bio. Yen (937 Mrd. Dollar) gebilligt, 8,6 Bio. Yen mehr als die Summe der Ministeriumsforderungen. Warum es zählt: Mehrjährige Ausgabenrahmen können die Regierung auf künftige Ausgaben festlegen, und Nikkei sieht darin weniger Zurückhaltung unter der Fiskalpolitik von Premierministerin Sanae Takaichi.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Japanische Staatsanleihen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "JPY",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (@NikkeiAsia)",
+      "sources": [
+        {
+          "title": "Nikkei Asia: Japan greenlights draft budget with record spending hikes (26. Dez. 2026)",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
+        },
+        {
+          "title": "Nikkei Asia auf X: Haushaltsentwurf",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2136518797666177099"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "Japan greenlights draft budget with record spending hikes"
+        }
+      ],
+      "body": "Japans Kabinett hat am Freitag einen Haushaltsentwurf für das Fiskaljahr 2027 über 151,66 Bio. Yen gebilligt, umgerechnet 937 Mrd. Dollar. Das sind 8,6 Bio. Yen mehr als die Summe, die die Ministerien beantragt hatten. Nikkei Asia schreibt, mehrjährige Rahmen könnten die Regierung auf künftige Ausgaben festlegen, und die Erhöhungen deuteten auf weniger Prüfung unter der «proaktiven» Fiskalpolitik von Premierministerin Sanae Takaichi hin.\n\nWarum es zählt: Ein grösserer Haushalt stützt die Nachfrage, erhöht aber den Finanzierungsbedarf des Staates. Die Einschätzung zu Anleihen und Yen ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Premierministerin Sanae Takaichi erläutert den vom Kabinett gebilligten Haushaltsentwurf",
+        "caption": "Sanae Takaichi erläutert den Haushaltsentwurf vom 25. Dezember (Foto: Ken Suzuki, via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-26-morgen/japan-haushaltsentwurf-rekord-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-lach-huyen-containerterminals",
+      "section": "vietnam",
+      "headline": "Saigon Newport beginnt in Hai Phong zwei Containerterminals für 568 Millionen Dollar",
+      "abstract": "Saigon Newport hat den Bau der Liegeplätze 7 und 8 am Tiefwasserhafen Lach Huyen in Hai Phong begonnen. Das Projekt kostet 14,77 Bio. Dong (568 Mio. Dollar) und soll zwischen Ende 2028 und Anfang 2029 in Betrieb gehen, mit 1,9 Mio. TEU zusätzlicher Jahreskapazität. Warum es zählt: Der Ausbau stärkt die Umschlagkapazität in einem wichtigen Industriestandort im Norden Vietnams.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Vietnam (Infrastruktur und Exportlogistik)",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "The Investor",
+      "sources": [
+        {
+          "title": "The Investor: Saigon Newport starts $568 mln container port project in northern Vietnam (25. Dez. 2026)",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/saigon-newport-starts-568-mln-container-port-project-in-northern-vietnam-d20773.html"
+        }
+      ],
+      "tweets": [],
+      "body": "Die Saigon Newport Corporation, einer der führenden Hafenbetreiber Vietnams, hat mit dem Bau von zwei Containerterminals am Tiefwasserhafen Lach Huyen in Hai Phong begonnen. Das Projekt kostet 14,77 Bio. Dong, umgerechnet 568 Mio. Dollar.\n\nDer Spatenstich für die Liegeplätze 7 und 8 fand am Donnerstag in der Sonderzone Cat Hai statt. Der Betrieb soll zwischen Ende 2028 und Anfang 2029 beginnen und dem Hafenkomplex 1,9 Mio. TEU jährliche Umschlagkapazität hinzufügen. Es ist die nächste Investition von Saigon Newport in Lach Huyen, nach den Liegeplätzen 1 und 2 am Tan Cang Hai Phong International Container Terminal.\n\nDie beiden neuen Liegeplätze sollen zusammen 900 Meter lang und 50 Meter breit sein und Schiffe bis 200'000 DWT aufnehmen, etwa 18'000 TEU.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Containerhafen Lach Huyen in Hai Phong mit Kränen und Containerschiff",
+        "caption": "Liegeplätze 1 und 2 am Tiefwasserhafen Lach Huyen in Hai Phong (Foto: Saigon Newport, via The Investor)",
+        "ratio": "560/315",
+        "src": "assets/2026-12-26-morgen/vietnam-lach-huyen-containerterminals-0.jpg"
+      }
+    },
+    {
+      "id": "china-krypto-mining-lieferkette",
+      "section": "krypto",
+      "headline": "China will das Verbot des Krypto-Minings auf die ganze Lieferkette ausweiten",
+      "abstract": "Die Nationale Entwicklungs- und Reformkommission hat einen Entwurf vorgelegt, der die Definition von Krypto-Mining auf Herstellung und Lagerung von Mining-Geräten, Mining-Pools und Mining-Software ausdehnt. Stellungnahmen sind bis 21. Januar möglich. Warum es zählt: Auch Firmen, die selbst keine Coins erzeugen, könnten unter die Regeln fallen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Krypto-Mining-Ausrüstung in China",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "Caixin: China Moves to Expand Crypto Mining Crackdown to Entire Supply Chain (25. Dez. 2026)",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-25/china-moves-to-expand-crypto-mining-crackdown-to-entire-supply-chain-102519021.html"
+        },
+        {
+          "title": "Caixin auf X: Krypto-Mining-Definition",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2136401140770328621"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China’s top economic planner has proposed expanding the definition of cryptocurrency mining to cover activities across the supply chain, bringing in businesses even if they do not directly produce coins."
+        }
+      ],
+      "body": "Chinas oberste Wirtschaftsplanungsbehörde hat vorgeschlagen, die Definition von Kryptowährungs-Mining auf Tätigkeiten entlang der Lieferkette auszuweiten: von der Herstellung und Lagerung von Mining-Maschinen bis zum Betrieb von Mining-Pools und Mining-Software. Die Nationale Entwicklungs- und Reformkommission veröffentlichte den Entwurf am Dienstag und bittet bis 21. Januar um Stellungnahmen.\n\nDamit könnten auch Unternehmen erfasst werden, die selbst keine Coins erzeugen. Der Entwurf ist noch nicht in Kraft. Die Einschätzung für Hersteller von Mining-Ausrüstung ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "source": "article_cover",
+        "alt": "Illustration eines angeketteten Bitcoin-Zeichens vor Mining-Geräten, als KI-generiert gekennzeichnet",
+        "caption": "Illustration zum geplanten Mining-Verbot entlang der Lieferkette (Bild: Caixin, als KI-generiert gekennzeichnet)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-26-morgen/china-krypto-mining-lieferkette-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "21.–27. Dezember 2026",
+    "as_of": "2026-12-26T07:15:00+01:00",
+    "intro": "Verkürzte Weihnachtswoche: Die US-Daten vom Mittwoch sind ausgewertet – Kern-PCE im November 3,4 %, Q3-BIP bei 4,3 % bestätigt, Durable Goods -1,6 %, Neubauverkäufe -11,1 %. Am 1. Weihnachtstag sind die grossen Aktien- und Anleihenmärkte geschlossen; am Stephanstag und am Wochenende folgen keine regulären Börsentermine. Alle Zeiten in Zürcher Zeit (MEZ).",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "note": "Ruhiger Wochenauftakt ohne grosse Makro-Veröffentlichungen.",
+        "events": []
+      },
+      {
+        "date": "2026-12-22",
+        "note": "US-Verbrauchervertrauen sowie die beiden grössten Quartalsberichte der Weihnachtswoche (Paychex, KB Home).",
+        "events": [
+          {
+            "id": "paychex-q-zahlen",
+            "time": "15:30",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "Paychex (PAYX) Quartalszahlen",
+            "why": "Als Lohnabrechner für US-KMU gilt Paychex als früher Indikator für Beschäftigung und Lohnentwicklung im Mittelstand.",
+            "status": "erledigt",
+            "consensus": "Konsens EPS: 1,29 USD (Vorjahr bereinigt 1,26 USD).",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse vor US-Börsenstart, Analysten-Call 15:30 MEZ",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Bereinigtes EPS: 1,30 USD (GAAP 1,13 USD); Umsatz: 1,626 Mrd. USD (+4 % YoY).",
+              "vs": "Leicht über Konsens (EPS 1,30 vs. 1,29 USD); PEO-Ausblick für GJ 2027 angehoben.",
+              "taken_as": "Stabiler Mittelstands-Arbeitsmarkt bei robustem PEO-Geschäft, allerdings gedämpftes Wachstum im klassischen Payroll-Segment.",
+              "sources": [
+                {
+                  "title": "Paychex Reports Second Quarter Fiscal 2027 Results",
+                  "site": "Paychex IR",
+                  "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-consumer-confidence-dez",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Verbrauchervertrauen (Conference Board, Dezember)",
+            "why": "Zeigt, wie stark die US-Haushalte auf die abkühlende Konjunktur und anhaltende Preisniveaus reagieren.",
+            "status": "erledigt",
+            "consensus": "Konsens: 101,6 (Vormonat: 103,3).",
+            "sources": [
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "92,2 (Vormonat revidiert: 102,4; -10,2 Punkte). Lageindex 119,9 (-11,4), Erwartungsindex 73,8 (-9,2).",
+              "vs": "Deutlich unter Konsens (92,2 vs. 101,6); Erwartungsindex wieder unter der Rezessionsschwelle von 80.",
+              "taken_as": "Belastet US-Konjunkturfantasie; Conference Board verweist auf Aktienverluste, höhere Fed-Zinssignale und anhaltende Inflation.",
+              "sources": [
+                {
+                  "title": "US Consumer Confidence Retreated in December",
+                  "site": "The Conference Board / PR Newswire",
+                  "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "kb-home-q-zahlen",
+            "time": "23:00",
+            "category": "Earnings",
+            "region": "USA",
+            "title": "KB Home (KBH) Quartalszahlen",
+            "why": "Wichtiger Realitätscheck für den US-Häusermarkt nach dem starken Rückgang bei den Bestandshausverkäufen.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Earnings Calendar for the Week of December 21, 2026",
+                "site": "StockTitan",
+                "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+              }
+            ],
+            "time_note": "Ergebnisse nach US-Börsenschluss, Analysten-Call 23:00 MEZ",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Umsatz: 1,54 Mrd. USD (-9 % YoY); verwässertes EPS: 1,07 USD; 3.240 Auslieferungen (-10 % YoY).",
+              "vs": "Auslieferungsziel erreicht, aber spürbarer Nachfragerückgang und vorsichtige Q1-2027-Prognose («Tiefpunkt des Jahres»).",
+              "taken_as": "Bestätigt Gegenwind am US-Häusermarkt durch hohe Hypothekenzinsen und steigendes Bestandsangebot.",
+              "sources": [
+                {
+                  "title": "KB Home Q4 2026 Earnings Release (Exhibit 99.1)",
+                  "site": "SEC EDGAR",
+                  "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "Haupttag der Woche: PCE-Inflation, US-BIP Q3 (3. Schätzung), Durable Goods und Neubauverkäufe vor den Feiertagen.",
+        "events": [
+          {
+            "id": "us-bip-q3-final",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-BIP Q3 2026 (3. Schätzung) & Unternehmensgewinne",
+            "why": "Abschliessende offizielle Revision des Q3-Wachstums und der gesamtwirtschaftlichen Unternehmensgewinne — direkt im Blick nach der Eintrübung der Fed-Wachstumsprognosen.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Dritte Schätzung des BEA für Q3 2026 inklusive revidierter Unternehmensgewinne.",
+            "scenarios": [
+              {
+                "label": "Aufwärtsrevision",
+                "text": "Beruhigt Rezessionsängste kurzfristig; zyklische Aktien und USD profitieren."
+              },
+              {
+                "label": "Bestätigt",
+                "text": "Marktreaktion wird primär vom zeitgleichen PCE-Bericht dominiert."
+              },
+              {
+                "label": "Abwärtsrevision",
+                "text": "Verstärkt die «Growth-Scare»-Debatte; US-Staatsanleihen und Gold gesucht."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Gold",
+                "horizon": "kurzfristig",
+                "when": "bei Abwärtsrevision"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei robuster Bestätigung"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (GDP Third Estimate Q3 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Reales BIP Q3 2026: +4,3 % annualisiert, unverändert gegenüber der zweiten Schätzung (Q2: +2,2 %). Unternehmensgewinne: +200,9 Mrd. USD, um 5,2 Mrd. USD nach unten revidiert.",
+              "vs": "Bestätigt: Aufwärtsrevisionen bei Investitionen und Exporten wurden durch eine Abwärtsrevision des Konsums ausgeglichen.",
+              "sources": [
+                {
+                  "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-durable-goods-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Auftragseingänge langlebiger Güter (Durable Goods, November)",
+            "why": "Frühindikator für Investitionsbereitschaft der US-Industrie (Capex) zum Jahresende.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Neue Auftragseingänge langlebiger Güter: -1,6 % auf 340,6 Mrd. USD (Oktober revidiert: +0,1 %); ohne Transport -0,2 %, ohne Verteidigung -2,1 %.",
+              "vs": "Erster Rückgang nach fünf monatlichen Anstiegen in Folge, getrieben von Transportausrüstung (-4,3 %).",
+              "sources": [
+                {
+                  "title": "Advance Report on Durable Goods Manufacturers' Shipments, Inventories and Orders, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-pce-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-PCE-Inflation (Personal Income & Outlays, November 2026)",
+            "why": "Bevorzugtes Inflationsmass der Federal Reserve — entscheidend für den Zinspfad 2027 zwischen Inflationssorgen und Wachstumsabkühlung.",
+            "status": "erledigt",
+            "top": true,
+            "consensus": "Konsens Kern-PCE (MoM): +0,2 % (Vormonat: +0,3 %).",
+            "scenarios": [
+              {
+                "label": "Unter Konsens (≤ 0,1 %)",
+                "text": "Entlastung für US-Staatsanleihen, Wachstumsaktien, Gold und Krypto; USD schwächer."
+              },
+              {
+                "label": "Im Rahmen (0,2 %)",
+                "text": "Bestätigt allmähliche Disinflation; Fokus verschiebt sich stärker auf das BIP-Wachstum."
+              },
+              {
+                "label": "Über Konsens (≥ 0,3 %)",
+                "text": "Stagflationssorgen steigen; US-Renditen und USD ziehen an, Risikoanlagen unter Druck."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bullish",
+                "asset": "US-Staatsanleihen & Nasdaq",
+                "horizon": "kurzfristig",
+                "when": "bei Kern-PCE unter Konsens"
+              },
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500 & BTC",
+                "horizon": "kurzfristig",
+                "when": "bei heisserem Kern-PCE"
+              }
+            ],
+            "odds": [
+              {
+                "label": "US-Rezession bis Ende 2027 (Ja)",
+                "pct": 31,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+                "as_of": "2026-12-23T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "BEA Release Schedule (Personal Income and Outlays, Nov 2026)",
+                "site": "U.S. Bureau of Economic Analysis",
+                "url": "https://www.bea.gov/news/schedule"
+              },
+              {
+                "title": "US Economic Calendar This Week",
+                "site": "Helious",
+                "url": "https://helious.io/calendar"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Kern-PCE +0,2 % zum Vormonat (Timiraos: +0,25 %), +3,4 % zum Vorjahr; PCE gesamt +0,1 % zum Vormonat, +3,8 % zum Vorjahr.",
+              "vs": "Monatswert der Kernrate im Rahmen des Konsenses (+0,2 %); Jahresrate der Kern-PCE über den Erwartungen von 3,3 % und höchster Stand seit drei Jahren.",
+              "taken_as": "Charlie Bilello hält eine weitere Zinserhöhung um 25 Basispunkte im Januar für wahrscheinlich (Einschätzung).",
+              "sources": [
+                {
+                  "title": "Personal Income and Outlays, November 2026",
+                  "site": "U.S. Bureau of Economic Analysis",
+                  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+                },
+                {
+                  "title": "Core PCE November: 3.4% y/y",
+                  "site": "X (@NickTimiraos)",
+                  "url": "https://x.com/NickTimiraos/status/2135732062552560042"
+                }
+              ]
+            }
+          },
+          {
+            "id": "us-new-home-sales-nov",
+            "time": "16:00",
+            "category": "Daten",
+            "region": "USA",
+            "title": "US-Neubauverkäufe (New Residential Sales, November)",
+            "why": "Zeigt, ob Neubauten die Schwäche am US-Bestandsimmobilienmarkt auffangen können.",
+            "status": "erledigt",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "562'000 annualisiert (-11,1 % gegenüber Oktober mit 632'000; -25,8 % gegenüber November 2025). Angebot: 10,1 Monate; Medianpreis 411'800 USD.",
+              "vs": "Unter dem Konsens der Econoday-Umfrage (650'000); laut Bloomberg unter sämtlichen Analystenschätzungen.",
+              "sources": [
+                {
+                  "title": "Monthly New Residential Sales, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/construction/nrs/current/index.html"
+                },
+                {
+                  "title": "US: New Home Sales (Econoday-Konsens 650K)",
+                  "site": "CME Group / Econoday",
+                  "url": "https://www.cmegroup.com/education/events/econoday/667153"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "note": "Heiligabend: SIX und Xetra geschlossen; NYSE und Nasdaq mit verkürztem Handel bis 19:00 MEZ (13:00 ET).",
+        "events": [
+          {
+            "id": "boersen-heiligabend",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Börsenfeiertage Heiligabend (SIX/Xetra zu, NYSE/Nasdaq bis 19:00 MEZ)",
+            "why": "Stark ausgedünnte Liquidität erhöht die Gefahr ruckartiger Ausschläge an Devisen-, Rohstoff- und Kryptomärkten.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "time_note": "SIX & Xetra ganztägig geschlossen; NYSE & Nasdaq verkürzter Handel bis 19:00 MEZ (13:00 ET)",
+            "consensus": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "note": "1. Weihnachtstag: Weltweite Börsenfeiertage (NYSE, Nasdaq, SIX, Xetra, London geschlossen).",
+        "events": [
+          {
+            "id": "boersen-weihnachten",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Global",
+            "title": "Weihnachtsfeiertag — Aktien- und Anleihenmärkte weltweit geschlossen",
+            "why": "Regulärer Börsenhandel ruht in den USA und Europa; Krypto-Märkte handeln weiter bei dünner Feiertagsliquidität.",
+            "status": "bestätigt",
+            "sources": [
+              {
+                "title": "NYSE Holidays & Trading Hours",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "note": "Stephanstag / Wochenende: Keine regulären Börsentermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-27",
+        "note": "Sonntag: Wochenrückblick und Sonntags-Deep-Dive im Markt-Digest.",
+        "events": []
+      }
+    ]
+  },
+  "unlisted": false
+}
