@@ -1,0 +1,812 @@
+{
+  "schema": 1,
+  "id": "2026-12-27-morgen",
+  "date": "2026-12-27",
+  "slot": "morgen",
+  "published": "2026-12-27T07:25:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Sonntag, 27. Dezember 2026, 07:25 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "timiraos-inflation-produktmarkt",
+    "cover_headline": "EZB-Blog: Renten lassen sich komfortabel finanzieren, ohne die Staatsschuld hochzutreiben",
+    "teaser": "Der Sonntags-Deep-Dive des EZB-Blogs zeigt, dass europäische Rentner einen Lebensstandard nahe dem der Erwerbstätigen haben, die Finanzierung aber je nach Land sehr unterschiedlich auf Staat, Pensionskassen und Kapitalerträge verteilt ist. Dazu: Nick Timiraos zur Inflationsgefahr aus der Preissetzung der Firmen, die Erholung der LNG-Verschiffung durch die Strasse von Hormus und Bob Elliott zum erwarteten Höhepunkt der KI-Investitionen."
+  },
+  "cover_lines": [
+    {
+      "item": "timiraos-inflation-produktmarkt",
+      "text": "Timiraos: Die Inflationsgefahr 2027 kommt aus der Preissetzung"
+    },
+    {
+      "item": "hormus-lng-erholung",
+      "text": "LNG-Verschiffung aus dem Nahen Osten wieder bei 50 % des Vorkrisenniveaus"
+    },
+    {
+      "item": "bob-elliott-ki-capex-gipfel",
+      "text": "Bob Elliott: Der Höhepunkt der KI-Investitionen rückt näher"
+    },
+    {
+      "item": "china-industriegewinne-november",
+      "text": "China: Industriegewinne wachsen im November nur noch um 4,9 %"
+    },
+    {
+      "item": "schweiz-hypothek-2029",
+      "text": "Schweiz: 2029 fällt der Steuerabzug für Hypothekarzinsen weg"
+    }
+  ],
+  "deep_dive": {
+    "headline": "EZB-Blog: Komfortable Renten müssen die Staatsschuld nicht hochtreiben",
+    "original_title": "The three pillars of a good life in old age: making the numbers add up",
+    "teaser": "Alexander Popov und Anna Rogantini Picco zeigen, dass ein ähnlicher Lebensstandard im Alter über sehr unterschiedliche Mischungen aus staatlicher Rente, betrieblicher Vorsorge und Kapitalerträgen finanziert wird.",
+    "summary": "Der EZB-Blog vergleicht, wie europäische Länder den Lebensstandard im Alter finanzieren. In 20 von 27 europäischen Ländern liegt das verfügbare Einkommen der über 65-Jährigen bei mindestens 80 % des Bevölkerungsdurchschnitts. Wo die öffentlichen Rentenausgaben höher sind, ist tendenziell auch die Staatsschuld höher: rund 8 % des BIP an Rentenausgaben gehen mit einer Schuld von rund 60 % des BIP einher, gut 12 % mit rund 80 %. Für Langfristanleger zählt das, weil betriebliche Vorsorge und Kapitalerträge den Druck auf die Staatsfinanzen mindern können, ohne den Lebensstandard im Alter zu senken.",
+    "author": "Alexander Popov und Anna Rogantini Picco",
+    "source_name": "EZB-Blog",
+    "source_type": "article",
+    "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261221~46e6fdb79b.en.html",
+    "source_date": "2026-12-21",
+    "length": {
+      "kind": "read",
+      "minutes": 8,
+      "detail": "rund 2 000 Wörter mit vier Grafiken"
+    },
+    "key_numbers": [
+      {
+        "value": "20 von 27",
+        "label": "Länder: Einkommen über 65 bei mindestens 80 % des Durchschnitts"
+      },
+      {
+        "value": "+2,3 Pp.",
+        "label": "mehr Rentenausgaben, wenn Alterseinkommen von 70 % auf 90 % steigt"
+      },
+      {
+        "value": "rund 12 %",
+        "label": "des Lohns für betriebliche Altersvorsorge in Dänemark"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bullish",
+        "asset": "Betriebliche und private Altersvorsorge",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "Staatsanleihen von Ländern mit hohen umlagefinanzierten Renten",
+        "horizon": "langfristig"
+      }
+    ],
+    "note": "Die Autoren arbeiten in der Forschung der EZB; die Ansichten sind ihre eigenen und nicht zwingend die der EZB. Die Einschätzung der Anlagewirkung ist Einordnung des Digest.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "21 December 2026"
+        },
+        {
+          "t": "p",
+          "text": "By Alexander Popov and Anna Rogantini Picco"
+        },
+        {
+          "t": "p",
+          "text": "European pensioners enjoy living standards that are not too different from those of people who are still working. However, the way retirement is financed varies considerably across countries. Here we explore the different pension models and their implications for public finances."
+        },
+        {
+          "t": "p",
+          "text": "In Patrick Süskind’s celebrated novel “Perfume: The Story of a Murderer ” , Madame Gaillard, the owner of a private boarding home for orphaned children, spends her entire working life saving for a dignified death. Sadly, the hyperinflation following the French Revolution wipes out her savings and, in the end, she dies in a public hospital bed shared with five strangers."
+        },
+        {
+          "t": "p",
+          "text": "Fast forward around 225 years to the 2019 French comedy Joyeuse retraite! , in which the newly retired Philippe and Marilou dream of moving to sunny Portugal. Ultimately, their plans are thwarted not because they cannot afford to move, but because their working-age children expect them to help with childcare."
+        },
+        {
+          "t": "p",
+          "text": "The contrast between these two fictional portrayals of life in retirement captures one of the most remarkable socio-economic transformations in European history. For large sections of the population, old age is no longer synonymous with poverty but has instead become a stage of life that rivals working life in terms of financial comfort."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "La dolce vita… after 65"
+        },
+        {
+          "t": "p",
+          "text": "To compare living standards across different age groups, the Organisation for Economic Co-operation and Development (OECD) uses the concept of “equivalised disposable income”. What does this mean in practice?"
+        },
+        {
+          "t": "p",
+          "text": "Under the OECD equivalence scale used by Eurostat, the first adult in a household is assigned a weight of 1. Each additional household member aged 14 or over is assigned a weight of 0.5 and each child under 14 a weight of 0.3. For example, a couple with two children under 14 and a combined disposable income of €63,000 would have an equivalised income of €30,000 (€63,000 divided by 2.1, where 2.1=1+0.5+0.3+0.3). This implies that they have the same standard of living as a single person with a disposable income of €30,000."
+        },
+        {
+          "t": "p",
+          "text": "Chart 1 shows the ratio of the equivalised disposable income of people aged 66 and over to that of the whole population in European OECD member countries and selected peer countries."
+        },
+        {
+          "t": "p",
+          "text": "The chart paints a fairly rosy picture of retirement: in 20 of the 27 European countries, the equivalised disposable income of people older than 65 is at least 80% of the population average. In ten of them, it is more than 90%. Only in three countries does it stand at 70% or less."
+        },
+        {
+          "t": "p",
+          "text": "Relative income of older people"
+        },
+        {
+          "t": "p",
+          "text": "(percentages)"
+        },
+        {
+          "t": "img",
+          "alt": "Sources: OECD, Pensions at a Glance 2025, Table 7.1. Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022).",
+          "caption": "Sources: OECD, Pensions at a Glance 2025, Table 7.1. Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022).",
+          "source": "article_cover",
+          "ratio": "865/731",
+          "src": "assets/2026-12-27-morgen/dd-orig-1.png"
+        },
+        {
+          "t": "p",
+          "text": "Sources: OECD, Pensions at a Glance 2025, Table 7.1."
+        },
+        {
+          "t": "p",
+          "text": "Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022)."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Who dines and who pays?"
+        },
+        {
+          "t": "p",
+          "text": "Public contributions to retirement systems are substantial. As Chart 2 shows, countries where retirees enjoy higher equivalised disposable incomes relative to the population average also tend to have higher public pension expenditure as a share of GDP. The association is fairly strong. An increase in the equivalised disposable income of people aged 66 and over from 70% to 90% of the population average is associated with a 2.3 percentage point increase in public pension expenditure as a share of GDP."
+        },
+        {
+          "t": "p",
+          "text": "Relative older-age income and public pension expenditure"
+        },
+        {
+          "t": "img",
+          "alt": "Sources: OECD, Pensions at a Glance 2025, Tables 7.1 and 8.2; authors’ calculations. Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022 for income and 2021 for expenditure).",
+          "caption": "Sources: OECD, Pensions at a Glance 2025, Tables 7.1 and 8.2; authors’ calculations. Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022 for income and 2021 for expenditure).",
+          "source": "article_cover",
+          "ratio": "865/445",
+          "src": "assets/2026-12-27-morgen/dd-orig-2.png"
+        },
+        {
+          "t": "p",
+          "text": "Sources: OECD, Pensions at a Glance 2025, Tables 7.1 and 8.2; authors’ calculations."
+        },
+        {
+          "t": "p",
+          "text": "Notes: The sample comprises European OECD member countries, the United States and Japan. Relative income is calculated as the mean equivalised disposable income of people aged 66 and over divided by that of the total population expressed as a percentage. Reference years vary by country (mostly 2022 for income and 2021 for expenditure)."
+        },
+        {
+          "t": "p",
+          "text": "Chart 3 suggests that higher public pension expenditure is likely reflected in higher public debt levels. Countries where public pension expenditure is around 8% of GDP have public debt levels of around 60% of GDP, in line with the Maastricht reference value."
+        },
+        {
+          "t": "p",
+          "text": "By contrast, countries where public pension expenditure is just above 12% of GDP have public debt levels of around 80% of GDP. Of course, such countries may also have more generous social systems overall and higher levels of public investment. Substantial public pension expenditures may therefore be just one of many factors contributing to their persistently high levels of public debt. Still, the chart suggests that countries with more financially comfortable retirees also tend to have higher levels of public debt, although this relationship cannot be attributed to pension expenditure alone."
+        },
+        {
+          "t": "p",
+          "text": "Public pension expenditure and government gross debt"
+        },
+        {
+          "t": "img",
+          "alt": "Sources: OECD, Pensions at a Glance 2025, Table 8.2; IMF, Fiscal Monitor, October 2025, Tables A7 and A15; authors’ calculations. Notes: The sample comprises European OECD member countries, the United States and Japan. Pension expenditure reference years vary by country (mostly 2021); debt refers to 2024.",
+          "caption": "Sources: OECD, Pensions at a Glance 2025, Table 8.2; IMF, Fiscal Monitor, October 2025, Tables A7 and A15; authors’ calculations. Notes: The sample comprises European OECD member countries, the United States and Japan. Pension expenditure reference years vary by country (mostly 2021); debt refers to 2024.",
+          "source": "article_cover",
+          "ratio": "865/445",
+          "src": "assets/2026-12-27-morgen/dd-orig-3.png"
+        },
+        {
+          "t": "p",
+          "text": "Sources: OECD, Pensions at a Glance 2025, Table 8.2; IMF, Fiscal Monitor, October 2025, Tables A7 and A15; authors’ calculations."
+        },
+        {
+          "t": "p",
+          "text": "Notes: The sample comprises European OECD member countries, the United States and Japan. Pension expenditure reference years vary by country (mostly 2021); debt refers to 2024."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Different pension models, similar disposable income"
+        },
+        {
+          "t": "p",
+          "text": "Politicians and economists have long struggled with the question of how much governments should borrow to benefit those alive today. Thomas Jefferson famously cautioned James Madison that “[…] no generation can contract debts greater than may be paid during the course of its own existence.” [ 1 ] Kotlikoff, Phillips and Evans memorably described taking from the young to give to the old as “fiscal child abuse.” [ 2 ] The “golden rule” of public finances states that government investment, which also benefits future generations, can be financed through borrowing. By contrast, government consumption and social transfers, which primarily benefit current generations, should be financed exclusively from current revenues. At the same time, we Europeans pride ourselves on ensuring that our grandparents live decent lives free from financial worries. Is borrowing from the unborn inevitable if we are to achieve that objective?"
+        },
+        {
+          "t": "p",
+          "text": "It is not. To understand why, we first need to consider the three pillars through which pensions are financed: public transfers, occupational transfers and capital income. The first pillar is based on a pay-as-you-go system: people currently in employment make contributions to the government, which uses them to finance the pensions of today’s retirees. The second pillar consists of pension payments from employment-related retirement schemes, typically financed through contributions by employers and employees during their working lives. The third pillar consists of income from retirees’ own savings accumulated over time, for example through rental income or investments in stocks and mutual funds, including through private pension funds."
+        },
+        {
+          "t": "p",
+          "text": "Similar levels of equivalised disposable income among people aged 66 and over can therefore be supported through very different combinations of these three pillars. Chart 4 shows the data for a subset of the countries in Chart 1 for which a harmonised comparison across the three pillars is possible. In some of these countries, such as Germany and Japan, public transfers account for more than 80% of non-work retirement income. In others, including the Netherlands, Switzerland and the UK, occupational transfers play an outsized role (accounting for more than 30% of non-work retirement income). In yet others, like Denmark, Sweden and the United States, 20% or more of non-work retirement income comes from capital income. As the right-hand panel shows, these similar levels of retirees’ disposable income are associated with very different levels of public debt. These range from around 30% of GDP in Denmark and Sweden to above 100% of GDP in Japan, the United Kingdom and the United States."
+        },
+        {
+          "t": "p",
+          "text": "Retirement income financing, relative incomes and public debt"
+        },
+        {
+          "t": "p",
+          "text": "Nine OECD countries with separately reported occupational pension transfers"
+        },
+        {
+          "t": "img",
+          "alt": "Sources: OECD, Pensions at a Glance 2025 (income); IMF, Fiscal Monitor, October 2025, Tables A7 and A15 (2024 debt). Notes: Non-work income shares exclude work and sum to 100%. Capital income includes investment income and personal pensions.",
+          "caption": "Sources: OECD, Pensions at a Glance 2025 (income); IMF, Fiscal Monitor, October 2025, Tables A7 and A15 (2024 debt). Notes: Non-work income shares exclude work and sum to 100%. Capital income includes investment income and personal pensions.",
+          "source": "article_cover",
+          "ratio": "1013/391",
+          "src": "assets/2026-12-27-morgen/dd-orig-4.png"
+        },
+        {
+          "t": "p",
+          "text": "Sources: OECD, Pensions at a Glance 2025 (income); IMF, Fiscal Monitor, October 2025, Tables A7 and A15 (2024 debt)."
+        },
+        {
+          "t": "p",
+          "text": "Notes: Non-work income shares exclude work and sum to 100%. Capital income includes investment income and personal pensions."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "The second and third pillars to the rescue"
+        },
+        {
+          "t": "p",
+          "text": "The wave of youth protests sweeping across Europe in the autumn of 2026 has brought the issue of intergenerational fairness into sharp focus. Behind the immediate grievances over unaffordable housing, deteriorating public services and uncertain employment prospects, there seems to be a growing perception that younger Europeans are struggling to achieve the economic security enjoyed by older generations. Or, in the words of a French protester recently interviewed by “The New York Times”, “A huge portion of the money is going toward retirees, while many other things are being neglected”. [ 3 ] Can Europe preserve its remarkable achievement of ensuring comfortable lives in retirement without compromising the economic prospects of its children and grandchildren? With longer lifespans and declining fertility, is it even possible to maintain generous pensions without resorting to painful measures such as raising the retirement age, reducing pension benefits or both? [ 4 ]"
+        },
+        {
+          "t": "p",
+          "text": "There are good reasons to think so. The problems facing young Europeans are manifold and complex, and not all of them have clear solutions. But as far as pension systems are concerned, the international experience suggests that a comfortable retirement need not come with high public debt or the diversion of resources from other uses. A funded occupational pillar, together with higher capital income supported by a genuine capital markets union, could greatly ease the pressure on public finances from maintaining substantial retirement incomes. [ 5 ]"
+        },
+        {
+          "t": "p",
+          "text": "Several countries show how this can be done. In Denmark, the government, employers and trade unions agreed in 1987 that every worker should save for retirement through their job. By 1993 wage agreements had extended workplace pension savings to almost the entire workforce. The amount set aside has since grown from under 1% to around 12% of wages, and Danish pension savings now amount to roughly twice the size of the country’s GDP. Taxes on the returns from these savings alone bring the government around 1.35% of GDP a year."
+        },
+        {
+          "t": "p",
+          "text": "In Sweden, a 1994 reform linked each worker’s pension to their contributions over their working life. It also allocated a small share of contributions to personal investment accounts and introduced an automatic mechanism to reduce pension increases when the system comes under financial strain. This ensures that today’s workers are not required to contribute more."
+        },
+        {
+          "t": "p",
+          "text": "In the Netherlands, workplace pension funds jointly managed by employers and unions hold savings worth around one and a half times the country’s GDP. By 2028 these funds will no longer guarantee a fixed pension. Instead, pension payments will depend on how much each worker has saved and the returns on those savings."
+        },
+        {
+          "t": "p",
+          "text": "All three countries provide retirees with good incomes and have low levels of pensioner poverty, while keeping public pension expenditure low. [ 6 ] Their systems took decades to build, under more favourable demographic conditions than those Europe faces today. But change can also happen quickly. When the United Kingdom introduced automatic enrolment in workplace pension schemes in 2012, allowing workers to opt out, the proportion of workers saving for retirement rose from just over half to almost 90% within a decade."
+        },
+        {
+          "t": "p",
+          "text": "Even with timely and sensible pension reform, it is too late for Madame Gaillard. Philippe and Marilou, on the other hand, could still enjoy their retirement in sunny Portugal once their children no longer need them."
+        },
+        {
+          "t": "p",
+          "text": "The views expressed in each blog entry are those of the author(s) and do not necessarily represent the views of the European Central Bank and the Eurosystem."
+        },
+        {
+          "t": "p",
+          "text": "Check out The ECB Blog and subscribe for future posts."
+        },
+        {
+          "t": "p",
+          "text": "For topics relating to banking supervision, why not have a look at The Supervision Blog ?"
+        }
+      ]
+    },
+    "image": {
+      "source": "article_cover",
+      "alt": "Balkendiagramm: relatives Einkommen der über 65-Jährigen in europäischen OECD-Ländern, den USA und Japan",
+      "caption": "Relatives Einkommen der über 65-Jährigen in Prozent des Bevölkerungsdurchschnitts (EZB-Blog, Quellen: OECD)",
+      "ratio": "865/731",
+      "src": "assets/2026-12-27-morgen/dd-0.png"
+    }
+  },
+  "items": [
+    {
+      "id": "timiraos-inflation-produktmarkt",
+      "section": "makro",
+      "headline": "Timiraos: Die Inflationsgefahr für die Fed 2027 kommt aus der Preissetzung, nicht vom Arbeitsmarkt",
+      "abstract": "Nick Timiraos schreibt, die übliche Sorge vor Lohn-Preis-Spiralen passe diesmal nicht. Nach vier Schocks in sechs Jahren hätten Firmen die Angst verloren, mit Preiserhöhungen Kunden zu verlieren. Warum es zählt: Bleibt dieses Verhalten, sieht er die Inflation eher bei 3 % als bei 2 %, und die Fed müsste zwischen Hinnehmen und Drosselung der Nachfrage wählen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NickTimiraos",
+      "byline": "Nick Timiraos (@NickTimiraos), mit Konrad Putzier",
+      "sources": [
+        {
+          "title": "Nick Timiraos auf X: Inflationsrisiko 2027 aus dem Produktmarkt",
+          "site": "X",
+          "url": "https://x.com/NickTimiraos/status/2136825735897612674"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NickTimiraos",
+          "text": "The inflation risk the Fed faces in 2027 isn't coming from the labor market. It's coming from the product market. The usual worry is wages: workers are scarce, raises get bigger, companies pass them on. That's not where the pressure is this time. What's changed is how companies set prices. For a generation, they were too afraid of losing customers to raise them. After four shocks in six years, that fear has faded. Customers grumble, rivals follow, sales hold up. If that sticks, inflation settles nearer 3% than 2%, and the Fed has to choose between living with it and squeezing demand until raising prices stops paying off. With @KonradPutzier"
+        }
+      ],
+      "body": "Nick Timiraos, Fed-Korrespondent des Wall Street Journal, argumentiert, das Inflationsrisiko für die Fed im Jahr 2027 komme nicht vom Arbeitsmarkt, sondern vom Produktmarkt. Die übliche Sorge sei, dass knappe Arbeitskräfte höhere Löhne durchsetzen und Firmen diese weitergeben. Das sei diesmal nicht der Ort des Drucks.\n\nVerändert habe sich, wie Firmen Preise setzen. Eine Generation lang hätten sie aus Angst vor Kundenverlusten Preiserhöhungen vermieden. Nach vier Schocks in sechs Jahren sei diese Angst geschwunden: Kunden murrten, Konkurrenten zögen nach, der Absatz halte.\n\nWenn das so bleibe, pendle sich die Inflation eher bei 3 % als bei 2 % ein. Die Fed müsse dann wählen, ob sie damit lebt oder die Nachfrage so weit drosselt, bis sich Preiserhöhungen nicht mehr lohnen.\n\nWarum es zählt: Eine Inflation, die über dem 2-%-Ziel verharrt, begrenzt den Spielraum für Zinssenkungen. Die Einschätzung zu Anleihen und Aktien ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image_missing_reason": "reiner Textpost, geprüft: keine Medien, kein externer Link mit Bild"
+    },
+    {
+      "id": "hormus-lng-erholung",
+      "section": "geopolitik",
+      "headline": "LNG-Verschiffung aus dem Nahen Osten erholt sich auf 50 % des Vorkrisenniveaus",
+      "abstract": "Nikkei Asia berichtet, die globale Energieversorgung erhole sich vom Engpass der Nahostkrise: Der Transport von Rohöl und Flüssigerdgas durch die Strasse von Hormus laufe allmählich wieder an, und die LNG-Verschiffung aus dem Nahen Osten liege wieder bei 50 % des Vorkrisenniveaus. Warum es zählt: Eine messbare Erholung der Flüsse durch Hormus verändert die Versorgungslage, auch wenn das Vorkrisenniveau noch nicht erreicht ist.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Öl",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "LNG-Importeure in Asien",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (@NikkeiAsia)",
+      "sources": [
+        {
+          "title": "Nikkei Asia: Middle East LNG shipping recovers to 50% of precrisis level (27. Dez. 2026)",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
+        },
+        {
+          "title": "Nikkei Asia auf X",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2136939053857530270"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "Middle East LNG shipping recovers to 50% of precrisis level"
+        }
+      ],
+      "body": "Laut Nikkei Asia erholen sich die globale Energieversorgung vom Engpass, den die Nahostkrise ausgelöst hat. Der Transport von Rohöl und Flüssigerdgas durch die Strasse von Hormus laufe allmählich wieder an. Die Überschrift beziffert die Erholung der LNG-Verschiffung aus dem Nahen Osten auf 50 % des Vorkrisenniveaus. Als Unterzeile nennt der Artikel, dass ein Produktionsstandort in Katar die Lieferungen hochfährt, während Tanker die Strasse von Hormus passieren.\n\nDer Artikel liegt hinter einer Bezahlschranke. Weitergehende Zahlen zu Mengen, Vergleichszeiträumen oder einzelnen Reedereien sind im frei lesbaren Teil nicht enthalten und werden hier nicht ergänzt.\n\nWarum es zählt: Mitte Dezember lag der Schiffsverkehr durch die Strasse laut früheren Berichten weit unter dem Vorkriegsniveau. Eine Erholung auf die Hälfte des Vorkrisenniveaus ist eine messbare Veränderung der Flüsse, bleibt aber eine Teilerholung. Die Einschätzung zu Öl und asiatischen LNG-Importeuren ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "alt": "LNG-Verschiffung aus dem Nahen Osten erholt sich auf 50 % des Vorkrisenniveaus",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-27-morgen/hormus-lng-erholung-0.jpg"
+      }
+    },
+    {
+      "id": "bob-elliott-ki-capex-gipfel",
+      "section": "tech",
+      "headline": "Bob Elliott: Der Höhepunkt der KI-Investitionen kommt bald, und das Gewinnwachstum hängt daran",
+      "abstract": "Bob Elliott schreibt, der Höhepunkt der KI-Investitionen sei bald erreicht. Das Problem: Die Investitionen müssten weiter wachsen, damit die Gewinne weiter wachsen. Warum es zählt: Ohne dieses Wachstum hält er die zweistelligen Gewinnzuwächse, die viele für die nächsten Jahre erwarten, für kaum erreichbar.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "BobEUnlimited",
+      "byline": "Bob Elliott (@BobEUnlimited)",
+      "sources": [
+        {
+          "title": "Bob Elliott auf X: Peak AI capex",
+          "site": "X",
+          "url": "https://x.com/BobEUnlimited/status/2136873522840449400"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@BobEUnlimited",
+          "text": "Peak AI capex will be here soon. Trouble is that capex needs to keep growing in order for earnings to keep growing. Without it, its going to be damn near impossible to meet the high double digit earnings growth most are expecting over the next few years."
+        }
+      ],
+      "body": "Bob Elliott erwartet, dass der Höhepunkt der KI-Investitionen bald kommt. Entscheidend sei nicht nur der Zeitpunkt, sondern die Abhängigkeit der Gewinne vom weiteren Wachstum dieser Ausgaben. Ohne weiter steigende Investitionen sei es kaum möglich, das hohe zweistellige Gewinnwachstum zu erreichen, das die meisten für die nächsten Jahre erwarten.\n\nDie beigefügte Grafik zeigt eine Umfrage von Barclays Research unter 288 Befragten: 3 % sehen den Höhepunkt der KI-Investitionen 2026, 33 % im Jahr 2027, 37 % im Jahr 2028, 12 % im Jahr 2029 und 13 % im Jahr 2030 oder später. 2 % haben keine klare Meinung. Die Mehrheit der Befragten sieht den Höhepunkt damit 2028 oder früher.\n\nWarum es zählt: Wenn die Gewinne der KI-Profiteure vom weiteren Anstieg der Investitionen abhängen, wird ein Abflachen dieser Ausgaben zum Risiko für die Bewertung. Die Einschätzung zu Nasdaq und Nvidia ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Balkendiagramm: In welchem Jahr Anleger den Höhepunkt der KI-Investitionen erwarten",
+        "caption": "Umfrage von Barclays Research unter 288 Befragten zum erwarteten Höhepunkt der KI-Investitionen (via @BobEUnlimited)",
+        "ratio": "493/266",
+        "src": "assets/2026-12-27-morgen/bob-elliott-ki-capex-gipfel-0.jpg"
+      }
+    },
+    {
+      "id": "vw-aufspaltung-china-usa",
+      "section": "europa",
+      "headline": "NZZ: Die Autowelt teilt sich in eine westliche und eine chinesische Hemisphäre, VW hat darauf reagiert",
+      "abstract": "Die NZZ beschreibt, wie US-Regeln gegen vernetzte Fahrzeuge mit chinesischem Einfluss und der Wettbewerb in China Europas grössten Autobauer unter Druck setzen. Ein Verkauf an chinesische Konzerne oder eine Aufspaltung stehen laut NZZ derzeit nicht zur Diskussion. Warum es zählt: Volkswagen bedient beide Märkte über getrennte Partnerschaften, während Eigentümerstruktur und US-Regeln den Spielraum begrenzen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Volkswagen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "nzzwirtschaft",
+      "byline": "NZZ Wirtschaft (@nzzwirtschaft), Michael Rasch",
+      "sources": [
+        {
+          "title": "NZZ: Wird Volkswagen nach China verkauft oder irgendwann in Einzelteile zerschlagen? (27. Dez. 2026)",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/wirtschaft/wird-volkswagen-nach-china-verkauft-ld.10091829"
+        },
+        {
+          "title": "NZZ Wirtschaft auf X",
+          "site": "X",
+          "url": "https://x.com/nzzwirtschaft/status/2137057403002593577"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@nzzwirtschaft",
+          "text": "Die Autowelt spaltet sich zunehmend in eine westliche und eine chinesische Hemisphäre. Der Volkswagen-Konzern hat darauf bereits reagiert. Droht Europas grösstem Autobauer eine Aufspaltung?"
+        }
+      ],
+      "body": "Die NZZ am Sonntag greift eine Aussage von Moritz Schularick, Präsident des Kiel Instituts für Weltwirtschaft, auf: Einen Konzern in Wolfsburg an die Chinesen zu verkaufen, solange man noch etwas dafür bekomme, sei keine schlechte Idee. Gemeint war Volkswagen mit mehr als 600 000 Mitarbeitern und etwa 100 Werken. Die Familien Porsche und Piëch halten über die Porsche Automobil Holding 53,3 % der Stimmrechte, das Land Niedersachsen 20 %, die Qatar Holding 17 %.\n\nDie NZZ hält den Vorschlag für wenig durchdacht, weil ein Verkauf an einen chinesischen Konkurrenten den US-Markt treffen könnte. Dort stehe der Gesetzgeber kurz davor, Verkauf, Import und Bau von Autos chinesischer Herstellung für fünfzehn Jahre zu verbieten. Die Connected Vehicle Security Act dürfte Anfang 2027 in Kraft treten; Ende der Vorwoche habe nur noch die Unterschrift von Präsident Trump gefehlt. Bei Mercedes wurde die Schwelle für chinesischen Besitz nach Lobbying von 15 % auf 20 % angehoben. Chinesische Anteilseigner halten knapp 20 % an Mercedes. Polestar, eine Tochter von Geely, darf ab dem Modelljahr 2027 in den USA keine neuen Fahrzeuge mehr verkaufen.\n\nVolkswagen hat auf die Teilung der Märkte reagiert: In den USA besteht seit 2024 ein Joint Venture mit Rivian für eine gemeinsame Elektronik- und Software-Architektur, in China eine Kooperation mit Xpeng. Ein Verkauf nach China oder eine Aufspaltung stehen laut NZZ derzeit nicht zur Diskussion und wären nur mit Zustimmung der Besitzerfamilien möglich.\n\nWarum es zählt: Die Spaltung der Absatzmärkte zwingt europäische Hersteller zu doppelten Strategien und macht Eigentumsverhältnisse zum politischen Risiko. Die Einschätzung zu Volkswagen ist eine Einordnung des Digest. «Neutral» beim SMI, weil der Artikel keinen Bezug zum Schweizer Aktienmarkt herstellt.",
+      "extra_images": [],
+      "image": {
+        "alt": "NZZ: Die Autowelt teilt sich in eine westliche und eine chinesische Hemisphäre, VW hat darauf reagiert",
+        "caption": "Bild von www.nzz.ch",
+        "source": "link_card",
+        "ratio": "1200/675",
+        "src": "assets/2026-12-27-morgen/vw-aufspaltung-china-usa-0.jpg"
+      }
+    },
+    {
+      "id": "deutschland-realzinsen-16-jahre",
+      "section": "europa",
+      "headline": "Deutsche 10-jährige Realzinsen liegen mit 1,34 % nahe einem 16-Jahres-Hoch",
+      "abstract": "Holger Zschäpitz zeigt, dass die deutschen 10-jährigen Realzinsen bei 1,34 % liegen, nahe dem höchsten Stand seit 16 Jahren und fast 4 Prozentpunkte über dem Tief von −2,6 % im März 2022. Warum es zählt: Die Schwankungen der nominalen Bundrendite von derzeit 3,26 % kamen dieses Jahr vor allem von den langfristigen Inflationserwartungen bei 1,90 %, während die Realzinsen zuletzt relativ stabil blieben.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Deutsche Staatsanleihen",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Europäische Aktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "Holger Zschäpitz (@Schuldensuehner)",
+      "sources": [
+        {
+          "title": "Holger Zschäpitz auf X: German 10y real rates",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2136780070811250794"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, where 10y real yields are hovering near a 16y high at 1.34%, up almost 4ppts from their March 2022 low of -2.6%. This year’s swings in nominal 10y Bund yields (now 3.26%) have largely been driven by changes in long-term inflation expectations (now 1.90%), while real yields have remained relatively stable of late."
+        }
+      ],
+      "body": "Holger Zschäpitz schreibt, die deutschen 10-jährigen Realzinsen lägen bei 1,34 %, nahe einem Hoch seit 16 Jahren. Gegenüber dem Tief von −2,6 % im März 2022 sind das fast 4 Prozentpunkte. Die nominale 10-jährige Bundrendite liegt bei 3,26 %, die langfristigen Inflationserwartungen bei 1,90 %.\n\nDie Schwankungen der nominalen Rendite in diesem Jahr seien vor allem von Veränderungen der langfristigen Inflationserwartungen getrieben worden, während die Realzinsen zuletzt relativ stabil geblieben seien. Die Grafik zeigt den Bloomberg-Stand vom 24. Dezember 2026 bei 1,3408, ein Hoch der Reihe am 29. September 2026 bei 1,4145 und ein Tief am 7. März 2022 bei −2,5842.\n\nWarum es zählt: Hohe Realzinsen verteuern die Finanzierung für Staaten und Unternehmen, auch wenn die nominalen Renditen zuletzt vor allem über die Inflationserwartungen schwankten. Die Einschätzung zu Anleihen und europäischen Aktien ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart der deutschen 10-jährigen Realzinsen von 2011 bis 2026",
+        "caption": "Deutsche 10-jährige Realzinsen, Stand 24. Dezember 2026: 1,3408 % (Chart via @Schuldensuehner, Quelle: Bloomberg)",
+        "ratio": "1200/689",
+        "src": "assets/2026-12-27-morgen/deutschland-realzinsen-16-jahre-0.png"
+      }
+    },
+    {
+      "id": "pettis-investition-rendite",
+      "section": "asien",
+      "headline": "Pettis: Investitionen sind Kosten in Erwartung künftiger Erträge, nicht automatisch Wachstum",
+      "abstract": "Michael Pettis greift einen FT-Bericht auf, wonach Japans öffentlicher Kapitalstock, vor allem Infrastruktur, 118 % des BIP beträgt, den höchsten Wert der Welt. Viele Projekte der 1980er-Jahre galten schon damals als wenig nützlich. Warum es zählt: Pettis überträgt die Frage auf China, wo hohe Investitionen in Immobilien, Infrastruktur und Industrie die Schulden erhöht haben können, ohne die Wirtschaft entsprechend reicher zu machen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Nikkei 225",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Michael Pettis (@michaelxpettis), via Financial Times",
+      "sources": [
+        {
+          "title": "Michael Pettis auf X: Japans Infrastruktur und der Wert von Investitionen",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2137063604742459416"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "FT: \"Japan’s public capital stock, of which infrastructure is the biggest part, is valued at 118 per cent of national GDP, the highest level in the world. But many projects undertaken during the 1980s bubble era and its aftermath were seen even at the time as wasteful white elephants or “roads to nowhere” with little economic benefit.\""
+        }
+      ],
+      "body": "Michael Pettis zitiert die Financial Times: Japans öffentlicher Kapitalstock, dessen grösster Teil Infrastruktur ist, wird auf 118 % des BIP geschätzt, der höchste Wert der Welt. Viele Projekte aus der Blasenzeit der 1980er-Jahre und danach galten schon damals als wenig wirtschaftlich. Der Artikel erwähnt zudem den schleichenden Zerfall einer Infrastrukturgeneration aus den 1970er- und 1980er-Jahren.\n\nPettis betont, Investitionen seien Kosten in der Erwartung künftiger Erträge, nicht selbst eine Quelle von Wachstum. Infrastruktur könne die Produktivität heben, entscheidend sei aber, ob der Nutzen die Investition und die Unterhaltskosten übersteigt. Japan habe in den 1970er- und 1980er-Jahren spektakuläre Infrastruktur gebaut, doch viele Projekte hätten Erträge weit unter ihren Kosten gebracht, die Schulden erhöht und einen Bestand hinterlassen, der weiter unterhalten werden muss.\n\nEr überträgt das auf China: Die übermässigen Investitionen in Immobilien gelten inzwischen weithin als sehr kostspielig, und zunehmend auch Teile der Infrastruktur- und Industrieinvestitionen. Wenn Wachstum so stark von hohen Investitionen abhängt, werde eine Umkehr ausserordentlich schwierig.\n\nWarum es zählt: Für Langfristanleger unterscheidet die Rechnung zwischen Ausgaben, die das BIP kurzfristig heben, und Anlagen, die den Wohlstand dauerhaft erhöhen. Die Einschätzung zu chinesischen und japanischen Aktien ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image_missing_reason": "reiner Textpost mit Link auf X, geprüft: keine eigenen Medien"
+    },
+    {
+      "id": "china-industriegewinne-november",
+      "section": "asien",
+      "headline": "Chinas Industriegewinne wachsen im November nur noch um 4,9 %, der schwächste Anstieg seit August",
+      "abstract": "Die Gewinne der Industriefirmen stiegen im November um 4,9 % gegenüber dem Vorjahr, nach 20,1 % im Oktober. In den ersten elf Monaten legten sie um 14,8 % auf 7,45 Bio. Yuan zu. Warum es zählt: Der KI-Boom hebt die Elektronik, während Gewinne in Möbeln und Autos deutlich sinken und die Erholung ungleich bleibt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Chinesische Elektronikhersteller",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (@NikkeiAsia), Reuters",
+      "sources": [
+        {
+          "title": "Nikkei Asia: China's industrial profit growth slows to 3-month low in November (27. Dez. 2026)",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+        },
+        {
+          "title": "Nikkei Asia auf X",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2137032163857977629"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "China's industrial profit growth slows to 3-month low in November"
+        }
+      ],
+      "body": "Die Gewinne chinesischer Industriefirmen stiegen im November um 4,9 % gegenüber dem Vorjahr, nach 20,1 % im Oktober. Das ist der schwächste Anstieg seit August. In den ersten elf Monaten wuchsen die Gewinne um 14,8 % auf 7,45 Bio. Yuan (1,12 Bio. Dollar), nach 16 % von Januar bis Oktober. Die Daten stammen vom Nationalen Statistikamt.\n\nYu Weining vom Statistikamt sagte, der rasche Fortschritt der KI habe die Nachfrage nach Rechenchips, smarten Endgeräten, automatisierter Fertigung und Grundstoffen erhöht und die Gewinne der Elektronikindustrie getrieben. Die Gewinne der Hersteller von Computern, Kommunikationsgeräten und anderer Elektronik stiegen von Januar bis November um 103,1 %. Dagegen sanken die Gewinne in der Möbelherstellung im selben Zeitraum um 41,7 % und bei Autoherstellern um 28,5 %, bei schwächerer Inlandsnachfrage.\n\nStarke Exporte hätten geholfen, das Wachstumsziel 2026 von 4,5 % bis 5 % zu erreichen. Exportabhängige Branchen könnten im nächsten Jahr vor neuen Herausforderungen stehen. Erfasst sind Firmen mit einem Jahresumsatz von mindestens 20 Mio. Yuan.\n\nWarum es zählt: Die Gewinnlage zeigt eine zweigeteilte Industrie: Hochtechnologie und KI tragen, traditionelle Konsum- und Autobranchen nicht. Die Einschätzung zu Aktien ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "alt": "Chinas Industriegewinne wachsen im November nur noch um 4,9 %, der schwächste Anstieg seit August",
+        "caption": "Bild von asia.nikkei.com",
+        "source": "link_card",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-27-morgen/china-industriegewinne-november-0.jpg"
+      }
+    },
+    {
+      "id": "schweiz-hypothek-2029",
+      "section": "schweiz",
+      "headline": "Wenn 2029 der Steuerabzug für Hypothekarzinsen wegfällt, lohnt sich das Abzahlen der Hypothek neu",
+      "abstract": "Die NZZ erinnert daran, dass am 1. Januar 2029 der Eigenmietwert und mit ihm der Schuldzinsabzug für selbstgenutztes Wohneigentum wegfällt. Allein bei den Banken sind rund 1250 Mrd. Franken Hypothekarschulden ausstehend. Warum es zählt: Ohne Steuerabzug steigt die Schwelle, ab der es sich lohnt, Schulden zu behalten und das Geld anzulegen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Schweizer Immobilien",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "nzzwirtschaft",
+      "byline": "NZZ Wirtschaft (@nzzwirtschaft), Jürg Zulliger",
+      "sources": [
+        {
+          "title": "NZZ: Sind Sie auf der Suche nach einer garantierten Rendite? Dann sollen Sie die Hypothek zurückzahlen (27. Dez. 2026)",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/wirtschaft/sind-sie-auf-der-suche-nach-einer-garantierten-rendite-dann-sollen-sie-die-hypothek-zurueckzahlen-ld.10101144"
+        },
+        {
+          "title": "NZZ Wirtschaft auf X",
+          "site": "X",
+          "url": "https://x.com/nzzwirtschaft/status/2137047361360638388"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@nzzwirtschaft",
+          "text": "Die Schweizer sind Weltmeister im Schuldenmachen und halten das für einen cleveren Steuertrick. Wenn im Jahr 2029 der Steuerabzug für Hypothekarzinsen entfällt, muss man die Frage aber neu angehen."
+        }
+      ],
+      "body": "Die NZZ schreibt, bei den Hypothekarschulden pro Kopf mache der Schweiz niemand etwas vor. Allein bei den Banken seien rund 1250 Mrd. Franken ausstehend, hinzu kämen Hauskredite von Versicherungen und anderen Darlehensgebern. Jahrzehntelang habe es als klug gegolten, die Schulden hoch zu halten, weil sich die Zinsen vom Einkommen abziehen liessen.\n\nAm 1. Januar 2029 fällt der Eigenmietwert weg und mit ihm der Schuldzinsabzug für selbstgenutztes Wohneigentum. Ausnahmen gelten nur noch für vermietete Liegenschaften und befristet für Ersterwerber. Eine Amortisation senkt die Zinskosten. Der Artikel vergleicht sie mit einer risikolosen Anlage mit «garantierter Rendite»: Wer eine Festhypothek zu 1,5 % zurückzahlt, spart diese Zinsen.\n\nDagegen spricht, dass das Geld im Haus gebunden ist und bei einer Renovation oder im Rentenalter fehlen kann. Eine spätere Aufstockung scheitert oft an der Tragbarkeit. Entscheidend bleibe der Vergleich zwischen Hypothekarkosten und Anlagerendite. Ohne Steuerabzug liege die Schwelle höher: Wer die Schulden behält und an der Börse anlegt, muss mehr erwirtschaften.\n\nWarum es zählt: Der Systemwechsel betrifft viele Eigenheimbesitzer direkt und kann die Nachfrage nach Hypotheken und die Verwendung von Ersparnissen verändern. Die Einschätzung zu Immobilien ist eine Einordnung des Digest und keine Aussage der Quelle über Preise. «Neutral» beim SMI, weil der Artikel den Aktienmarkt nicht behandelt.",
+      "extra_images": [],
+      "image": {
+        "alt": "Wenn 2029 der Steuerabzug für Hypothekarzinsen wegfällt, lohnt sich das Abzahlen der Hypothek neu",
+        "caption": "Bild von www.nzz.ch",
+        "source": "link_card",
+        "ratio": "1200/675",
+        "src": "assets/2026-12-27-morgen/schweiz-hypothek-2029-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-strom-wachstum",
+      "section": "vietnam",
+      "headline": "Vietnam: Zweistelliges Wachstum braucht neben Kapital auch genug Strom",
+      "abstract": "The Investor berichtet vom Vietnam Investment Forum 2027: Wenn Vietnam mindestens 10 % Wachstum pro Jahr anstrebt, könnte die Stromnachfrage um etwa 12 bis 13 % steigen, weil die Elastizität bei rund 1,2 bis 1,3 liegt. Warum es zählt: Ohne Ausbau der Stromversorgung können Investitionen in Fabriken, Industrieparks und Rechenzentren an der Energie hängen bleiben.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Vietnamesische Energieinfrastruktur",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "VN-Index",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "The Investor",
+      "sources": [
+        {
+          "title": "The Investor: Double-digit growth requires not just capital but also electricity (26. Dez. 2026)",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/double-digit-growth-requires-not-just-capital-but-also-electricity-d20757.html"
+        }
+      ],
+      "tweets": [],
+      "body": "Vietnam will im Zeitraum 2026 bis 2030 ein zweistelliges Wirtschaftswachstum erreichen. The Investor schreibt, dafür brauche es viel Kapital aus Bankkrediten, Aktienmarkt, Unternehmensanleihen und ausländischen Direktinvestitionen. Kapital allein reiche aber nicht: Wenn Firmen Fabriken, Industrieparks, Rechenzentren und Hightech-Fertigung ausbauen, steigt der Strombedarf.\n\nNguyen Ngoc Thai Binh, CEO von REE, sagte am Forum, die Elastizität der Stromnachfrage gegenüber dem BIP-Wachstum liege derzeit bei rund 1,2 bis 1,3. Bei einem Wachstumsziel von mindestens 10 % könnte die Stromnachfrage um etwa 12 bis 13 % steigen. Tran Ngoc Bau von WiGroup warnte vor Engpässen und sagte, die Stromerzeugung wachse derzeit nur um rund 11 bis 11,5 %. Für ein jährliches BIP-Wachstum von 10 % müsste die Erzeugungskapazität um etwa 13 bis 14 % zulegen.\n\nBinh sagte, die installierte Leistung werde 2026 voraussichtlich rund 90 000 MW erreichen. Kohle, Gas und Öl machten etwa 45 % aus, Wasserkraft etwa 17 % und erneuerbare Energien einschliesslich Wind und Sonne mehr als 17 %. In der tatsächlichen Erzeugung der ersten knapp elf Monate entfiel auf Kohle noch bis zu 50 %.\n\nWarum es zählt: Strom wird zum Engpass des Standortziels, gerade weil Rechenzentren stetige Leistung brauchen. Die Einschätzung zu Energieinfrastruktur und VN-Index ist eine Einordnung des Digest.",
+      "extra_images": [],
+      "image": {
+        "alt": "Vietnam: Zweistelliges Wachstum braucht neben Kapital auch genug Strom",
+        "caption": "Bild von theinvestor.vn",
+        "source": "link_card",
+        "ratio": "560/315",
+        "src": "assets/2026-12-27-morgen/vietnam-strom-wachstum-0.jpg"
+      }
+    }
+  ],
+  "week_review": {
+    "title": "Hartnäckige Inflation und schwacher Wohnbau, während KI-Nachfrage und Chinas Binnenlücke den Rahmen halten",
+    "period": {
+      "from": "2026-12-21",
+      "to": "2026-12-26",
+      "label": "21.–27. Dezember 2026"
+    },
+    "lead": "Die Woche bestätigte, dass der Preisdruck in den USA hoch bleibt, während Teile der Realwirtschaft nachgeben. Die Kern-PCE stieg im November auf 3,4 %, den höchsten Stand seit drei Jahren, das Verbrauchervertrauen fiel im Dezember um 10,2 Punkte auf 92,2, und die Neubauverkäufe sanken um 11,1 % auf 562'000. Im KI-Sektor standen lange Speicherverträge und ein Anteil von 85 % der KI-Investitionsaktien am Börsenwert Taiwans neben der Herabstufung von Nvidia auf AA- und der Finanzierung über Anleihen. China sagte die Stützung der Kapitalmärkte deutlicher zu und stärkte das Kernkapital grosser Banken, während die Haushalte 2025 nur 43,5 % des BIP als verfügbares Einkommen erhielten. In Russland lief das Kriegswachstum 2026 aus, und Vietnam baute Hafenkapazität aus und bereitete die Verlegung von Hanoi-Aktien vor. Einschätzung: Die Richtung bleibt eine Welt, in der hartnäckige Inflation und hohe Finanzierungskosten neben einem KI-Zyklus stehen, dessen Nachfrage hält, während Chinas schwache Binnennachfrage der Rahmen bleibt.",
+    "trends": [
+      {
+        "id": "us-arbeitsmarkt-fed",
+        "title": "USA: Hohe Kerninflation trifft auf schwächeren Wohnbau und Verbraucherstimmung",
+        "status": "anhaltend",
+        "note": "Die Kern-PCE lag im November bei 3,4 %, dem höchsten Stand seit drei Jahren, während die Neubauverkäufe um 11,1 % auf 562'000 fielen.[^r1][^r2] Einschätzung: Solange die Inflation hoch bleibt, bleibt der Spielraum für tiefere Zinsen begrenzt, und der Wohnbau zeigt die Belastung durch hohe Finanzierungskosten.",
+        "refs": [
+          "r1",
+          "r2"
+        ]
+      },
+      {
+        "id": "ki-kapitalzyklus-risse",
+        "title": "KI-Boom: Nachfrage und lange Lieferverträge halten, die Finanzierung bleibt die Schwachstelle",
+        "status": "anhaltend",
+        "note": "S&P Global stufte Nvidia auf AA- mit negativem Ausblick herab, während Samsung, SK Hynix und Micron Speicher-Langfristverträge von fünf auf sieben Jahre verlängerten.[^r3][^r4] Einschätzung: Die Nachfrage nach KI-Hardware hält, doch Bonität und Finanzierung des Ausbaus bleiben der Punkt, an dem der Zyklus geprüft wird.",
+        "refs": [
+          "r3",
+          "r4"
+        ]
+      },
+      {
+        "id": "china-schulden-ki",
+        "title": "China: Marktstützung und Bankkapital neben schwachen Haushaltseinkommen",
+        "status": "anhaltend",
+        "note": "Die People's Bank of China sagte die Stützung der Kapitalmärkte deutlicher zu, und die Haushalte erhielten 2025 nur 43,5 % des BIP als verfügbares Einkommen.[^r5][^r6] Einschätzung: Die Stützung der Märkte ändert wenig daran, dass die Binnennachfrage vom Anteil der Haushalte am Einkommen abhängt.",
+        "refs": [
+          "r5",
+          "r6"
+        ]
+      },
+      {
+        "id": "schweiz-konjunktur-eu",
+        "title": "Schweiz: Neutralität setzt dem Austausch mit der Nato Grenzen",
+        "status": "anhaltend",
+        "note": "Der Bundesrat plant einen Austausch von Luftlagedaten mit der Nato, wobei die Neutralität Grenzen setzt.[^r7] Einschätzung: Die Frage, wie weit sicherheitspolitische Zusammenarbeit gehen darf, bleibt für den Standort und die Aussenpolitik offen.",
+        "refs": [
+          "r7"
+        ]
+      },
+      {
+        "id": "vietnam-handel-fdi",
+        "title": "Vietnam: Freihandel mit der EFTA braucht Zeit, die Hafenkapazität wächst",
+        "status": "anhaltend",
+        "note": "Das Freihandelsabkommen zwischen Vietnam und der EFTA braucht für die Schweiz mindestens 18 Monate bis zum Inkrafttreten, und Saigon Newport begann in Hai Phong zwei Containerterminals für 568 Mio. Dollar.[^r8][^r9] Einschätzung: Der Standort baut Infrastruktur aus, während Handelsabkommen erst verzögert wirken.",
+        "refs": [
+          "r8",
+          "r9"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "id": "r1",
+        "edition": "2026-12-24-morgen",
+        "item": "us-pce-november-drei-jahres-hoch",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "label": "Kern-PCE November"
+      },
+      {
+        "id": "r2",
+        "edition": "2026-12-24-morgen",
+        "item": "us-neubauverkaufe-einbruch-november",
+        "url": "https://www.census.gov/construction/nrs/current/index.html",
+        "label": "Neubauverkäufe November"
+      },
+      {
+        "id": "r3",
+        "edition": "2026-12-23-morgen",
+        "item": "nvidia-sp-herabstufung",
+        "url": "https://www.stocktitan.net/articles/nvidia-credit-rating-cut-sp-aa-minus-december-2026",
+        "label": "Nvidia-Herabstufung"
+      },
+      {
+        "id": "r4",
+        "edition": "2026-12-24-morgen",
+        "item": "speicher-langfristvertraege-sieben-jahre",
+        "url": "https://www.sedaily.com/article/20130367",
+        "label": "Speicher-Langfristverträge"
+      },
+      {
+        "id": "r5",
+        "edition": "2026-12-26-morgen",
+        "item": "pboc-marktstuetzung-deutlicher",
+        "url": "https://www.caixinglobal.com/2026-12-25/chinas-central-bank-makes-market-support-pledge-more-explicit-102519115.html",
+        "label": "PBOC und Kapitalmärkte"
+      },
+      {
+        "id": "r6",
+        "edition": "2026-12-26-morgen",
+        "item": "china-haushalte-einkommen-nachfrage",
+        "url": "https://www.caixinglobal.com/2026-12-25/commentary-to-revive-demand-china-must-stop-shortchanging-its-households-102519019.html",
+        "label": "Haushaltseinkommen China"
+      },
+      {
+        "id": "r7",
+        "edition": "2026-12-24-morgen",
+        "item": "schweiz-luftlagedaten-nato-neutralitaet",
+        "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
+        "label": "Luftlagedaten und Nato"
+      },
+      {
+        "id": "r8",
+        "edition": "2026-12-24-morgen",
+        "item": "vietnam-efta-freihandel-schweiz-18-monate",
+        "url": "https://vir.com.vn/vefta-needs-at-least-18-months-to-enter-into-force-with-switzerland-167739.html",
+        "label": "Vietnam-EFTA"
+      },
+      {
+        "id": "r9",
+        "edition": "2026-12-26-morgen",
+        "item": "vietnam-lach-huyen-containerterminals",
+        "url": "https://theinvestor.vn/saigon-newport-starts-568-mln-container-port-project-in-northern-vietnam-d20773.html",
+        "label": "Lach Huyen"
+      }
+    ],
+    "prior_reviews": [
+      "2026-12-06",
+      "2026-12-13",
+      "2026-12-20"
+    ],
+    "footnote": "Grundlage sind die veröffentlichten Morgenausgaben vom 21. bis 26. Dezember 2026. Die früheren Themen Cyberangriffe und Post-Quanten-Krypto standen diese Woche nicht im Zentrum der Morgenausgaben und werden deshalb nicht als eigene Trends weitergeführt."
+  },
+  "unlisted": false
+}

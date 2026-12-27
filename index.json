@@ -1,7 +1,23 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T07:15:07+01:00",
+  "updated": "2026-12-27T07:14:59+01:00",
   "editions": [
+    {
+      "id": "2026-12-27-morgen",
+      "date": "2026-12-27",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-27T07:25:00+01:00",
+      "count": 9,
+      "lead": "EZB-Blog: Komfortable Renten müssen die Staatsschuld nicht hochtreiben",
+      "deep_dive": {
+        "headline": "EZB-Blog: Komfortable Renten müssen die Staatsschuld nicht hochtreiben",
+        "source_name": "EZB-Blog",
+        "source_type": "article"
+      },
+      "week": "21.–27. Dezember 2026",
+      "week_review": true
+    },
     {
       "id": "2026-12-26-morgen",
       "date": "2026-12-26",
@@ -66,22 +82,6 @@
       "count": 11,
       "lead": "Historische Wende bei US-Tech-Aktien: Grösste Jahresumkehr seit 1990",
       "week": "21.–27. Dezember 2026"
-    },
-    {
-      "id": "2026-12-20-morgen",
-      "date": "2026-12-20",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-20T07:00:00+01:00",
-      "count": 4,
-      "lead": "Daniel Oliver (Myrmikan): Aschenbrenners KI-Wette folgt dem LTCM-Muster – Fed-Liquidität bewegt Gold und KI-Aktien",
-      "deep_dive": {
-        "headline": "Daniel Oliver (Myrmikan): Aschenbrenners KI-Wette folgt dem LTCM-Muster – Fed-Liquidität bewegt Gold und KI-Aktien",
-        "source_name": "Myrmikan Research (Myrmikan Capital, LLC)",
-        "source_type": "pdf"
-      },
-      "week": "14. – 20. Dezember 2026",
-      "week_review": true
     }
   ]
 }
