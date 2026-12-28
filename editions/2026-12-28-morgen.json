@@ -1,0 +1,606 @@
+{
+  "schema": 1,
+  "id": "2026-12-28-morgen",
+  "date": "2026-12-28",
+  "slot": "morgen",
+  "label": "Morgenausgabe",
+  "published": "2026-12-28T07:40:00+01:00",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Montag, 28. Dezember 2026, 07:40 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "trump-chip-exportgesetz-ohne-unterschrift",
+    "cover_headline": "Trump lässt das Chip-Exportgesetz ohne seine Unterschrift Gesetz werden",
+    "teaser": "Der US-Präsident nennt den Export Controls Modernization Act of 2026 «misguided» und warnt vor «serious damage» für die Beziehungen zu Peking, will das Gesetz aber trotzdem in Kraft treten lassen. Dazu: Taiwan löst China als drittgrösste Quelle von US-Warenimporten ab, und KI-Aktien sollen 2027 rund 78 % des Gewinnwachstums im S&P 500 tragen."
+  },
+  "cover_lines": [
+    {
+      "item": "taiwan-drittgroesste-us-importquelle",
+      "text": "Taiwan löst China als drittgrösste US-Importquelle ab"
+    },
+    {
+      "item": "ki-aktien-gewinnwachstum-sp500",
+      "text": "KI-Aktien sollen 2027 rund 78 % des S&P-Gewinnwachstums tragen"
+    },
+    {
+      "item": "deutschland-strompreise-2026",
+      "text": "Deutscher Day-ahead-Strom 2026 im Schnitt 47 % teurer"
+    },
+    {
+      "item": "china-lgfv-anleiherenditen",
+      "text": "Renditen lokaler chinesischer Staatsfirmen steigen"
+    },
+    {
+      "item": "vietnam-lng-terminal-vung-ang",
+      "text": "Vietnam beginnt mit dem grössten LNG-Terminal"
+    }
+  ],
+  "items": [
+    {
+      "id": "retail-rekordkaeufe-us-aktien",
+      "section": "makro",
+      "headline": "Privatanleger kauften 2026 rekordhohe 336,4 Mrd. Dollar an US-Aktien",
+      "abstract": "Laut Schätzung von Goldman Sachs kauften Privatanleger 2026 US-Aktien und grosse ETFs für 336,4 Mrd. Dollar, 16 % mehr als im ganzen Jahr 2025. Warum es zählt: Die Nachfrage der Privatanleger ist ein wichtiger Pfeiler der US-Aktiennachfrage, konzentriert sich aber zu 75 % auf Einzelaktien.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "Goldman Sachs via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Retail investors bought a record $336.4 billion in US equities in 2026",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2137250911819063730"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Retail investors have had an exceptionally active year:\n\nRetail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates.\n\nThis covers S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs.\n\n75% of these purchases have gone into single stocks.\n\nThis year's purchases are already +$46.9 billion, or +16%, higher than the full-year 2025 total.\n\nBy comparison, retail investors bought +$112.9 billion in 2024.\n\nRetail investor appetite for trading has never been stronger."
+        }
+      ],
+      "body": "Privatanleger haben 2026 nach einer Schätzung von Goldman Sachs, weitergegeben von @KobeissiLetter, rekordhohe 336,4 Mrd. Dollar in US-Aktien gesteckt. Erfasst sind S&P-500-Aktien, 15 bei Privatanlegern beliebte Einzelwerte ausserhalb des Index und 28 grosse ETFs. 75 % der Käufe gingen in Einzelaktien. Der Betrag liegt bereits 46,9 Mrd. Dollar bzw. 16 % über dem Gesamtjahr 2025. 2024 hatten Privatanleger 112,9 Mrd. Dollar gekauft. Die Goldman-Schätzung selbst lag nicht als frei zugängliche Originaltabelle vor; die Zahlen stammen aus dem Post.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den rekordhohen Käufen von US-Aktien durch Privatanleger 2026",
+        "caption": "Rekordkäufe von Privatanlegern an US-Aktien (Chart via @KobeissiLetter)",
+        "ratio": "1200/691",
+        "src": "assets/2026-12-28-morgen/retail-rekordkaeufe-us-aktien-0.jpg"
+      }
+    },
+    {
+      "id": "ki-aktien-gewinnwachstum-sp500",
+      "section": "aktien",
+      "headline": "KI-Aktien sollen 2027 rund 78 % des Gewinnwachstums im S&P 500 tragen",
+      "abstract": "Ein Korb von 42 KI-Aktien soll 2026 bereits 56 % des Gewinnwachstums im S&P 500 liefern, nach rund 55 % im Jahr 2025. Für 2027 wird ihr Anteil am Wachstum des Nettogewinns auf rund 78 % geschätzt. Warum es zählt: Das Gewinnwachstum des Index hängt zunehmend an wenigen KI-Namen, während der Rest nur um etwa 4 % wachsen soll.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Nasdaq",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500 ohne KI-Schwergewichte",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "@KobeissiLetter",
+      "sources": [
+        {
+          "title": "AI stocks and S&P 500 earnings growth",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2137262243809284206"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "The gap between AI names and the rest of the market is set to widen:\n\nA basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026.\n\nThis follows a ~55% contribution to earnings growth in 2025.\n\nNext year, AI companies are estimated to account for ~78% of the S&P 500's net income growth.\n\nThis comes as these 42 AI names are projected to grow earnings by +25% YoY in 2027.\n\nBy comparison, the remaining companies in the index are set to grow earnings by only +4%.\n\nThe AI earnings boom is leaving the rest of the market behind."
+        }
+      ],
+      "body": "Ein Korb von 42 KI-Aktien soll laut @KobeissiLetter 56 % des Gewinnwachstums im S&P 500 für das Gesamtjahr 2026 beitragen, nach rund 55 % im Jahr 2025. Für 2027 wird geschätzt, dass KI-Firmen rund 78 % des Wachstums beim Nettogewinn des Index stellen. Die 42 KI-Werte sollen ihre Gewinne 2027 um 25 % gegenüber dem Vorjahr steigern, die übrigen Unternehmen im Index nur um 4 %. Die Einschätzung zur Marktbreite ist die des Autors: Der KI-Gewinnboom lässt den Rest des Marktes zurück.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Beitrag von KI-Aktien am Gewinnwachstum des S&P 500",
+        "caption": "Anteil der KI-Aktien am Gewinnwachstum des S&P 500 (Chart via @KobeissiLetter)",
+        "ratio": "1200/801",
+        "src": "assets/2026-12-28-morgen/ki-aktien-gewinnwachstum-sp500-0.jpg"
+      }
+    },
+    {
+      "id": "trump-chip-exportgesetz-ohne-unterschrift",
+      "section": "tech",
+      "headline": "Trump will das Gesetz zu schärferen Chip-Exportkontrollen ohne Unterschrift Gesetz werden lassen",
+      "abstract": "US-Präsident Trump sagt, er werde den Export Controls Modernization Act of 2026 nicht unterschreiben, das Gesetz aber ohne Unterschrift in Kraft treten lassen. Er nennt es «misguided» und warnt vor «serious damage» für die Beziehungen zu China. Warum es zählt: Der Kongress hatte das Paket zu KI-Chip-Exporten bereits beschlossen; die Nichtunterzeichnung ändert nichts daran, dass es Gesetz werden soll, verschärft aber den politischen Streit mit Peking.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nvidia",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia, mit @KobeissiLetter und @kyleichan",
+      "sources": [
+        {
+          "title": "Trump says he will let China chip curb bill become law without signing it",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it"
+        },
+        {
+          "title": "Trump will not sign the Export Controls Modernization Act of 2026",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2137307150053482756"
+        },
+        {
+          "title": "Kyle Chan zum Chip-Exportgesetz",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2137274508491059328"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: President Trump announces he will not sign the Export Controls Modernization Act of 2026, citing \"serious damage\" to the US relationship with China.\n\nTrump says China was preparing to double its purchases of US agricultural products in what would have been the \"biggest agricultural order in American history.\"\n\n\"Now, all of that is dead,\" Trump says.\n\nTrump also warns that the legislation will accelerate China's efforts to develop its own semiconductor industry and eliminate its reliance on the US."
+        },
+        {
+          "cite": "@kyleichan",
+          "text": "I don’t think the chip export bill makes an attack on Taiwan “inevitable” or even likely. But the fact that Trump is now sounding the alarm suggests a growing concern about the bill’s potential consequences."
+        }
+      ],
+      "body": "Nikkei Asia berichtet, US-Präsident Donald Trump wolle das überparteiliche Gesetz zur Verschärfung der Exportkontrollen für Chips nach China ohne seine Unterschrift Gesetz werden lassen. Er nenne die Vorlage «misguided» und warne, sie werde den Beziehungen zu Peking «serious damage» zufügen. Das Gesetz ist damit noch nicht in Kraft; neu ist die Ankündigung, es trotz der Kritik passieren zu lassen. Am 22. Dezember hatte der Digest berichtet, dass der Kongress das Paket beschlossen hatte und es vor Trumps Unterschrift lag.\n\n@KobeissiLetter zitiert Trump mit der Aussage, China habe seine Käufe von US-Agrarprodukten verdoppeln wollen, was die «biggest agricultural order in American history» gewesen wäre. «Now, all of that is dead», sage Trump. Er warne ausserdem, das Gesetz werde Chinas Bemühungen beschleunigen, eine eigene Halbleiterindustrie aufzubauen und die Abhängigkeit von den USA zu beenden.\n\nKyle Chan (@kyleichan) schreibt, er halte einen Angriff auf Taiwan wegen des Chip-Exportgesetzes weder für «inevitable» noch für wahrscheinlich. Dass Trump nun Alarm schlage, deute aber auf wachsende Sorge über die möglichen Folgen des Gesetzes hin.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Bild aus dem Post von @KobeissiLetter zu Trumps Entscheid zum Export Controls Modernization Act",
+        "caption": "Trump zum Export Controls Modernization Act (Bild via @KobeissiLetter)",
+        "ratio": "1200/1151",
+        "src": "assets/2026-12-28-morgen/trump-chip-exportgesetz-ohne-unterschrift-0.jpg"
+      }
+    },
+    {
+      "id": "deutschland-strompreise-2026",
+      "section": "europa",
+      "headline": "Deutschlands Day-ahead-Strompreise lagen 2026 im Schnitt bei 131,47 Euro je MWh",
+      "abstract": "Die Day-ahead-Strompreise in Deutschland lagen 2026 im Durchschnitt bei 131,47 Euro pro MWh, 47 % mehr als im Vorjahr. Nur 2022 war teurer. Warum es zählt: Hohe Grosshandelsstrompreise belasten Industrie und Standortkosten in Deutschland über das ganze Jahr.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "deutsche Industrieaktien",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "Holger Zschäpitz (@Schuldensuehner)",
+      "sources": [
+        {
+          "title": "Day-ahead power prices in Germany averaged €131.47/MWh in 2026",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2137120143595454665"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, where day-ahead power prices have avg €131.47/MWh in 2026, up 47% YoY. Only 2022 was more expensive. The daily average topped €100/MWh on 244 of 360 days this year."
+        }
+      ],
+      "body": "Holger Zschäpitz (@Schuldensuehner) schreibt, die Day-ahead-Strompreise in Deutschland hätten 2026 im Schnitt 131,47 Euro pro MWh betragen, 47 % mehr als im Vorjahr. Nur 2022 sei teurer gewesen. An 244 von 360 Tagen habe der Tagesdurchschnitt über 100 Euro pro MWh gelegen. Für die Industrie bleibt Strom damit ein Standortfaktor, auch wenn der Vergleich mit dem Krisenjahr 2022 zeigt, dass das Niveau nicht das bisherige Extrem ist.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den deutschen Day-ahead-Strompreisen 2026",
+        "caption": "Deutsche Day-ahead-Strompreise 2026 (Chart via @Schuldensuehner)",
+        "ratio": "1200/664",
+        "src": "assets/2026-12-28-morgen/deutschland-strompreise-2026-0.jpg"
+      }
+    },
+    {
+      "id": "taiwan-drittgroesste-us-importquelle",
+      "section": "asien",
+      "headline": "Taiwan löst China als drittgrösste Quelle von US-Warenimporten ab",
+      "abstract": "In den zwölf Monaten bis Oktober 2026 kauften die USA Waren für 293,3 Mrd. Dollar aus Taiwan und für 289,5 Mrd. Dollar aus China. Damit liegt Taiwan erstmals seit 34 Jahren vor China auf Platz drei, hinter Mexiko und Kanada. Warum es zählt: Die Verschiebung zeigt, wie stark sich die US-Importe von China weg und hin zu Taiwan, vor allem bei Technologiegütern, verlagert haben.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "TAIEX",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CNY",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "dnystedt",
+      "byline": "US Census Bureau via @dnystedt",
+      "sources": [
+        {
+          "title": "U.S. trade in goods by country (Census)",
+          "site": "U.S. Census Bureau",
+          "url": "https://www.census.gov/foreign-trade/balance/c5830.html"
+        },
+        {
+          "title": "Taiwan passed China as the 3rd-largest source of US goods imports",
+          "site": "X",
+          "url": "https://x.com/dnystedt/status/2137386312772764018"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@dnystedt",
+          "text": "Taiwan passed China as the 3rd-largest source of US goods imports for the first time in 34 years, US Census data show. The US bought US$293.3 billion of goods from Taiwan in the 12 months through October, versus US$289.5 billion from China."
+        }
+      ],
+      "body": "Dan Nystedt (@dnystedt) berichtet unter Berufung auf Daten des US Census Bureau, Taiwan habe China als drittgrösste Quelle von US-Warenimporten abgelöst, erstmals seit 34 Jahren. In den zwölf Monaten bis Oktober 2026 hätten die USA Waren für 293,3 Mrd. Dollar aus Taiwan und für 289,5 Mrd. Dollar aus China bezogen.\n\nDie Census-Länderdatei bestätigt diese Summen: Taiwan 293,3 Mrd. Dollar, China 289,5 Mrd. Dollar. Davor liegen Mexiko mit 635,4 Mrd. Dollar und Kanada mit 399,8 Mrd. Dollar. In den zwölf Monaten bis Oktober 2025 lag China mit 342,8 Mrd. Dollar noch auf Platz drei, Taiwan mit 175,8 Mrd. Dollar auf Platz fünf. Die Einordnung als Verschiebung der Lieferketten ist eine Einschätzung des Digest.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Titelbild zum Bericht, dass Taiwan China als drittgrösste Quelle von US-Warenimporten ablöst",
+        "caption": "Taiwan vor China bei den US-Warenimporten (Link-Bild via @dnystedt)",
+        "ratio": "866/577",
+        "src": "assets/2026-12-28-morgen/taiwan-drittgroesste-us-importquelle-0.jpg"
+      }
+    },
+    {
+      "id": "china-lgfv-anleiherenditen",
+      "section": "asien",
+      "headline": "Anleiherenditen lokaler chinesischer Staatsfirmen steigen nach Liquiditätsengpass",
+      "abstract": "Die Zinsen auf Anleihen von Firmen im Besitz chinesischer Lokalregierungen steigen, nachdem ein grosses Staatsunternehmen in einen Liquiditätsengpass geraten ist. Warum es zählt: Steigende Renditen zeigen nachlassendes Vertrauen der Anleger in schwächere Provinzschuldner.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia",
+      "sources": [
+        {
+          "title": "China's local SOE bond yields near two-year high",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high"
+        },
+        {
+          "title": "China's local SOE bond yields near two-year high",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2137424751094026260"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "China's local SOE bond yields near two-year high"
+        }
+      ],
+      "body": "Nikkei Asia berichtet aus Shanghai, die Zinsen auf Anleihen von Unternehmen im Besitz chinesischer Lokalregierungen stiegen. Das unterstreiche die nachlassende Nachfrage der Anleger nach einem Liquiditätsengpass bei einem grossen Staatsunternehmen. Die Überschrift spricht von einem Niveau nahe einem Zweijahreshoch. Der Untertitel nennt schwächere Provinzschuldner als jene, die die strafferen Kreditbedingungen am stärksten zu spüren bekommen, und verortet den Auslöser bei einem Staatsunternehmen in Guangdong. Der Artikel liegt hinter einer Bezahlschranke; weitere Zahlen aus dem Text waren nicht frei lesbar und werden deshalb nicht übernommen.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Baustelle in der Provinz Guangdong, Titelbild von Nikkei Asia",
+        "caption": "Schwächere Provinzschuldner spüren die strafferen Kreditbedingungen (Foto: Nikkei Asia / Reuters)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-28-morgen/china-lgfv-anleiherenditen-0.jpg"
+      }
+    },
+    {
+      "id": "smfg-yes-bank-uebernahme",
+      "section": "asien",
+      "headline": "Japans SMFG will Indiens Yes Bank für mehr als 8,1 Mrd. Dollar übernehmen",
+      "abstract": "Sumitomo Mitsui Financial Group hat laut Nikkei die Pläne konkretisiert, die indische Yes Bank zu kaufen. Einschliesslich der bestehenden Beteiligung soll der Einsatz mehr als 1,3 Billionen Yen bzw. 8,1 Mrd. Dollar betragen. Warum es zählt: Der Schritt wäre ein grosser Einstieg einer japanischen Grossbank in den indischen Bankenmarkt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Sensex/Nifty",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia",
+      "sources": [
+        {
+          "title": "Japan's SMFG set to acquire India's Yes Bank",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
+        },
+        {
+          "title": "Japan's SMFG set to acquire India's Yes Bank",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2137147926891594164"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "Japan's SMFG set to acquire India's Yes Bank"
+        }
+      ],
+      "body": "Sumitomo Mitsui Financial Group hat am Sonntag laut Nikkei Asia die Pläne konkretisiert, die indische Geschäftsbank Yes Bank zu kaufen. Einschliesslich der bestehenden Investition soll SMFG mehr als 1,3 Billionen Yen bzw. 8,1 Mrd. Dollar ausgeben. Nikkei beschreibt Indien als Markt mit schnell wachsender Wirtschaft. Die Übernahme ist als Plan berichtet, nicht als abgeschlossener Vollzug.",
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Illustration zu den Plänen von Sumitomo Mitsui Financial Group für Indien",
+        "caption": "SMFG blickt auf Indien als Markt mit schnell wachsender Wirtschaft (Illustration: Nikkei)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-28-morgen/smfg-yes-bank-uebernahme-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-lng-terminal-vung-ang",
+      "section": "vietnam",
+      "headline": "PV Gas beginnt mit Vietnams grösstem LNG-Terminal in Vung Ang",
+      "abstract": "Die Petrovietnam-Tochter PV Gas hat den Bau des LNG-Terminals Vung Ang in Ha Tinh begonnen. Die Investition liegt bei mehr als 1,14 Mrd. Dollar, die Fertigstellung ist für das erste Quartal 2030 geplant. Warum es zählt: Das Terminal soll importiertes LNG an drei Kraftwerke liefern und ist Teil der überarbeiteten Stromplanung PDP8.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "The Investor (Thai Ha)",
+      "sources": [
+        {
+          "title": "PV Gas breaks ground on Vietnam's largest LNG terminal",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/pv-gas-breaks-ground-on-vietnams-largest-lng-terminal-d20791.html"
+        }
+      ],
+      "tweets": [],
+      "body": "Die Petrovietnam-Tochter PV Gas hat am Sonntag mit dem Bau des LNG-Terminals Vung Ang in Ha Tinh begonnen. Die Investition beträgt mehr als 1,14 Mrd. Dollar. Das Terminal, auch North Central LNG Terminal genannt, liegt in der Wirtschaftszone Vung Ang und soll im ersten Quartal 2030 fertig sein. Die erste Phase ist für 3 Millionen Tonnen LNG pro Jahr ausgelegt, dreimal so viel wie das Terminal Thi Vai in Ho-Chi-Minh-Stadt. Es soll LNG-Tanker bis 123'000 DWT aufnehmen. Zwei Tanks sollen zusammen 400'000 Kubikmeter fassen.\n\nUnmittelbares Ziel ist die Versorgung von drei Kraftwerken mit importiertem LNG: Vung Ang III in Ha Tinh sowie Quang Trach II und Quang Trach III in Quang Tri, im Rahmen der überarbeiteten Stromplanung PDP8. Vizeminister für Industrie und Handel Nguyen Viet Son sagte, der abgestimmte Ausbau der LNG-Infrastruktur sei dringend nötig für die Energiesicherheit, die Stromversorgung des Wachstums und den Übergang zu einer grüneren Energieversorgung.",
+      "extra_images": [],
+      "image": {
+        "source": "other",
+        "alt": "Spatenstich für das LNG-Terminal Vung Ang in Vietnam",
+        "caption": "Baubeginn des LNG-Terminals Vung Ang (Foto: The Investor)",
+        "ratio": "560/315",
+        "src": "assets/2026-12-28-morgen/vietnam-lng-terminal-vung-ang-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-finanzzentrum-banklizenzen",
+      "section": "vietnam",
+      "headline": "MB Global und Techcombank International erhalten Lizenzen für das Vietnam International Financial Center",
+      "abstract": "MB Global, eine 100-prozentige Tochter der Military Bank, und Techcombank International gehören zu den ersten beiden Banken im Vietnam International Financial Center in Ho-Chi-Minh-Stadt. Warum es zählt: Die Lizenzen sind ein konkreter Schritt, Vietnam als internationalen Finanzplatz aufzubauen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "The Investor (Thai Ha)",
+      "sources": [
+        {
+          "title": "MB Global secures license to operate at Vietnam International Financial Center",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/mb-global-secures-license-to-operate-at-vietnam-international-financial-center-advancing-mbs-go-global-strategy-d20792.html"
+        }
+      ],
+      "tweets": [],
+      "body": "MB Global Single-Member Limited Liability Bank hat die Lizenz zur Gründung und zum Betrieb erhalten und gehört damit zu den ersten beiden Banken im Bankensystem des Vietnam International Financial Center in Ho-Chi-Minh-Stadt (VIFC-HCMC). Die Bank mit einem Stammkapital von 3 Bio. Dong bzw. 115,42 Mio. Dollar gehört vollständig der Military Bank (MB). Am selben Tag erhielt Techcombank International, eine 100-prozentige Tochter der Techcombank, eine gleichartige Lizenz.\n\nInnerhalb einer Woche eröffnete MB am 18. Dezember eine Repräsentanz in Singapur, und MB Global erhielt die Lizenz. MB hat zudem die Zustimmung der vietnamesischen Notenbank für Repräsentanzen in Südkorea, Festlandchina und Taiwan, deren Eröffnung 2027 erwartet wird.",
+      "extra_images": [],
+      "image": {
+        "source": "other",
+        "alt": "Lizenzübergabe für MB Global am Vietnam International Financial Center",
+        "caption": "MB Global erhält die Lizenz für das Vietnam International Financial Center (Foto: The Investor)",
+        "ratio": "560/315",
+        "src": "assets/2026-12-28-morgen/vietnam-finanzzentrum-banklizenzen-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2026-12-28T07:40:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Am Montag kommen die vorläufigen US-Wirtschaftsindikatoren für November, am Mittwoch um 20:00 Uhr (Zürich) das Protokoll der Fed-Sitzung vom 8./9. Dezember. Die SIX ist am 31. Dezember und am 1. Januar geschlossen, die NYSE am 1. Januar. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "bestätigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 89.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-28T07:40:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 9.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-28T07:40:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": ""
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
