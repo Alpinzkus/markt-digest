@@ -1,0 +1,629 @@
+{
+  "schema": 1,
+  "id": "2026-12-29-morgen",
+  "date": "2026-12-29",
+  "slot": "morgen",
+  "published": "2026-12-29T07:20:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Dienstag, 29. Dezember 2026, 07:20 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "usa-angriff-kuba-diplomatie",
+    "cover_headline": "USA greifen Kuba an – Havanna bricht die diplomatischen Beziehungen ab",
+    "teaser": "Präsident Trump sagte, das US-Militär habe einen Präzisionsschlag gegen Kuba geführt, um ein Drohnen- und Raketenprogramm auszuschalten, und nannte eine Militäranlage und die Marinewerft im Hafen von Havanna. Kubas Aussenminister erklärte darauf die diplomatischen Beziehungen zu den USA für beendet. Dazu: Das US-Warendefizit stieg im November auf 162,7 Mrd. Dollar."
+  },
+  "cover_lines": [
+    {
+      "item": "us-warendefizit-rekord-november",
+      "text": "US-Warendefizit im November bei 162,7 Mrd. Dollar"
+    },
+    {
+      "item": "bianco-lange-zinsen-nach-senkungen",
+      "text": "Bianco: Senkungen trieben die langen US-Renditen nach oben"
+    },
+    {
+      "item": "cxmt-pentagon-liste-gestrichen",
+      "text": "USA streichen Chinas Speicherchiphersteller CXMT von der Pentagon-Liste"
+    },
+    {
+      "item": "china-vanke-anleihen-umschuldung",
+      "text": "Vanke will 13 Mrd. Yuan Anleihen umschulden"
+    },
+    {
+      "item": "vietnam-mehrwertsteuer-zurueck-10",
+      "text": "Vietnam kehrt am 1. Januar zur Mehrwertsteuer von 10 % zurück"
+    }
+  ],
+  "items": [
+    {
+      "id": "us-warendefizit-rekord-november",
+      "section": "makro",
+      "headline": "US-Warendefizit steigt im November auf 162,7 Mrd. Dollar",
+      "abstract": "Laut Census Bureau lag das vorläufige Defizit im Warenhandel im November bei 162,7 Mrd. Dollar, 13,0 Mrd. mehr als im Oktober. Warum es zählt: Nikkei Asia führt den Anstieg auf Importe für den KI-Ausbau zurück, während die Exporte sanken.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "USD",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Brad_Setser",
+      "byline": "@Brad_Setser · U.S. Census Bureau · Nikkei Asia",
+      "sources": [
+        {
+          "title": "Advance trade data and the US trade deficit",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2137625627561775121"
+        },
+        {
+          "title": "Advance Economic Indicators Report, November 2026",
+          "site": "U.S. Census Bureau",
+          "url": "https://www.census.gov/econ/indicators/current/"
+        },
+        {
+          "title": "US goods trade deficit hits record on AI-led imports surge",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Brad_Setser",
+          "text": "Bloomberg was apparently surprised that the advance trade data showed yet another jump in the trade deficit -- they shouldn't have been.\n\nThe trend is clear even if the outcome is testing whether an AI fueled economy can transcend traditional limits\n\n1/"
+        }
+      ],
+      "extra_images": [],
+      "body": "Das U.S. Census Bureau meldete am Montag im Advance Economic Indicators Report für November ein Defizit im Warenhandel von 162,7 Mrd. Dollar. Das waren 13,0 Mrd. Dollar mehr als die 149,7 Mrd. Dollar im Oktober. Die Warenexporte lagen bei 210,9 Mrd. Dollar, 6,6 Mrd. weniger als im Oktober. Die Warenimporte lagen bei 373,6 Mrd. Dollar, 6,5 Mrd. mehr als im Oktober.\n\nNikkei Asia, unter Berufung auf Reuters, schrieb, das Warendefizit sei auf einen Rekord gestiegen, weil Investitionen in künstliche Intelligenz erneut die Importe von Hightech-Material und Ausrüstung erhöht hätten. Brad Setser schrieb, Bloomberg sei überrascht gewesen, der Trend sei aber klar. Sein Chart zeigt das saisonbereinigte, annualisierte US-Handelsdefizit.\n\nEinschätzung: Ein grösseres Aussendefizit belastet den Dollar mittelfristig eher, wenn es sich fortsetzt. Die Quelle selbst zieht diese Währungsfolge nicht.",
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum annualisierten, saisonbereinigten US-Handelsdefizit",
+        "caption": "US-Handelsdefizit, annualisiert (Chart via @Brad_Setser)",
+        "ratio": "1200/870",
+        "src": "assets/2026-12-29-morgen/us-warendefizit-rekord-november-0.png"
+      }
+    },
+    {
+      "id": "bianco-lange-zinsen-nach-senkungen",
+      "section": "makro",
+      "headline": "Bianco: Im letzten Senkungszyklus stiegen die langen US-Renditen",
+      "abstract": "Jim Bianco zeigt, dass die Fed von September 2024 bis zur ersten Erhöhung im September 2026 um 175 Basispunkte senkte, während die 10-jährige Rendite um 140 Basispunkte von 3,62 % auf 5,02 % stieg. Warum es zählt: Seit den Erhöhungen ab dem 16. September liegt die 10-jährige Rendite laut Bianco fast unverändert bei 5,03 %.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "biancoresearch",
+      "byline": "@biancoresearch",
+      "sources": [
+        {
+          "title": "Fed cuts, long yields and the hiking cycle",
+          "site": "X",
+          "url": "https://x.com/biancoresearch/status/2137607564430839899"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@biancoresearch",
+          "text": "If Trump gets what he wants and the Fed starts cutting, he might not like it.\n\nFrom Sep 2024 to the first hike in Sep 2026, the Fed cut 175 bps while the 10-year yield rose 140 bps (3.62% → 5.02%)—the first full cutting cycle in 50 years that produced higher long rates.\n\nSince hiking began on Sep 16 (10y at 5.02%), two hikes plus an ~82% chance of another in January have left the 10-year essentially unchanged at 5.03%.\n\nMarkets treated the earlier cuts as too easy given inflation risks. Once the Fed started tightening, the yield climb stopped.\n\nBond traders can stop panicking when the Fed starts panicking."
+        }
+      ],
+      "extra_images": [],
+      "body": "Jim Bianco von Bianco Research schreibt: Wenn Trump bekommt, was er will, und die Fed wieder senkt, könnte ihm das Ergebnis missfallen. Von September 2024 bis zur ersten Erhöhung im September 2026 habe die Fed um 175 Basispunkte gesenkt, während die 10-jährige Rendite um 140 Basispunkte von 3,62 % auf 5,02 % gestiegen sei. Das sei der erste volle Senkungszyklus seit 50 Jahren gewesen, der höhere lange Zinsen hervorgebracht habe.\n\nSeit Beginn der Erhöhungen am 16. September, als die 10-jährige Rendite bei 5,02 % lag, hätten zwei Erhöhungen und eine damals von ihm genannte Wahrscheinlichkeit von rund 82 % für eine weitere Erhöhung im Januar die 10-jährige Rendite im Wesentlichen unverändert bei 5,03 % gelassen. Die Märkte hätten die früheren Senkungen angesichts der Inflationsrisiken als zu locker gewertet. Sobald die Fed zu straffen begonnen habe, sei der Anstieg der Rendite gestoppt worden.\n\nEinschätzung: Wenn die These hält, sind weitere Senkungen für lange US-Staatsanleihen eher ungünstig, eine straffere Linie eher stabilisierend. Das ist Biancos Einordnung, keine Prognose des Digest.",
+      "image": {
+        "source": "photo",
+        "alt": "Chart der 10-jährigen US-Rendite und des Fed-Leitzinses",
+        "caption": "10-jährige US-Rendite und Fed Funds Target Rate (Chart: Bianco Research)",
+        "ratio": "800/600",
+        "src": "assets/2026-12-29-morgen/bianco-lange-zinsen-nach-senkungen-0.png"
+      }
+    },
+    {
+      "id": "usa-angriff-kuba-diplomatie",
+      "section": "geopolitik",
+      "headline": "USA greifen Militärziele in Kuba an, Havanna bricht die diplomatischen Beziehungen ab",
+      "abstract": "Präsident Trump sagte, die USA hätten einen Präzisionsschlag gegen Kuba geführt, um ein offensives Drohnen- und Raketenprogramm auszuschalten. Kubas Aussenminister erklärte danach die diplomatischen Beziehungen zu den USA für beendet. Warum es zählt: Ein direkter US-Angriff auf Kuba und der Abbruch der Beziehungen verändern die Lage zwischen beiden Staaten.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "@JavierBlas · Nikkei Asia · VnExpress/AFP · @KobeissiLetter",
+      "sources": [
+        {
+          "title": "US President Donald Trump says Washington launched a precision strike against Cuba",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2137456912480498169"
+        },
+        {
+          "title": "Trump calls US strike on Cuba military facilities 'complete success'",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/trump-administration/trump-calls-us-strike-on-cuba-military-facilities-complete-success"
+        },
+        {
+          "title": "Cuba breaks off diplomatic ties with US",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/news/cuba-breaks-off-diplomatic-ties-with-us-5161252.html"
+        },
+        {
+          "title": "U.S. Strikes Cuba, Trump says, Targeting Military Facilities",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-28/us-strikes-cuba-trump-says-targeting-military-facilities-102519797.html"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "BREAKING: US President Donald Trump says Washington “launched a precision strike against Cuba to eliminate its offensive drone and missile program.” Several loud explosions reported in Havana, the Cuban capital. Trump’s statement ⤵️ suggests it’s a one-off attack."
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Cuba's Prime Minister says it \"will respond forcefully\" to further US attacks, calling strikes \"unjustified and unacceptable.\"\n\n\"There can be no justification whatsoever for an act of aggression against a peaceful and sovereign nation,\" Cuba's Prime Minister said.\n\nBefore today's airstrikes, the last major US-backed military attack on Cuba was in April 1961."
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: China releases a statement saying it \"strongly condemns\" US strikes on targets in Cuba and urged the US to cease its military operations immediately.\n\nChina also accuses the US of violating international law, infringing on Cuba's sovereignty, and \"threatening peace and security in Latin America and the Caribbean, as well as globally.\"\n\nThe statement says China \"firmly supports\" Cuba in safeguarding its national sovereignty and security."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Kubas Aussenminister Bruno Rodriguez an einer Pressekonferenz in Havanna",
+          "caption": "Aussenminister Bruno Rodriguez in Havanna (Foto: AFP via VnExpress)",
+          "ratio": "680/408",
+          "src": "assets/2026-12-29-morgen/usa-angriff-kuba-diplomatie-1.png"
+        },
+        {
+          "alt": "Erster Teil von Trumps Erklärung zum Angriff auf Kuba",
+          "caption": "Trumps Erklärung, erster Teil (via @JavierBlas)",
+          "ratio": "819/1200",
+          "src": "assets/2026-12-29-morgen/usa-angriff-kuba-diplomatie-2.jpg"
+        }
+      ],
+      "body": "US-Präsident Donald Trump sagte am Montag auf seiner Plattform, das US-Militär und das Southern Command hätten auf seine Anweisung einen Präzisionsschlag gegen Kuba geführt, um dessen offensives Drohnen- und Raketenprogramm auszuschalten. Er schrieb, zerstört worden seien die Militäranlage und die Marinewerft im Hafen von Havanna. Javier Blas gab die Erklärung wieder und schrieb, mehrere laute Explosionen seien in Havanna gemeldet worden; die Erklärung deute auf einen einmaligen Angriff hin. Nikkei Asia berichtete, Trump habe den Angriff auf eine kubanische Marinewerft und weitere militärische Einrichtungen später als «complete success» bezeichnet.\n\nDie Begründung der USA ist die Darstellung Washingtons. Kubas Seite widerspricht ihr. Laut AFP, veröffentlicht von VnExpress, erklärte Aussenminister Bruno Rodriguez am Montag: «On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed.» Er wies Trumps Darstellung zurück, die getroffene Anlage im Hafen von Havanna sei zur Lagerung von Drohnen genutzt worden, die die USA bedrohen könnten. Kuba habe keine offensiven Waffen zum Angriff auf US-Gebiet erworben oder entwickelt. Kuba sagte, bei dem Angriff sei eine Person verletzt worden. AFP-Reporter sahen schwere Schäden in der Marinewerft. Präsident Miguel Díaz-Canel nannte den Schlag «limited». Rodriguez forderte eine Dringlichkeitssitzung des UN-Sicherheitsrats.\n\nKubas Premierminister sagte laut @KobeissiLetter, das Land werde auf weitere US-Angriffe «forcefully» antworten, und nannte die Schläge «unjustified and unacceptable». China verurteilte die Angriffe laut derselben Quelle scharf und forderte die USA auf, die Militäroperationen sofort einzustellen. Trump warnte Kuba, eine Vergeltung werde mit «a force like never before» beantwortet.\n\nEinschätzung: Ein neuer direkter Militärschlag und der Abbruch der diplomatischen Beziehungen erhöhen kurzfristig die geopolitische Unsicherheit. Das spricht eher für Gold als Absicherung und eher gegen den S&P 500, solange unklar bleibt, ob weitere Angriffe folgen. Die Quellen selbst geben keine Anlageempfehlung.",
+      "image": {
+        "source": "photo",
+        "alt": "Erklärung von Präsident Trump zum Angriff auf Kuba mit einem Bild eines unbemannten Boots",
+        "caption": "Trumps Erklärung zum Angriff auf Kuba (Bild via @KobeissiLetter)",
+        "ratio": "1190/1176",
+        "src": "assets/2026-12-29-morgen/usa-angriff-kuba-diplomatie-0.jpg"
+      }
+    },
+    {
+      "id": "cxmt-pentagon-liste-gestrichen",
+      "section": "tech",
+      "headline": "USA streichen Chinas Speicherchiphersteller CXMT von der Pentagon-Liste",
+      "abstract": "Das US-Verteidigungsministerium nimmt CXMT von der Liste der Firmen, denen Verbindungen zu Chinas Militär vorgeworfen werden. Warum es zählt: CXMT ist Chinas grösster DRAM-Hersteller und ein Konkurrent von Samsung, SK Hynix und Micron; die Streichung kann aber wieder rückgängig gemacht werden.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "KOSPI",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (Reuters) · Caixin Global",
+      "sources": [
+        {
+          "title": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-removes-cxmt-from-pentagon-list-of-chinese-military-firms-notice-shows"
+        },
+        {
+          "title": "U.S. Drops Chinese Chipmaker CXMT From Military Blacklist",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-29/us-drops-chinese-chipmaker-cxmt-from-military-blacklist-102520025.html"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "US removes CXMT from Pentagon list of Chinese military firms, notice shows"
+        }
+      ],
+      "extra_images": [],
+      "body": "Die USA streichen den chinesischen Speicherchiphersteller CXMT von einer Pentagon-Liste von Unternehmen, denen vorgeworfen wird, Chinas Militär zu unterstützen. Das berichtete Nikkei Asia unter Berufung auf Reuters. Das Verteidigungsministerium gab den Schritt am Montag in einer Mitteilung im Federal Register bekannt. Es verwies auf ein Urteil eines US-Berufungsgerichts vom 18. August, wonach das Pentagon die Rechte des chinesischen Lidar-Herstellers Hesai verletzt hatte, weil es ihn ohne Möglichkeit zur Stellungnahme auf die Liste gesetzt hatte.\n\nDas Pentagon sagte, die Streichung von CXMT erfolge «without prejudice». Es behält sich vor, die Firma später aus zusätzlichen Gründen wieder aufzunehmen. CXMT, ChangXin Memory Technologies, ist laut Nikkei Chinas grösster Hersteller von DRAM-Speicherchips nach Umsatz und ein wachsender Konkurrent von Samsung, SK Hynix und Micron. Aktien von Micron und in den USA gehandelte Aktien von SK Hynix fielen am Montag um 2 % bis 4 %. CXMT hatte im Juli 8,6 Mrd. Dollar aufgenommen, beim grössten Börsengang Asiens in diesem Jahr.\n\nCaixin bestätigte die Streichung und schrieb, CXMT sei im Januar 2025 auf die Liste gesetzt worden. Die Liste schränkt Geschäfte mit der US-Regierung ein.\n\nEinschätzung: Wenn CXMT leichter am Markt auftreten kann, erhöht das den Wettbewerbsdruck auf etablierte Speicherhersteller. Für den KOSPI, an dem Samsung und SK Hynix stark gewichtet sind, ist das kurzfristig eher belastend. Die Kursreaktion nennt Nikkei, eine längerfristige Folge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Produktionsstätte von CXMT",
+        "caption": "CXMT (Foto: Reuters via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-29-morgen/cxmt-pentagon-liste-gestrichen-0.jpg"
+      }
+    },
+    {
+      "id": "deutschland-neuverschuldung-2026",
+      "section": "europa",
+      "headline": "Deutschland liegt 2026 mit 235 Mrd. Dollar Neuverschuldung vor Japan, Italien und Frankreich",
+      "abstract": "Holger Zschäpitz zeigt anhand von IWF-Schätzungen, dass Deutschland 2026 mit 235 Mrd. Dollar bzw. 4,3 % des BIP mehr neue Schulden aufnimmt als Japan und Italien und in absoluten Zahlen auch mehr als Frankreich. Warum es zählt: Der frühere Massstab für Haushaltsdisziplin gehört damit zu den grössten neuen Schuldnern.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "OAT-Bund-Spread",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "@Schuldensuehner · Chart via Incrementum",
+      "sources": [
+        {
+          "title": "Germany overtakes Japan, Italy and France in new borrowing",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2137472251167699045"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, where the former champion of fiscal discipline has overtaken Japan and Italy in new borrowing – and in absolute terms even France. At $235bn (4.3% of GDP) in 2026, only the US ($2.79tn) and China ($1.73tn) remain out of reach. (Chart via Incrementum)"
+        }
+      ],
+      "extra_images": [],
+      "body": "Holger Zschäpitz schreibt, Deutschland, früher ein Massstab für Haushaltsdisziplin, habe Japan und Italien bei der Neuverschuldung überholt und in absoluten Zahlen auch Frankreich. Für 2026 nennt er 235 Mrd. Dollar bzw. 4,3 % des BIP. Nur die USA mit 2,79 Bio. Dollar und China mit 1,73 Bio. Dollar lägen darüber.\n\nDer Chart von Incrementum zeigt die neue Staatsverschuldung 2026: USA 2789 Mrd. Dollar (8,5 % des BIP), China 1733 Mrd. (8,0 %), Deutschland 235 Mrd. (4,3 %), Frankreich 190 Mrd. (5,4 %), Grossbritannien 161 Mrd. (3,8 %), Italien 78 Mrd. (2,9 %) und Japan 63 Mrd. (1,4 %). Als Vergleich steht die weltweite Goldförderung eines Jahres mit 459 Mrd. Dollar. Quelle laut Chart: IWF, World Gold Council, Incrementum. Die Zahlen sind Schätzungen der allgemeinen Staatsverschuldung.\n\nEinschätzung: Wenn Deutschland absolut mehr neue Schulden aufnimmt als Frankreich, kann das den Abstand zwischen französischen und deutschen Anleiherenditen mittelfristig eher verengen. Die Quelle bewertet den Spread nicht.",
+      "image": {
+        "source": "photo",
+        "alt": "Balkendiagramm der neuen Staatsverschuldung 2026 nach Ländern",
+        "caption": "Neue Staatsverschuldung 2026 (Chart: Incrementum, via @Schuldensuehner)",
+        "ratio": "1200/784",
+        "src": "assets/2026-12-29-morgen/deutschland-neuverschuldung-2026-0.jpg"
+      }
+    },
+    {
+      "id": "china-vanke-anleihen-umschuldung",
+      "section": "asien",
+      "headline": "China Vanke will 13 Mrd. Yuan Anleihen umschulden, Aktie auf Rekordtief",
+      "abstract": "Der staatlich gestützte Immobilienentwickler Vanke plant eine umfassende Umstrukturierung von 13 inländischen Anleihen über 13 Mrd. Yuan (1,9 Mrd. Dollar) und sucht die Zustimmung der Gläubiger. Warum es zählt: Vanke galt lange als stabilerer Entwickler; ein Rekordtief der Aktie zeigt, dass die Liquiditätsprobleme im chinesischen Immobiliensektor anhalten.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (Wataru Suzuki und Lorretta Chen)",
+      "sources": [
+        {
+          "title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "China Vanke shares hit record low on $1.9bn debt restructuring plan"
+        }
+      ],
+      "extra_images": [],
+      "body": "Die Aktien von China Vanke fielen am Dienstag auf ein Allzeittief, nachdem der Immobilienentwickler Pläne für eine umfassende Umstrukturierung von 13 inländischen Anleihen im Wert von 13 Mrd. Yuan (1,9 Mrd. Dollar) angekündigt hatte. Das berichtete Nikkei Asia. Der staatlich gestützte Entwickler sucht die Zustimmung der Anleihegläubiger, während der Liquiditätsdruck zunimmt. Der Aktienkurs von Vanke ist in diesem Jahr um mehr als 53 % gefallen, im Zuge der Schwierigkeiten bei der Umschuldung.\n\nEinschätzung: Wenn selbst ein staatlich gestützter Grossentwickler Anleihen umstrukturieren muss, bleibt das ein Belastungsfaktor für chinesische Immobilien- und Finanzwerte, auch an der Börse in Hongkong. Die Quelle beschreibt den Plan, nicht die Marktfolge darüber hinaus.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Gebäude mit dem Schriftzug Vanke",
+        "caption": "China Vanke (Foto: Reuters via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-29-morgen/china-vanke-anleihen-umschuldung-0.jpg"
+      }
+    },
+    {
+      "id": "china-seltene-erden-japan",
+      "section": "asien",
+      "headline": "Chinas Ausfuhren seltener Erden nach Japan sind um 45 % gesunken",
+      "abstract": "Nikkei Asia berichtet, dass die chinesischen Exporte seltener Erden und anderer wichtiger Industriemetalle nach Japan fast ein Jahr nach verschärften Kontrollen deutlich zurückgegangen sind. Warum es zählt: Japanische Firmen suchen Ersatzquellen, und die diplomatischen Bemühungen haben den wirtschaftlichen Druck auf Tokio bisher nicht gelöst.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Nikkei 225",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "Nikkei Asia (Kentaro Shiozaki und Kohei Fujimura)",
+      "sources": [
+        {
+          "title": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-rare-earth-exports-to-japan-drop-45-nearly-1-year-after-new-curbs"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs"
+        }
+      ],
+      "extra_images": [],
+      "body": "Die chinesischen Ausfuhren von seltenen Erden und anderen wichtigen Industriemetallen nach Japan sind fast ein Jahr nach der Verschärfung der Kontrollen durch Peking stark gesunken. Das berichtet Nikkei Asia. Die Überschrift beziffert den Rückgang der Ausfuhren seltener Erden nach Japan auf 45 %. Die Mengen, die von China nach Japan gingen, seien seit der Eindämmung drastisch gefallen, und japanische Unternehmen suchten nach anderen Quellen. Jüngste diplomatische Bemühungen hätten den wirtschaftlichen Druck auf Tokio nicht gemindert.\n\nDer vollständige Artikel liegt hinter einer Bezahlschranke. Weitere Aufteilungen der Zahlen werden deshalb nicht übernommen.\n\nEinschätzung: Anhaltend knappe Lieferungen seltener Erden belasten mittelfristig eher japanische Industrieunternehmen und damit den Nikkei 225. Die Quelle beschreibt den Rückgang, nicht eine Kursfolge.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Illustration zu seltenen Erden und Lieferketten",
+        "caption": "Seltene Erden aus China (via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-29-morgen/china-seltene-erden-japan-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-mehrwertsteuer-zurueck-10",
+      "section": "vietnam",
+      "headline": "Vietnam kehrt am 1. Januar 2027 zur Mehrwertsteuer von 10 % zurück",
+      "abstract": "Die vietnamesische Steuerbehörde hat angewiesen, den Standardsatz der Mehrwertsteuer wieder auf 10 % zu setzen. Die Senkung auf 8 % gilt nur bis Ende 2026. Warum es zählt: Für viele Waren und Dienstleistungen steigen damit ab Jahresbeginn die Preise für Käufer und die Abgaben für Unternehmen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "VN-Index",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "VIR",
+      "byline": "Vietnam Investment Review",
+      "sources": [
+        {
+          "title": "Standard 10 per cent VAT rate returns from January 1",
+          "site": "VIR",
+          "url": "https://vir.com.vn/standard-10-per-cent-vat-rate-returns-from-january-1-168008.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "Die Vietnam Tax Authority hat die Steuerbehörden der Provinzen und Städte sowie die zuständigen Unterabteilungen angewiesen, den Standardsatz der Mehrwertsteuer wiederherzustellen. Das berichtet Vietnam Investment Review. Die Änderung gilt ab dem 1. Januar, gestützt auf das Official Dispatch Nr. 44/CD-CT.\n\nDie Resolution Nr. 204/2025/QH15 der Nationalversammlung vom Juni 2025 sah eine Senkung der Mehrwertsteuer um 2 Prozentpunkte von 10 % auf 8 % für bestimmte Waren und Dienstleistungen vor. Die Senkung gilt nicht für Telekommunikation, Finanzaktivitäten, Banken, Wertpapiere, Versicherungen, Immobilien, Metallerzeugnisse, Bergbauprodukte ausser Kohle und Waren und Dienstleistungen mit Sonderverbrauchsteuer ausser Benzin. Resolution 204 und das Dekret 174/2025/ND-CP galten ab Juli 2025 bis Ende 2026. Die Senkung um 2 Prozentpunkte läuft am 1. Januar aus.\n\nEinschätzung: Die Rückkehr zu 10 % verteuert einen Teil des Konsums und kann die Nachfrage kurzfristig dämpfen. Für den VN-Index ist das eher ein leichter Gegenwind. Die Quelle beschreibt die Anweisung, nicht die Börsenwirkung.",
+      "image": {
+        "source": "other",
+        "alt": "Bild zum Artikel über die Rückkehr zum Mehrwertsteuersatz von 10 %",
+        "caption": "Mehrwertsteuer in Vietnam (Foto: VTA via VIR)",
+        "ratio": "1200/800",
+        "src": "assets/2026-12-29-morgen/vietnam-mehrwertsteuer-zurueck-10-0.jpg"
+      }
+    },
+    {
+      "id": "hcmc-ringstrasse-3-eroeffnet",
+      "section": "vietnam",
+      "headline": "Ho-Chi-Minh-Stadt eröffnet 17 Kilometer der Ringstrasse 3 Richtung Long Thanh",
+      "abstract": "Ein 17 Kilometer langer, aufgeständerter Abschnitt der Ringstrasse 3 verbindet den Knoten Tan Van mit der Autobahn Ho-Chi-Minh-Stadt–Long Thanh–Dau Giay. Warum es zählt: Es ist die erste grosse Hochstrasse der Stadt und der erste lokal finanzierte Abschnitt des mehr als 76 Kilometer langen Projekts, der in Betrieb geht.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "VnExpress",
+      "byline": "VnExpress (Giang Anh, Phuoc Tuan)",
+      "sources": [
+        {
+          "title": "HCMC opens 17-km elevated ring road stretch, strengthening links with Long Thanh airport",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/traffic/hcmc-opens-17-km-elevated-ring-road-stretch-strengthening-links-with-long-thanh-airport-5161092.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "Ho-Chi-Minh-Stadt hat am Montagmorgen einen aufgeständerten Abschnitt der Ringstrasse 3 eröffnet, der vom Knoten Tan Van zum Knoten Long Truong führt und dort an die Autobahn Ho-Chi-Minh-Stadt–Long Thanh–Dau Giay anschliesst. Der Abschnitt ging mittags für den Verkehr auf. Der Bau hatte im Juni 2023 begonnen. Es ist die erste grosse Hochstrasse der Stadt und der erste lokal finanzierte Abschnitt des mehr als 76 Kilometer langen Projekts Ringstrasse 3, der in Betrieb geht. Die Strecke besteht überwiegend aus Hochstrassen mit vier Spuren und Nothaltebuchten.\n\nZunächst sind nur ausgewählte Fahrzeuge zugelassen, darunter Lastwagen unter 1,5 Tonnen und Personenwagen mit weniger als 16 Sitzen. Am Knoten Long Truong können Fahrzeuge auf die Autobahn oder über die Brücke Nhon Trach nach Dong Nai fahren. Von dort führen die Provinzstrassen 25B und 25C zum internationalen Flughafen Long Thanh. Die Verbindung entlastet die Nationalstrassen 1 und 51 sowie die Hanoi Highway. Weitere Fahrzeugtypen sollen ab dem dritten Quartal 2027 zugelassen werden. Die Auffahrten am Knoten Tan Van sind noch im Bau, eine direkte Verbindung zur Nationalstrasse 1 fehlt deshalb noch.\n\nEinschätzung: Bessere Anbindung an Long Thanh stärkt langfristig den Wirtschaftsraum um Ho-Chi-Minh-Stadt. Für den VN-Index ist das ein langfristig eher positiver Infrastrukturfaktor.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Aufgeständerter Abschnitt der Ringstrasse 3 in Ho-Chi-Minh-Stadt",
+        "caption": "Neuer Abschnitt der Ringstrasse 3 (Foto: VnExpress)",
+        "ratio": "680/408",
+        "src": "assets/2026-12-29-morgen/hcmc-ringstrasse-3-eroeffnet-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2026-12-29T07:20:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Die vorläufigen US-Wirtschaftsindikatoren vom Montag zeigten ein Warendefizit von 162,7 Mrd. Dollar im November. Am Mittwoch um 20:00 Uhr (Zürich) folgt das Protokoll der Fed-Sitzung vom 8./9. Dezember. Die SIX ist am 31. Dezember und am 1. Januar geschlossen, die NYSE am 1. Januar. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "erledigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das vorläufige US-Warendefizit lag im November bei 162,7 Mrd. Dollar, 13,0 Mrd. Dollar mehr als im Oktober (149,7 Mrd. Dollar). Die Warenexporte sanken um 6,6 Mrd. auf 210,9 Mrd. Dollar, die Warenimporte stiegen um 6,5 Mrd. auf 373,6 Mrd. Dollar.",
+              "vs": "Ein Konsens aus einer Primärquelle war nicht belegt. Nikkei Asia und Bloomberg bezeichneten das Defizit als Rekord und als unerwartet ausgeweitet.",
+              "sources": [
+                {
+                  "title": "Advance Economic Indicators Report, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/econ/indicators/current/"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 86.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-29T07:15:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 11.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-29T07:15:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": ""
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
