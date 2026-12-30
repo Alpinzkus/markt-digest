@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T07:14:49+01:00",
+  "updated": "2026-12-30T07:16:20+01:00",
   "editions": [
+    {
+      "id": "2026-12-30-morgen",
+      "date": "2026-12-30",
+      "slot": "morgen",
+      "label": "Morgenausgabe",
+      "published": "2026-12-30T07:20:00+01:00",
+      "count": 9,
+      "lead": "Tokios Kernteuerung steigt im Dezember auf 3,1 %, höchster Stand seit Mai 2025",
+      "week": "28. Dezember 2026 – 3. Januar 2027"
+    },
     {
       "id": "2026-12-29-morgen",
       "date": "2026-12-29",
@@ -71,16 +81,6 @@
       "published": "2026-12-24T07:12:00+01:00",
       "count": 11,
       "lead": "Kern-PCE steigt im November auf 3,4 % – höchster Stand seit drei Jahren",
-      "week": "21.–27. Dezember 2026"
-    },
-    {
-      "id": "2026-12-23-morgen",
-      "date": "2026-12-23",
-      "slot": "morgen",
-      "label": "Morgenausgabe",
-      "published": "2026-12-23T07:20:00+01:00",
-      "count": 16,
-      "lead": "S&P Global stuft Nvidia auf AA- mit negativem Ausblick herab",
       "week": "21.–27. Dezember 2026"
     }
   ]

@@ -1,0 +1,678 @@
+{
+  "schema": 1,
+  "id": "2026-12-30-morgen",
+  "date": "2026-12-30",
+  "slot": "morgen",
+  "published": "2026-12-30T07:20:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Mittwoch, 30. Dezember 2026, 07:20 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "tokio-cpi-dezember",
+    "cover_headline": "Tokios Kernteuerung steigt im Dezember auf 3,1 %",
+    "teaser": "Das Statistikamt Japans meldete für die Tokioter Kernrate im Dezember einen Anstieg von 3,1 % gegenüber dem Vorjahr, den höchsten Wert seit Mai 2025. Warum es zählt: Tokio gilt als früher Hinweis auf die landesweite Teuerung und damit auf den Kurs der Bank of Japan."
+  },
+  "cover_lines": [
+    {
+      "item": "bianco-q4-gdp-importe",
+      "text": "Bianco: Das schwache US-Wachstum kommt von den Importen"
+    },
+    {
+      "item": "bianco-citi-surprise",
+      "text": "Bianco: Der Surprise-Index fiel, weil Prognosen zu optimistisch waren"
+    },
+    {
+      "item": "china-auto-subventionen-2027",
+      "text": "China verlängert Autosubventionen, aber nicht für Benziner"
+    },
+    {
+      "item": "schweiz-industriestrom-netzkosten",
+      "text": "Schweizer Industrie zahlt die höchsten Strompreise des Kontinents"
+    },
+    {
+      "item": "vietnam-scex-16-kryptowerte",
+      "text": "Vietnams erste lizenzierte Kryptobörse nennt 16 Handelswerte"
+    }
+  ],
+  "items": [
+    {
+      "id": "tokio-cpi-dezember",
+      "section": "makro",
+      "headline": "Tokios Kernteuerung steigt im Dezember auf 3,1 %, höchster Stand seit Mai 2025",
+      "abstract": "Laut Statistikamt Japans stieg der Verbraucherpreisindex ohne frische Lebensmittel in Tokio im Dezember um 3,1 % gegenüber dem Vorjahr. Warum es zählt: Die Tokioter Zahlen erscheinen vor der landesweiten Teuerung und sind ein früher Hinweis für die Bank of Japan.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "JPY",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Japanische Staatsanleihen",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "Statistics Bureau of Japan",
+      "byline": "Statistics Bureau of Japan · via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Consumer Price Index December 2026, Ku-area of Tokyo (preliminary)",
+          "site": "Statistics Bureau of Japan",
+          "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html"
+        },
+        {
+          "title": "Statistik-Mailnews Nr. 1931 vom 25. Dezember 2026",
+          "site": "Statistics Bureau of Japan",
+          "url": "https://www.stat.go.jp/info/mail/pdf/20261225_no1931.pdf"
+        },
+        {
+          "title": "Tokyo CPI December 2026",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138035896129617997"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "Inflationary pressures are intensifying in Japan:\n\nTokyo CPI Inflation rose +3.1% YoY in December, the highest reading since May 2025.\n\nTokyo CPI has historically been a strong predictor of nationwide inflation trends.\n\nCore CPI increased +3.1% YoY, also its highest since May 2025.\n\nOver the last 7 months, Core CPI inflation has increased +1.9 percentage points.\n\nThis increase was driven partly by energy prices, which surged +11.6% YoY.\n\nMeanwhile, CPI excluding fresh food and energy jumped +2.6% YoY in December, its 2nd-highest reading since November 2025.\n\nInflation is rising again in Japan."
+        }
+      ],
+      "extra_images": [],
+      "body": "Das Statistikamt Japans veröffentlichte am 25. Dezember die vorläufige Teuerung für die 23 Bezirke Tokios im Dezember 2026. Der Gesamtindex lag bei 103,9 und damit 3,1 % höher als ein Jahr zuvor. Der Index ohne frische Lebensmittel lag bei 104,0, ebenfalls 3,1 % höher. Der Index ohne frische Lebensmittel und Energie lag bei 103,5 und damit 2,6 % höher.\n\nDer Kobeissi Letter schrieb, die Kernrate von 3,1 % sei der höchste Wert seit Mai 2025. Tokio gelte historisch als guter Vorbote der landesweiten Teuerung. Die Rate ohne frische Lebensmittel und Energie von 2,6 % sei der zweithöchste Wert seit November 2025.\n\nEinschätzung: Eine wieder anziehende Teuerung in Tokio spricht kurzfristig eher für einen festeren Yen und gegen japanische Anleihen, falls die Bank of Japan den Zinskurs weiter anzieht. Die Quelle selbst nennt diese Marktfolge nicht.",
+      "image": {
+        "source": "photo",
+        "alt": "Chart der Tokioter Kernteuerung seit 2006, Dezember 2026 bei 3,1 %",
+        "caption": "Tokioter Kernteuerung, Veränderung zum Vorjahr (Chart via @KobeissiLetter, Quelle: Statistics Bureau of Japan)",
+        "ratio": "1200/803",
+        "src": "assets/2026-12-30-morgen/tokio-cpi-dezember-0.jpg"
+      }
+    },
+    {
+      "id": "bianco-q4-gdp-importe",
+      "section": "makro",
+      "headline": "Bianco: Das schwache US-Wachstum im vierten Quartal kommt vor allem von den Importen",
+      "abstract": "Der GDPNow-Wert der Atlanta Fed für das vierte Quartal liegt bei 0,8 %. Bianco Research zeigt, dass der Aussenhandel das Wachstum um 2,38 Prozentpunkte drückt, während Investitionen und Konsum robuster sind. Warum es zählt: Die schwache Schlagzeile sagt wenig über die Binnennachfrage.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "biancoresearch",
+      "byline": "@biancoresearch",
+      "sources": [
+        {
+          "title": "Q4 GDP and net exports",
+          "site": "X",
+          "url": "https://x.com/biancoresearch/status/2137966193499869404"
+        },
+        {
+          "title": "GDPNow without net exports",
+          "site": "X",
+          "url": "https://x.com/biancoresearch/status/2137966199556219125"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@biancoresearch",
+          "text": "1/6\n\nWhile fourth-quarter GDP at 0.8% looks weak (blue), it’s largely because net exports were lower. (Or, put another way, rising imports)\n\nThis is offset by strong fixed investment (AI buildout) and \"not weak\" consumer spending."
+        },
+        {
+          "cite": "@biancoresearch",
+          "text": "2/6\n\nAtlanta Fed’s Q4 GDP Nowcast is in black. The areas detail the sectors that make up this forecast.\n\nNote the cyan area of net exports. It's dragging down GDP by 2.38%.\n\nRestated, GDP growth without net exports is estimated at 3.15% by GDPnow, a decent number."
+        },
+        {
+          "cite": "@biancoresearch",
+          "text": "3/6\n\nFalling net exports lower GDP.\n\nSo, high imports reduce domestic growth, and the U.S. has been importing a lot of IT equipment for the AI buildout.\n\nA surge in computing hardware imports accounts for 51% of the drag on GDP from net exports."
+        },
+        {
+          "cite": "@biancoresearch",
+          "text": "6/6\n\nFinally, personal consumption, or consumer spending, was very strong in the second and third quarters.\n\nWhile it backed off in the fourth quarter, it’s hard to argue it is “weak.”\n\nThe public is still spending money."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Beitrag der Komponenten zum GDPNow-Wert für das vierte Quartal",
+          "caption": "Nettoexporte als Bremse im GDPNow (Chart via @biancoresearch)",
+          "ratio": "800/600",
+          "src": "assets/2026-12-30-morgen/bianco-q4-gdp-importe-1.png"
+        }
+      ],
+      "body": "Bianco Research zerlegt den GDPNow-Wert der Atlanta Fed für das vierte Quartal 2026. Die Schätzung liegt bei 0,8 %. Laut Bianco sieht das schwach aus, weil die Nettoexporte niedriger waren, also weil die Importe stiegen. Ausgeglichen werde das durch starke Anlageinvestitionen, zu denen der KI-Ausbau gehört, und durch einen Konsum, der nicht schwach sei.\n\nDie Nettoexporte drücken den GDPNow-Wert um 2,38 Prozentpunkte. Ohne Nettoexporte läge die Schätzung bei 3,15 %. Ein Anstieg der Importe von Computerhardware macht laut Bianco 51 % der Belastung durch die Nettoexporte aus. Der Konsum war im zweiten und dritten Quartal sehr stark und liess im vierten Quartal nach, sei aber nicht schwach.\n\nEinschätzung: Wenn die Binnennachfrage hält, ist die schwache BIP-Schlagzeile für US-Aktien kurzfristig weniger belastend, als die 0,8 % nahelegen. Das ist eine Einordnung des Digest, keine Aussage von Bianco zu den Aktienmärkten.",
+      "image": {
+        "source": "photo",
+        "alt": "Quartalswachstum des US-BIP, GDPNow für das vierte Quartal 2026 bei 0,8 %",
+        "caption": "US-BIP, Quartalsveränderung, GDPNow Q4 2026 bei 0,8 % (Chart via @biancoresearch)",
+        "ratio": "800/600",
+        "src": "assets/2026-12-30-morgen/bianco-q4-gdp-importe-0.png"
+      }
+    },
+    {
+      "id": "bianco-citi-surprise",
+      "section": "makro",
+      "headline": "Bianco: Der Citi Surprise Index fiel, weil Prognosen zu optimistisch waren, nicht weil das Wachstum kippt",
+      "abstract": "Der Citi Economic Surprise Index sank seit dem 3. Dezember von 71 auf 22. Laut Bianco entfallen etwa 23 Punkte auf ältere Daten, die aus dem Dreimonatsfenster fallen, und etwa 26 Punkte darauf, dass Ökonomen zu bullisch waren. Warum es zählt: Ein fallender Überraschungsindex wird oft als Wachstumsbruch gelesen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "biancoresearch",
+      "byline": "@biancoresearch",
+      "sources": [
+        {
+          "title": "Decomposing the Citi Surprise Index",
+          "site": "X",
+          "url": "https://x.com/biancoresearch/status/2138088625862537301"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@biancoresearch",
+          "text": "Decomposing the Citi Surprise Index tells a different story. Of the 49-point drop since Dec 3 (71 on Dec 3, 22 on Dec 29):\n\nAbout 23 points are September's big beats (retail sales, flash PMIs, the Q2 GDP revision) aging out of Citi's three-month window. That is old data falling out of the index.\n\nAbout 26 points are December releases. Remember, the Citi Surprise Index is the Citi Data Change Index minus the Citi Consensus Change Index.\n\nDecember's releases added about +3 to the Data Change Index, meaning the data came in near its one-year norm. Economists were too bullish, adding about +29 to the Consensus Change Index (3 - 29 = -26).\n\nThe one clearly weak day was Dec 16 (flash PMIs).\n\nWith the Surprise Index at 22, it remains positive and sits at its two-year average. This is forecasters getting ahead of the data, not growth rolling over."
+        }
+      ],
+      "extra_images": [],
+      "body": "Bianco Research zerlegt den Rückgang des Citi U.S. Economic Surprise Index um 49 Punkte seit dem 3. Dezember, von 71 auf 22 am 29. Dezember.\n\nEtwa 23 Punkte gehen darauf zurück, dass grosse positive Überraschungen vom September, darunter Einzelhandelsumsätze, Flash-PMIs und die Revision des BIP im zweiten Quartal, aus dem Dreimonatsfenster fallen. Etwa 26 Punkte kommen von den Dezemberdaten. Die Veröffentlichungen im Dezember erhöhten den Datenindex um etwa 3 Punkte, lagen also nahe am Einjahresnormal. Die Ökonomen waren zu bullisch und erhöhten den Konsensindex um etwa 29 Punkte. Der einzige klar schwache Tag war der 16. Dezember mit den Flash-PMIs.\n\nMit 22 bleibt der Index positiv und liegt auf seinem Zweijahresdurchschnitt. Bianco liest das als Prognosen, die den Daten vorausgelaufen sind, nicht als kippendes Wachstum.\n\nEinschätzung: Wenn die Daten nahe am Normalwert liegen, ist der Rückgang des Index kurzfristig weniger negativ für US-Aktien, als die Schlagzeile wirkt. Das ist eine Einordnung des Digest.",
+      "image": {
+        "source": "photo",
+        "alt": "Zerlegung des Rückgangs des Citi Surprise Index von 71 auf 22",
+        "caption": "Citi U.S. Economic Surprise Index, Rückgang von 71 auf 22 (Chart via @biancoresearch)",
+        "ratio": "800/600",
+        "src": "assets/2026-12-30-morgen/bianco-citi-surprise-0.png"
+      }
+    },
+    {
+      "id": "setser-dollar-stark",
+      "section": "makro",
+      "headline": "Setser: Der Dollar bleibt stark, weil die Nachfrage nach US-Anlagen den Finanzierungsbedarf übersteigt",
+      "abstract": "Brad Setser schreibt, trotz der Rede von einer Abkehr vom Dollar sei die US-Währung sehr stark, weil die Nachfrage nach US-Anlagen den inzwischen grossen externen Finanzierungsbedarf übertreffe. Warum es zählt: Das widerspricht der Erzählung, Anleger würden Amerika systematisch absichern oder meiden.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "USD",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "Brad_Setser",
+      "byline": "@Brad_Setser",
+      "sources": [
+        {
+          "title": "Dollar strength and demand for US assets",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2138084575527989265"
+        },
+        {
+          "title": "Don't hedge America",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2138083955882529125"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Brad_Setser",
+          "text": "\"Hedge\" America was last year's story (and the story got a bit more attention than the underlying changes in hedge ratios probably justified)\n\nThe story this year has been \"don't hedge\" America"
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "Result is -- despite all the talk around diversification away from the dollar (mostly talk) -- the dollar is incredibly strong ... as demand for US assets has exceeded the (now quite large) US external funding need"
+        }
+      ],
+      "extra_images": [],
+      "body": "Brad Setser schrieb, «Hedge America» sei die Geschichte des Vorjahres gewesen und habe mehr Aufmerksamkeit bekommen, als die tatsächlichen Änderungen der Absicherungsquoten wohl rechtfertigten. Die Geschichte dieses Jahres sei «don't hedge America».\n\nDas Ergebnis sei, dass der Dollar trotz aller Rede von einer Diversifikation weg vom Dollar sehr stark sei, weil die Nachfrage nach US-Anlagen den inzwischen recht grossen externen Finanzierungsbedarf der USA übertreffe. Sein Chart zeigt den breiten realen Dollarindex der Bank für Internationalen Zahlungsausgleich.\n\nEinschätzung: Solange diese Nachfrage hält, bleibt der Dollar mittelfristig eher fest. Setser beschreibt den Befund, ohne eine Prognose für den Wechselkurs zu geben.",
+      "image": {
+        "source": "photo",
+        "alt": "Breiter realer Dollarindex der BIZ seit 1995",
+        "caption": "Breiter realer Dollarindex der BIZ (Chart via @Brad_Setser)",
+        "ratio": "1200/870",
+        "src": "assets/2026-12-30-morgen/setser-dollar-stark-0.png"
+      }
+    },
+    {
+      "id": "vw-china-byd-ungarn",
+      "section": "europa",
+      "headline": "Kyle Chan und Brad Setser streiten, wie stark Chinas Autoexporte Europas Hersteller treffen",
+      "abstract": "Kyle Chan führt die Stellenkürzungen bei Volkswagen vor allem auf verlorene Verkäufe in China zurück. Brad Setser hält dagegen, dass ein BYD aus Ungarn vorerst zu etwa 70 % aus importierten Teilen bestehen dürfte und chinesische Exporte Europa belasten. Warum es zählt: Davon hängt ab, ob lokale Werke europäische Wertschöpfung sichern.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Europäische Autohersteller",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "@kyleichan und @Brad_Setser",
+      "sources": [
+        {
+          "title": "Volkswagen job cuts and China sales",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2137949327406624785"
+        },
+        {
+          "title": "BYD made in Hungary and imported content",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2137980741405270186"
+        },
+        {
+          "title": "Setser on Chinese auto exports and VW",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2138045369271341537"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "People keep citing Volkswagen’s 100,000 job cuts as a sign of what happens when you let Chinese cars in.\n\nBut the real story is about VW losing sales in the China market.\n\nEven if Europe banned Chinese cars, VW would’ve still likely lost a ton of jobs."
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "I think -- for now, and it may change if BYD builds a battery factory in Europe -- a BYD made in Hungary probably has ~ 70% of the economic impact of an imported one.\n\n\"BYD's plan in Europe is to source batteries, electric motors and other power electronics from its component units in China\""
+        },
+        {
+          "cite": "@Brad_Setser",
+          "text": "Kyle -- are you seriously arguing that the increase in Chinese exports into Europe to 2m (from 500k) as EU exports to China went from 400k to 100k had no impact on Europe or VW's latest round of job cuts? If so, on what grounds?"
+        }
+      ],
+      "extra_images": [],
+      "body": "Kyle Chan schrieb, die rund 100'000 Stellenkürzungen bei Volkswagen würden oft als Beleg dafür genannt, was passiere, wenn man chinesische Autos hereinlasse. Die eigentliche Geschichte sei aber, dass VW Verkäufe in China verloren habe. Selbst wenn Europa chinesische Autos verbieten würde, hätte VW wahrscheinlich viele Stellen verloren. In einem früheren Beitrag, den er als Schlüsselgrafik zitiert, schrieb Chan, die China-Gewinne von VW seien von 5 Mrd. Dollar pro Jahr auf weniger als 1 Mrd. Dollar geschrumpft.\n\nBrad Setser widersprach. Er fragte, ob Chan ernsthaft meine, der Anstieg der chinesischen Autoexporte nach Europa von 500'000 auf 2 Millionen, während die EU-Exporte nach China von 400'000 auf 100'000 fielen, habe keine Wirkung auf Europa oder auf die jüngsten Stellenkürzungen bei VW gehabt. Zu BYD in Ungarn schrieb Setser, ein dort gebautes Auto habe vorerst etwa 70 % der wirtschaftlichen Wirkung eines importierten, weil Batterien, Elektromotoren und Leistungselektronik aus China kommen sollen. Das könne sich ändern, wenn BYD eine Batteriefabrik in Europa baue.\n\nEinschätzung: Bleibt der Importanteil hoch, belastet der Ausbau chinesischer Werke in Europa die europäischen Zulieferer mittelfristig eher. Das ist eine Einordnung des Digest aus Setsers Argument, keine gemeinsame Schlussfolgerung der beiden.",
+      "image": {
+        "source": "quoted_photo",
+        "alt": "Operatives Ergebnis der Volkswagen Group und der China-Joint-Ventures 2015 bis 2025",
+        "caption": "Bild aus dem zitierten Post von @kyleichan: VW-Konzerngewinn und Gewinn der China-Joint-Ventures",
+        "ratio": "939/1200",
+        "src": "assets/2026-12-30-morgen/vw-china-byd-ungarn-0.jpg"
+      }
+    },
+    {
+      "id": "china-auto-subventionen-2027",
+      "section": "asien",
+      "headline": "China verlängert die Autosubventionen bis 2027, schliesst aber neue Benziner aus",
+      "abstract": "Die Nationale Entwicklungs- und Reformkommission und das Finanzministerium verlängern die Kaufhilfen für Autos bis 2027, nur noch für neue Energiefahrzeuge. Gleichzeitig soll die landesweite Konsumhilfe für Handys, Computer und Haushaltsgeräte im nächsten Jahr enden. Warum es zählt: Peking verschiebt die Stützung der Nachfrage weg von Elektronik und Verbrennern.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Chinesische E-Auto-Hersteller",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Chinesische Hersteller von Unterhaltungselektronik",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin) · @michaelxpettis",
+      "sources": [
+        {
+          "title": "China Extends Car Subsidies, Ends Support for Gasoline Cars",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-30/china-extends-car-subsidies-ends-support-for-gasoline-cars-102520323.html"
+        },
+        {
+          "title": "China car subsidies through 2027",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2137950984060219839"
+        },
+        {
+          "title": "China to end consumer subsidies for electronics",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2138153737617342476"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China will extend car purchase subsidies through 2027 but exclude new combustion engine vehicles. The program also adds support for buyers without a trade-in as the country’s car market weakens"
+        },
+        {
+          "cite": "@michaelxpettis",
+          "text": "Yicai: \"China announced it will end nationwide consumer subsidies for mobile phones, computers, refrigerators, televisions, and other products next year. Some handset makers are already drawing up marketing plans for new models accordingly. The 2027 trade-in program will focus on new energy vehicles, home renovations, household cleaning robots, and replacing wall-mounted gas boilers in Chinese northern households.\""
+        }
+      ],
+      "extra_images": [],
+      "body": "Caixin Global berichtete, China verlängere das Programm für Autosubventionen bis 2027, schliesse aber neue Fahrzeuge mit Verbrennungsmotor aus und unterstütze neu auch Käufer ohne Inzahlungnahme. Angekündigt wurde das am Dienstag von der Nationalen Entwicklungs- und Reformkommission und dem Finanzministerium. Die Hilfe gilt für neue Energie-Personenwagen und Pick-ups, also batterieelektrische Autos und Plug-in-Hybride.\n\nLaut der Zusammenfassung von Caixin bleiben die Sätze unverändert gegenüber 2026: 12 % und höchstens 20'000 Yuan bei Verschrottung, 8 % und 15'000 Yuan bei Verkauf, 6 % und 13'000 Yuan ohne Inzahlungnahme. Im November 2026 sanken die Verkäufe von Fahrzeugen mit neuem Antrieb um 5,8 %, ihr Anteil am Einzelhandel lag aber bei 72,6 %. Die Verkäufe von Verbrennern fielen um 48 %, der gesamte Pkw-Einzelhandel um 22,9 % gegenüber dem Vorjahr.\n\nMichael Pettis zitierte Yicai: China werde die landesweiten Konsumentensubventionen für Mobiltelefone, Computer, Kühlschränke, Fernseher und andere Produkte im nächsten Jahr beenden. Das Eintauschprogramm 2027 solle sich auf neue Energiefahrzeuge, Wohnungsrenovierungen, Haushaltsreinigungsroboter und den Ersatz wandhängender Gasheizkessel in nordchinesischen Haushalten konzentrieren. Pettis zitierte ausserdem Xinhua, wonach vier Zinszuschüsse für Kredite bis Ende 2027 verlängert werden, darunter für kleine und mittlere Unternehmen und für Konsumkredite.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Kundinnen betrachten ein Auto in einem chinesischen Autohaus",
+        "caption": "Autokauf in China (Bild: Caixin Global)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-30-morgen/china-auto-subventionen-2027-0.jpg"
+      }
+    },
+    {
+      "id": "china-k-foermige-wirtschaft",
+      "section": "asien",
+      "headline": "Caixin: Chinas Wirtschaft lief 2026 in zwei Richtungen, KI-Elektronik und Bergbau trugen fast alle Industriegewinne",
+      "abstract": "Im Jahresrückblick schreibt Caixin, Elektronikzulieferer der KI und Rohstoffförderer hätten zusammen fast 120 % der Industriegewinne ausgemacht, während die meisten anderen Branchen Verluste schrieben. Warum es zählt: Die Kluft reicht laut Caixin bis zu Jobs und Einkommen und erklärt, warum Peking den Binnenkonsum betont.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Yu Hairong, Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "Year in Review: China’s K-Shaped Economy Exposes Deepening Growth Divide",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-29/year-in-review-chinas-k-shaped-economy-exposes-deepening-growth-divide-102520145.html"
+        },
+        {
+          "title": "China's economy split into a K in 2026",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2137848001565700243"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "Year in Review: China's economy split into a K in 2026. AI electronics suppliers and commodity miners together accounted for nearly 120% of industrial profits, while most other sectors lost money — and the divide is spreading to jobs and incomes."
+        }
+      ],
+      "extra_images": [],
+      "body": "Caixin Global veröffentlichte am 29. Dezember einen Jahresrückblick von Yu Hairong. Die Divergenz habe Chinas Wirtschaft 2026 geprägt. Langjährige Ungleichgewichte zwischen Angebot und Nachfrage, zwischen Exporten und Inlandsnachfrage und zwischen neuen und traditionellen Industrien hätten sich vertieft, mit wachsenden Abständen bei Beschäftigung, Haushaltseinkommen und regionaler Wirtschaftsleistung.\n\nZu Beginn des ersten Jahres des 15. Fünfjahresplans 2026 bis 2030 habe Peking den Konsum beleben, die Investitionen stabilisieren und stärker auf die Binnennachfrage setzen wollen. Zwei unerwartete Entwicklungen hätten den Kurs verändert: der Krieg zwischen den USA und Iran und Durchbrüche bei agentischer KI. Elektronikzulieferer der KI und Rohstoffförderer hätten zusammen fast 120 % der gesamten Industriegewinne ausgemacht, während die meisten anderen Branchen Geld verloren. Starke Exporte standen einem schwächeren Konsum gegenüber.\n\nAuf der Zentralen Wirtschaftsarbeitskonferenz im Dezember habe Peking die Binnennachfrage und die Beschäftigung priorisiert und Strukturreformen verlangt, um die Haushaltseinkommen zu erhöhen und die Folgen der KI für den Arbeitsmarkt anzugehen. In den ersten drei Quartalen 2026 hätten neue Wachstumstreiber laut Statistikamt mehr als 40 % des BIP-Wachstums beigetragen.\n\nEinschätzung: Eine so enge Gewinnbasis macht den breiten chinesischen Aktienmarkt mittelfristig anfälliger, wenn die KI- und Rohstoffgewinne nachlassen. Caixin selbst gibt keine Marktprognose.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Illustration zu Konsum und KI-Industrie in Chinas Wirtschaft",
+        "caption": "Illustration zum Jahresrückblick (Bild: Caixin Global, KI-generiert)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-30-morgen/china-k-foermige-wirtschaft-0.jpg"
+      }
+    },
+    {
+      "id": "schweiz-industriestrom-netzkosten",
+      "section": "schweiz",
+      "headline": "Schweizer Industrie zahlt die höchsten Strompreise des Kontinents und will Einspeiser an den Netzkosten beteiligen",
+      "abstract": "Laut einer Erhebung von Avenir Suisse zahlen Schweizer Grossverbraucher inzwischen die höchsten Strompreise auf dem europäischen Kontinent. Swissmem und die Gruppe Grosser Stromkunden wollen, dass auch Einspeiser Netzentgelte zahlen. Warum es zählt: Die Energiekosten treffen den Industriestandort und die Haushalte mit Solaranlagen unterschiedlich.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "SMI",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "NZZSchweiz",
+      "byline": "David Vonplon, NZZ (@NZZSchweiz)",
+      "sources": [
+        {
+          "title": "Wirtschaftsverbände fordern Systemwechsel: Wer Strom einspeist, soll bezahlen",
+          "site": "NZZ",
+          "url": "https://www.nzz.ch/schweiz/steigende-strompreise-industrie-will-besitzer-von-solaranlagen-zur-kasse-bitten-ld.10099629"
+        },
+        {
+          "title": "NZZ-Hinweis auf X",
+          "site": "X",
+          "url": "https://x.com/NZZSchweiz/status/2137952792207614026"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NZZSchweiz",
+          "text": "In keinem anderen Land auf dem europäischen Kontinent ist die Elektrizität für die Industrie so teuer wie in der Schweiz. Zwei Wirtschaftsverbände wollen sie entlasten und dafür jene zur Kasse bitten, die Strom ins öffentliche Netz einspeisen."
+        }
+      ],
+      "extra_images": [],
+      "body": "Die NZZ berichtete am 29. Dezember, in keinem anderen Land auf dem europäischen Kontinent sei die Elektrizität für die Industrie so teuer wie in der Schweiz. Eine Erhebung von Avenir Suisse zeige, dass Schweizer Grossverbraucher inzwischen die höchsten Strompreise auf dem Kontinent zahlten. Noch 2015 sei der Strom in Deutschland, Irland und Italien teurer gewesen. Seither habe sich der Preis für Schweizer Grossverbraucher verdoppelt.\n\nHaupttreiber seien die Netzentgelte. Für Industriekunden seien diese in den vergangenen Jahren um 50 bis 70 % gestiegen, wenn man Gebühren und Abgaben an Bund und Gemeinden mitzähle. Bis 2050 rechne das Bundesamt für Energie damit, dass sich diese Kosten noch einmal verdoppeln könnten.\n\nSwissmem und die Gruppe Grosser Stromkunden fordern, dass auch Produzenten für die Einspeisung einen Beitrag leisten, grosse Wasserkraftwerke ebenso wie Betreiber von Wind- und Solaranlagen. Eine Studie von Swiss Economics in ihrem Auftrag errechnet, dass das Netzentgelt für Industriekunden im Jahr 2050 je nach Netzebene um 0,8 bis 1,8 Rappen pro Kilowattstunde tiefer ausfallen könnte als ohne Reform. Für ein Stahlwerk mit 300 Gigawattstunden Jahresbezug wären das im günstigsten Fall bis zu 5,4 Mio. Franken im Jahr. Für eine grosse Solaranlage am Mittelspannungsnetz nennt die Studie je nach Szenario zusätzliche Kosten von rund 550'000 Franken im Jahr.\n\nDer Berner FDP-Nationalrat Christian Wasserfallen hat die Forderung Anfang Dezember mit einer Motion ins Parlament gebracht. Swissolar hält dagegen, in erster Linie verursache der wachsende Strombedarf die Kosten des Netzausbaus. Nach einer verbandseigenen Auswertung gingen 60 bis 90 % der Mehrkosten auf die steigende Nachfrage zurück. Der Verband der Schweizer Elektrizitätsunternehmen hält ein Netzentgelt für Produzenten für denkbar, warnt aber, die Entlastung könne verpuffen und der Ausbau der Inlandproduktion gebremst werden.\n\nEinschätzung: Hohe Industriestrompreise belasten den Standort mittelfristig. Ob die Motion die Kosten verschiebt, ist offen. Die NZZ zieht daraus keine Börsenfolge.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Montage von Solarmodulen auf einem Dach",
+        "caption": "Solaranlage (Bild: NZZ)",
+        "ratio": "1010/674",
+        "src": "assets/2026-12-30-morgen/schweiz-industriestrom-netzkosten-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-scex-16-kryptowerte",
+      "section": "vietnam",
+      "headline": "Vietnams erste lizenzierte Kryptobörse SCEX nennt 16 Werte für den Handel",
+      "abstract": "Sacom Crypto Asset Exchange, die erste vom Finanzministerium lizenzierte Kryptobörse Vietnams, hat 16 Werte angekündigt, darunter Bitcoin und Ethereum. Der Handel soll frühestens Anfang 2027 beginnen. Warum es zählt: Vietnam baut einen regulierten Markt für Kryptowerte auf.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "BTC",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "ETH",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "TheInvestor",
+      "byline": "Hoang Anh und Nguyen Quang Tue, The Investor",
+      "sources": [
+        {
+          "title": "Vietnam’s first licensed crypto exchange selects 16 assets for trading",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/vietnams-first-licensed-crypto-exchange-selects-16-assets-for-trading-d20798.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "The Investor berichtete am 29. Dezember, die Sacom Crypto Asset Exchange JSC (SCEX), das erste Unternehmen mit einer Lizenz zum Betrieb eines Handelsplatzes für Kryptowerte in Vietnam, habe 16 Kryptowerte angekündigt, die sie zum Handel anbieten will.\n\nVier Tage zuvor hatte das Finanzministerium SCEX die Lizenz erteilt. Nach der Rundverfügung 165/2026/TT-BTC des Finanzministeriums muss eine Börse ihre Werteliste mindestens sieben Tage vor der Zulassung auf ihrer Website veröffentlichen. Ein genaues Handelsdatum nannte die Ankündigung nicht. Anleger können die Werte frühestens Anfang 2027 handeln.\n\nSechs der Werte laufen auf eigenen Blockchains: Bitcoin, Ethereum, Solana, BNB, XRP und TRX. Sechs weitere gehören zu Finanz- und Technologieprojekten, die übrigen vier sind zwei an den Dollar gebundene Werte und zwei mit physischem Gold gedeckte Token. Auch USDT soll in Dong gekauft und verkauft werden.\n\nEinschätzung: Ein lizenzierter Inlandsmarkt kann den Zugang zu Bitcoin und Ethereum langfristig verbreitern. The Investor bewertet diese Marktfolge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Übergabe der Betriebslizenz für die Kryptobörse SCEX",
+        "caption": "Lizenz für die Kryptobörse SCEX (Bild: The Investor)",
+        "ratio": "560/315",
+        "src": "assets/2026-12-30-morgen/vietnam-scex-16-kryptowerte-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2026-12-30T07:20:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Heute um 20:00 Uhr (Zürich) veröffentlicht die Fed das Protokoll ihrer Sitzung vom 8./9. Dezember. Auf Polymarket lag die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte im Januar 2027 zuletzt bei 87,5 %. Die SIX ist am 31. Dezember und am 1. Januar geschlossen, die NYSE am 1. Januar. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "erledigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das vorläufige US-Warendefizit lag im November bei 162,7 Mrd. Dollar, 13,0 Mrd. Dollar mehr als im Oktober (149,7 Mrd. Dollar). Die Warenexporte sanken um 6,6 Mrd. auf 210,9 Mrd. Dollar, die Warenimporte stiegen um 6,5 Mrd. auf 373,6 Mrd. Dollar.",
+              "vs": "Ein Konsens aus einer Primärquelle war nicht belegt. Nikkei Asia und Bloomberg bezeichneten das Defizit als Rekord und als unerwartet ausgeweitet.",
+              "sources": [
+                {
+                  "title": "Advance Economic Indicators Report, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/econ/indicators/current/"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 87.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-30T07:16:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 11.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-30T07:16:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": ""
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
