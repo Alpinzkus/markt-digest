@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "id": "2026-12-31-morgen",
+  "date": "2026-12-31",
+  "slot": "morgen",
+  "published": "2026-12-31T07:25:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Donnerstag, 31. Dezember 2026, 07:25 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "fed-protokoll-weitere-erhoehungen",
+    "cover_headline": "Fed-Protokoll: Fast alle sehen weitere Zinserhöhungen 2027",
+    "teaser": "Das Protokoll der Dezembersitzung zeigt, dass fast alle Fed-Teilnehmer weitere Erhöhungen des Leitzinses 2027 für wahrscheinlich angemessen hielten. Warum es zählt: Die Fed hat im Dezember bereits erhöht, und das Protokoll spricht gegen eine baldige Pause."
+  },
+  "cover_lines": [
+    {
+      "item": "usa-verbot-chinesische-autos-2042",
+      "text": "Trump unterzeichnet das Verbot chinesischer Autos bis mindestens 2042"
+    },
+    {
+      "item": "china-pmi-dezember-49-5",
+      "text": "Chinas Fabriken schrumpfen im Dezember den dritten Monat in Folge"
+    },
+    {
+      "item": "pettis-rhodium-china-wachstum",
+      "text": "Pettis: Auch in Peking ist die Sorge um die Konjunktur gross"
+    },
+    {
+      "item": "russland-keine-festzinsanleihen",
+      "text": "Russland will keine Festzinsanleihen mehr zu 17,5 % Rendite"
+    },
+    {
+      "item": "partners-group-bewaehrungsprobe",
+      "text": "Partners Group: 2026 wurde zum Jahr der Bewährungsprobe"
+    }
+  ],
+  "items": [
+    {
+      "id": "fed-protokoll-weitere-erhoehungen",
+      "section": "makro",
+      "headline": "Fed-Protokoll: Fast alle Teilnehmer halten weitere Zinserhöhungen 2027 für wahrscheinlich angemessen",
+      "abstract": "Laut Protokoll der Sitzung vom 8./9. Dezember urteilten fast alle Teilnehmer, dass weitere Erhöhungen des Zielbands unter ihrem Basisszenario wahrscheinlich angemessen sein würden. Warum es zählt: Die Fed hat den Leitzins im Dezember bereits auf 4 bis 4,25 % erhöht, und das Protokoll deutet auf weitere Schritte hin.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "USD",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "Federal Reserve",
+      "byline": "Federal Reserve · via @KobeissiLetter und @josephwang",
+      "sources": [
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+          "site": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "title": "Fed December meeting minutes",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138353830999851290"
+        },
+        {
+          "title": "Very hawkish minutes",
+          "site": "X",
+          "url": "https://x.com/josephwang/status/2138383943598784564"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The Fed's December meeting minutes show that \"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027.\n\nAdditionally, two Fed officials saw merit in raising rates by 50 basis points at the December meeting, rather than 25 basis points.\n\nThe Fed remains concerned about elevated inflation heading into 2027."
+        },
+        {
+          "cite": "@josephwang",
+          "text": "Very hawkish minutes. Widespread concern of inflation, and even uncertainty as to whether lower energy prices or slower AI build out would make enough of a difference. More hikes needed, maybe even more than the market expects. Don't fight the Fed!"
+        }
+      ],
+      "extra_images": [],
+      "body": "Die Federal Reserve veröffentlichte am 30. Dezember das Protokoll ihrer Sitzung vom 8. und 9. Dezember 2026. Alle Mitglieder stimmten dafür, das Zielband für den Leitzins um einen Viertelprozentpunkt auf 4 bis 4,25 % anzuheben. Die Abstimmung über die Erklärung fiel mit 12 zu 0 aus.\n\nEin paar Teilnehmer sahen einen gewissen Vorzug in einer Erhöhung um 50 Basispunkte an dieser Sitzung, entschieden aber, dass eine Erhöhung um 25 Basispunkte angemessen sei. Für den weiteren Kurs urteilten fast alle Teilnehmer, dass unter ihrem Basisszenario weitere Erhöhungen des Zielbands wahrscheinlich angemessen sein würden. Fast alle sahen die Inflationsrisiken als erhöht und nach oben gerichtet. Als mögliche Aufwärtsrisiken nannten sie unter anderem höhere Zölle, Energie und Geopolitik sowie zusätzlichen Preisdruck durch den Ausbau von Rechenzentren.\n\nEinige Teilnehmer hatten ihre Schätzung des neutralen Zinses wegen starker Investitionsnachfrage und Produktivitätswachstum angehoben und hielten einen höheren Leitzins für nötig, um eine ausreichend restriktive Haltung zu erreichen.\n\nJoseph Wang nannte das Protokoll sehr falkenhaft. Er schrieb, die Sorge um die Inflation sei breit, und es sei unsicher, ob tiefere Energiepreise oder ein langsamerer KI-Ausbau genug Unterschied machten. Der Kobeissi Letter schrieb, die Fed bleibe wegen der erhöhten Inflation mit Blick auf 2027 besorgt.\n\nEinschätzung: Wenn fast alle Teilnehmer weitere Erhöhungen erwarten, spricht das kurzfristig eher gegen US-Staatsanleihen und für den Dollar. Die Quellen nennen diese Marktfolge nicht als eigene Prognose, ausser Wangs Hinweis, nicht gegen die Fed zu wetten.",
+      "image": {
+        "source": "photo",
+        "alt": "Auszug aus dem Fed-Protokoll mit markierten Passagen zu Finanzierungsbedingungen und neutralem Zins",
+        "caption": "Auszug aus dem Protokoll der Fed-Sitzung vom 8./9. Dezember (Bild via @josephwang)",
+        "ratio": "1200/231",
+        "src": "assets/2026-12-31-morgen/fed-protokoll-weitere-erhoehungen-0.jpg"
+      }
+    },
+    {
+      "id": "usa-verbot-chinesische-autos-2042",
+      "section": "aktien",
+      "headline": "Trump unterzeichnet das Gesetz, das chinesische Autos bis mindestens 2042 vom US-Markt fernhält",
+      "abstract": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos bis mindestens 2042 vom US-Markt ausschliesst. Das Handelsministerium kann das Verbot unbefristet verlängern. Warum es zählt: Der Ausschluss chinesischer Hersteller aus dem grössten Automarkt wird damit gesetzlich festgeschrieben.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Chinesische Autohersteller",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "US-Autohersteller",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "KobeissiLetter",
+      "byline": "@KobeissiLetter · via @WatcherGuru",
+      "sources": [
+        {
+          "title": "Trump signs legislation banning Chinese cars from the US through at least 2042",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138474834686324784"
+        },
+        {
+          "title": "President Trump officially signs bill banning Chinese cars until 2042",
+          "site": "X",
+          "url": "https://x.com/WatcherGuru/status/2138474527537451433"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "site": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters.\n\nThe legislation also authorizes the US Commerce Department to extend the ban indefinitely, potentially keeping Chinese automakers out of the US market for an entire generation.\n\nThe ban will expand to include Chinese heavy-duty trucks and buses by 2032."
+        },
+        {
+          "cite": "@WatcherGuru",
+          "text": "JUST IN: 🇺🇸🇨🇳 President Trump officially signs bill banning Chinese cars until 2042."
+        }
+      ],
+      "extra_images": [],
+      "body": "Der Kobeissi Letter meldete unter Berufung auf Reuters, Präsident Trump habe ein Gesetz unterzeichnet, das chinesische Autos bis mindestens 2042 aus den USA verbannt. Das Gesetz ermächtigt das Handelsministerium, das Verbot unbefristet zu verlängern. Bis 2032 soll es auf chinesische schwere Lastwagen und Busse ausgeweitet werden. Auch WatcherGuru meldete die Unterzeichnung.\n\nDie BBC schrieb, das Weisse Haus habe die Unterzeichnung bestätigt. Das Gesetz heisst Connected Vehicle Security Act und wurde am 17. Dezember von beiden Parteien im Kongress verabschiedet. Es verbietet Einfuhr, Herstellung und Verkauf chinesischer Motorfahrzeuge und zugehöriger Technologie. Es gilt auch für Autos aus Nordkorea, Iran und Russland. Hohe Zölle hatten chinesische Autos schon zuvor faktisch vom US-Markt ferngehalten. Ein Sprecher der chinesischen Botschaft in Washington bezeichnete das Verbot laut BBC als Verstoss gegen Marktwirtschaft und fairen Wettbewerb.\n\nEinschätzung: Für chinesische Autohersteller bleibt der US-Markt damit langfristig verschlossen. Für US-Hersteller kann der Schutz vor chinesischer Konkurrenz langfristig stützen. Die Quellen bewerten diese Marktfolge nicht.",
+      "image": {
+        "source": "photo",
+        "alt": "US-Präsident Donald Trump",
+        "caption": "Donald Trump (Bild via @WatcherGuru)",
+        "ratio": "1197/1200",
+        "src": "assets/2026-12-31-morgen/usa-verbot-chinesische-autos-2042-0.jpg"
+      }
+    },
+    {
+      "id": "russland-keine-festzinsanleihen",
+      "section": "europa",
+      "headline": "Russlands Finanzminister: Keine Festzinsanleihen, solange die Renditen bei 17,5 % liegen",
+      "abstract": "Finanzminister Anton Siluanow sagte, der Staat werde keine Festzinsanleihen mehr ausgeben, bevor die Renditen von derzeit 17,5 % sinken. Als akzeptabel nannte er etwa 16 %. Warum es zählt: Russland finanziert sein Defizit vor allem im Inland, und hohe Zinsen verteuern diese Finanzierung.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Russische Staatsanleihen",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "The Moscow Times",
+      "byline": "The Moscow Times, nach Reuters",
+      "sources": [
+        {
+          "title": "Russian Government Warns It Won’t Issue Fixed-Rate Bonds Until Borrowing Costs Come Down",
+          "site": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/30/russian-government-warns-it-wont-issue-fixed-rate-bonds-until-borrowing-costs-a812639"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "The Moscow Times berichtete unter Berufung auf Reuters, Finanzminister Anton Siluanow habe am Dienstag gesagt, die Regierung werde die Märkte warnen, dass die stark gestiegenen Renditen auf Staatsanleihen nicht hinnehmbar seien und fallen müssten, bevor Moskau wieder Festzinsanleihen ausgebe.\n\nNach ukrainischen Drohnenangriffen auf russische Raffinerien stiegen in diesem Jahr die Treibstoffpreise und die Inflation. Die Zentralbank erwartet für 2026 eine Inflation von 8 %. Sie beliess den Leitzins drei Sitzungen in Folge bei 14 %. Die Renditen russischer Staatsanleihen stiegen auf 17,5 %. Siluanow sagte, die Regierung weigere sich, zu diesen Sätzen zu borgen, um das Defizit zu decken. Renditen um 16 %, wie zu Jahresbeginn, seien akzeptabel.\n\nDie Kosten für den Schuldendienst sollen im nächsten Jahr 9,4 % der Gesamtausgaben erreichen, mehr als doppelt so viel wie die 4,4 % im Jahr 2021. Die Staatsschuld liegt nach Regierungsangaben bei 18,7 % der Wirtschaftsleistung. Weil Russland kaum Zugang zu internationalen Krediten hat, ist die inländische Verschuldung die wichtigste Quelle der Defizitfinanzierung.\n\nDas Finanzministerium verkaufte zuletzt Anfang Dezember Anleihen mit festem Kupon und wandte sich danach variabel verzinsten Papieren zu, die sich bei inländischen Banken leichter platzieren lassen. Die letzten beiden Auktionen des Jahres sagte es ab. Für 2027 plant die Regierung, 7,7 Billionen Rubel aufzunehmen. Das Defizit wird für dieses Jahr auf 2,7 % des BIP geschätzt, nach einem ursprünglichen Ziel von 1,6 %. Für 2027 strebt die Regierung 2 % an.\n\nEinschätzung: Wenn der Staat Festzinsanleihen meidet und auf variable Kupons ausweicht, bleibt die Finanzierung empfindlich gegenüber dem Leitzins. Das belastet russische Staatsanleihen mittelfristig eher. The Moscow Times bewertet diese Marktfolge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Der russische Finanzminister Anton Siluanow",
+        "caption": "Finanzminister Anton Siluanow (Bild: The Moscow Times / Reuters)",
+        "ratio": "1360/765",
+        "src": "assets/2026-12-31-morgen/russland-keine-festzinsanleihen-0.jpg"
+      }
+    },
+    {
+      "id": "china-pmi-dezember-49-5",
+      "section": "asien",
+      "headline": "Chinas Industrie-PMI steigt im Dezember leicht auf 49,5, bleibt aber den dritten Monat unter der Wachstumsschwelle",
+      "abstract": "Das Statistikamt Chinas meldete für Dezember einen Einkaufsmanagerindex der Industrie von 49,5, nach 49,4 im November. Die Produktion lag bei 51,2, die neuen Aufträge bei 49,3. Warum es zählt: Die Nachfrage bleibt schwach, auch wenn die Produktion wieder etwas zulegte.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "kurzfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "CNY",
+          "horizon": "kurzfristig"
+        }
+      ],
+      "handle": "NikkeiAsia",
+      "byline": "National Bureau of Statistics of China · via @NikkeiAsia",
+      "sources": [
+        {
+          "title": "12月份中国采购经理指数有所回升",
+          "site": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html"
+        },
+        {
+          "title": "China's factory slump persists in December as demand sags",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/china-s-factory-slump-persists-in-december-as-demand-sags"
+        },
+        {
+          "title": "China's factory slump persists in December as demand sags",
+          "site": "X",
+          "url": "https://x.com/NikkeiAsia/status/2138483896287125928"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@NikkeiAsia",
+          "text": "China's factory slump persists in December as demand sags"
+        }
+      ],
+      "extra_images": [],
+      "body": "Das Nationale Statistikamt Chinas und der chinesische Logistikverband veröffentlichten am 31. Dezember den Einkaufsmanagerindex für Dezember. Der Industrie-PMI lag bei 49,5 %, 0,1 Punkte höher als im Vormonat. Ein Wert unter 50 zeigt eine Schrumpfung an. Nikkei Asia schrieb unter Berufung auf Reuters, die Fabriken hätten damit den dritten Monat in Folge eine Verschlechterung gemeldet.\n\nDer Produktionsindex lag bei 51,2 %, 0,7 Punkte höher. Der Index der neuen Aufträge lag bei 49,3 %, 0,1 Punkte tiefer. Der PMI der Ausrüstungsindustrie lag bei 50,2 %, der der Hochtechnologie bei 50,4 %. Grosse Unternehmen kamen auf 50,8 %, mittlere auf 48,1 % und kleine auf 47,0 %.\n\nDer Index der Einkaufspreise für Rohstoffe lag bei 47,1 %, der der Abgabepreise bei 45,2 %. Der nicht-industrielle Geschäftsindex stieg auf 50,0 %. Der Dienstleistungsindex lag bei 50,2 %, der Bauindex bei 48,8 %. Der zusammengesetzte PMI lag bei 50,4 %.\n\nEinschätzung: Eine Industrie, die trotz etwas höherer Produktion weiter unter 50 bleibt, spricht kurzfristig eher gegen chinesische Aktien und den Yuan. Die Quellen nennen diese Marktfolge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Arbeiter an einer Presse in einer chinesischen Fabrik",
+        "caption": "Fabrik in China (Bild: Nikkei Asia / Reuters)",
+        "ratio": "2520/1260",
+        "src": "assets/2026-12-31-morgen/china-pmi-dezember-49-5-0.jpg"
+      }
+    },
+    {
+      "id": "china-kreditsubventionen-2027",
+      "section": "asien",
+      "headline": "China verlängert vier Zinszuschüsse für Kredite bis 2027 und gibt 10 Mrd. Yuan zusätzlich in den Garantiefonds",
+      "abstract": "Sechs Behörden, darunter das Finanzministerium, verlängern die Zinszuschüsse für Konsumkredite, Dienstleister, Ausrüstungsinvestitionen und kleine Firmen bis Ende 2027. Dazu kommen 10 Mrd. Yuan für den staatlichen Garantiefonds. Warum es zählt: Peking stützt die schwache Inlandsnachfrage weiter über verbilligte Kredite.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Cheng Siwei, Caixin Global",
+      "sources": [
+        {
+          "title": "China Extends Loan Subsidies to 2027, Adds 10 Billion Yuan in Guarantees",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-30/china-extends-loan-subsidies-to-2027-adds-10-billion-yuan-in-guarantees-102520578.html"
+        },
+        {
+          "title": "China extends loan interest subsidy programs through 2027",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2138211203952628173"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "China will extend four loan interest subsidy programs through 2027 and inject an additional 10 billion yuan into its state-backed financing guarantee fund to support the sluggish domestic demand that has weighed on the economy."
+        }
+      ],
+      "extra_images": [],
+      "body": "Caixin berichtete am 30. Dezember, China werde vier Programme für Zinszuschüsse auf Kredite bis 2027 verlängern und zusätzlich 10 Mrd. Yuan, rund 1,5 Mrd. Dollar, in den staatlich gestützten Finanzierungsgarantiefonds geben, um die Inlandsnachfrage zu stützen.\n\nSechs Regierungsstellen, darunter das Finanzministerium, kündigten die Massnahmen in einer gemeinsamen Mitteilung an. Die Zuschüsse decken Konsumkredite, Kredite an Dienstleistungsunternehmen, Ausrüstungsinvestitionen und Kredite an Kleinst-, Klein- und Mittelunternehmen. Ursprünglich sollten sie Ende dieses Jahres auslaufen. Nun gelten sie bis zum 31. Dezember 2027.\n\nDer Kreis der Berechtigten wird breiter: Mehr Banken sowie Konsum- und Autofinanzierer kommen infrage. Die Zuschüsse für den Dienstleistungssektor decken nun auch haushaltsnahe Dienstleistungen über die bisherigen elf Branchen hinaus. Von Januar bis September stützte das Paket 2026 laut Caixin neue Kredite von über 28 Billionen Yuan, 3,1 % mehr als im Vorjahr, und half 8,36 Millionen Firmen und 147 Millionen Privatpersonen.\n\nEinschätzung: Verbilligte Kredite können die Nachfrage stützen, ändern aber wenig an der schwachen Grundnachfrage. Für chinesische Aktien ist der Effekt mittelfristig eher leicht positiv. Caixin bewertet diese Marktfolge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Illustration eines Einkaufswagens mit Geldsäcken auf dem Weg ins Jahr 2027",
+        "caption": "Illustration zu den verlängerten Kreditzuschüssen (Bild: Caixin Global, KI-generiert)",
+        "ratio": "560/373",
+        "src": "assets/2026-12-31-morgen/china-kreditsubventionen-2027-0.jpg"
+      }
+    },
+    {
+      "id": "pettis-rhodium-china-wachstum",
+      "section": "asien",
+      "headline": "Pettis: Das reale Wachstum Chinas liegt seit Jahren unter den offiziellen Zahlen, und die Sorge in Peking ist gross",
+      "abstract": "Michael Pettis stimmt einer Rhodium-Studie zu, wonach Chinas reales Wachstum seit mehreren Jahren niedriger gewesen sein dürfte als ausgewiesen. Rhodium schätzt das Wachstum 2026 auf rund 0,5 %. Warum es zählt: Die Lücke zwischen offizieller Erzählung und tatsächlicher Nachfrage prägt den Ausblick für 2027.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "CSI 300",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Michael Pettis (@michaelxpettis) zu einer Studie von Rhodium Group",
+      "sources": [
+        {
+          "title": "China’s Economy: Barely Growing in 2026, Same or Worse in 2027",
+          "site": "Rhodium Group",
+          "url": "https://rhg.com/research/chinas-economy-barely-growing-in-2026-same-or-worse-in-2027/"
+        },
+        {
+          "title": "Pettis on the Rhodium growth estimate",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2138492711930060945"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "Good Rhodium piece, and I agree with them that real economic growth, if correctly measured (for example, under hard budget constraints) is likely to have been lower than reported growth for several years.\n\nMy main quibble is this: \"Yet Beijing still insists that the economy as a whole remains sound, and that prospects remain bright on the current trajectory, despite acknowledging severe difficulties in many key sectors.\"\n\nOfficially, of course, Beijing says everything is fine, but I am much less sure about the extent to which they believe it. In the past several months I have met with bankers, economists, business people, think tankers, restaurant owners, factory owners, PKU and THU students, foreign company executives, and executives in leading high-tech and AI-related companies, and all of them are worried about the outlook for the economy.\n\nWe have even seen this year many of what were once mostly private discussions emerge for the first time in public fora. The bigger concern of many may be the extent to which political constraints limit the discussion in 2027, but that is a topic about which I have no particular insight."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Zahl der flexibel Beschäftigten in China von 2019 bis 2026",
+          "caption": "Flexible Beschäftigung in China (Chart: Rhodium Group)",
+          "ratio": "1180/814",
+          "src": "assets/2026-12-31-morgen/pettis-rhodium-china-wachstum-1.png"
+        }
+      ],
+      "body": "Rhodium Group veröffentlichte am 28. Dezember eine Einschätzung von Daniel H. Rosen, Logan Wright und Jeremy Smith. Die Autoren schätzen, dass Chinas Wirtschaft 2026 kaum gewachsen ist und das reale BIP-Wachstum unter 1 % lag, konkret bei rund 0,5 %. Für 2025 hatten sie 2,5 bis 3 % geschätzt. Die offiziell beanspruchte Wachstumsrate liege bei rund 4,6 %. Ohne deutliche politische Stützung zu Jahresbeginn dürfte 2027 gleich oder deutlich schwächer ausfallen, zwischen -0,5 und +0,5 %.\n\nAls Gründe nennen sie das niedrigste Kreditwachstum aller Zeiten, einen deutlichen Rückgang der Investitionen, ein fünftes Jahr Schrumpfung im Immobiliensektor und Haushalte, die Schulden abbauen statt auszugeben. Weiter steigende Exporte seien derzeit die einzige Wachstumsquelle.\n\nMichael Pettis schrieb, er stimme zu, dass das reale Wachstum bei korrekter Messung, etwa unter harten Budgetbeschränkungen, seit mehreren Jahren niedriger gewesen sein dürfte als das ausgewiesene Wachstum. Sein Einwand betrifft den Satz, Peking bestehe darauf, die Wirtschaft sei insgesamt gesund. Offiziell sage Peking, alles sei in Ordnung, aber er sei weniger sicher, wie weit die Führung das selbst glaube. In den vergangenen Monaten habe er mit Bankern, Ökonomen, Unternehmern, Restaurant- und Fabrikbesitzern, Studierenden und ausländischen Managern gesprochen, und alle seien wegen des Ausblicks besorgt gewesen. Viele früher private Diskussionen seien 2026 erstmals öffentlich geworden.\n\nEinschätzung: Wenn die tatsächliche Nachfrage deutlich schwächer ist als die offizielle Zahl, bleibt der Druck auf chinesische Aktien mittelfristig eher hoch. Pettis und Rhodium formulieren diese Marktfolge nicht als Anlageempfehlung.",
+      "image": {
+        "source": "quoted_photo",
+        "alt": "Lohnwachstum in chinesischen Staats- und Privatunternehmen von 2011 bis 2025",
+        "caption": "Bild aus dem zitierten Post von Rhodium Group: Lohnwachstum in China",
+        "ratio": "1200/802",
+        "src": "assets/2026-12-31-morgen/pettis-rhodium-china-wachstum-0.jpg"
+      }
+    },
+    {
+      "id": "partners-group-bewaehrungsprobe",
+      "section": "schweiz",
+      "headline": "finews: 2026 wurde für Partners Group zum Jahr der Bewährungsprobe",
+      "abstract": "finews beschreibt, wie ein Angriff von Leerverkäufern, Rücknahmebeschränkungen bei Evergreen-Fonds und die Skepsis der Börse den Zuger Privatmarktspezialisten 2026 belasteten. Warum es zählt: Partners Group steht für einen Strukturwandel der Private-Markets-Branche und ist ein wichtiger Titel des Schweizer Finanzplatzes.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Partners Group",
+          "horizon": "mittelfristig"
+        }
+      ],
+      "handle": "finews_ch",
+      "byline": "Dominik Buholzer, finews",
+      "sources": [
+        {
+          "title": "Partners Group: Das Ende der Selbstverständlichkeit",
+          "site": "finews",
+          "url": "https://www.finews.ch/news/finanzplatz/75188-partners-group-private-markets-evergreen-fonds-grizzly-research-aktienkurs-fundraising-fuehrungswechsel"
+        },
+        {
+          "title": "Partners Group: Das Ende der Selbstverständlichkeit",
+          "site": "X",
+          "url": "https://x.com/finews_ch/status/2138259986232787407"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@finews_ch",
+          "text": "Partners Group: Das Ende der Selbstverständlichkeit: 2026 ist für Partners Group zum Jahr der Bewährungsprobe geworden. Eine Leerverkäuferattacke, Rücknahmebeschränkungen bei Evergreen-Fonds und die Skepsis der Börse setzen dem Zuger Privatmarktspezialisten zu."
+        }
+      ],
+      "extra_images": [],
+      "body": "finews schrieb am 30. Dezember, 2026 sei für Partners Group zum Jahr der Bewährungsprobe geworden. Über Jahre habe das Unternehmen zu den grossen Erfolgsgeschichten des Schweizer Finanzplatzes gehört. Diese Geschichte sei 2026 abrupt ins Stocken geraten.\n\nSchon zu Jahresbeginn gerieten amerikanische Private-Markets-Häuser wie Blackstone, KKR, Apollo und Blue Owl unter Druck, weil die Sorge bestand, künstliche Intelligenz könne Geschäftsmodelle in der Softwarebranche gefährden. Partners Group verwies auf ein unterdurchschnittliches Engagement im Softwarebereich. Offene Private-Credit-Fonds machten nach Unternehmensangaben im Februar weniger als 3 % der verwalteten Vermögen aus.\n\nEnde April veröffentlichte der Leerverkäufer Grizzly Research einen Bericht, der die Bewertung zahlreicher Beteiligungen in den Evergreen-Fonds infrage stellte. Partners Group wies die Vorwürfe zurück. Schwerer wog, dass die Evergreen-Fonds selbst unter Druck gerieten. Anfang Juni teilte das Unternehmen mit, die Rücknahmeanträge beim luxemburgischen Global Value SICAV hätten rund 9,8 % des Nettoinventarwerts erreicht. Es aktivierte die quartalsweise Rücknahmebeschränkung von 5 %. Auch bei einem amerikanischen Vehikel wurde die Schwelle überschritten.\n\nOperativ sammelte Partners Group im ersten Halbjahr neue Kundenzusagen von 16 Mrd. Dollar ein, so viel wie noch nie in einem ersten Halbjahr, nach 12 Mrd. Dollar im Vorjahr. Für das vierte direkte Infrastrukturprogramm kamen Zusagen von mehr als 15 Mrd. Dollar zusammen. Die verwalteten Vermögen stiegen gegenüber Ende 2025 trotzdem nur von 184,9 auf 186 Mrd. Dollar.\n\nfinews zitiert Branchenstimmen, wonach die Rahmenbedingungen für die Private-Equity-Industrie sich grundlegend verändert hätten und Renditen sowie erfolgsabhängige Gebühren langfristig unter Druck geraten dürften.\n\nEinschätzung: Solange Rücknahmen und Bewertungssorgen anhalten, bleibt der Titel mittelfristig belastet, auch wenn institutionelle Investoren weiter Kapital zusagen. finews lässt offen, ob die Börse den Wandel angemessen einschätzt.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Wegweiser zu Partners Group vor dem Schriftzug Built to Build",
+        "caption": "Partners Group (Bild: finews)",
+        "ratio": "646/388",
+        "src": "assets/2026-12-31-morgen/partners-group-bewaehrungsprobe-0.png"
+      }
+    },
+    {
+      "id": "foxconn-vietnam-ev-370-mio",
+      "section": "vietnam",
+      "headline": "Foxconn steckt weitere 370 Mio. Dollar in seine vietnamesische Tochter für Elektroauto-Energie und Komponenten",
+      "abstract": "Hon Hai will über Foxconn Singapore zusätzliche Anteile an Foxconn EV Energy & Component (Vietnam) erwerben. Die kumulierte Investition steigt damit auf knapp 633,7 Mio. Dollar. Warum es zählt: Foxconn baut seine Fertigung für Elektroauto-Komponenten in Vietnam weiter aus.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "VND",
+          "horizon": "langfristig"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "Hai Yen, The Investor",
+      "sources": [
+        {
+          "title": "Foxconn injects $370 mln into Vietnam EV energy unit",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/foxconn-injects-370-mln-into-vietnam-ev-energy-unit-d20813.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "The Investor berichtete am 30. Dezember, der taiwanische Elektronikkonzern Hon Hai, bekannt als Foxconn, wolle 370 Mio. Dollar in seine vietnamesische Tochter für Energie und Komponenten von Elektrofahrzeugen stecken. Die Investition laufe über Foxconn Singapore, das zusätzliche Anteile an Foxconn EV Energy & Component (Vietnam) erwerbe, wie aus einer Mitteilung an die Börse Taiwan vom Dienstag hervorgehe.\n\nDie Kapitalerhöhung werde vollständig aus eigenen Mitteln finanziert. Danach erreiche die kumulierte Investition von Hon Hai in die vietnamesische Tochter knapp 633,7 Mio. Dollar, bei voller Eigentümerschaft. Hon Hai sagte, die Investition sei langfristig angelegt und solle Lieferkette und Fertigung für Energiesysteme und Komponenten von Elektrofahrzeugen unterstützen.\n\nDie Investition entspricht 4,7 % der Gesamtaktiven von Hon Hai und 9,22 % des Eigenkapitals der Eigentümer der Muttergesellschaft. Die Tochter erhielt ihre erste Gewerberegistrierung im Juli 2023 und sitzt im Industriepark Song Khoai in Quang Ninh. Das Werkprojekt FECV Foxconn Quang Ninh umfasst 6,3 Hektaren mit einer registrierten Investition von über 200 Mio. Dollar und ist für elektronische Komponenten, Ladegeräte und Laderegler ausgelegt. Foxconn ist seit 2007 in Vietnam.\n\nEinschätzung: Zusätzliche Fertigungsinvestitionen stärken Vietnam langfristig als Standort für Elektroauto-Zulieferer. The Investor bewertet diese Marktfolge nicht.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Werk von Fulian Precision Technology Component in Bac Ninh",
+        "caption": "Foxconn-Werk in Bac Ninh (Bild: The Investor / Znews)",
+        "ratio": "560/315",
+        "src": "assets/2026-12-31-morgen/foxconn-vietnam-ev-370-mio-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2026-12-31T07:25:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Das Protokoll der Fed-Sitzung vom 8./9. Dezember ist seit gestern Abend veröffentlicht. Fast alle Teilnehmer hielten weitere Zinserhöhungen 2027 für wahrscheinlich angemessen. Auf Polymarket lag die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte im Januar 2027 zuletzt bei 88,5 %. Die SIX ist heute, am 31. Dezember, und am 1. Januar geschlossen, die NYSE am 1. Januar. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "erledigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das vorläufige US-Warendefizit lag im November bei 162,7 Mrd. Dollar, 13,0 Mrd. Dollar mehr als im Oktober (149,7 Mrd. Dollar). Die Warenexporte sanken um 6,6 Mrd. auf 210,9 Mrd. Dollar, die Warenimporte stiegen um 6,5 Mrd. auf 373,6 Mrd. Dollar.",
+              "vs": "Ein Konsens aus einer Primärquelle war nicht belegt. Nikkei Asia und Bloomberg bezeichneten das Defizit als Rekord und als unerwartet ausgeweitet.",
+              "sources": [
+                {
+                  "title": "Advance Economic Indicators Report, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/econ/indicators/current/"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "erledigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 88.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 11.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Alle Mitglieder stimmten für eine Erhöhung des Zielbands um 0,25 Prozentpunkte auf 4 bis 4,25 %. Fast alle Teilnehmer hielten weitere Erhöhungen 2027 unter ihrem Basisszenario für wahrscheinlich angemessen. Fast alle sahen die Inflationsrisiken als erhöht und nach oben gerichtet.",
+              "vs": "Ein Zahlenkonsens war nicht belegt. Joseph Wang bezeichnete das Protokoll als sehr falkenhaft und schrieb, es brauche weitere Erhöhungen, vielleicht mehr, als der Markt erwarte.",
+              "sources": [
+                {
+                  "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+                  "site": "Federal Reserve",
+                  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
