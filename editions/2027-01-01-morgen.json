@@ -1,0 +1,626 @@
+{
+  "schema": 1,
+  "id": "2027-01-01-morgen",
+  "date": "2027-01-01",
+  "slot": "morgen",
+  "published": "2027-01-01T07:20:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Freitag, 1. Januar 2027, 07:20 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "usa-kupferzoll-15-prozent",
+    "cover_headline": "USA: 15 % Zoll auf raffiniertes Kupfer ab heute",
+    "teaser": "Die USA erheben ab 1. Januar 2027 einen Zoll von 15 % auf Einfuhren von raffiniertem Kupfer, ab 2028 sollen es 30 % sein. Warum es zählt: Kupfer ist zentral für Stromnetze und Elektrifizierung, und der Zoll verschiebt, wo das Metall lagert und wie teuer es ausserhalb der USA wird."
+  },
+  "cover_lines": [
+    {
+      "item": "usa-kanada-autozoll-35",
+      "text": "USA erhöhen den Autozoll auf Kanada von 25 auf 35 %"
+    },
+    {
+      "item": "spr-255-millionen-barrel",
+      "text": "US-Ölreserve sinkt auf 255,7 Mio. Barrel"
+    },
+    {
+      "item": "us-anleihen-77-monate-drawdown",
+      "text": "US-Anleihen: längster Drawdown der Datenreihe"
+    },
+    {
+      "item": "country-garden-offshore-zahlungen",
+      "text": "Country Garden stoppt erneut Zahlungen auf Auslandsschulden"
+    },
+    {
+      "item": "vietnam-regeln-januar-2027",
+      "text": "Vietnam: höhere Mindestlöhne und neue Steuerregeln ab Januar"
+    }
+  ],
+  "items": [
+    {
+      "id": "usa-kupferzoll-15-prozent",
+      "section": "makro",
+      "headline": "USA erheben ab 1. Januar 15 % Zoll auf raffiniertes Kupfer, ab 2028 sollen es 30 % sein",
+      "abstract": "Präsident Trump hat per Proklamation nach Section 232 einen Zoll von 15 % auf Einfuhren von raffiniertem Kupfer und Kupferlegierungen ab 1. Januar 2027 angeordnet, ab 1. Januar 2028 steigt er auf 30 %. Warum es zählt: Kupfer ist ein Schlüsselrohstoff für Stromnetze und den Ausbau der Infrastruktur, und der Zoll kann die Versorgung ausserhalb der USA weiter verknappen.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Kupfer",
+          "horizon": "mittelfristig"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig",
+          "when": "für kupferintensive US-Hersteller, Einschätzung"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "Javier Blas (@JavierBlas) · via @KobeissiLetter und Nikkei Asia",
+      "sources": [
+        {
+          "title": "Fact Sheet: Protecting the American Copper Refining Industry",
+          "site": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        },
+        {
+          "title": "Trump hits refined copper imports with 15% tariff",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-hits-refined-copper-imports-with-15-tariff"
+        },
+        {
+          "title": "Kupferzoll, Post von Javier Blas",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2138665589837082865"
+        },
+        {
+          "title": "Copper futures surge after refined copper tariff",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138591747974517081"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "U.S. President Donald Trump announces a 15% tariff on imports of refined copper from Jan 2027 (raising to 30% from Jan 2028) to “address the national security threat posed by refined copper imports into the United States”"
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper.\n\nThe tariff on refined copper will rise to 30% in 2028."
+        }
+      ],
+      "extra_images": [
+        {
+          "alt": "Chart der Kupfer-CFDs mit einem steilen Anstieg und anschliessendem Rückgang",
+          "caption": "Kupfer-CFD nach der Zollankündigung (Chart via @KobeissiLetter)",
+          "ratio": "828/1199",
+          "src": "assets/2027-01-01-morgen/usa-kupferzoll-15-prozent-1.jpg"
+        }
+      ],
+      "body": "Das Weisse Haus veröffentlichte am 30. Dezember 2026 ein Fact Sheet zur Proklamation nach Section 232 des Trade Expansion Act von 1962. Darin steht: Der Zoll von 15 % gilt für Einfuhren von raffiniertem Kupfer, einschliesslich Kupferlegierungen, ab 1. Januar 2027. Ab 1. Januar 2028 soll er 30 % betragen. Das Handelsministerium soll in den kommenden Wochen weitere Kupferderivate für die Zölle vorschlagen.\n\nBegründet wird der Schritt damit, dass die USA ihre Raffineriekapazität über Jahrzehnte an subventionierte ausländische Konkurrenz verloren hätten und Kupfer für Verteidigung, Infrastruktur, Stromnetze und Technologie nötig sei. Das Fact Sheet nennt bestehende Zölle auf Rohkupfer und andere nicht raffinierte Kupferprodukte und sagt, die nationale Sicherheitsgefahr bestehe bei raffiniertem Kupfer fort. Die Einfuhren seien im vergangenen Jahr gestiegen.\n\nJavier Blas fasste die Ankündigung zusammen: 15 % ab Januar 2027, 30 % ab Januar 2028. Der Kobeissi Letter schrieb, die Kupfer-Futures seien nach der Ankündigung um mehr als 15 % gestiegen.\n\nNikkei Asia berichtete unter Berufung auf Reuters, die Ankündigung habe Anleger am letzten Handelstag des Jahres überrascht. US-Kupferpreise seien am Donnerstag zeitweise um bis zu 19 % gestiegen, und Kupfer in Shanghai habe das Tageslimit von 9 % erreicht. Ole Hansen von der Saxo Bank sagte, der Zoll könne die freie Bewegung des verfügbaren Metalls weiter einschränken, während die Nachfrage nach Elektrifizierung wachse. Er erwartet, dass sich der Wettbewerb um das Metall verschärft. Chile stellt laut dem von Nikkei zitierten Analysten Craig Lang 46 % der US-Einfuhren von raffiniertem Kupfer, gefolgt von Kanada, der Demokratischen Republik Kongo, Peru und Mexiko. Die USA verfügten über rund 1,7 Mio. Tonnen raffiniertes Kupfer, genug für ein Jahr Inlandverbrauch.\n\nEinschätzung: Der Zoll stützt kurz- bis mittelfristig den Kupferpreis, verteuert aber den Einsatz für US-Hersteller von Elektrogeräten, Autos und Industrieanlagen. Die Quellen beschreiben diese Kostenfolge, nicht eine Kursprognose für Aktien.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Kupferkathoden auf dem Gelände der Escondida-Mine in Chile",
+        "caption": "Kupferkathoden der Mine Escondida in Chile (Bild: Nikkei Asia / Reuters)",
+        "ratio": "2520/1260",
+        "src": "assets/2027-01-01-morgen/usa-kupferzoll-15-prozent-0.jpg"
+      }
+    },
+    {
+      "id": "usa-kanada-autozoll-35",
+      "section": "aktien",
+      "headline": "USA erhöhen den Zoll auf kanadische Personenwagen und Autoteile von 25 auf 35 %",
+      "abstract": "Das Weisse Haus hat den Zoll auf kanadische Personenwagen von 25 auf 35 % angehoben; kanadische Kernteile der Autoindustrie werden ebenfalls mit 35 % belegt. Warum es zählt: Die nordamerikanische Autoproduktion ist eng verflochten, und Kanada kündigt an, die Massnahme auf einen Verstoss gegen das USMCA zu prüfen.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Toyota",
+          "horizon": "kurzfristig",
+          "when": "Einschätzung, weil Toyota und Honda SUVs aus Kanada in die USA exportieren"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "Honda",
+          "horizon": "kurzfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "Brad_Setser",
+      "byline": "Brad Setser (@Brad_Setser) · via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Fact Sheet: Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+          "site": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+        },
+        {
+          "title": "US raises tariff on Canadian autos to 35% from 25%",
+          "site": "VnExpress",
+          "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html"
+        },
+        {
+          "title": "US trade with Canada in autos and parts",
+          "site": "X",
+          "url": "https://x.com/Brad_Setser/status/2138738956896260362"
+        },
+        {
+          "title": "Tariffs on Canadian vehicles to 35%",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138775979669467498"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Brad_Setser",
+          "text": "The auto tariffs on Canada do not make sense in classical Trumpian terms -- the US currently runs a small surplus in overall auto trade. US should be, in Trump's view, winning (thanks to parts exports ... )"
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th.\n\nTrump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ.\n\nThe US-Canada trade war is ramping up again."
+        }
+      ],
+      "extra_images": [],
+      "body": "Das Weisse Haus teilte am 31. Dezember 2026 mit, Präsident Trump habe eine Proklamation unterzeichnet, die die Zölle auf kanadische Personenwagen und zentrale Autoteile aus Kanada erhöht. Der Zoll auf kanadische Personenwagen steigt von 25 auf 35 %. Kanadische Kernteile der Autoindustrie werden mit 35 % belegt. Für Fahrzeuge und Teile, die unter dem USMCA präferenziell behandelt werden, gilt der Zoll nur auf den Wert des Nicht-US-Anteils. Wirksam werden die Zölle innerhalb einer Woche nach Veröffentlichung einer Mitteilung des Handelsministeriums im Federal Register.\n\nDas Weisse Haus begründet den Schritt mit Handlungen Kanadas, die die nationale Sicherheit der amerikanischen Autoindustrie untergraben würden, und mit kanadischen Gegenzöllen. Der Kobeissi Letter schrieb, die Erhöhung gelte ab 4. Januar, und die Gespräche über einen breiteren Handelsfrieden seien laut Wall Street Journal festgefahren. Massgeblich für den Zeitpunkt ist die Formulierung des Weissen Hauses: innerhalb einer Woche nach der Veröffentlichung im Federal Register.\n\nBrad Setser schrieb, die Autozölle auf Kanada ergäben in klassischen Trump-Begriffen keinen Sinn, weil die USA im gesamten Autohandel einen kleinen Überschuss hätten, vor allem dank Teilexporten. Sein Chart zeigt die gleitenden Zwölfmonatssummen der US-Fahrzeugexporte und -importe einschliesslich Teilen gegenüber Kanada.\n\nVnExpress gab eine Reuters-Meldung wieder: Kanadas Premierminister Mark Carney sagte, die Zölle seien ungerechtfertigt und verletzten die US-Pflichten aus dem USMCA. Ottawa prüfe die neuen Zölle und werde, falls sie umgesetzt würden, geeignete Schritte zum Schutz kanadischer Arbeitsplätze und Firmen prüfen. Reuters nannte Toyota und Honda als besonders exponiert, weil beide beliebte SUVs aus Werken in Kanada in die USA exportieren. Im August hatte Trump gedroht, die Autozölle Anfang 2027 auf 50 % zu erhöhen. Die nun angekündigten 35 % liegen darunter.\n\nEinschätzung: Höhere Zölle belasten kurzfristig die integrierte Autoproduktion und die Hersteller, die aus Kanada in die USA liefern. Die Quellen nennen keine Kursziele.",
+      "image": {
+        "source": "photo",
+        "alt": "Chart des US-Handels mit Kanada bei Autos und Teilen, Exporte und Importe in Mrd. Dollar",
+        "caption": "US-Handel mit Kanada bei Autos und Teilen, gleitende Zwölfmonatssummen (Chart: @Brad_Setser)",
+        "ratio": "1200/870",
+        "src": "assets/2027-01-01-morgen/usa-kanada-autozoll-35-0.png"
+      }
+    },
+    {
+      "id": "spr-255-millionen-barrel",
+      "section": "makro",
+      "headline": "Die strategische Ölreserve der USA sinkt auf 255,7 Mio. Barrel, den tiefsten Stand der EIA-Reihe seit 1982",
+      "abstract": "Laut EIA lag die strategische Rohölreserve der USA in der Woche bis 25. Dezember bei 255,741 Mio. Barrel, nach 259,447 Mio. Barrel eine Woche zuvor. Warum es zählt: Ein so niedriger Bestand lässt weniger Puffer, falls die Ölversorgung erneut gestört wird.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Öl",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung, weil der Notfallpuffer kleiner ist"
+        }
+      ],
+      "handle": "U.S. Energy Information Administration",
+      "byline": "U.S. Energy Information Administration · via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "Weekly U.S. Ending Stocks of Crude Oil in SPR",
+          "site": "EIA",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+        },
+        {
+          "title": "SPR lowest level",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2138693165465182365"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record.\n\nThis marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels.\n\nThe SPR has now declined in 39 of the last 40 weeks, down by a total of -159.3 million barrels.\n\nFor the full year 2026, the SPR was drawn down by -157.5 million barrels, or -38%.\n\nThis is more than double the amount added back to the SPR during the entire refill period between August 2023 and December 2025.\n\nThe SPR is now -65%, or -470.9 million barrels below its 2010 all-time high of 726.6 million barrels.\n\nThe US is set to begin 2027 with its lowest strategic oil reserves on record."
+        }
+      ],
+      "extra_images": [],
+      "body": "Die U.S. Energy Information Administration weist für die Woche bis 25. Dezember 2026 einen Bestand von 255 741 Tausend Barrel Rohöl in der Strategic Petroleum Reserve aus. Eine Woche zuvor, am 18. Dezember, waren es 259 447 Tausend Barrel. Der Rückgang beträgt damit rund 3,7 Mio. Barrel. Die Daten wurden am 30. Dezember veröffentlicht, die nächste Veröffentlichung ist für den 6. Januar 2027 angegeben.\n\nIn den Wochen davor sank der Bestand ebenfalls: 267 072 Tausend Barrel am 4. Dezember und 263 108 Tausend Barrel am 11. Dezember. Der Chart des Kobeissi Letter, mit Quelle EIA, beginnt 1982 bei 270 455 Tausend Barrel und zeigt den Höchststand 2010 bei 726 599 Tausend Barrel. Der aktuelle Wert liegt unter dem Stand von 1982 in dieser Reihe. Der Kobeissi Letter bezeichnete 255,7 Mio. Barrel als tiefsten Stand überhaupt und schrieb, die Reserve sei 2026 um 157,5 Mio. Barrel oder 38 % gesunken. OilPrice.com formulierte denselben Stand als tiefsten seit 1982.\n\nEinschätzung: Ein kleinerer Notvorrat macht den Ölmarkt mittelfristig anfälliger für Angebotsstörungen. Die EIA-Daten selbst enthalten keine Preisprognose.",
+      "image": {
+        "source": "photo",
+        "alt": "Chart der US Strategic Petroleum Reserve von 1982 bis 2026, zuletzt 255741 Tausend Barrel",
+        "caption": "Bestand der strategischen Ölreserve der USA, Quelle EIA (Chart via @KobeissiLetter)",
+        "ratio": "1200/801",
+        "src": "assets/2027-01-01-morgen/spr-255-millionen-barrel-0.jpg"
+      }
+    },
+    {
+      "id": "us-anleihen-77-monate-drawdown",
+      "section": "makro",
+      "headline": "Charlie Bilello: Der US-Anleihenmarkt ist seit 77 Monaten im Drawdown, so lange wie nie in der Datenreihe",
+      "abstract": "Eine Tabelle von Charlie Bilello zeigt den Bloomberg US Aggregate Bond Index seit August 2020 im Drawdown, 77 Monate und maximal minus 17,2 %. Warum es zählt: Für Langfristanleger ist das die längste Verlustphase dieser Anleihenreihe, während die Zinsen hoch bleiben.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "US-Staatsanleihen",
+          "horizon": "langfristig",
+          "when": "Einschätzung zur Dauer der Verlustphase, keine neue Prognose der Quelle"
+        }
+      ],
+      "handle": "charliebilello",
+      "byline": "Charlie Bilello (@charliebilello)",
+      "sources": [
+        {
+          "title": "US Bond Market drawdown for 77 months",
+          "site": "X",
+          "url": "https://x.com/charliebilello/status/2138768515025010967"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@charliebilello",
+          "text": "The US Bond Market has now been in a drawdown for 77 months, by far the longest in history."
+        }
+      ],
+      "extra_images": [],
+      "body": "Charlie Bilello schrieb am 31. Dezember, der US-Anleihenmarkt sei nun seit 77 Monaten im Drawdown, bei weitem die längste Phase in der Geschichte. Seine Tabelle zum Bloomberg US Aggregate Bond Index, mit monatlichen Daten von Januar 1976 bis Dezember 2026, setzt den Beginn dieses Drawdowns auf August 2020 und das Ende auf ein Fragezeichen. Die Dauer steht bei 77 Monaten, der maximale Rückgang während der Phase bei minus 17,2 %.\n\nDie nächstlängeren Phasen in der Tabelle dauerten 16 Monate (Juli 1980 bis Oktober 1981, maximal minus 9,0 %) und je 12 Monate (Mai 2013 bis April 2014 sowie August 2016 bis Juli 2017).\n\nEinschätzung: Für Anleihenanleger heisst das, dass die Erholung vom Zinsanstieg der vergangenen Jahre noch nicht abgeschlossen ist. Die Tabelle beschreibt die Vergangenheit, nicht den weiteren Zinsverlauf.",
+      "image": {
+        "source": "photo",
+        "alt": "Tabelle der längsten Drawdowns des Bloomberg US Aggregate Bond Index, oben 77 Monate seit August 2020",
+        "caption": "Längste Drawdowns des Bloomberg US Aggregate Bond Index, Januar 1976 bis Dezember 2026 (Chart: @charliebilello)",
+        "ratio": "532/404",
+        "src": "assets/2027-01-01-morgen/us-anleihen-77-monate-drawdown-0.png"
+      }
+    },
+    {
+      "id": "deutschland-marktkapitalisierung-2026",
+      "section": "europa",
+      "headline": "Deutschlands Börsenwert ist 2026 in Dollar um 7,2 % geschrumpft, während der Weltmarkt und die USA zulegten",
+      "abstract": "Holger Zschäpitz zeigt, dass die deutsche Marktkapitalisierung 2026 in Dollar um 7,2 % sank, während sie weltweit um 4,8 % und in den USA um 11 % stieg. Warum es zählt: Ein schwächerer Euro und eine fast völlige Flaute bei Börsengängen erklären einen Teil des Rückstands.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "DAX",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung aus dem relativen Rückstand, die Quelle nennt keinen Index"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "Holger Zschäpitz (@Schuldensuehner)",
+      "sources": [
+        {
+          "title": "Germany falls further behind in the global market cap race",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2138602168345149494"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, which falls further behind in the global market cap race despite little exposure to the AI sell-off. In Dollar terms, market cap shrank 7.2% YTD vs gains of 4.8% globally and 11% in the US. A weaker Euro and a near-total IPO drought help explain the gap."
+        }
+      ],
+      "extra_images": [],
+      "body": "Holger Zschäpitz schrieb am 31. Dezember, Deutschland falle im globalen Rennen der Marktkapitalisierung weiter zurück, obwohl es dem KI-Abverkauf wenig ausgesetzt sei. In Dollar sei die Marktkapitalisierung seit Jahresbeginn um 7,2 % geschrumpft, während sie weltweit um 4,8 % und in den USA um 11 % gestiegen sei. Als Erklärung nannte er einen schwächeren Euro und eine fast vollständige Flaute bei Börsengängen.\n\nDer beigefügte Bloomberg-Chart ist auf den 31. Dezember 2025 normiert und zeigt per 30. Dezember 2026: gesamte US-Marktkapitalisierung 111,00, gesamte Welt 104,75, gesamte deutsche Marktkapitalisierung 92,76.\n\nEinschätzung: Der Rückstand in Dollar ist für den Standort relevant, weil er Finanzierung und internationale Gewichtung deutscher Unternehmen betrifft. Der Chart misst Marktkapitalisierung, nicht die Wirtschaftsleistung.",
+      "image": {
+        "source": "photo",
+        "alt": "Bloomberg-Chart Global Market Cap Race 2026, Deutschland bei 92,76, Welt bei 104,75, USA bei 111,00",
+        "caption": "Marktkapitalisierung, indexiert auf den 31. Dezember 2025 (Chart: @Schuldensuehner / Bloomberg)",
+        "ratio": "1200/731",
+        "src": "assets/2027-01-01-morgen/deutschland-marktkapitalisierung-2026-0.jpg"
+      }
+    },
+    {
+      "id": "china-ki-gesetz-entwurf-abschaltung",
+      "section": "tech",
+      "headline": "Chinas Entwurf für ein KI-Gesetz erlaubt bei besonders schweren Folgen die Abschaltung oder Vernichtung von KI",
+      "abstract": "Kyle Chan übersetzt aus dem Entwurf: Bei besonders schweren Verstössen gegen Sicherheitspflichten können Behörden die Löschung von Daten, die Einstellung des Betriebs oder die Abschaltung oder Vernichtung von KI anordnen. Warum es zählt: Der Entwurf macht persönliche Haftung von Managern und harte Eingriffe in KI-Systeme zu einem Regulierungsrisiko in China.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung, nur falls der Entwurf so Gesetz wird und KI-Firmen trifft"
+        }
+      ],
+      "handle": "kyleichan",
+      "byline": "Kyle Chan (@kyleichan)",
+      "sources": [
+        {
+          "title": "China draft AI law: shutdown or destruction of AI",
+          "site": "X",
+          "url": "https://x.com/kyleichan/status/2138797696471232527"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@kyleichan",
+          "text": "“shutdown or destruction of AI”\n\nChina’s new draft AI Law says the government can order the “shutdown or destruction of AI” (关闭或销毁人工智能) if it causes particularly serious safety consequences."
+        }
+      ],
+      "extra_images": [],
+      "body": "Kyle Chan veröffentlichte am 1. Januar eine Übersetzung von Passagen aus Chinas neuem Entwurf für ein KI-Gesetz. Es handelt sich um einen Entwurf, nicht um ein bereits geltendes Gesetz.\n\nArtikel 75 betrifft die Nichterfüllung von Sicherheitspflichten. Bei schweren Folgen sieht der Entwurf eine Busse von 500 000 bis 2 Mio. Yuan vor; direkt verantwortliche Manager und andere direkt verantwortliche Personen können mit 100 000 bis 200 000 Yuan gebüsst werden. Bei besonders schweren Umständen steigt die Busse auf 2 bis 10 Mio. Yuan, und die genannten Personen sollen 200 000 bis 1 Mio. Yuan zahlen. Die Behörden können ausserdem die Löschung von Daten, die Aussetzung einschlägiger Geschäfte, die Betriebsunterbrechung zur Bereinigung, die Schliessung von Websites oder Anwendungen, die Abschaltung oder Vernichtung von künstlicher Intelligenz oder den Entzug von Betriebsbewilligungen anordnen.\n\nArtikel 76 betrifft das Versäumnis, Sicherheitsrisiken zu behandeln oder Vorfälle zu melden. Bei Austritt wichtiger Daten, Kontrollverlust über Systeme, Verletzten oder Toten oder anderen schweren Folgen gelten Bussen von 500 000 bis 2 Mio. Yuan. Bei besonders schweren Umständen gelten dieselben Strafen wie in Artikel 75, einschliesslich der Befugnis, die Abschaltung oder Vernichtung von KI anzuordnen.\n\nEinschätzung: Wenn der Entwurf so verabschiedet wird, steigt das regulatorische Risiko für KI-Anbieter in China, auch persönlich für Verantwortliche. Ob und wann das geschieht, sagt der Post nicht.",
+      "image": {
+        "source": "photo",
+        "alt": "Auszug aus dem chinesischen Entwurf, gelb markiert die Formulierung zur Abschaltung oder Vernichtung von KI",
+        "caption": "Markierte Passage aus dem Entwurf des chinesischen KI-Gesetzes (Bild: @kyleichan)",
+        "ratio": "1200/614",
+        "src": "assets/2027-01-01-morgen/china-ki-gesetz-entwurf-abschaltung-0.jpg"
+      }
+    },
+    {
+      "id": "country-garden-offshore-zahlungen",
+      "section": "asien",
+      "headline": "Country Garden stellt die Zahlungen auf seine Offshore-Schulden erneut ein, ein Jahr nach der Umschuldung",
+      "abstract": "Der chinesische Immobilienentwickler hat die Zahlungen auf alle neun in der Umschuldung ausgegebenen Offshore-Instrumente ausgesetzt. Warum es zählt: Die Krise am chinesischen Immobilienmarkt ist damit auch nach einer abgeschlossenen Umschuldung nicht erledigt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Hang Seng",
+          "horizon": "kurzfristig",
+          "when": "Einschätzung für chinesische Immobilienwerte"
+        }
+      ],
+      "handle": "caixin",
+      "byline": "Caixin Global (@caixin)",
+      "sources": [
+        {
+          "title": "Country Garden Halts Offshore Debt Payments a Year After Restructuring",
+          "site": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2027-01-01/country-garden-halts-offshore-debt-payments-a-year-after-restructuring-102521260.html"
+        },
+        {
+          "title": "Country Garden offshore debt",
+          "site": "X",
+          "url": "https://x.com/caixin/status/2138686171689648309"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@caixin",
+          "text": "Country Garden has again halted offshore debt payments, one year after its restructuring took effect. The developer cited difficult financing conditions and weaker-than-expected overseas sales as it seeks new terms with creditors"
+        }
+      ],
+      "extra_images": [],
+      "body": "Caixin berichtete am 1. Januar 2027, die in Hongkong kotierte Country Garden Holdings habe die Zahlungen auf ihre Offshore-Schulden erneut eingestellt, ein Jahr nachdem eine umfassende Umschuldung ihrer Auslandsschulden in Kraft getreten war. Laut einer Mitteilung, die am Donnerstag nach Börsenschluss in Hongkong veröffentlicht wurde, setzte das Unternehmen ab Mittwoch Zahlungen von Kapital, Rückzahlungsbeträgen und Zinsen aus, die unter den Offshore-Finanzierungen fällig sind oder fällig werden. Die Aussetzung umfasst alle neun in der Umschuldung ausgegebenen Schuldtitel. Gläubiger könnten die Schulden sofort fällig stellen, Rückzahlung verlangen oder andere Schritte einleiten, so das Unternehmen.\n\nBetroffen sind unter anderem 45 Mio. Dollar und 27,1 Mio. Dollar, die Ende Dezember 2026 fällig waren. Country Garden nannte schwierige Offshore-Finanzierungsbedingungen und schwächere Auslandverkäufe als erwartet. Für neue Verhandlungen engagierte das Unternehmen CICC und Linklaters. Die liquiden Mittel lagen Ende Juni bei 5,7 Mrd. Yuan, wobei über 60 % der 16,7 Mrd. Yuan an Barmitteln des Konzerns eingeschränkt waren.\n\nDie Liquiditätskrise wurde im August 2023 sichtbar, als Country Garden 22,5 Mio. Dollar Zinsen auf Dollaranleihen verpasste. Die Umschuldung trat am 30. Dezember 2025 in Kraft.\n\nEinschätzung: Ein erneuter Zahlungsstopp kurz nach der Umschuldung spricht kurzfristig gegen chinesische Immobilienwerte und zeigt, dass die Refinanzierung im Ausland schwierig bleibt.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Glasfassade mit dem Schriftzug Country Garden und chinesischen Zeichen",
+        "caption": "Country Garden (Bild: Caixin Global / VCG)",
+        "ratio": "560/373",
+        "src": "assets/2027-01-01-morgen/country-garden-offshore-zahlungen-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-regeln-januar-2027",
+      "section": "vietnam",
+      "headline": "In Vietnam steigen ab 1. Januar die regionalen Mindestlöhne, und neue Steuerregeln für Firmen treten in Kraft",
+      "abstract": "Ab 1. Januar 2027 steigen die monatlichen Mindestlöhne in allen vier Regionen, in Region I um 390 000 Dong auf 5,7 Mio. Dong. Warum es zählt: Löhne und Steuern bestimmen die Kosten und die Standortbedingungen für Firmen und Haushalte in Vietnam.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung, wegen Steuererleichterungen für kleine Firmen; höhere Löhne erhöhen zugleich Kosten"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "The Investor",
+      "sources": [
+        {
+          "title": "Key policies taking effect in Vietnam from January 2027",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/key-policies-taking-effect-in-vietnam-from-january-2027-d20840.html"
+        }
+      ],
+      "tweets": [],
+      "extra_images": [],
+      "body": "The Investor berichtete am 1. Januar 2027, dass in Vietnam ab Januar eine Reihe neuer Regeln zu Löhnen, Steuern, Haushaltsführung, Geschäftsbedingungen und Sozialleistungen gilt.\n\nAb 1. Januar 2027 gilt das Dekret Nr. 399/2026/ND-CP vom 2. November 2026 zu Mindestlöhnen für Beschäftigte mit Arbeitsvertrag. Die monatlichen regionalen Mindestlöhne steigen in allen vier Regionen. In Region I steigt der Mindestlohn um 390 000 Dong (15,17 Dollar) auf 5,7 Mio. Dong (221,74 Dollar) im Monat, in Region II um 350 000 Dong auf 5,08 Mio. Dong, in Region III um 310 000 Dong auf 4,45 Mio. Dong und in Region IV um 340 000 Dong auf 4,04 Mio. Dong. Der regionale Mindestlohn ist die Grundlage für Lohnverhandlungen; der Lohn für normale Arbeitszeit bei erfüllter Leistung darf nicht darunter liegen.\n\nEbenfalls am 1. Januar 2027 tritt das Gesetz Nr. 33/2026/QH16 in Kraft, das die Gesetze zur Unternehmenssteuer, zur Steuer auf nichtlandwirtschaftliche Landnutzung und zur Einkommensteuer ändert. Berechtigte kleine und mittlere Unternehmen sind für drei Jahre ab der ersten Unternehmensregistrierung von der Unternehmenssteuer befreit. Ab dem Steuerjahr 2027 steigt die jährliche Umsatzschwelle, bis zu der Unternehmen ihre Steuerberechnung wählen können, von 3 Mrd. auf 10 Mrd. Dong.\n\nDie Mehrwertsteuer kehrt für bisher begünstigte Waren und Dienstleistungen von 8 auf 10 % zurück. Das war bereits in der Ausgabe vom 29. Dezember berichtet worden. Neu ist hier der Überblick über Löhne und Unternehmenssteuern, die heute in Kraft treten.\n\nEinschätzung: Höhere Mindestlöhne erhöhen die Arbeitskosten, während die dreijährige Steuerbefreiung neue kleine und mittlere Firmen entlastet. Für den Standort zählen beide Seiten.",
+      "image": {
+        "source": "article_cover",
+        "alt": "Arbeiterinnen an Nähmaschinen in einer vietnamesischen Fabrik",
+        "caption": "Produktion in Vietnam (Bild: The Investor)",
+        "ratio": "560/315",
+        "src": "assets/2027-01-01-morgen/vietnam-regeln-januar-2027-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2027-01-01T07:20:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Das Protokoll der Fed-Sitzung vom 8./9. Dezember ist veröffentlicht. Fast alle Teilnehmer hielten weitere Zinserhöhungen 2027 für wahrscheinlich angemessen. Heute, am 1. Januar, sind die NYSE und die SIX geschlossen. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "erledigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das vorläufige US-Warendefizit lag im November bei 162,7 Mrd. Dollar, 13,0 Mrd. Dollar mehr als im Oktober (149,7 Mrd. Dollar). Die Warenexporte sanken um 6,6 Mrd. auf 210,9 Mrd. Dollar, die Warenimporte stiegen um 6,5 Mrd. auf 373,6 Mrd. Dollar.",
+              "vs": "Ein Konsens aus einer Primärquelle war nicht belegt. Nikkei Asia und Bloomberg bezeichneten das Defizit als Rekord und als unerwartet ausgeweitet.",
+              "sources": [
+                {
+                  "title": "Advance Economic Indicators Report, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/econ/indicators/current/"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "erledigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 88.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 11.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Alle Mitglieder stimmten für eine Erhöhung des Zielbands um 0,25 Prozentpunkte auf 4 bis 4,25 %. Fast alle Teilnehmer hielten weitere Erhöhungen 2027 unter ihrem Basisszenario für wahrscheinlich angemessen. Fast alle sahen die Inflationsrisiken als erhöht und nach oben gerichtet.",
+              "vs": "Ein Zahlenkonsens war nicht belegt. Joseph Wang bezeichnete das Protokoll als sehr falkenhaft und schrieb, es brauche weitere Erhöhungen, vielleicht mehr, als der Markt erwarte.",
+              "sources": [
+                {
+                  "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+                  "site": "Federal Reserve",
+                  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
