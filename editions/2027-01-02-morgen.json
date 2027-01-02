@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "id": "2027-01-02-morgen",
+  "date": "2027-01-02",
+  "slot": "morgen",
+  "published": "2027-01-02T07:15:00+01:00",
+  "label": "Morgenausgabe",
+  "masthead": {
+    "title": "Markt-Digest",
+    "line": "Morgenausgabe · Samstag, 2. Januar 2027, 07:15 Uhr (Zürich)"
+  },
+  "lead": {
+    "id": "iran-kampfhandlungen-wiederaufgenommen",
+    "cover_headline": "EZB-Blog: Europas stille Tech-Champions",
+    "teaser": "Luc Laeven zeigt im EZB-Blog, dass Europas Innovationsrückstand real ist, aber nicht das ganze Bild: Firmen wie Zeiss, ASML und Infineon halten Schlüsselstellen in der Chip-Lieferkette. Dazu: Die USA und Israel nehmen die Kampfhandlungen gegen Iran nach monatelanger Pause wieder auf."
+  },
+  "cover_lines": [
+    {
+      "item": "iran-kampfhandlungen-wiederaufgenommen",
+      "text": "USA und Israel nehmen Kampfhandlungen gegen Iran wieder auf"
+    },
+    {
+      "item": "dollar-anteil-reserven-563",
+      "text": "Dollar-Anteil an den Währungsreserven sinkt auf 56,3 %"
+    },
+    {
+      "item": "deutschland-bip-prognose-1-prozent",
+      "text": "Deutschland: Wachstumsprognose für 2027 auf gut 1 %"
+    },
+    {
+      "item": "schweiz-neue-regeln-2027",
+      "text": "Schweiz: neue Regeln zu Impfungen, Schwangerschaft und AHV"
+    },
+    {
+      "item": "vietnam-politikstabilitaet-fdi",
+      "text": "Vietnam: stabile Regeln als Vorteil im Wettbewerb um FDI"
+    }
+  ],
+  "deep_dive": {
+    "headline": "EZB-Blog: Europas stille Tech-Champions",
+    "original_title": "Europe’s quiet tech champions",
+    "teaser": "Luc Laeven argumentiert, Europas Innovationsrückstand sei real, aber unvollständig erzählt: Spezialisierte Industrieunternehmen halten Schlüsselstellen der globalen Chip-Lieferkette.",
+    "summary": "Luc Laeven widerspricht dem Bild Europas als Museum alter Industrien. Firmen wie Zeiss, ASML und Infineon seien keine Konsummarken, aber unverzichtbare Lieferanten für die Halbleiterfertigung, getragen von geduldigem Kapital und langem Wissen. Für Langfristanleger zählt das, weil diese Stellung zugleich unter Druck steht: Die privaten Forschungsausgaben der Region liegen bei 2,2 % des BIP, gegenüber 2,6 % in China und 3,5 % in den USA, und beim Wachstumskapital fehlt die Grösse.",
+    "author": "Luc Laeven",
+    "source_name": "EZB-Blog",
+    "source_type": "article",
+    "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
+    "source_date": "2026-12-04",
+    "length": {
+      "kind": "read",
+      "minutes": 8,
+      "detail": "ca. 1 400 Wörter"
+    },
+    "key_numbers": [
+      {
+        "value": "15 auf 30 %",
+        "label": "Abstand des EU-BIP zu den USA, 2002 bis 2023, laut Draghi-Bericht"
+      },
+      {
+        "value": ">300 Mio. €",
+        "label": "Kosten einer EUV-Lithografiemaschine von ASML"
+      },
+      {
+        "value": "40 %",
+        "label": "Anteil der EU-Staaten an den weltweiten High-Value-Patentanmeldungen laut EPA"
+      },
+      {
+        "value": "2,2 %",
+        "label": "private Forschungsausgaben in Europa, in % des BIP; China 2,6 %, USA 3,5 %"
+      }
+    ],
+    "impact": [
+      {
+        "stance": "Bullish",
+        "asset": "Europäische Halbleiter-Zulieferer (ASML, Infineon)",
+        "horizon": "langfristig"
+      },
+      {
+        "stance": "Bearish",
+        "asset": "Europäische Wachstumsfinanzierung",
+        "horizon": "langfristig",
+        "when": "solange die Scale-up-Lücke bleibt, Einschätzung"
+      }
+    ],
+    "note": "Die Auffassungen sind die des Autors und nicht zwingend die der EZB. Luc Laeven ist Director General Research der EZB. Die Einordnung der Anlageeffekte ist Einordnung des Digest.",
+    "original": {
+      "type": "article",
+      "lang": "en",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "4 December 2026"
+        },
+        {
+          "t": "p",
+          "text": "By Luc Laeven"
+        },
+        {
+          "t": "p",
+          "text": "Europe’s innovation problem is real, but it is not the whole story. The region’s companies have built globally dominant positions in some of the most technologically demanding segments of the world economy. Understanding how they have succeeded can help identify what Europe needs to do."
+        },
+        {
+          "t": "p",
+          "text": "The prevailing economic narrative frequently paints Europe as a “museum of old industries” structurally trailing the United States and, more recently, China. As Mario Draghi noted in his landmark report on European competitiveness, the EU’s GDP growth has consistently lagged behind the US, with the gap in total economic output widening from 15% in 2002 to 30% in 2023, largely driven by lower productivity. [ 1 ]"
+        },
+        {
+          "t": "p",
+          "text": "Prominent Silicon Valley figures regularly echo this view. They point to Europe's lack of a high-risk venture capital ecosystem as evidence of a structural deficit in disruptive innovation. For instance, billionaire investor Peter Thiel famously claimed that “There are no successful tech companies in Europe”."
+        },
+        {
+          "t": "p",
+          "text": "However, this standard diagnosis suffers from a profound blind spot. It mistakes the lack of consumer-facing software giants for the absence of technological innovation."
+        },
+        {
+          "t": "p",
+          "text": "In reality, Europe’s technology sector has specialised in deep precision engineering and capital-intensive industries that leverage its unique financing structures. Europe’s technology champions have developed foundational, globally dominant technologies which are essential components of global supply chains."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Beyond household names"
+        },
+        {
+          "t": "p",
+          "text": "Why then do Europe’s tech giants go unnoticed?"
+        },
+        {
+          "t": "p",
+          "text": "The answer lies in their position in the global value chain. When we think of tech success, consumer end-product or enterprise software brands like Apple, Google and Microsoft often come to mind."
+        },
+        {
+          "t": "p",
+          "text": "However, Europe’s tech champions operate in a radically different realm. They produce high-value, highly specialised business-to-business (B2B) industrial hardware. They do not make retail products. Instead, they make the machinery that consumers can scarcely imagine, but which nonetheless makes modern digital life possible."
+        },
+        {
+          "t": "p",
+          "text": "Just as the global artificial intelligence (AI) revolution is entirely dependent on US graphics processors, so is the entire US semiconductor industry utterly dependent on a small, interconnected web of European industrial powerhouses (see Figure 1)."
+        },
+        {
+          "t": "p",
+          "text": "Chokepoints in the global supply chain for semiconductors"
+        },
+        {
+          "t": "img",
+          "alt": "Bild aus dem Artikel",
+          "caption": "",
+          "source": "article_cover",
+          "ratio": "690/409",
+          "src": "assets/2027-01-02-morgen/dd-orig-1.png"
+        },
+        {
+          "t": "p",
+          "text": "Let’s look at three examples of European technology champions:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Zeiss (Carl Zeiss AG) : Based in Oberkochen, Germany, Zeiss manufactures the flattest mirrors and lenses ever made. Even if it was expanded to the size of the Earth, the largest surface bump on an extreme ultraviolet (EUV) mirror would still be less than a single millimetre high.",
+            "ASML : Based in Veldhoven, the Netherlands, ASML is the world’s sole manufacturer of EUV lithography machines. Costing over €300 million each, they use short wavelengths of light to print microscopic transistors onto silicon wafers. Without ASML, manufacturing the cutting-edge microchips that power modern smartphones, self-driving vehicles and AI models would be physically impossible.",
+            "Infineon Technologies : Headquartered near Munich, Germany, Infineon designs and manufactures the power semiconductors, sensors and microcontrollers that power modern hardware. Their chips regulate power efficiency in electric vehicles, manage energy grids and secure digital identities."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "These European companies each manufacture products that are critical intermediate inputs in their respective industries."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "A model fuelled by patient capital"
+        },
+        {
+          "t": "p",
+          "text": "So how did these companies achieve global dominance without a Silicon Valley-like venture capital ecosystem to finance them?"
+        },
+        {
+          "t": "p",
+          "text": "Their corporate origins reveal an entirely different economic model, one driven by patient capital, corporate spinoffs and long-term corporate foundations, at least in the early stages of their development (Figure 2)."
+        },
+        {
+          "t": "p",
+          "text": "Zeiss, which is 100% owned by the Carl Zeiss Foundation, spent over twenty years perfecting EUV optics before the technology became commercially viable. This indicates long investment horizons."
+        },
+        {
+          "t": "p",
+          "text": "Similarly, ASML developed within Philips’ protective research framework before spinning off. This indicates that it was initially part of a supportive ecosystem."
+        },
+        {
+          "t": "p",
+          "text": "Meanwhile, Infineon emerged as the semiconductor division of Siemens AG, again capitalising on a supportive ecosystem."
+        },
+        {
+          "t": "p",
+          "text": "Silicon Valley vs European deep-tech growth models"
+        },
+        {
+          "t": "img",
+          "alt": "Bild aus dem Artikel",
+          "caption": "",
+          "source": "article_cover",
+          "ratio": "669/434",
+          "src": "assets/2027-01-02-morgen/dd-orig-2.png"
+        },
+        {
+          "t": "p",
+          "text": "This patience is fiercely protected by a formidable moat of accumulated industrial knowledge. According to data from the European Patent Office (EPO), European Union Member States hold a 40% share of “high-value” patent filings globally, proving that the region’s dense network of technical universities and corporate laboratories continues to yield vast, globally impactful intellectual property. [ 2 ]"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Overcoming growing structural barriers"
+        },
+        {
+          "t": "p",
+          "text": "Despite these historic successes, Europe’s leadership in innovation is now coming under increasing pressure."
+        },
+        {
+          "t": "p",
+          "text": "Private sector research and development (R&D) investment in the region has decreased over time. According to OECD and Eurostat data, it stands at 2.2% of GDP today, compared with 2.6% in China and 3.5% in the United States."
+        },
+        {
+          "t": "p",
+          "text": "The Chinese state-directed industrial model is directing massive resources in the form of state-backed patient capital and heavy R&D subsidies to compete directly with European deep-tech firms on innovation and product markets."
+        },
+        {
+          "t": "p",
+          "text": "To future-proof the European economy, policymakers must massively reallocate resources. Europe needs to move away from capital-intensive legacy manufacturing, such as traditional automotives, chemicals and steel, toward high-margin knowledge industries. This structural transition will require four synchronised pillars:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Deeper capital markets: shifting toward venture capital and equity-based financing by deepening capital markets and increasing institutional money pools.",
+            "Labour flexibility and education: creating a flexible labour market and an agile education system that dynamically shifts the labour pool to these new industries.",
+            "Digital infrastructure: building a world-class, Europe-wide digital and computational infrastructure.",
+            "Enhanced R&D support: substantially increasing R&D spending while ensuring robust intellectual property protections."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "EU venture capital funds remain dramatically smaller and more fragmented than their US counterparts. [ 3 ] This creates a severe “scale-up” financing gap, meaning that Euro area firms can easily fund early-stage ideas or rely on traditional bank debt for standard operations, yet struggle to secure the massive, late-stage equity funding needed to achieve hyper-scale."
+        },
+        {
+          "t": "p",
+          "text": "Furthermore, the EU investor base remains heavily reliant on public entities like the European Investment Fund. US venture capital, meanwhile, is fuelled by massive institutional pension funds."
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Conclusions"
+        },
+        {
+          "t": "p",
+          "text": "It is easy to succumb to the defeatist narrative that Europe has definitively lost the technology race, particularly when domestic productivity growth is slowing and competition from foreign industrial models is becoming increasingly fierce."
+        },
+        {
+          "t": "p",
+          "text": "Yet the success of our quiet champions proves that Europe remains entirely capable of irreplaceable, world-class technological innovation. Our competitive advantage does not lie in copying others, but rather in mastering the intersection of digital technology and advanced industrial manufacturing."
+        },
+        {
+          "t": "p",
+          "text": "However, we cannot be complacent. Maintaining this advantage requires tackling major systemic challenges to transform Europe’s economy and ensure its competitiveness. To close the scale-up gap, European authorities must complete the Capital Markets Union as a matter of urgency."
+        },
+        {
+          "t": "p",
+          "text": "Unlocking our domestic institutional savings will allow us to build larger pools of private growth capital. By combining our historic blueprint of patience, precision, and research and development with modernised, integrated capital markets, Europe can ensure its companies continue to build the indispensable foundations of the global marketplace."
+        },
+        {
+          "t": "p",
+          "text": "The views expressed in each blog entry are those of the author(s) and do not necessarily represent the views of the European Central Bank and the Eurosystem."
+        }
+      ]
+    },
+    "image": {
+      "source": "article_cover",
+      "alt": "Schaubild der Engpässe in der Halbleiter-Lieferkette: Zeiss, ASML, Foundries und US-Tech-Konzerne",
+      "caption": "Engpässe in der globalen Lieferkette für Halbleiter (Grafik: EZB-Blog)",
+      "ratio": "690/409",
+      "src": "assets/2027-01-02-morgen/dd-0.png"
+    }
+  },
+  "items": [
+    {
+      "id": "iran-kampfhandlungen-wiederaufgenommen",
+      "section": "geopolitik",
+      "headline": "USA und Israel nehmen die grossen Kampfhandlungen gegen Iran nach monatelanger Pause wieder auf",
+      "abstract": "In der Nacht auf Samstag haben die USA und Israel nach Angaben von Reuters und mehrerer freigegebener Quellen die grossen Kampfhandlungen gegen Iran wieder aufgenommen, nach einer monatelangen Pause. Iran feuerte ballistische Raketen auf Israel, das landesweit den Notstand ausrief. Warum es zählt: Die Wiederaufnahme beendet die Kampfpause und verschärft das Risiko für Energieversorgung und Märkte.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Öl",
+          "horizon": "kurzfristig",
+          "when": "Einschätzung"
+        },
+        {
+          "stance": "Bearish",
+          "asset": "S&P 500",
+          "horizon": "kurzfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "JavierBlas",
+      "byline": "Javier Blas (@JavierBlas), mit Nikkei Asia/Reuters und @KobeissiLetter",
+      "sources": [
+        {
+          "title": "US, Israel launch Iran airstrikes in major escalation of conflict",
+          "site": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/us-israel-launch-iran-airstrikes-in-major-escalation-of-conflict"
+        },
+        {
+          "title": "Trump-Erklärung zu den Angriffen auf Iran, Post von Javier Blas",
+          "site": "X",
+          "url": "https://x.com/JavierBlas/status/2139145835619422632"
+        },
+        {
+          "title": "Wiederaufnahme der grossen Kampfhandlungen, Post von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2139131781957730318"
+        },
+        {
+          "title": "Iranische Raketen auf Israel und Notstand, Post von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2139137635520032898"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@JavierBlas",
+          "text": "President Donald Trump says the United States “struck the Islamic Republic of Iran in a missile, aerial, and drone attack” on the first day of the year. Full statement below."
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The US and Israel have launched a massive wave of airstrikes on Iran against multiple targets, officially resuming major combat operations.\n\nThe strikes came after Trump met with his national security team on Friday and less than 48 hours before the new US Congress is sworn in.\n\nInitial reports indicate as many as 50+ explosions."
+        },
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: Iran has launched a large wave of ballistic missiles at Israel in retaliation for US and Israeli strikes conducted on Friday night.\n\nIsrael has declared a state of emergency across the entire country."
+        }
+      ],
+      "body": "Javier Blas veröffentlichte die Erklärung von Präsident Trump: Die USA hätten die Islamische Republik Iran in einem Raketen-, Luft- und Drohnenangriff getroffen, wie er in der modernen Militärgeschichte selten gewesen sei. Zuvor hatte Blas unter Berufung auf lokale Medien Explosionen in mehreren iranischen Städten gemeldet, darunter Teheran, Maschhad und Isfahan, und auf Axios verwiesen, wonach die USA und Israel Iran angegriffen hätten.\n\nDer Kobeissi Letter schrieb, die USA und Israel hätten eine massive Welle von Luftangriffen auf mehrere Ziele in Iran gestartet und damit offiziell die grossen Kampfhandlungen wieder aufgenommen. Die Angriffe seien erfolgt, nachdem Trump am Freitag mit seinem nationalen Sicherheitsteam zusammengetroffen sei, und weniger als 48 Stunden vor der Vereidigung des neuen US-Kongresses. Erste Berichte sprächen von bis zu mehr als 50 Explosionen. Später meldete derselbe Account, Iran habe als Vergeltung eine grosse Welle ballistischer Raketen auf Israel abgefeuert; Israel habe landesweit den Notstand ausgerufen.\n\nNikkei Asia veröffentlichte einen Reuters-Bericht vom 2. Januar. Danach starteten die USA und Israel am Freitag Luftangriffe quer durch Iran, darunter einen gezielten Angriff auf den Obersten Führer, und lösten eine Welle von Warnungen vor Raketenangriffen in der Region aus. Reuters bezeichnete das als grosse Eskalation des seit zehn Monaten laufenden Krieges. Die neue Angriffsrunde, die das US-Zentralkommando als andauernd bezeichnete und die Israels Premierminister als möglicherweise langwierig beschrieb, folge auf monatelange festgefahrene Gespräche über die Strasse von Hormus und das Atomprogramm Teherans. Der Konflikt habe sich im Juli verlangsamt, als Trump wegen schwindender US-Waffenbestände auf wirtschaftlichen Druck gesetzt habe; danach sei er in eine Pattsituation übergegangen.\n\nZum Schicksal des Obersten Führers Mojtaba Khamenei schrieb Reuters, drei mit der Sache vertraute Personen hätten gesagt, er sei unter den Angegriffenen gewesen; sein Schicksal sei unbekannt. Ein hoher iranischer Beamter sagte Reuters, es sei noch unklar, ob Amtsträger getötet worden seien. Diese Angaben bleiben unbestätigt und sind hier nur als gekennzeichneter Kontext genannt.\n\nReuters berichtete weiter, der Irak habe Angriffe auf vier Orte im eigenen Land gemeldet. Saudi-Arabien, Jordanien, die Vereinigten Arabischen Emirate und Kuwait hätten vor möglichen Bedrohungen gewarnt. Das israelische Militär habe früh am Samstag Raketen aus Iran Richtung Israel festgestellt; Sirenen seien landesweit zu hören gewesen. Unmittelbare Opfermeldungen gab es zunächst nicht.\n\nWarum es zählt: Nach monatelanger Pause sind die grossen Kampfhandlungen wieder aufgenommen, und Iran hat mit Raketen auf Israel geantwortet. Das verändert die Lage gegenüber der Kampfpause.",
+      "extra_images": [
+        {
+          "source": "photo",
+          "alt": "Erste Seite der Erklärung von Präsident Trump zu den Angriffen auf Iran",
+          "caption": "Beginn der Erklärung von Präsident Trump, veröffentlicht von @JavierBlas",
+          "ratio": "685/1200",
+          "src": "assets/2027-01-02-morgen/iran-kampfhandlungen-wiederaufgenommen-1.jpg"
+        }
+      ],
+      "image": {
+        "source": "article_cover",
+        "alt": "Demonstrant mit einem Bild von Irans Oberstem Führer Mojtaba Khamenei bei Protesten in Teheran gegen die Angriffe",
+        "caption": "Protest in Teheran gegen die israelischen und US-Angriffe auf Iran, 2. Januar (Foto: Reuters, via Nikkei Asia)",
+        "ratio": "2520/1260",
+        "src": "assets/2027-01-02-morgen/iran-kampfhandlungen-wiederaufgenommen-0.jpg"
+      }
+    },
+    {
+      "id": "dollar-anteil-reserven-563",
+      "section": "makro",
+      "headline": "Der Dollar-Anteil an den weltweiten Währungsreserven sinkt im dritten Quartal auf 56,3 %",
+      "abstract": "Laut IMF-Daten sank der Anteil des US-Dollars an den globalen Devisenreserven im dritten Quartal 2026 auf 56,33 %, von 56,82 % im Vorquartal. Warum es zählt: Der Rückgang setzt die langsame Verschiebung weg vom Dollar fort, auch wenn er weiter klar die grösste Reservewährung bleibt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "USD",
+          "horizon": "langfristig",
+          "when": "Einschätzung"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Gold",
+          "horizon": "langfristig",
+          "when": "falls Zentralbanken weiter diversifizieren, Einschätzung"
+        }
+      ],
+      "handle": "IMF",
+      "byline": "Internationaler Währungsfonds (COFER) · via @KobeissiLetter",
+      "sources": [
+        {
+          "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves, 2026Q3",
+          "site": "IMF",
+          "url": "https://data.imf.org/en/news/imf%20data%20brief%20december%2021"
+        },
+        {
+          "title": "Dollar-Anteil an den Währungsreserven, Post von @KobeissiLetter",
+          "site": "X",
+          "url": "https://x.com/KobeissiLetter/status/2139016030361977140"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@KobeissiLetter",
+          "text": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995. This figure has dropped -8.4 percentage points since 2016 and is on track for its 10th consecutive annual decline. For perspective, the US Dollar accounted for ~85.0% of global reserves in the 1970s.\n\nBy comparison, the euro represents 20.6%, the Japanese Yen 5.5%, and the Chinese yuan 2.1% of global reserves.\n\nMeanwhile, total foreign exchange reserves held by central banks worldwide fell -$142 billion in Q3 2026, to $13.06 trillion, but remained near an all-time high.\n\nThis decline was driven mainly by US-Japan currency intervention to defend the Yen.\n\nCentral banks are gradually diversifying away from the US Dollar."
+        }
+      ],
+      "body": "Der Internationale Währungsfonds veröffentlichte am 21. Dezember 2026 die Daten zur Währungszusammensetzung der offiziellen Devisenreserven (COFER) für das dritte Quartal 2026. Die gesamten Devisenreserven sanken auf 13,06 Billionen Dollar, von 13,21 Billionen im zweiten Quartal.\n\nDie auf US-Dollar lautenden Ansprüche fielen auf 7,36 Billionen Dollar, um 143,92 Milliarden Dollar oder 1,92 %. Etwa zwei Drittel dieses Rückgangs führte der IMF auf die gemeinsam mit den USA durchgeführte Intervention Japans am Devisenmarkt zurück. Der Dollar-Anteil an den weltweiten Devisenreserven sank auf 56,33 %, von 56,82 % im zweiten Quartal. Von dem Rückgang um 0,49 Prozentpunkte entfielen 0,10 Prozentpunkte auf Bewertungseffekte durch Wechselkursbewegungen.\n\nDer Yen-Anteil stieg auf 5,50 %, von 5,20 %. Der Euro-Anteil sank auf 20,60 %, von 20,65 %. Die Anteile des Schweizer Frankens und der übrigen Währungen fielen leicht, auf 0,24 % und 5,69 %. Die Anteile von Renminbi, Pfund, australischem Dollar und kanadischem Dollar stiegen leicht.\n\nDer Kobeissi Letter gab diese Quartalszahlen weiter und schrieb zusätzlich, der Dollar-Anteil sei der tiefste seit 1995 und seit 2016 um 8,4 Prozentpunkte gesunken. Diese beiden Vergleiche stehen nicht im IMF-Datenbrief und werden hier nicht als geprüfte IMF-Zahl übernommen.\n\nWarum es zählt: Ein weiter sinkender Dollar-Anteil zeigt, dass Zentralbanken ihre Reserven langsam umschichten, auch wenn der Dollar mit Abstand die wichtigste Reservewährung bleibt.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zum Anteil des US-Dollars an den globalen Währungsreserven",
+        "caption": "Anteil des US-Dollars an den globalen Währungsreserven (Chart via @KobeissiLetter)",
+        "ratio": "1200/801",
+        "src": "assets/2027-01-02-morgen/dollar-anteil-reserven-563-0.jpg"
+      }
+    },
+    {
+      "id": "deutschland-bip-prognose-1-prozent",
+      "section": "europa",
+      "headline": "Deutschlands Wirtschaft soll 2027 nur gut 1 % wachsen, die Prognosen sind von 1,75 % auf 1,18 % gesunken",
+      "abstract": "Holger Zschäpitz schreibt, das deutsche BIP werde dieses Jahr voraussichtlich nur gut 1 % wachsen, vor allem getragen von neuer Verschuldung. Die Prognosen seien von 1,75 % auf 1,18 % gefallen. Warum es zählt: Der erwartete Wachstumsschub nach der Lockerung der Schuldenbremse 2025 bleibt damit aus.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Deutsche Aktien",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "Schuldensuehner",
+      "byline": "Holger Zschäpitz (@Schuldensuehner)",
+      "sources": [
+        {
+          "title": "Deutschland: BIP-Wachstum gut 1 %, Prognosen gesunken",
+          "site": "X",
+          "url": "https://x.com/Schuldensuehner/status/2139035174729912777"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@Schuldensuehner",
+          "text": "Good Morning from Germany, where GDP is expected to grow just over 1% this year, largely driven by new borrowing. The big growth boost economists predicted after Germany loosened its debt brake in spring 2025 looks unlikely to materialize. Forecasts have fallen from 1.75% to 1.18%."
+        }
+      ],
+      "body": "Holger Zschäpitz schrieb am 1. Januar, Deutschlands Bruttoinlandsprodukt werde in diesem Jahr voraussichtlich nur gut 1 % wachsen, und zwar weitgehend getragen von neuer Kreditaufnahme. Der grosse Wachstumsschub, den Ökonomen nach der Lockerung der Schuldenbremse im Frühjahr 2025 erwartet hätten, werde sich wahrscheinlich nicht einstellen. Die Prognosen seien von 1,75 % auf 1,18 % gefallen.\n\nWarum es zählt: Wenn das Wachstum trotz höherer Staatsverschuldung schwach bleibt, fehlt der fiskalische Impuls, auf den viele für die deutsche Konjunktur gesetzt hatten.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Chart zu den gesunkenen Wachstumsprognosen für Deutschland",
+        "caption": "Wachstumsprognosen für Deutschland (Chart via @Schuldensuehner)",
+        "ratio": "1200/717",
+        "src": "assets/2027-01-02-morgen/deutschland-bip-prognose-1-prozent-0.png"
+      }
+    },
+    {
+      "id": "pettis-haushalte-merkantilismus",
+      "section": "asien",
+      "headline": "Pettis: In merkantilistischen Volkswirtschaften tragen die Haushalte einen grossen Teil der Kosten von Industriesubventionen",
+      "abstract": "Michael Pettis antwortet auf eine Debatte über chinesische Industriesubventionen: Wo Einkommen von den Haushalten zu den Produzenten verschoben werde, bleibe der Anteil der Haushalte am BIP niedrig, während die Hersteller sehr wettbewerbsfähig würden. Warum es zählt: Das erklärt, warum Chinas Exportstärke mit schwacher Inlandsnachfrage zusammenfällt.",
+      "impact": [
+        {
+          "stance": "Bearish",
+          "asset": "Chinesischer Konsum",
+          "horizon": "langfristig",
+          "when": "Einschätzung"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Chinesische Exporteure",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "michaelxpettis",
+      "byline": "Michael Pettis (@michaelxpettis)",
+      "sources": [
+        {
+          "title": "Pettis zu Haushalten, Subventionen und Wettbewerb in China",
+          "site": "X",
+          "url": "https://x.com/michaelxpettis/status/2139233655709143264"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@michaelxpettis",
+          "text": "Balakrishnan did not rebut Kevin Rudd’s claim. He simply demonstrated that this is not a subject he understands particularly well. In mercantilist economies (of which Singapore, incidentally, is among the most aggressive), households bear much of the cost of manufacturing subsidies, whether through lower wages, taxes, or the diversion of income and resources toward producers. The household share of GDP is therefore a useful indicator of the extent to which income is being shifted away from households to support production. This is why it is hardly a coincidence that Chinese manufacturers are among the most competitive in the world while Chinese households retain among the lowest shares of GDP in the world."
+        }
+      ],
+      "body": "Michael Pettis schrieb am 2. Januar in einer Antwort auf eine Debatte zwischen Singapurs Aussenminister Vivian Balakrishnan und Kevin Rudd über chinesische Industriesubventionen. Balakrishnan habe Rudds Behauptung nicht widerlegt. In merkantilistischen Volkswirtschaften, zu denen Pettis auch Singapur zählt, trügen die Haushalte einen grossen Teil der Kosten von Subventionen für die Industrie, über tiefere Löhne, Steuern oder die Umleitung von Einkommen und Ressourcen zu den Produzenten.\n\nDer Anteil der Haushalte am BIP sei deshalb ein nützlicher Hinweis darauf, wie stark Einkommen von den Haushalten weg zur Stützung der Produktion verschoben werde. Es sei kein Zufall, dass chinesische Hersteller zu den wettbewerbsfähigsten der Welt gehörten, während chinesische Haushalte einen der niedrigsten Anteile am BIP behielten.\n\nAls Vergleich nannte Pettis Deutschland: Als die Lohnentwicklung Anfang der 2000er Jahre hinter dem Produktivitätswachstum zurückblieb, sei eine zuvor schwächelnde Industrie zu einer der wettbewerbsfähigsten der Welt geworden, und Deutschland sei von Handelsdefiziten zu grossen Überschüssen übergegangen. Als die Löhne ab etwa 2018 wieder aufholten, sei die deutsche Industrie erneut unter Druck geraten.\n\nDer intensive Inlandswettbewerb in China, auf den Balakrishnan verweise, sei selbst ein Beleg für die schwache Inlandsnachfrage, die entstehe, wenn Haushalte einen zu kleinen Teil des Volkseinkommens erhielten. Er spiegle auch, dass Subventionen, vor allem reichlich und oft fehlgeleiteter Kredit, ineffiziente Firmen vor dem Ausscheiden bewahrten. Ohne ein wachsendes Handelsbilanzüberschuss könne China politisch gesetzte Wachstumsziele nur über eine weitere Beschleunigung der ohnehin ausserordentlichen Inlandsschulden erreichen, schrieb Pettis in einem früheren Beitrag derselben Tage.\n\nWarum es zählt: Die These verbindet Chinas Exportstärke mit der schwachen Kaufkraft der Haushalte und damit mit der Frage, ob das Wachstum weiter vom Ausland abhängt.",
+      "extra_images": [],
+      "image": {
+        "source": "quoted_photo",
+        "alt": "Vorschaubild des zitierten Videos zur Debatte über chinesische Industriesubventionen",
+        "caption": "Bild aus dem zitierten Post zur Debatte über Chinas Industriesubventionen",
+        "ratio": "1200/675",
+        "src": "assets/2027-01-02-morgen/pettis-haushalte-merkantilismus-0.jpg"
+      }
+    },
+    {
+      "id": "korea-chip-exporte-rekord",
+      "section": "asien",
+      "headline": "Südkoreas Halbleiterexporte steigen im Dezember um 258,5 % auf den Rekord von 74,45 Mrd. Dollar",
+      "abstract": "Dan Nystedt meldet unter Berufung auf Medien und das Handelsministerium, Südkoreas Chip-Exporte hätten im Dezember 74,45 Mrd. Dollar erreicht. Für 2026 seien es 534,2 Mrd. Dollar gewesen. Warum es zählt: Der Rekord zeigt, wie stark die Nachfrage nach Speicherchips durch KI die koreanischen Ausfuhren trägt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "KOSPI",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "Speicherchiphersteller",
+          "horizon": "mittelfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "dnystedt",
+      "byline": "Dan Nystedt (@dnystedt)",
+      "sources": [
+        {
+          "title": "Südkoreas Halbleiterexporte im Dezember auf Rekord",
+          "site": "X",
+          "url": "https://x.com/dnystedt/status/2138902407354659174"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@dnystedt",
+          "text": "South Korea's semiconductor exports in December rose 258.5% year-on-year to a record US$74.45 billion, the 1st time any single Korean product topped $70B, media report, adding that for all of 2026, chip exports rose 208% to $534.2B, as AI demand pushed up memory prices. The previous high was $173.4B in 2025.\n\nThe nation’s overall December exports rose 103.3% to a record $141.3B, the report said, citing the Trade Ministry, adding full year exports hit $1.19 trillion, up 68.2% and also a record high. Semiconductors made up 44.8% of South Korea’s total 2026 exports."
+        }
+      ],
+      "body": "Dan Nystedt schrieb am 1. Januar unter Berufung auf Medienberichte, Südkoreas Halbleiterexporte seien im Dezember gegenüber dem Vorjahr um 258,5 % auf den Rekord von 74,45 Mrd. Dollar gestiegen. Es sei das erste Mal, dass ein einzelnes koreanisches Exportprodukt 70 Mrd. Dollar übertroffen habe. Für das ganze Jahr 2026 seien die Chip-Exporte um 208 % auf 534,2 Mrd. Dollar gestiegen, weil die KI-Nachfrage die Speicherpreise nach oben getrieben habe. Der vorherige Höchststand habe 2025 bei 173,4 Mrd. Dollar gelegen.\n\nDie gesamten Exporte Südkoreas seien im Dezember um 103,3 % auf den Rekord von 141,3 Mrd. Dollar gestiegen, zitierte der Bericht das Handelsministerium. Die Jahresexporte hätten 1,19 Billionen Dollar erreicht, 68,2 % mehr und ebenfalls ein Rekord. Halbleiter hätten 44,8 % der gesamten koreanischen Exporte 2026 ausgemacht.\n\nIn einem Folgepost schrieb Nystedt, trotz des Exportrekords sei der Kontraktpreis für DDR5-16Gb-DRAM von 51 Dollar im November auf 46 Dollar im Dezember gefallen, und 128Gb-NAND von 30,6 Dollar im Oktober auf 24,3 Dollar im Dezember.\n\nWarum es zählt: Die Exportzahlen zeigen, wie stark Südkoreas Aussenhandel an der KI-Nachfrage nach Speicherchips hängt, auch wenn einzelne Kontraktpreise zuletzt nachgegeben haben.",
+      "image_missing_reason": "reiner Textpost, geprüft: keine Medien, kein Zitat mit Bild, kein externer Link",
+      "extra_images": []
+    },
+    {
+      "id": "schweiz-neue-regeln-2027",
+      "section": "schweiz",
+      "headline": "In der Schweiz zahlen Schwangere ab 2027 keine Kostenbeteiligung mehr, und die AHV-Renten steigen um knapp 1,6 %",
+      "abstract": "Swissinfo fasst Änderungen zum Jahresbeginn zusammen: Apotheken können bestimmte Impfungen über die Krankenkasse abrechnen, Schwangere sind ab Beginn der Schwangerschaft von Franchise und Selbstbehalt befreit, und die AHV- und IV-Renten steigen um knapp 1,6 %. Warum es zählt: Die Änderungen betreffen Gesundheitskosten, Vorsorge und das Einkommen von Rentnerinnen und Rentnern direkt.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "Einkommen der AHV-Rentner",
+          "horizon": "mittelfristig",
+          "when": "durch die Rentenerhöhung um knapp 1,6 %, Einschätzung"
+        }
+      ],
+      "handle": "swissinfo_de",
+      "byline": "Stefan Wüthrich, SRF, via SWI swissinfo.ch",
+      "sources": [
+        {
+          "title": "Impfungen – Schwangerschaft – Säule 3a: Das ändert sich 2027",
+          "site": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/ger/schweizer-politik/impfungen-schwangerschaft-s%C3%A4ule-3a-das-%C3%A4ndert-sich-2027/92615417"
+        },
+        {
+          "title": "Neue Regeln 2027, Post von @swissinfo_de",
+          "site": "X",
+          "url": "https://x.com/swissinfo_de/status/2138946070965076099"
+        }
+      ],
+      "tweets": [
+        {
+          "cite": "@swissinfo_de",
+          "text": "Mit dem neuen Jahr kommen auch neue Regeln und Gesetze. Wir haben einige Änderungen herausgepickt, die sich konkret im Alltag auswirken werden."
+        }
+      ],
+      "body": "SWI swissinfo.ch veröffentlichte am 1. Januar 2027 einen Überblick von Stefan Wüthrich (SRF) über Regeln, die sich im Alltag auswirken.\n\nWer sich bisher ohne ärztliche Verschreibung in einer Apotheke impfen liess, musste die Impfung selbst bezahlen. Ab 1. Januar 2027 dürfen Apotheken bestimmte Impfungen, etwa die Grippeimpfung, unter gewissen Voraussetzungen über die Krankenkasse abrechnen. Der Bund verspricht sich davon eine bessere Impfversorgung. Apotheken dürfen nur Personen ab 16 Jahren impfen, und die Impfungen müssen vom Bund im Rahmen des Impfplans empfohlen sein.\n\nSchwangere, die in den ersten zwölf Wochen krank werden oder sich wegen Schwangerschaftsbeschwerden behandeln lassen, mussten sich bisher über Franchise und Selbstbehalt an den Kosten beteiligen. Ab 1. Januar 2027 sind sie schon ab Beginn der Schwangerschaft von der Kostenbeteiligung befreit. Das gilt auch für Fehlgeburten in den ersten zwölf Wochen. Leistungen von Hebammen sind neu durch die Grundversicherung gedeckt.\n\nAb 1. Juni 2027 können auch Verheiratete bei der Säule 3a mehr bestimmen, wer im Todesfall begünstigt wird, zum Beispiel die Kinder zuerst. Ein Hinweis im Testament reicht nicht; der Wunsch muss der Vorsorgeeinrichtung gemeldet werden.\n\nWeitere Änderungen: Die Serafe-Abgabe sinkt 2027 von 335 auf 312 Franken pro Jahr. Per 1. Januar steigen die AHV- und IV-Renten um knapp 1,6 %; die monatliche Minimalrente beträgt neu 1280 Franken. Doppelnamen sind wieder möglich.\n\nWarum es zählt: Die Regeln ändern, wer Gesundheitskosten trägt, und erhöhen das Einkommen aus AHV und IV.",
+      "extra_images": [],
+      "image": {
+        "source": "photo",
+        "alt": "Bild zum Beitrag über neue Regeln in der Schweiz 2027",
+        "caption": "Neue Regeln in der Schweiz 2027 (Bild via @swissinfo_de)",
+        "ratio": "856/571",
+        "src": "assets/2027-01-02-morgen/schweiz-neue-regeln-2027-0.jpg"
+      }
+    },
+    {
+      "id": "vietnam-politikstabilitaet-fdi",
+      "section": "vietnam",
+      "headline": "Vietnam: Stabile und vorhersehbare Regeln zählen für ausländische Investoren oft mehr als tiefe Steuern",
+      "abstract": "Ein Beitrag von The Investor argumentiert, ein transparentes und berechenbares Regelwerk sei ein Wettbewerbsvorteil im Kampf um ausländische Direktinvestitionen. In den ersten elf Monaten 2026 erreichte das registrierte FDI 58,11 Mrd. Dollar, 72,5 % mehr als im Vorjahr. Warum es zählt: Hohe Zuflüsse allein sichern keine langfristigen Zusagen, wenn Vorschriften unklar angewendet werden.",
+      "impact": [
+        {
+          "stance": "Bullish",
+          "asset": "FDI in Vietnam",
+          "horizon": "langfristig",
+          "when": "wenn Regeln vorhersehbar bleiben, Einschätzung"
+        },
+        {
+          "stance": "Bullish",
+          "asset": "VN-Index",
+          "horizon": "langfristig",
+          "when": "Einschätzung"
+        }
+      ],
+      "handle": "The Investor",
+      "byline": "Attorney Hoang Ha, Chi Minh City Bar Association, The Investor",
+      "sources": [
+        {
+          "title": "Policy stability gives countries a competitive edge in attracting FDI",
+          "site": "The Investor",
+          "url": "https://theinvestor.vn/policy-stability-gives-countries-a-competitive-edge-in-attracting-fdi-d20829.html"
+        }
+      ],
+      "tweets": [],
+      "body": "The Investor veröffentlichte am 2. Januar 2027 einen Beitrag von Hoang Ha, Anwalt der Anwaltskammer Ho-Chi-Minh-Stadt. Darin heisst es, im Wettbewerb um ausländische Direktinvestitionen reichten Steueranreize und tiefe Produktionskosten allein nicht für dauerhafte Attraktivität. Ein transparentes, konsistentes und vorhersehbares Regelwerk gebe Investoren die Sicherheit, Kapital langfristig zu binden.\n\nIn den ersten elf Monaten 2026 habe das registrierte FDI in Vietnam laut Statistikamt 58,11 Mrd. Dollar erreicht, 72,5 % mehr als im Vorjahreszeitraum. Das ausgezahlte FDI sei auf geschätzte 26,8 Mrd. Dollar gestiegen, 13,6 % mehr. In einer Umfrage von EuroCham vom Oktober 2026 hätten jedoch 53 % der Befragten weiterhin Hindernisse durch unklare Vorschriften oder uneinheitliche Durchsetzung genannt, obwohl der Geschäftsvertrauensindex im dritten Quartal 78,3 Punkte erreicht habe.\n\nDer Beitrag verweist auf den Global Investment Competitiveness Report 2019/2020 der Weltbank: 84,1 % der befragten Führungskräfte hielten das rechtliche und regulatorische Umfeld für wichtig oder sehr wichtig, mehr als die 76,8 %, die tiefen Steuersätzen ähnliche Bedeutung beimassen. Stabilität bedeute nicht, Reformen anzuhalten. Investoren müssten wissen, warum sich eine Regel ändert, wann sie gilt und welche Rechte in der Übergangszeit bestehen.\n\nAls Beispiel nennt der Text das Investitionsgesetz: Wenn neues Recht ungünstigere Anreize vorsehe, könne ein Investor die bisherigen Anreize grundsätzlich für die restliche Laufzeit behalten, mit Ausnahmen etwa für Umwelt, Gesundheit und Sicherheit. Das Änderungsgesetz Nr. 34/2026/QH16 vom 20. November 2026 trete grundsätzlich am 31. März 2027 in Kraft. Anträge auf Investitionsanreize, die vorher eingereicht, aber noch nicht entschieden seien, könnten nach dem bisherigen Recht weiterbearbeitet werden.\n\nWarum es zählt: Vietnam wirbt mit hohen FDI-Zuflüssen. Ob daraus langfristige Investitionen werden, hängt laut dem Beitrag auch davon ab, wie berechenbar neue Regeln angewendet werden.",
+      "extra_images": [],
+      "image": {
+        "alt": "Vietnam: Stabile und vorhersehbare Regeln zählen für ausländische Investoren oft mehr als tiefe Steuern",
+        "caption": "Bild von theinvestor.vn",
+        "source": "link_card",
+        "ratio": "560/315",
+        "src": "assets/2027-01-02-morgen/vietnam-politikstabilitaet-fdi-0.jpg"
+      }
+    }
+  ],
+  "week_ahead": {
+    "range_label": "28. Dezember 2026 – 3. Januar 2027",
+    "as_of": "2027-01-02T07:15:00+01:00",
+    "intro": "Kurze Jahreswechselwoche: Das Protokoll der Fed-Sitzung vom 8./9. Dezember ist veröffentlicht. Fast alle Teilnehmer hielten weitere Zinserhöhungen 2027 für wahrscheinlich angemessen. Am 1. Januar waren die NYSE und die SIX geschlossen. Heute ist Samstag, es gibt keinen Handel. Eine eidgenössische Abstimmung fällt nicht in diese Woche.",
+    "days": [
+      {
+        "date": "2026-12-28",
+        "events": [
+          {
+            "id": "us-advance-economic-indicators-nov",
+            "time": "14:30",
+            "category": "Daten",
+            "region": "USA",
+            "title": "Vorläufige US-Wirtschaftsindikatoren November",
+            "status": "erledigt",
+            "why": "Der Advance Economic Indicators Report liefert frühe Zahlen zu Warenhandel, Einzelhandel und Grosshandel für November und gibt einen ersten Blick auf die Nachfrage zum Jahresende.",
+            "consensus": "Kein Konsens aus einer Primärquelle belegt.",
+            "sources": [
+              {
+                "title": "Economic Indicator Release Schedule 2026",
+                "site": "U.S. Census Bureau",
+                "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+              }
+            ],
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": [],
+            "result": {
+              "actual": "Das vorläufige US-Warendefizit lag im November bei 162,7 Mrd. Dollar, 13,0 Mrd. Dollar mehr als im Oktober (149,7 Mrd. Dollar). Die Warenexporte sanken um 6,6 Mrd. auf 210,9 Mrd. Dollar, die Warenimporte stiegen um 6,5 Mrd. auf 373,6 Mrd. Dollar.",
+              "vs": "Ein Konsens aus einer Primärquelle war nicht belegt. Nikkei Asia und Bloomberg bezeichneten das Defizit als Rekord und als unerwartet ausgeweitet.",
+              "sources": [
+                {
+                  "title": "Advance Economic Indicators Report, November 2026",
+                  "site": "U.S. Census Bureau",
+                  "url": "https://www.census.gov/econ/indicators/current/"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-29",
+        "note": "Keine grossen, an einer Primärquelle bestätigten Makrotermine.",
+        "events": []
+      },
+      {
+        "date": "2026-12-30",
+        "events": [
+          {
+            "id": "fomc-protokoll-dezember",
+            "time": "20:00",
+            "category": "Notenbank",
+            "region": "USA",
+            "title": "Protokoll der Fed-Sitzung vom 8./9. Dezember",
+            "top": true,
+            "status": "erledigt",
+            "why": "Das Protokoll zeigt, wie einig sich die Fed über den Zinskurs zum Jahresende war. Es ist der wichtigste Notenbanktermin dieser kurzen Woche.",
+            "consensus": "Kein Zahlenkonsens; erwartet wird die Diskussion über den weiteren Zinskurs nach der Dezembersitzung.",
+            "scenarios": [
+              {
+                "label": "Falkenhaft",
+                "text": "Betont das Protokoll Inflationsrisiken, steigen die Renditen eher, und Zinssenkungsfantasien nehmen ab."
+              },
+              {
+                "label": "Ausgewogen",
+                "text": "Keine neue Linie: Die Märkte bleiben bei der bestehenden Erwartung für die Januarsitzung."
+              },
+              {
+                "label": "Taubenhaft",
+                "text": "Betont das Protokoll Wachstums- oder Arbeitsmarktrisiken, sinken die Renditen eher."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "US-Staatsanleihen",
+                "horizon": "kurzfristig",
+                "when": "bei falkenhaftem Protokoll"
+              },
+              {
+                "stance": "Bullish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "bei taubenhaftem Protokoll"
+              }
+            ],
+            "odds": [
+              {
+                "label": "Fed erhöht im Januar 2027 um 25 Basispunkte (Ja)",
+                "pct": 88.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              },
+              {
+                "label": "Fed lässt die Zinsen im Januar 2027 unverändert (Ja)",
+                "pct": 11.5,
+                "market": "Polymarket",
+                "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+                "as_of": "2026-12-31T07:20:00+01:00"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve Board calendar, FOMC Minutes December 30, 2026, 2:00 p.m.",
+                "site": "Federal Reserve",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+              }
+            ],
+            "time_note": "",
+            "result": {
+              "actual": "Alle Mitglieder stimmten für eine Erhöhung des Zielbands um 0,25 Prozentpunkte auf 4 bis 4,25 %. Fast alle Teilnehmer hielten weitere Erhöhungen 2027 unter ihrem Basisszenario für wahrscheinlich angemessen. Fast alle sahen die Inflationsrisiken als erhöht und nach oben gerichtet.",
+              "vs": "Ein Zahlenkonsens war nicht belegt. Joseph Wang bezeichnete das Protokoll als sehr falkenhaft und schrieb, es brauche weitere Erhöhungen, vielleicht mehr, als der Markt erwarte.",
+              "sources": [
+                {
+                  "title": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+                  "site": "Federal Reserve",
+                  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+                }
+              ]
+            }
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2026-12-31",
+        "events": [
+          {
+            "id": "six-geschlossen-silvester",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "Schweiz",
+            "title": "SIX Swiss Exchange geschlossen",
+            "status": "bestätigt",
+            "why": "Am 31. Dezember bleibt die Schweizer Börse geschlossen. Der Handel ruht damit schon vor dem Neujahrstag.",
+            "sources": [
+              {
+                "title": "Trading and currency holiday calendar",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "top": false,
+            "scenarios": [],
+            "impact": [],
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "events": [
+          {
+            "id": "neujahr-boersen-geschlossen",
+            "time": "ganztägig",
+            "category": "Feiertag",
+            "region": "USA, Schweiz",
+            "title": "Neujahr: NYSE und SIX geschlossen",
+            "top": true,
+            "status": "bestätigt",
+            "why": "Am Neujahrstag ruhen die US-Börse und die Schweizer Börse. Die Woche endet damit mit einem Feiertag.",
+            "scenarios": [
+              {
+                "label": "Ruhiger Handel davor",
+                "text": "Vor dem Feiertag bleibt das Volumen oft dünn, einzelne Daten bewegen die Kurse dann stärker."
+              },
+              {
+                "label": "Nach dem Feiertag",
+                "text": "Am ersten Handelstag 2027 beginnt die neue Jahrespositionierung."
+              }
+            ],
+            "impact": [
+              {
+                "stance": "Bearish",
+                "asset": "S&P 500",
+                "horizon": "kurzfristig",
+                "when": "nur falls dünner Handel die Schwankungen verstärkt"
+              }
+            ],
+            "sources": [
+              {
+                "title": "Holidays and trading hours, New Year's Day Friday, January 1, 2027",
+                "site": "NYSE",
+                "url": "https://www.nyse.com/markets/hours-calendars"
+              },
+              {
+                "title": "Trading calendar 2027",
+                "site": "SIX",
+                "url": "https://www.six-group.com/en/products-services/the-swiss-stock-exchange/market-data/news-tools/trading-currency-holiday-calendar.html"
+              }
+            ],
+            "consensus": "",
+            "time_note": "",
+            "odds": []
+          }
+        ],
+        "note": ""
+      },
+      {
+        "date": "2027-01-02",
+        "note": "Samstag, kein Handel.",
+        "events": []
+      },
+      {
+        "date": "2027-01-03",
+        "note": "Sonntag, kein Handel. Keine eidgenössische Abstimmung; die nächste ist am 28. Februar 2027.",
+        "events": []
+      }
+    ],
+    "footnote": "Chicago PMI und die wöchentlichen Erstanträge auf Arbeitslosenhilfe werden in Aggregatoren für Mittwoch bzw. Donnerstag genannt, waren aber nicht an einer Primärquelle mit Uhrzeit bestätigt und sind deshalb nicht aufgenommen."
+  },
+  "unlisted": false
+}
