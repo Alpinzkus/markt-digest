@@ -511,6 +511,11 @@
           "title": "Südkoreas Halbleiterexporte im Dezember auf Rekord",
           "site": "X",
           "url": "https://x.com/dnystedt/status/2138902407354659174"
+        },
+        {
+          "title": "수출 1조 달러 사상 첫 돌파, 반도체·컴퓨터가 절반",
+          "site": "iNews24",
+          "url": "https://www.inews24.com/view/9994339"
         }
       ],
       "tweets": [
@@ -520,8 +525,14 @@
         }
       ],
       "body": "Dan Nystedt schrieb am 1. Januar unter Berufung auf Medienberichte, Südkoreas Halbleiterexporte seien im Dezember gegenüber dem Vorjahr um 258,5 % auf den Rekord von 74,45 Mrd. Dollar gestiegen. Es sei das erste Mal, dass ein einzelnes koreanisches Exportprodukt 70 Mrd. Dollar übertroffen habe. Für das ganze Jahr 2026 seien die Chip-Exporte um 208 % auf 534,2 Mrd. Dollar gestiegen, weil die KI-Nachfrage die Speicherpreise nach oben getrieben habe. Der vorherige Höchststand habe 2025 bei 173,4 Mrd. Dollar gelegen.\n\nDie gesamten Exporte Südkoreas seien im Dezember um 103,3 % auf den Rekord von 141,3 Mrd. Dollar gestiegen, zitierte der Bericht das Handelsministerium. Die Jahresexporte hätten 1,19 Billionen Dollar erreicht, 68,2 % mehr und ebenfalls ein Rekord. Halbleiter hätten 44,8 % der gesamten koreanischen Exporte 2026 ausgemacht.\n\nIn einem Folgepost schrieb Nystedt, trotz des Exportrekords sei der Kontraktpreis für DDR5-16Gb-DRAM von 51 Dollar im November auf 46 Dollar im Dezember gefallen, und 128Gb-NAND von 30,6 Dollar im Oktober auf 24,3 Dollar im Dezember.\n\nWarum es zählt: Die Exportzahlen zeigen, wie stark Südkoreas Aussenhandel an der KI-Nachfrage nach Speicherchips hängt, auch wenn einzelne Kontraktpreise zuletzt nachgegeben haben.",
-      "image_missing_reason": "reiner Textpost, geprüft: keine Medien, kein Zitat mit Bild, kein externer Link",
-      "extra_images": []
+      "extra_images": [],
+      "image": {
+        "source": "link_card",
+        "alt": "Vorschaubild zum Bericht über Südkoreas Exporte 2026",
+        "caption": "Südkoreas Exporte 2026 (Vorschaubild des verlinkten Berichts von iNews24, aus dem Folgepost von @dnystedt)",
+        "ratio": "580/346",
+        "src": "assets/2027-01-02-morgen/korea-chip-exporte-rekord-0.jpg"
+      }
     },
     {
       "id": "schweiz-neue-regeln-2027",
